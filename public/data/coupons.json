@@ -1,0 +1,340 @@
+{
+  "ambassador": {
+    "name": "Priyanshu",
+    "title": "PW Brand Ambassador – Bihar",
+    "rank": "#1 in India",
+    "tagline": "India's Most Trusted PW Ambassador",
+    "bio": "Hey, I'm Priyanshu — Official PW Brand Ambassador and India's #1 Top Performer in selling PW courses. My mission is to help every student get quality education at affordable prices.",
+    "stats": {
+      "studentsHelped": "50,000+",
+      "totalSavings": "₹2.5 Cr+",
+      "rank": "#1 PW Ambassador"
+    },
+    "social": {
+      "telegram": "https://t.me/priyanshu_pw",
+      "whatsapp": "https://wa.me/919999999999",
+      "instagram": "https://instagram.com/priyanshu_pw"
+    }
+  },
+  "coupons": [
+    {
+      "id": "arjun150",
+      "code": "ARJUN150",
+      "discount": "₹150 OFF",
+      "discountValue": 150,
+      "discountType": "flat",
+      "description": "On All Courses",
+      "minOrderValue": 0,
+      "badge": "Best Seller",
+      "badgeColor": "gold",
+      "isActive": true,
+      "expiresAt": "2025-05-31",
+      "successRate": 100,
+      "category": "all"
+    },
+    {
+      "id": "arjun200",
+      "code": "ARJUN200",
+      "discount": "₹200 OFF",
+      "discountValue": 200,
+      "discountType": "flat",
+      "description": "On Orders Above ₹1999",
+      "minOrderValue": 1999,
+      "badge": "Popular",
+      "badgeColor": "blue",
+      "isActive": true,
+      "expiresAt": "2025-05-31",
+      "successRate": 98,
+      "category": "all"
+    },
+    {
+      "id": "arjun300",
+      "code": "ARJUN300",
+      "discount": "₹300 OFF",
+      "discountValue": 300,
+      "discountType": "flat",
+      "description": "On Orders Above ₹2999",
+      "minOrderValue": 2999,
+      "badge": "Recommended",
+      "badgeColor": "green",
+      "isActive": true,
+      "expiresAt": "2025-05-31",
+      "successRate": 97,
+      "category": "all"
+    },
+    {
+      "id": "arjun500",
+      "code": "ARJUN500",
+      "discount": "₹500 OFF",
+      "discountValue": 500,
+      "discountType": "flat",
+      "description": "On Orders Above ₹4999",
+      "minOrderValue": 4999,
+      "badge": "Limited Time",
+      "badgeColor": "red",
+      "isActive": true,
+      "expiresAt": "2025-05-31",
+      "successRate": 95,
+      "category": "all"
+    },
+    {
+      "id": "jee150",
+      "code": "JEE150",
+      "discount": "₹150 OFF",
+      "discountValue": 150,
+      "discountType": "flat",
+      "description": "JEE Batches Only",
+      "minOrderValue": 0,
+      "badge": "JEE Special",
+      "badgeColor": "blue",
+      "isActive": true,
+      "expiresAt": "2025-05-31",
+      "successRate": 99,
+      "category": "jee"
+    },
+    {
+      "id": "neet200",
+      "code": "NEET200",
+      "discount": "₹200 OFF",
+      "discountValue": 200,
+      "discountType": "flat",
+      "description": "NEET Batches Only",
+      "minOrderValue": 0,
+      "badge": "NEET Special",
+      "badgeColor": "green",
+      "isActive": true,
+      "expiresAt": "2025-05-31",
+      "successRate": 99,
+      "category": "neet"
+    },
+    {
+      "id": "foundation100",
+      "code": "FOUND100",
+      "discount": "₹100 OFF",
+      "discountValue": 100,
+      "discountType": "flat",
+      "description": "Foundation Batches (Class 6-10)",
+      "minOrderValue": 0,
+      "badge": "Foundation",
+      "badgeColor": "purple",
+      "isActive": true,
+      "expiresAt": "2025-05-31",
+      "successRate": 100,
+      "category": "foundation"
+    },
+    {
+      "id": "skill250",
+      "code": "SKILL250",
+      "discount": "₹250 OFF",
+      "discountValue": 250,
+      "discountType": "flat",
+      "description": "Skill & Competitive Batches",
+      "minOrderValue": 1999,
+      "badge": "Skill",
+      "badgeColor": "orange",
+      "isActive": true,
+      "expiresAt": "2025-05-31",
+      "successRate": 96,
+      "category": "skill"
+    }
+  ],
+  "batches": [
+    {
+      "id": "lakshya-jee-2025",
+      "name": "Lakshya JEE 2025",
+      "subtitle": "Class 12th | JEE",
+      "category": "jee",
+      "originalPrice": 4000,
+      "discountedPrice": 3599,
+      "features": [
+        "Complete 2 Year Program",
+        "Live + Recorded Lectures",
+        "PYQs + Tests + Notes"
+      ],
+      "badge": "Best Seller",
+      "badgeColor": "gold",
+      "isActive": true,
+      "pwUrl": "https://www.pw.live/batches/lakshya-jee-2025",
+      "thumbnail": "/images/jee-batch.jpg"
+    },
+    {
+      "id": "arjuna-jee-2025",
+      "name": "Arjuna JEE 2025",
+      "subtitle": "Class 11th | JEE",
+      "category": "jee",
+      "originalPrice": 4500,
+      "discountedPrice": 3289,
+      "features": [
+        "Complete 2 Year Program",
+        "Live + Recorded Lectures",
+        "PYQs + Tests + Notes"
+      ],
+      "badge": "Trending",
+      "badgeColor": "blue",
+      "isActive": true,
+      "pwUrl": "https://www.pw.live/batches/arjuna-jee-2025",
+      "thumbnail": "/images/jee-batch.jpg"
+    },
+    {
+      "id": "lakshya-neet-2025",
+      "name": "Lakshya NEET 2025",
+      "subtitle": "Class 12th | NEET",
+      "category": "neet",
+      "originalPrice": 4500,
+      "discountedPrice": 3799,
+      "features": [
+        "Complete 2 Year Program",
+        "Live + Recorded Lectures",
+        "PYQs + Tests + Notes"
+      ],
+      "badge": "Most Popular",
+      "badgeColor": "green",
+      "isActive": true,
+      "pwUrl": "https://www.pw.live/batches/lakshya-neet-2025",
+      "thumbnail": "/images/neet-batch.jpg"
+    },
+    {
+      "id": "arjuna-neet-2025",
+      "name": "Arjuna NEET 2025",
+      "subtitle": "Class 11th | NEET",
+      "category": "neet",
+      "originalPrice": 4000,
+      "discountedPrice": 3199,
+      "features": [
+        "Complete 2 Year Program",
+        "Live + Recorded Lectures",
+        "PYQs + Tests + Notes"
+      ],
+      "badge": "New Batch",
+      "badgeColor": "purple",
+      "isActive": true,
+      "pwUrl": "https://www.pw.live/batches/arjuna-neet-2025",
+      "thumbnail": "/images/neet-batch.jpg"
+    },
+    {
+      "id": "foundation-class-9-10",
+      "name": "Foundation Class 9-10",
+      "subtitle": "Class 9 & 10 | Foundation",
+      "category": "foundation",
+      "originalPrice": 2500,
+      "discountedPrice": 1999,
+      "features": [
+        "Board + Competitive Prep",
+        "Live + Recorded Lectures",
+        "Tests + Notes"
+      ],
+      "badge": "Foundation",
+      "badgeColor": "orange",
+      "isActive": true,
+      "pwUrl": "https://www.pw.live/batches/foundation-class-9-10",
+      "thumbnail": "/images/foundation-batch.jpg"
+    },
+    {
+      "id": "cuet-2025",
+      "name": "CUET 2025",
+      "subtitle": "Class 12th | CUET",
+      "category": "skill",
+      "originalPrice": 3000,
+      "discountedPrice": 2499,
+      "features": [
+        "Complete CUET Preparation",
+        "Live + Recorded Lectures",
+        "Mock Tests + Notes"
+      ],
+      "badge": "CUET",
+      "badgeColor": "red",
+      "isActive": true,
+      "pwUrl": "https://www.pw.live/batches/cuet-2025",
+      "thumbnail": "/images/cuet-batch.jpg"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "name": "Priya Sharma",
+      "avatar": "PS",
+      "rating": 5,
+      "review": "Thanks to Priyanshu, I got ₹500 off on Lakshya batch. His coupons really work!",
+      "saved": "₹500",
+      "course": "Lakshya JEE 2025",
+      "date": "2025-05-10"
+    },
+    {
+      "id": 2,
+      "name": "Rahul Verma",
+      "avatar": "RV",
+      "rating": 5,
+      "review": "Best PW ambassador! Genuine discounts and honest reviews. Helped me a lot.",
+      "saved": "₹300",
+      "course": "Arjuna NEET 2025",
+      "date": "2025-05-08"
+    },
+    {
+      "id": 3,
+      "name": "Aditya Singh",
+      "avatar": "AS",
+      "rating": 5,
+      "review": "Best PW ambassador! Genuine discounts and honest reviews. Helped me a lot.",
+      "saved": "₹200",
+      "course": "Foundation Class 9-10",
+      "date": "2025-05-05"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Gupta",
+      "avatar": "SG",
+      "rating": 5,
+      "review": "Amazing coupons! Got huge discount on Lakshya NEET batch. Priyanshu bhaiya is the best!",
+      "saved": "₹500",
+      "course": "Lakshya NEET 2025",
+      "date": "2025-05-01"
+    },
+    {
+      "id": 5,
+      "name": "Aryan Kumar",
+      "avatar": "AK",
+      "rating": 5,
+      "review": "100% working coupon code. Saved ₹300 on my JEE batch. Highly recommended!",
+      "saved": "₹300",
+      "course": "Arjuna JEE 2025",
+      "date": "2025-04-28"
+    },
+    {
+      "id": 6,
+      "name": "Kavya Mishra",
+      "avatar": "KM",
+      "rating": 5,
+      "review": "Verified coupons that actually work. Thanks Priyanshu for making education affordable!",
+      "saved": "₹150",
+      "course": "CUET 2025",
+      "date": "2025-04-25"
+    }
+  ],
+  "freeResources": [
+    {
+      "id": 1,
+      "title": "Study Notes",
+      "description": "Chapter-wise notes for JEE & NEET"
+    },
+    {
+      "id": 2,
+      "title": "PYQ Papers",
+      "description": "Previous Year Question Papers"
+    },
+    {
+      "id": 3,
+      "title": "Study Planner",
+      "description": "Month-wise study schedule"
+    },
+    {
+      "id": 4,
+      "title": "Exam Updates",
+      "description": "Latest exam notifications"
+    },
+    {
+      "id": 5,
+      "title": "Topper Interviews",
+      "description": "Success stories & strategies"
+    }
+  ]
+}
