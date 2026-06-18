@@ -14,13 +14,21 @@ export const metadata = {
     "study planner JEE",
     "PW study material",
     "topper interviews JEE",
-    "exam updates 2025",
+    "exam updates 2026",
   ],
   alternates: {
     canonical: "https://priyanshu-pw.vercel.app/resources",
   },
   openGraph: {
     title: "Free Study Resources – JEE & NEET | Priyanshu PW",
+    images: [
+      {
+        url: "/logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Priyanshu – India's #1 PW Brand Ambassador",
+      }
+    ],
     description:
       "Free study resources by Priyanshu – notes, PYQs, exam updates & more. Join Telegram for instant access.",
     url: "https://priyanshu-pw.vercel.app/resources",

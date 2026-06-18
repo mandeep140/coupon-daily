@@ -80,7 +80,7 @@ export default function SiteFooter() {
         <div style={{ height: 1, background: "var(--border)", marginBottom: 16 }} />
 
         <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-          © 2025 PW with Priyanshu. All rights reserved.
+          © 2026 PW with Priyanshu. All rights reserved.
         </p>
       </div>
     </footer>

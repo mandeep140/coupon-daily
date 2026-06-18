@@ -11,24 +11,32 @@ const { coupons, batches, reviews, ambassador } = data;
 
 const FAQ_DATA = [
   {
-    q: "How do I use a coupon?",
+    q: "How do I use a PW coupon code?",
     a: "Copy the coupon code from this page, visit pw.live or open the PW app, select your desired batch, and paste the code at checkout. The discount will be applied instantly.",
   },
   {
-    q: "Are coupons verified?",
+    q: "Are these PW coupon codes verified?",
     a: "Yes, all coupons listed here are 100% verified and come directly from Physics Wallah through the official Ambassador program. They are tested and updated daily.",
   },
   {
-    q: "Do coupons expire?",
+    q: "How much discount can I get with a PW coupon code?",
+    a: "You can save ₹150 to ₹5000 on PW batches using Priyanshu's exclusive coupon codes for JEE, NEET, Foundation, and Skill courses.",
+  },
+  {
+    q: "Do PW coupon codes expire?",
     a: "Yes, each coupon has an expiry date mentioned on the card. We update expired coupons regularly and add new ones as they become available.",
   },
   {
-    q: "Do I pay extra?",
+    q: "Do I pay anything extra to get these codes?",
     a: "No, you never pay anything extra. These coupons only give you a discount on the original price. There are no hidden charges or fees.",
   },
   {
-    q: "Can I contact you?",
-    a: "Absolutely! You can reach out to me on Telegram or WhatsApp anytime. I'm happy to help with course selection, coupon queries, or any study-related guidance.",
+    q: "Can I get PW coupon codes for JEE and NEET both?",
+    a: "Yes! Priyanshu provides separate coupon codes for JEE (Lakshya, Arjuna JEE), NEET (Arjuna NEET), Foundation, and Skill batches. Use category filter on the Coupons page.",
+  },
+  {
+    q: "Can I contact Priyanshu directly?",
+    a: "Absolutely! You can reach out on Telegram or WhatsApp anytime. Priyanshu personally helps with course selection, coupon queries, and study guidance.",
   },
 ];
 
@@ -45,7 +53,7 @@ function FAQItem({ question, answer }) {
   );
 }
 
-function FeaturedCouponCard({ coupon }) {
+function HeroCouponCard({ coupon }) {
   const [copied, setCopied] = useState(false);
 
   const handleCopy = () => {
@@ -56,25 +64,19 @@ function FeaturedCouponCard({ coupon }) {
   };
 
   return (
-    <div className="card" style={{ padding: 20 }}>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
-        <div style={{ flex: 1 }}>
-          <div className="coupon-code-display" style={{ marginBottom: 8 }}>{coupon.code}</div>
-          <div style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginBottom: 2 }}>
-            {coupon.discount}
-          </div>
-          <p style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 4 }}>{coupon.description}</p>
-          <p style={{ fontSize: 12, color: "var(--text-muted)" }}>Expires {coupon.expiresAt}</p>
-        </div>
-        <button
-          onClick={handleCopy}
-          className={`btn-primary ${copied ? "copy-success" : ""}`}
-          style={{ fontSize: 13, padding: "10px 18px", flexShrink: 0, marginLeft: 16, alignSelf: "center" }}
-          aria-label={`Copy coupon code ${coupon.code}`}
-        >
-          {copied ? "✓ Copied" : "Copy"}
-        </button>
+    <div className="hero-coupon-card">
+      <div className="hero-coupon-left">
+        <div className="hero-coupon-code">{coupon.code}</div>
+        <div className="hero-coupon-discount">{coupon.discount}</div>
+        <div className="hero-coupon-desc">{coupon.description}</div>
       </div>
+      <button
+        onClick={handleCopy}
+        className={`hero-coupon-btn ${copied ? "copy-success" : ""}`}
+        aria-label={`Copy coupon code ${coupon.code}`}
+      >
+        {copied ? "✓ Copied!" : "Copy Code"}
+      </button>
     </div>
   );
 }
@@ -83,84 +85,66 @@ export default function HomeContent() {
   return (
     <div style={{ paddingBottom: 80 }}>
 
-      <section style={{ padding: "32px 0 40px" }} aria-label="Hero section">
+      <section className="hero-section" aria-label="Hero section">
         <div className="container">
-          <div className="hero-desktop">
 
-            <div className="hero-image-col" style={{ marginBottom: 24 }}>
-              <div
-                style={{
-                  width: "100%",
-                  maxWidth: 280,
-                  aspectRatio: "3 / 4",
-                  borderRadius: 16,
-                  overflow: "hidden",
-                  margin: "0 auto",
-                }}
-              >
-                <Image
-                  src="/priyanshu.png"
-                  alt="Priyanshu – PW Brand Ambassador Bihar"
-                  width={280}
-                  height={373}
-                  style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
-                  loading="eager"
-                />
-              </div>
+          <div className="hero-top">
+            <div className="hero-badge-strip">
+              <span className="hero-badge">✓ Official PW Ambassador</span>
+              <span className="hero-badge">✓ Updated Daily</span>
+              <span className="hero-badge">✓ 100% Verified</span>
             </div>
 
+            <h1 className="hero-h1">
+              PW Coupon Code 2026 – Save Up to ₹5000 on PW Courses
+            </h1>
+            <p className="hero-subtext">
+              Exclusive Physics Wallah coupon codes by Priyanshu – India&apos;s #1 PW Brand Ambassador from Bihar. Get verified discount codes for JEE, NEET, Foundation &amp; Skill batches.
+            </p>
+          </div>
 
-            <div className="hero-content-col">
-              <h1 style={{ fontSize: 28, fontWeight: 700, marginBottom: 12, lineHeight: 1.2 }}>
-                Save More On PW Courses
-              </h1>
-              <p style={{ fontSize: 16, color: "var(--text-secondary)", lineHeight: 1.6, marginBottom: 24 }}>
-                Get verified discount coupons, honest course guidance, and student resources from a trusted PW Ambassador.
-              </p>
+          <div className="hero-coupons-grid" aria-label="Latest PW coupon codes">
+            {coupons.slice(0, 4).map((coupon) => (
+              <HeroCouponCard key={coupon.id} coupon={coupon} />
+            ))}
+          </div>
 
+          <div className="hero-cta-row">
+            <Link href="/coupons" id="hero-view-all" className="btn-primary">
+              View All Coupon Codes
+            </Link>
+            <Link href="/courses" id="hero-browse-courses" className="btn-secondary">
+              Browse PW Courses
+            </Link>
+          </div>
 
-              <div style={{ display: "flex", gap: 12, marginBottom: 32 }}>
-                <Link
-                  href="/coupons"
-                  id="hero-view-coupons"
-                  className="btn-primary"
-                  style={{ flex: 1, textAlign: "center" }}
-                >
-                  View Coupons
-                </Link>
-                <Link
-                  href="/courses"
-                  id="hero-explore-courses"
-                  className="btn-secondary"
-                  style={{ flex: 1, textAlign: "center" }}
-                >
-                  Explore Courses
-                </Link>
-              </div>
-
-
-              <div style={{ display: "flex", gap: 12 }}>
-                <div className="stat-card">
-                  <span className="stat-value">50,000+</span>
-                  <span className="stat-label">Students Helped</span>
-                </div>
-                <div className="stat-card">
-                  <span className="stat-value">₹2.5 Cr+</span>
-                  <span className="stat-label">Savings Generated</span>
-                </div>
-              </div>
+          <div className="hero-stats-row">
+            <div className="stat-pill">
+              <span className="stat-pill-value">50,000+</span>
+              <span className="stat-pill-label">Students Helped</span>
+            </div>
+            <div className="stat-pill">
+              <span className="stat-pill-value">₹2.5 Cr+</span>
+              <span className="stat-pill-label">Total Savings</span>
+            </div>
+            <div className="stat-pill">
+              <span className="stat-pill-value">#1</span>
+              <span className="stat-pill-label">PW Ambassador in India</span>
+            </div>
+            <div className="stat-pill">
+              <span className="stat-pill-value">100%</span>
+              <span className="stat-pill-label">Verified Codes</span>
             </div>
           </div>
         </div>
       </section>
 
-
       <section className="section section-border" aria-label="Trust indicators">
         <div className="container">
           <div className="trust-strip">
             {[
-              "Verified PW Ambassador",
-              "Updated Coupons Daily",
+              "Official PW Ambassador",
+              "Codes Updated Daily",
               "Student First Guidance",
               "Official PW Course Links",
             ].map((text, i) => (
@@ -173,106 +157,52 @@ export default function HomeContent() {
         </div>
       </section>
 
-
-      <section className="section section-border" aria-labelledby="featured-coupons-heading">
-        <div className="container">
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 20 }}>
-            <h2 id="featured-coupons-heading" className="section-heading" style={{ marginBottom: 0 }}>
-              Latest Working Coupons
-            </h2>
-            <Link
-              href="/coupons"
-              style={{ fontSize: 14, fontWeight: 600, color: "var(--text-secondary)", textDecoration: "none" }}
-            >
-              View All →
-            </Link>
-          </div>
-
-          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-            {coupons.slice(0, 3).map((coupon) => (
-              <FeaturedCouponCard key={coupon.id} coupon={coupon} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-
-      <section className="section section-border" aria-labelledby="trust-heading">
-        <div className="container">
-          <h2 id="trust-heading" className="section-heading">Why Students Trust Me</h2>
-          <div className="card" style={{ padding: 0, overflow: "hidden" }}>
-            {[
-              "Official PW Ambassador",
-              "50,000+ Students Helped",
-              "Transparent Reviews",
-              "Real Screenshots",
-              "Honest Guidance",
-            ].map((text, i, arr) => (
-              <div
-                key={i}
-                style={{
-                  padding: "16px 20px",
-                  display: "flex",
-                  alignItems: "center",
-                  gap: 12,
-                  borderBottom: i < arr.length - 1 ? "1px solid var(--border)" : "none",
-                  fontSize: 15,
-                }}
-              >
-                <span style={{ color: "var(--success)", fontWeight: 700 }}>✓</span>
-                <span>{text}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-
       <section className="section section-border" aria-labelledby="ambassador-heading">
         <div className="container">
-          <h2 id="ambassador-heading" className="section-heading">About Ambassador</h2>
-          <div className="card" style={{ padding: 20 }}>
-            <div style={{ display: "flex", gap: 16, alignItems: "flex-start" }}>
-              <div
-                style={{
-                  width: 72,
-                  height: 72,
-                  borderRadius: "50%",
-                  overflow: "hidden",
-                  flexShrink: 0,
-                }}
-              >
-                <Image
-                  src="/priyanshu.png"
-                  alt="Priyanshu – PW Brand Ambassador"
-                  width={72}
-                  height={72}
-                  style={{ width: "100%", height: "100%", objectFit: "cover" }}
-                />
-              </div>
-              <div>
-                <h3 style={{ fontSize: 16, fontWeight: 700, marginBottom: 2 }}>{ambassador.name}</h3>
-                <p style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 8 }}>{ambassador.title}</p>
-                <p style={{ fontSize: 14, color: "var(--text-secondary)", lineHeight: 1.6 }}>
-                  {ambassador.bio}
-                </p>
-              </div>
+          <h2 id="ambassador-heading" className="section-heading">About Priyanshu – Your PW Ambassador</h2>
+          <div className="ambassador-card">
+            <div className="ambassador-img-wrap">
+              <Image
+                src="/priyanshu.png"
+                alt="Priyanshu – India's #1 PW Brand Ambassador Bihar"
+                width={120}
+                height={120}
+                style={{ width: "100%", height: "100%", objectFit: "cover" }}
+              />
             </div>
-            <div style={{ marginTop: 16 }}>
-              <Link href="/about" className="btn-secondary" style={{ fontSize: 14, display: "inline-flex" }}>
-                Read Full Story →
-              </Link>
+            <div className="ambassador-body">
+              <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 4 }}>
+                <h3 style={{ fontSize: 17, fontWeight: 700 }}>{ambassador.name}</h3>
+                <span className="verified-badge">✓ Verified</span>
+              </div>
+              <p style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 8 }}>{ambassador.title}</p>
+              <p style={{ fontSize: 14, color: "var(--text-secondary)", lineHeight: 1.6 }}>
+                {ambassador.bio}
+              </p>
+              <div style={{ marginTop: 16, display: "flex", gap: 10, flexWrap: "wrap" }}>
+                <Link href="/about" className="btn-secondary" style={{ fontSize: 13 }}>
+                  Read Full Story →
+                </Link>
+                <a
+                  href={ambassador.social.telegram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary"
+                  style={{ fontSize: 13 }}
+                >
+                  Join Telegram
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </section>
-
 
       <section className="section section-border" aria-labelledby="top-courses-heading">
         <div className="container">
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 20 }}>
             <h2 id="top-courses-heading" className="section-heading" style={{ marginBottom: 0 }}>
-              Top PW Courses
+              Top PW Courses with Discount
             </h2>
             <Link
               href="/courses"
@@ -289,10 +219,12 @@ export default function HomeContent() {
         </div>
       </section>
 
-
       <section className="section section-border" aria-labelledby="reviews-heading">
         <div className="container">
-          <h2 id="reviews-heading" className="section-heading">Student Reviews</h2>
+          <h2 id="reviews-heading" className="section-heading">What Students Say</h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8 }}>
+            Real reviews from students who saved using Priyanshu&apos;s PW coupon codes
+          </p>
           <div className="review-grid">
             {reviews.slice(0, 4).map((review) => (
               <ReviewCard key={review.id} review={review} />
@@ -301,16 +233,39 @@ export default function HomeContent() {
         </div>
       </section>
 
+      <section className="section section-border" aria-labelledby="why-trust-heading">
+        <div className="container">
+          <h2 id="why-trust-heading" className="section-heading">Why Students Trust Priyanshu</h2>
+          <div className="trust-grid">
+            {[
+              { title: "Official PW Ambassador", desc: "Directly appointed by Physics Wallah. 100% authorised." },
+              { title: "#1 in India", desc: "Ranked #1 among all PW Brand Ambassadors in India." },
+              { title: "50,000+ Students", desc: "Helped over 50,000 students get discounts on PW courses." },
+              { title: "Real Verified Codes", desc: "All codes are tested before being published. No fakes." },
+              { title: "Free Guidance", desc: "Personal help choosing the right PW batch for your goal." },
+              { title: "Daily Updates", desc: "Codes and course info refreshed every day." },
+            ].map((item, i) => (
+              <div key={i} className="trust-feature-card">
+                <div className="trust-feature-check">✓</div>
+                <div>
+                  <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 3 }}>{item.title}</div>
+                  <div style={{ fontSize: 13, color: "var(--text-secondary)" }}>{item.desc}</div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <section className="section-dark" style={{ padding: "48px 0" }} aria-labelledby="community-heading">
         <div className="container" style={{ textAlign: "center" }}>
-          <h2 id="community-heading" style={{ fontSize: 24, fontWeight: 700, marginBottom: 8 }}>
-            Join Thousands Of Students
+          <h2 id="community-heading" style={{ fontSize: 22, fontWeight: 700, marginBottom: 8 }}>
+            Get PW Coupon Codes Instantly on Telegram
           </h2>
           <p style={{ fontSize: 15, marginBottom: 28 }}>
-            Get instant coupon updates and exam guidance.
+            Join 50,000+ students. Get the latest PW coupon codes, exam updates, and free study resources.
           </p>
-          <div style={{ display: "flex", gap: 12, justifyContent: "center" }}>
+          <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
             <a
               href={ambassador.social.telegram}
               target="_blank"
@@ -319,7 +274,7 @@ export default function HomeContent() {
               className="btn-primary"
               style={{ flex: "0 1 180px" }}
             >
-              Join Telegram
+              Join Telegram Channel
             </a>
             <a
               href={ambassador.social.whatsapp}
@@ -329,20 +284,36 @@ export default function HomeContent() {
               className="btn-outline-yellow"
               style={{ flex: "0 1 180px", color: "#FFFFFF", borderColor: "#FFFFFF" }}
             >
-              Join WhatsApp
+              Join WhatsApp Group
             </a>
           </div>
         </div>
       </section>
 
-
       <section className="section section-border" aria-labelledby="faq-heading">
         <div className="container">
-          <h2 id="faq-heading" className="section-heading">Frequently Asked Questions</h2>
+          <h2 id="faq-heading" className="section-heading">Frequently Asked Questions about PW Coupon Codes</h2>
           <div>
             {FAQ_DATA.map((item, i) => (
               <FAQItem key={i} question={item.q} answer={item.a} />
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section-border" aria-labelledby="about-pw-heading">
+        <div className="container">
+          <h2 id="about-pw-heading" className="section-heading">About Physics Wallah (PW) Coupon Codes</h2>
+          <div style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.8 }}>
+            <p style={{ marginBottom: 12 }}>
+              Physics Wallah (PW) is India&apos;s largest online education platform, offering courses for JEE, NEET, UPSC, Foundation, and Skill development. PW courses are among the most affordable quality education available in India.
+            </p>
+            <p style={{ marginBottom: 12 }}>
+              With a PW coupon code from Priyanshu, you can save an additional ₹150 to ₹5000 on top of the already affordable prices. These codes work on popular batches like Lakshya JEE, Arjuna NEET, Vidyapeeth Foundation, and many more.
+            </p>
+            <p>
+              As Bihar&apos;s #1 PW Brand Ambassador and India&apos;s top-ranked ambassador, Priyanshu provides verified, working coupon codes that are updated daily. All codes are directly obtained from Physics Wallah&apos;s official ambassador program.
+            </p>
           </div>
         </div>
       </section>

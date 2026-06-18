@@ -6,7 +6,7 @@ const { coupons } = data;
 export const metadata = {
   title: "PW Coupon Codes 2026 – Verified & Working",
   description:
-    "Get all active PW (Physics Wallah) coupon codes by Priyanshu. Save ₹150 to ₹500 on JEE, NEET, Foundation & Skill batches. 100% verified, updated daily.",
+    "Get all active PW (Physics Wallah) coupon codes by Priyanshu. Save ₹150 to ₹5000 on JEE, NEET, Foundation & Skill batches. 100% verified, updated daily.",
   keywords: [
     "PW coupon code 2026",
     "Physics Wallah coupon",
@@ -21,9 +21,17 @@ export const metadata = {
     canonical: "https://priyanshu-pw.vercel.app/coupons",
   },
   openGraph: {
-    title: "PW Coupon Codes 2025 – Verified & Working | Priyanshu PW",
+    title: "PW Coupon Codes 2026 – Verified & Working | Priyanshu PW",
+    images: [
+      {
+        url: "/logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Priyanshu – India's #1 PW Brand Ambassador",
+      }
+    ],
     description:
-      "All active Physics Wallah coupon codes. Save ₹150 to ₹500 on JEE, NEET, Foundation & Skill batches. 100% verified by India's #1 PW Ambassador.",
+      "All active Physics Wallah coupon codes. Save ₹150 to ₹5000 on JEE, NEET, Foundation & Skill batches. 100% verified by India's #1 PW Ambassador.",
     url: "https://priyanshu-pw.vercel.app/coupons",
   },
 };

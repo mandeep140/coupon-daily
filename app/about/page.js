@@ -25,7 +25,7 @@ export const metadata = {
     url: "https://priyanshu-pw.vercel.app/about",
     images: [
       {
-        url: "/og-image.png",
+        url: "/logo.png.png",
         width: 1200,
         height: 630,
         alt: "Priyanshu – India's #1 PW Brand Ambassador",

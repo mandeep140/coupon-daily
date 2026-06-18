@@ -28,7 +28,7 @@
       "badge": "Best Seller",
       "badgeColor": "gold",
       "isActive": true,
-      "expiresAt": "2025-05-31",
+      "expiresAt": "2026-05-31",
       "successRate": 100,
       "category": "all"
     },
@@ -43,7 +43,7 @@
       "badge": "Popular",
       "badgeColor": "blue",
       "isActive": true,
-      "expiresAt": "2025-05-31",
+      "expiresAt": "2026-05-31",
       "successRate": 98,
       "category": "all"
     },
@@ -58,14 +58,14 @@
       "badge": "Recommended",
       "badgeColor": "green",
       "isActive": true,
-      "expiresAt": "2025-05-31",
+      "expiresAt": "2026-05-31",
       "successRate": 97,
       "category": "all"
     },
     {
       "id": "arjun500",
       "code": "ARJUN500",
-      "discount": "₹500 OFF",
+      "discount": "₹5000 OFF",
       "discountValue": 500,
       "discountType": "flat",
       "description": "On Orders Above ₹4999",
@@ -73,7 +73,7 @@
       "badge": "Limited Time",
       "badgeColor": "red",
       "isActive": true,
-      "expiresAt": "2025-05-31",
+      "expiresAt": "2026-05-31",
       "successRate": 95,
       "category": "all"
     },
@@ -88,7 +88,7 @@
       "badge": "JEE Special",
       "badgeColor": "blue",
       "isActive": true,
-      "expiresAt": "2025-05-31",
+      "expiresAt": "2026-05-31",
       "successRate": 99,
       "category": "jee"
     },
@@ -103,7 +103,7 @@
       "badge": "NEET Special",
       "badgeColor": "green",
       "isActive": true,
-      "expiresAt": "2025-05-31",
+      "expiresAt": "2026-05-31",
       "successRate": 99,
       "category": "neet"
     },
@@ -118,7 +118,7 @@
       "badge": "Foundation",
       "badgeColor": "purple",
       "isActive": true,
-      "expiresAt": "2025-05-31",
+      "expiresAt": "2026-05-31",
       "successRate": 100,
       "category": "foundation"
     },
@@ -133,15 +133,15 @@
       "badge": "Skill",
       "badgeColor": "orange",
       "isActive": true,
-      "expiresAt": "2025-05-31",
+      "expiresAt": "2026-05-31",
       "successRate": 96,
       "category": "skill"
     }
   ],
   "batches": [
     {
-      "id": "lakshya-jee-2025",
-      "name": "Lakshya JEE 2025",
+      "id": "lakshya-jee-2026",
+      "name": "Lakshya JEE 2026",
       "subtitle": "Class 12th | JEE",
       "category": "jee",
       "originalPrice": 4000,
@@ -154,12 +154,12 @@
       "badge": "Best Seller",
       "badgeColor": "gold",
       "isActive": true,
-      "pwUrl": "https://www.pw.live/batches/lakshya-jee-2025",
+      "pwUrl": "https://www.pw.live/batches/lakshya-jee-2026",
       "thumbnail": "/images/jee-batch.jpg"
     },
     {
-      "id": "arjuna-jee-2025",
-      "name": "Arjuna JEE 2025",
+      "id": "arjuna-jee-2026",
+      "name": "Arjuna JEE 2026",
       "subtitle": "Class 11th | JEE",
       "category": "jee",
       "originalPrice": 4500,
@@ -172,12 +172,12 @@
       "badge": "Trending",
       "badgeColor": "blue",
       "isActive": true,
-      "pwUrl": "https://www.pw.live/batches/arjuna-jee-2025",
+      "pwUrl": "https://www.pw.live/batches/arjuna-jee-2026",
       "thumbnail": "/images/jee-batch.jpg"
     },
     {
-      "id": "lakshya-neet-2025",
-      "name": "Lakshya NEET 2025",
+      "id": "lakshya-neet-2026",
+      "name": "Lakshya NEET 2026",
       "subtitle": "Class 12th | NEET",
       "category": "neet",
       "originalPrice": 4500,
@@ -190,12 +190,12 @@
       "badge": "Most Popular",
       "badgeColor": "green",
       "isActive": true,
-      "pwUrl": "https://www.pw.live/batches/lakshya-neet-2025",
+      "pwUrl": "https://www.pw.live/batches/lakshya-neet-2026",
       "thumbnail": "/images/neet-batch.jpg"
     },
     {
-      "id": "arjuna-neet-2025",
-      "name": "Arjuna NEET 2025",
+      "id": "arjuna-neet-2026",
+      "name": "Arjuna NEET 2026",
       "subtitle": "Class 11th | NEET",
       "category": "neet",
       "originalPrice": 4000,
@@ -208,7 +208,7 @@
       "badge": "New Batch",
       "badgeColor": "purple",
       "isActive": true,
-      "pwUrl": "https://www.pw.live/batches/arjuna-neet-2025",
+      "pwUrl": "https://www.pw.live/batches/arjuna-neet-2026",
       "thumbnail": "/images/neet-batch.jpg"
     },
     {
@@ -230,8 +230,8 @@
       "thumbnail": "/images/foundation-batch.jpg"
     },
     {
-      "id": "cuet-2025",
-      "name": "CUET 2025",
+      "id": "cuet-2026",
+      "name": "CUET 2026",
       "subtitle": "Class 12th | CUET",
       "category": "skill",
       "originalPrice": 3000,
@@ -244,7 +244,7 @@
       "badge": "CUET",
       "badgeColor": "red",
       "isActive": true,
-      "pwUrl": "https://www.pw.live/batches/cuet-2025",
+      "pwUrl": "https://www.pw.live/batches/cuet-2026",
       "thumbnail": "/images/cuet-batch.jpg"
     }
   ],
@@ -254,10 +254,10 @@
       "name": "Priya Sharma",
       "avatar": "PS",
       "rating": 5,
-      "review": "Thanks to Priyanshu, I got ₹500 off on Lakshya batch. His coupons really work!",
-      "saved": "₹500",
-      "course": "Lakshya JEE 2025",
-      "date": "2025-05-10"
+      "review": "Thanks to Priyanshu, I got ₹5000 off on Lakshya batch. His coupons really work!",
+      "saved": "₹5000",
+      "course": "Lakshya JEE 2026",
+      "date": "2026-05-10"
     },
     {
       "id": 2,
@@ -266,8 +266,8 @@
       "rating": 5,
       "review": "Best PW ambassador! Genuine discounts and honest reviews. Helped me a lot.",
       "saved": "₹300",
-      "course": "Arjuna NEET 2025",
-      "date": "2025-05-08"
+      "course": "Arjuna NEET 2026",
+      "date": "2026-05-08"
     },
     {
       "id": 3,
@@ -277,7 +277,7 @@
       "review": "Best PW ambassador! Genuine discounts and honest reviews. Helped me a lot.",
       "saved": "₹200",
       "course": "Foundation Class 9-10",
-      "date": "2025-05-05"
+      "date": "2026-05-05"
     },
     {
       "id": 4,
@@ -285,9 +285,9 @@
       "avatar": "SG",
       "rating": 5,
       "review": "Amazing coupons! Got huge discount on Lakshya NEET batch. Priyanshu bhaiya is the best!",
-      "saved": "₹500",
-      "course": "Lakshya NEET 2025",
-      "date": "2025-05-01"
+      "saved": "₹5000",
+      "course": "Lakshya NEET 2026",
+      "date": "2026-05-01"
     },
     {
       "id": 5,
@@ -296,8 +296,8 @@
       "rating": 5,
       "review": "100% working coupon code. Saved ₹300 on my JEE batch. Highly recommended!",
       "saved": "₹300",
-      "course": "Arjuna JEE 2025",
-      "date": "2025-04-28"
+      "course": "Arjuna JEE 2026",
+      "date": "2026-04-28"
     },
     {
       "id": 6,
@@ -306,8 +306,8 @@
       "rating": 5,
       "review": "Verified coupons that actually work. Thanks Priyanshu for making education affordable!",
       "saved": "₹150",
-      "course": "CUET 2025",
-      "date": "2025-04-25"
+      "course": "CUET 2026",
+      "date": "2026-04-25"
     }
   ],
   "freeResources": [

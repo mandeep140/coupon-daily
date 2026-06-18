@@ -3,7 +3,6 @@ import data from "../public/data/coupons.json";
 
 const { coupons } = data;
 
-
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -13,36 +12,69 @@ const jsonLd = {
       name: "Priyanshu",
       jobTitle: "PW Brand Ambassador",
       description:
-        "India's #1 PW Brand Ambassador from Bihar. Helping 50,000+ students save on PW courses with verified coupon codes.",
-      url: "https://priyanshu-pw.vercel.app",
-      sameAs: ["https://t.me/priyanshu_pw", "https://www.pw.live"],
-      knowsAbout: ["JEE Preparation", "NEET Preparation", "PW Courses", "Education Discounts"],
+        "India's #1 PW (Physics Wallah) Brand Ambassador from Bihar. Ranked #1 among all PW ambassadors. Helping 50,000+ students save ₹2.5 Cr+ on PW courses with verified coupon codes.",
+      url: "https://priyanshu-pw.vercel.app/about",
+      image: "https://priyanshu-pw.vercel.app/priyanshu.png",
+      sameAs: ["https://t.me/priyanshu_pw"],
+      knowsAbout: [
+        "PW Coupon Code",
+        "Physics Wallah Coupon",
+        "JEE Preparation",
+        "NEET Preparation",
+        "PW Courses",
+        "Education Discounts",
+      ],
+      award: "#1 PW Brand Ambassador India",
     },
     {
       "@type": "WebSite",
       "@id": "https://priyanshu-pw.vercel.app/#website",
       url: "https://priyanshu-pw.vercel.app",
-      name: "Priyanshu PW Coupon Codes",
+      name: "Priyanshu PW – PW Coupon Code 2026",
       description:
-        "Exclusive PW coupon codes by Priyanshu – India's #1 PW Brand Ambassador. Save up to ₹500 on JEE, NEET & Foundation batches.",
+        "Get exclusive PW coupon codes for JEE, NEET, Foundation & Skill batches. Save ₹150 to ₹5000 using Priyanshu's verified Physics Wallah coupon codes.",
       publisher: { "@id": "https://priyanshu-pw.vercel.app/#person" },
       inLanguage: "en-IN",
+      potentialAction: {
+        "@type": "SearchAction",
+        target: "https://priyanshu-pw.vercel.app/coupons?q={search_term_string}",
+        "query-input": "required name=search_term_string",
+      },
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://priyanshu-pw.vercel.app/#webpage",
+      url: "https://priyanshu-pw.vercel.app",
+      name: "PW Coupon Code 2026 – Physics Wallah Coupon | Priyanshu",
+      description:
+        "Exclusive PW coupon codes by Priyanshu – India's #1 PW Ambassador. Save up to ₹5000 on JEE, NEET, Foundation & Skill batches. 100% verified, updated daily.",
+      isPartOf: { "@id": "https://priyanshu-pw.vercel.app/#website" },
+      author: { "@id": "https://priyanshu-pw.vercel.app/#person" },
+      inLanguage: "en-IN",
+      dateModified: new Date().toISOString().split("T")[0],
     },
     {
       "@type": "ItemList",
-      name: "PW Coupon Codes by Priyanshu",
-      description: "Active PW coupon codes for discounts on JEE, NEET, Foundation and Skill batches",
+      "@id": "https://priyanshu-pw.vercel.app/#couponlist",
+      name: "PW Coupon Codes 2026 by Priyanshu – Verified & Working",
+      description:
+        "Complete list of active PW coupon codes for JEE, NEET, Foundation and Skill batches – updated daily by India's #1 PW Ambassador",
+      url: "https://priyanshu-pw.vercel.app/coupons",
       numberOfItems: coupons.length,
       itemListElement: coupons.map((coupon, index) => ({
         "@type": "ListItem",
         position: index + 1,
         item: {
           "@type": "Offer",
-          name: `${coupon.code} – ${coupon.discount} on PW Courses`,
-          description: `PW coupon code ${coupon.code} gives ${coupon.discount} ${coupon.description}`,
+          name: `PW Coupon Code ${coupon.code} – ${coupon.discount}`,
+          description: `Physics Wallah coupon code ${coupon.code} gives ${coupon.discount} ${coupon.description} by Priyanshu`,
           url: "https://priyanshu-pw.vercel.app/coupons",
           priceSpecification: { "@type": "PriceSpecification", priceCurrency: "INR" },
-          seller: { "@type": "Person", name: "Priyanshu" },
+          seller: {
+            "@type": "Person",
+            name: "Priyanshu",
+            url: "https://priyanshu-pw.vercel.app/about",
+          },
           validThrough: coupon.expiresAt,
           availability: coupon.isActive
             ? "https://schema.org/InStock"
@@ -52,13 +84,14 @@ const jsonLd = {
     },
     {
       "@type": "FAQPage",
+      "@id": "https://priyanshu-pw.vercel.app/#faq",
       mainEntity: [
         {
           "@type": "Question",
           name: "How to use PW coupon code by Priyanshu?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Copy the coupon code from this website, go to pw.live, select your batch, and apply the code at checkout to get the discount.",
+            text: "Copy the coupon code from this website, go to pw.live, select your batch, and apply the code at checkout to get the discount instantly.",
           },
         },
         {
@@ -66,7 +99,7 @@ const jsonLd = {
           name: "Are Priyanshu's PW coupon codes genuine?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes! Priyanshu is India's #1 Official PW Brand Ambassador. All coupon codes are 100% verified, working, and directly from Physics Wallah.",
+            text: "Yes! Priyanshu is India's #1 Official PW Brand Ambassador. All coupon codes are 100% verified, working, and directly from Physics Wallah's official ambassador program.",
           },
         },
         {
@@ -74,7 +107,23 @@ const jsonLd = {
           name: "How much discount can I get with PW coupon code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "You can save ₹150 to ₹500 on PW batches using Priyanshu's exclusive coupon codes for JEE, NEET, Foundation, and Skill courses.",
+            text: "You can save ₹150 to ₹50000 on PW batches using Priyanshu's exclusive coupon codes for JEE, NEET, Foundation, and Skill courses.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the best PW coupon code for JEE 2026?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The best PW coupon codes for JEE 2026 include ARJUN150, ARJUN200, and other codes by Priyanshu which give ₹150 to ₹50000 off on Lakshya JEE and Arjuna JEE batches and other batches.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the best PW coupon code for NEET 2026?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For NEET 2026, use Priyanshu's verified PW coupon codes for Arjuna NEET and other NEET preparation batches to save ₹150 to ₹50000 on Physics Wallah courses.",
           },
         },
       ],

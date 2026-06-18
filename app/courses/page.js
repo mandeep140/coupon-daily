@@ -4,14 +4,14 @@ import data from "../../public/data/coupons.json";
 const { batches } = data;
 
 export const metadata = {
-  title: "Top PW Courses 2025 – JEE, NEET, Foundation & CUET",
+  title: "Top PW Courses 2026 – JEE, NEET, Foundation & CUET",
   description:
     "Browse the best Physics Wallah (PW) courses for JEE, NEET, Foundation, and CUET preparation. Get exclusive discounts using Priyanshu's verified coupon codes.",
   keywords: [
-    "PW courses 2025",
+    "PW courses 2026",
     "Physics Wallah JEE batch",
-    "Lakshya JEE 2025",
-    "Arjuna NEET 2025",
+    "Lakshya JEE 2026",
+    "Arjuna NEET 2026",
     "PW Foundation batch",
     "Physics Wallah CUET",
     "best PW batch",
@@ -21,7 +21,15 @@ export const metadata = {
     canonical: "https://priyanshu-pw.vercel.app/courses",
   },
   openGraph: {
-    title: "Top PW Courses 2025 – JEE, NEET, Foundation | Priyanshu PW",
+    title: "Top PW Courses 2026 – JEE, NEET, Foundation | Priyanshu PW",
+    images: [
+      {
+        url: "/logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Priyanshu – India's #1 PW Brand Ambassador",
+      }
+    ],
     description:
       "Browse the best Physics Wallah courses. Get exclusive discounts using Priyanshu's verified coupon codes. JEE, NEET, Foundation & CUET batches.",
     url: "https://priyanshu-pw.vercel.app/courses",
