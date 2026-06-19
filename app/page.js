@@ -9,13 +9,13 @@ const jsonLd = {
     {
       "@type": "Person",
       "@id": "https://priyanshu-pw.vercel.app/#person",
-      name: "Priyanshu",
-      jobTitle: "PW Brand Ambassador",
+      name: "Priyanshu Shekhar",
+      jobTitle: "PW Campus Ambassador",
       description:
-        "India's #1 PW (Physics Wallah) Brand Ambassador from Bihar. Ranked #1 among all PW ambassadors. Helping 50,000+ students save ₹2.5 Cr+ on PW courses with verified coupon codes.",
+        "India's #1 PW Campus Ambassador from IIT Patna. Ranked #1 among all PW campus ambassadors. Helping 50,000+ students save ₹2.5 Cr+ on PW courses with verified coupon codes.",
       url: "https://priyanshu-pw.vercel.app/about",
-      image: "https://priyanshu-pw.vercel.app/priyanshu.png",
-      sameAs: ["https://t.me/priyanshu_pw"],
+      image: "https://priyanshu-pw.vercel.app/priyanshu.jpg",
+      sameAs: ["https://youtube.com/@priyanshushekharpw", "https://www.instagram.com/priyanshuiitp"],
       knowsAbout: [
         "PW Coupon Code",
         "Physics Wallah Coupon",
@@ -32,7 +32,7 @@ const jsonLd = {
       url: "https://priyanshu-pw.vercel.app",
       name: "Priyanshu PW – PW Coupon Code 2026",
       description:
-        "Get exclusive PW coupon codes for JEE, NEET, Foundation & Skill batches. Save ₹150 to ₹5000 using Priyanshu's verified Physics Wallah coupon codes.",
+        "Get exclusive PW coupon codes for JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. Save ₹150 to ₹5000 using Priyanshu's verified Physics Wallah coupon codes. India's #1 PW Campus Ambassador from IIT Patna.",
       publisher: { "@id": "https://priyanshu-pw.vercel.app/#person" },
       inLanguage: "en-IN",
       potentialAction: {
@@ -47,7 +47,7 @@ const jsonLd = {
       url: "https://priyanshu-pw.vercel.app",
       name: "PW Coupon Code 2026 – Physics Wallah Coupon | Priyanshu",
       description:
-        "Exclusive PW coupon codes by Priyanshu – India's #1 PW Ambassador. Save up to ₹5000 on JEE, NEET, Foundation & Skill batches. 100% verified, updated daily.",
+        "Exclusive PW coupon codes by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna. Save up to ₹5000 on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified, updated daily.",
       isPartOf: { "@id": "https://priyanshu-pw.vercel.app/#website" },
       author: { "@id": "https://priyanshu-pw.vercel.app/#person" },
       inLanguage: "en-IN",

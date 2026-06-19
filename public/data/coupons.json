@@ -1,19 +1,19 @@
 {
   "ambassador": {
-    "name": "Priyanshu",
-    "title": "PW Brand Ambassador – Bihar",
+    "name": "Priyanshu Shekhar",
+    "title": "India's #1 PW Campus Ambassador | Student, IIT Patna",
     "rank": "#1 in India",
-    "tagline": "India's Most Trusted PW Ambassador",
-    "bio": "Hey, I'm Priyanshu — Official PW Brand Ambassador and India's #1 Top Performer in selling PW courses. My mission is to help every student get quality education at affordable prices.",
+    "tagline": "India's Most Trusted PW Campus Ambassador",
+    "bio": "Hey, I'm Priyanshu Shekhar — Official PW Campus Ambassador and India's #1 Top Performer in selling PW courses. I'm currently a student at IIT Patna and my mission is to help every student get quality education at the most affordable prices using exclusive PW coupon codes.",
     "stats": {
       "studentsHelped": "50,000+",
       "totalSavings": "₹2.5 Cr+",
-      "rank": "#1 PW Ambassador"
+      "rank": "#1 PW Campus Ambassador"
     },
     "social": {
-      "telegram": "https://t.me/priyanshu_pw",
-      "whatsapp": "https://wa.me/919999999999",
-      "instagram": "https://instagram.com/priyanshu_pw"
+      "youtube": "https://youtube.com/@priyanshushekharpw",
+      "whatsapp": "https://wa.me/message/MU75BTWC3XWUK1",
+      "instagram": "https://www.instagram.com/priyanshuiitp"
     }
   },
   "coupons": [
@@ -23,12 +23,12 @@
       "discount": "₹150 OFF",
       "discountValue": 150,
       "discountType": "flat",
-      "description": "On All Courses",
+      "description": "On All PW Courses",
       "minOrderValue": 0,
       "badge": "Best Seller",
       "badgeColor": "gold",
       "isActive": true,
-      "expiresAt": "2026-05-31",
+      "expiresAt": "2026-12-31",
       "successRate": 100,
       "category": "all"
     },
@@ -43,7 +43,7 @@
       "badge": "Popular",
       "badgeColor": "blue",
       "isActive": true,
-      "expiresAt": "2026-05-31",
+      "expiresAt": "2026-12-31",
       "successRate": 98,
       "category": "all"
     },
@@ -58,14 +58,14 @@
       "badge": "Recommended",
       "badgeColor": "green",
       "isActive": true,
-      "expiresAt": "2026-05-31",
+      "expiresAt": "2026-12-31",
       "successRate": 97,
       "category": "all"
     },
     {
       "id": "arjun500",
       "code": "ARJUN500",
-      "discount": "₹5000 OFF",
+      "discount": "₹500 OFF",
       "discountValue": 500,
       "discountType": "flat",
       "description": "On Orders Above ₹4999",
@@ -73,7 +73,7 @@
       "badge": "Limited Time",
       "badgeColor": "red",
       "isActive": true,
-      "expiresAt": "2026-05-31",
+      "expiresAt": "2026-12-31",
       "successRate": 95,
       "category": "all"
     },
@@ -88,7 +88,7 @@
       "badge": "JEE Special",
       "badgeColor": "blue",
       "isActive": true,
-      "expiresAt": "2026-05-31",
+      "expiresAt": "2026-12-31",
       "successRate": 99,
       "category": "jee"
     },
@@ -103,7 +103,7 @@
       "badge": "NEET Special",
       "badgeColor": "green",
       "isActive": true,
-      "expiresAt": "2026-05-31",
+      "expiresAt": "2026-12-31",
       "successRate": 99,
       "category": "neet"
     },
@@ -118,7 +118,7 @@
       "badge": "Foundation",
       "badgeColor": "purple",
       "isActive": true,
-      "expiresAt": "2026-05-31",
+      "expiresAt": "2026-12-31",
       "successRate": 100,
       "category": "foundation"
     },
@@ -128,14 +128,164 @@
       "discount": "₹250 OFF",
       "discountValue": 250,
       "discountType": "flat",
-      "description": "Skill & Competitive Batches",
+      "description": "PW Skills Batches",
       "minOrderValue": 1999,
       "badge": "Skill",
       "badgeColor": "orange",
       "isActive": true,
-      "expiresAt": "2026-05-31",
+      "expiresAt": "2026-12-31",
       "successRate": 96,
       "category": "skill"
+    },
+    {
+      "id": "gate150",
+      "code": "GATE150",
+      "discount": "₹150 OFF",
+      "discountValue": 150,
+      "discountType": "flat",
+      "description": "GATE Wallah Batches",
+      "minOrderValue": 0,
+      "badge": "GATE Special",
+      "badgeColor": "blue",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 98,
+      "category": "gate"
+    },
+    {
+      "id": "upsc200",
+      "code": "UPSC200",
+      "discount": "₹200 OFF",
+      "discountValue": 200,
+      "discountType": "flat",
+      "description": "UPSC / OnlyIAS Batches",
+      "minOrderValue": 0,
+      "badge": "UPSC Special",
+      "badgeColor": "green",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 97,
+      "category": "upsc"
+    },
+    {
+      "id": "ssc150",
+      "code": "SSC150",
+      "discount": "₹150 OFF",
+      "discountValue": 150,
+      "discountType": "flat",
+      "description": "SSC Wallah Batches",
+      "minOrderValue": 0,
+      "badge": "SSC Special",
+      "badgeColor": "orange",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 97,
+      "category": "ssc"
+    },
+    {
+      "id": "mba150",
+      "code": "MBA150",
+      "discount": "₹150 OFF",
+      "discountValue": 150,
+      "discountType": "flat",
+      "description": "MBA Wallah Batches",
+      "minOrderValue": 0,
+      "badge": "MBA Special",
+      "badgeColor": "purple",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 96,
+      "category": "mba"
+    },
+    {
+      "id": "banking150",
+      "code": "BANK150",
+      "discount": "₹150 OFF",
+      "discountValue": 150,
+      "discountType": "flat",
+      "description": "Banking Wallah Batches",
+      "minOrderValue": 0,
+      "badge": "Banking",
+      "badgeColor": "blue",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 97,
+      "category": "banking"
+    },
+    {
+      "id": "ca200",
+      "code": "CA200",
+      "discount": "₹200 OFF",
+      "discountValue": 200,
+      "discountType": "flat",
+      "description": "CA Wallah Batches",
+      "minOrderValue": 0,
+      "badge": "CA Special",
+      "badgeColor": "gold",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 96,
+      "category": "ca"
+    },
+    {
+      "id": "ugcnet150",
+      "code": "UGCNET150",
+      "discount": "₹150 OFF",
+      "discountValue": 150,
+      "discountType": "flat",
+      "description": "UGC NET / CSIR NET Batches",
+      "minOrderValue": 0,
+      "badge": "UGC NET",
+      "badgeColor": "green",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 97,
+      "category": "ugcnet"
+    },
+    {
+      "id": "clat150",
+      "code": "CLAT150",
+      "discount": "₹150 OFF",
+      "discountValue": 150,
+      "discountType": "flat",
+      "description": "CLAT Batches",
+      "minOrderValue": 0,
+      "badge": "CLAT",
+      "badgeColor": "purple",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 96,
+      "category": "clat"
+    },
+    {
+      "id": "iitjam150",
+      "code": "IITJAM150",
+      "discount": "₹150 OFF",
+      "discountValue": 150,
+      "discountType": "flat",
+      "description": "IIT JAM Batches",
+      "minOrderValue": 0,
+      "badge": "IIT JAM",
+      "badgeColor": "red",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 97,
+      "category": "iitjam"
+    },
+    {
+      "id": "railway150",
+      "code": "RAIL150",
+      "discount": "₹150 OFF",
+      "discountValue": 150,
+      "discountType": "flat",
+      "description": "Railway Exam Batches",
+      "minOrderValue": 0,
+      "badge": "Railway",
+      "badgeColor": "orange",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 96,
+      "category": "railway"
     }
   ],
   "batches": [
@@ -154,7 +304,7 @@
       "badge": "Best Seller",
       "badgeColor": "gold",
       "isActive": true,
-      "pwUrl": "https://www.pw.live/batches/lakshya-jee-2026",
+      "pwUrl": "https://pw.live/study/batches/all/jee-main-advanced",
       "thumbnail": "/images/jee-batch.jpg"
     },
     {
@@ -172,7 +322,7 @@
       "badge": "Trending",
       "badgeColor": "blue",
       "isActive": true,
-      "pwUrl": "https://www.pw.live/batches/arjuna-jee-2026",
+      "pwUrl": "https://pw.live/study/batches/all/jee-main-advanced",
       "thumbnail": "/images/jee-batch.jpg"
     },
     {
@@ -190,7 +340,7 @@
       "badge": "Most Popular",
       "badgeColor": "green",
       "isActive": true,
-      "pwUrl": "https://www.pw.live/batches/lakshya-neet-2026",
+      "pwUrl": "https://pw.live/study/batches/all/neet",
       "thumbnail": "/images/neet-batch.jpg"
     },
     {
@@ -208,7 +358,7 @@
       "badge": "New Batch",
       "badgeColor": "purple",
       "isActive": true,
-      "pwUrl": "https://www.pw.live/batches/arjuna-neet-2026",
+      "pwUrl": "https://pw.live/study/batches/all/neet",
       "thumbnail": "/images/neet-batch.jpg"
     },
     {
@@ -226,26 +376,62 @@
       "badge": "Foundation",
       "badgeColor": "orange",
       "isActive": true,
-      "pwUrl": "https://www.pw.live/batches/foundation-class-9-10",
+      "pwUrl": "https://pw.live/study/batches/all/foundation",
       "thumbnail": "/images/foundation-batch.jpg"
     },
     {
-      "id": "cuet-2026",
-      "name": "CUET 2026",
-      "subtitle": "Class 12th | CUET",
-      "category": "skill",
-      "originalPrice": 3000,
-      "discountedPrice": 2499,
+      "id": "gate-2026",
+      "name": "GATE Wallah 2026",
+      "subtitle": "Engineering | GATE",
+      "category": "gate",
+      "originalPrice": 6000,
+      "discountedPrice": 4999,
       "features": [
-        "Complete CUET Preparation",
+        "Complete GATE Preparation",
         "Live + Recorded Lectures",
         "Mock Tests + Notes"
       ],
-      "badge": "CUET",
-      "badgeColor": "red",
+      "badge": "GATE",
+      "badgeColor": "blue",
       "isActive": true,
-      "pwUrl": "https://www.pw.live/batches/cuet-2026",
-      "thumbnail": "/images/cuet-batch.jpg"
+      "pwUrl": "https://pw.live/study/batches/all/gate",
+      "thumbnail": "/images/gate-batch.jpg"
+    },
+    {
+      "id": "upsc-2026",
+      "name": "PW OnlyIAS UPSC 2026",
+      "subtitle": "Civil Services | UPSC",
+      "category": "upsc",
+      "originalPrice": 8000,
+      "discountedPrice": 6499,
+      "features": [
+        "Complete UPSC Preparation",
+        "Live + Recorded Lectures",
+        "Mock Tests + Notes"
+      ],
+      "badge": "UPSC",
+      "badgeColor": "green",
+      "isActive": true,
+      "pwUrl": "https://pw.live/study/batches/all/upsc",
+      "thumbnail": "/images/upsc-batch.jpg"
+    },
+    {
+      "id": "ssc-2026",
+      "name": "SSC Wallah 2026",
+      "subtitle": "SSC CGL, CHSL & More",
+      "category": "ssc",
+      "originalPrice": 3000,
+      "discountedPrice": 2499,
+      "features": [
+        "Complete SSC Preparation",
+        "Live + Recorded Lectures",
+        "Mock Tests + Notes"
+      ],
+      "badge": "SSC",
+      "badgeColor": "orange",
+      "isActive": true,
+      "pwUrl": "https://pw.live/study/batches/all/ssc",
+      "thumbnail": "/images/ssc-batch.jpg"
     }
   ],
   "reviews": [
@@ -254,8 +440,8 @@
       "name": "Priya Sharma",
       "avatar": "PS",
       "rating": 5,
-      "review": "Thanks to Priyanshu, I got ₹5000 off on Lakshya batch. His coupons really work!",
-      "saved": "₹5000",
+      "review": "Thanks to Priyanshu bhaiya, I got ₹500 off on Lakshya batch. His coupons really work!",
+      "saved": "₹500",
       "course": "Lakshya JEE 2026",
       "date": "2026-05-10"
     },
@@ -264,7 +450,7 @@
       "name": "Rahul Verma",
       "avatar": "RV",
       "rating": 5,
-      "review": "Best PW ambassador! Genuine discounts and honest reviews. Helped me a lot.",
+      "review": "Best PW campus ambassador! Genuine discounts and honest reviews. Helped me a lot.",
       "saved": "₹300",
       "course": "Arjuna NEET 2026",
       "date": "2026-05-08"
@@ -274,7 +460,7 @@
       "name": "Aditya Singh",
       "avatar": "AS",
       "rating": 5,
-      "review": "Best PW ambassador! Genuine discounts and honest reviews. Helped me a lot.",
+      "review": "Being an IIT Patna student himself, Priyanshu bhaiya gives the best guidance. Code worked instantly!",
       "saved": "₹200",
       "course": "Foundation Class 9-10",
       "date": "2026-05-05"
@@ -285,7 +471,7 @@
       "avatar": "SG",
       "rating": 5,
       "review": "Amazing coupons! Got huge discount on Lakshya NEET batch. Priyanshu bhaiya is the best!",
-      "saved": "₹5000",
+      "saved": "₹500",
       "course": "Lakshya NEET 2026",
       "date": "2026-05-01"
     },
@@ -306,7 +492,7 @@
       "rating": 5,
       "review": "Verified coupons that actually work. Thanks Priyanshu for making education affordable!",
       "saved": "₹150",
-      "course": "CUET 2026",
+      "course": "GATE Wallah 2026",
       "date": "2026-04-25"
     }
   ],

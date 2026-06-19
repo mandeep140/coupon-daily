@@ -39,7 +39,7 @@ export default function SiteHeader() {
               }}
             >
               <Image
-                src="/logo.png"
+                src="/priyanshu.jpg"
                 alt="Priyanshu PW"
                 width={32}
                 height={32}

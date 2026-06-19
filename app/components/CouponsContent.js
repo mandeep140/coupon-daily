@@ -10,9 +10,20 @@ const CATEGORY_TABS = [
   { key: "all", label: "All" },
   { key: "jee", label: "JEE" },
   { key: "neet", label: "NEET" },
+  { key: "gate", label: "GATE" },
+  { key: "upsc", label: "UPSC" },
+  { key: "ssc", label: "SSC" },
+  { key: "banking", label: "Banking" },
+  { key: "mba", label: "MBA" },
+  { key: "ca", label: "CA" },
+  { key: "ugcnet", label: "UGC NET" },
   { key: "foundation", label: "Foundation" },
   { key: "skill", label: "Skill" },
+  { key: "clat", label: "CLAT" },
+  { key: "iitjam", label: "IIT JAM" },
+  { key: "railway", label: "Railway" },
 ];
+
 
 function Toast({ message, show }) {
   return (

@@ -5,10 +5,11 @@ const { freeResources, ambassador } = data;
 export const metadata = {
   title: "Free Study Resources – Notes, PYQs, Exam Updates & More",
   description:
-    "Access free study resources by Priyanshu PW Ambassador – chapter-wise notes, previous year question papers, study planners, exam updates, and topper interviews for JEE & NEET.",
+    "Access free study resources by Priyanshu, India's #1 PW Campus Ambassador from IIT Patna – chapter-wise notes, previous year question papers, study planners, exam updates, and topper interviews for JEE, NEET, GATE & UPSC.",
   keywords: [
     "JEE study notes",
     "NEET PYQ papers",
+    "GATE study material",
     "free JEE resources",
     "free NEET resources",
     "study planner JEE",
@@ -26,11 +27,11 @@ export const metadata = {
         url: "/logo.png",
         width: 1200,
         height: 630,
-        alt: "Priyanshu – India's #1 PW Brand Ambassador",
+        alt: "Priyanshu – India's #1 PW Campus Ambassador, IIT Patna",
       }
     ],
     description:
-      "Free study resources by Priyanshu – notes, PYQs, exam updates & more. Join Telegram for instant access.",
+      "Free study resources by Priyanshu, India's #1 PW Campus Ambassador from IIT Patna – notes, PYQs, exam updates & more. Chat on WhatsApp for instant access.",
     url: "https://priyanshu-pw.vercel.app/resources",
   },
 };
@@ -42,14 +43,14 @@ export default function ResourcesPage() {
         <div className="container">
           <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 8 }}>Student Resources</h1>
           <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 24 }}>
-            Free resources to help you prepare better.
+            Free resources to help you prepare better for JEE, NEET, GATE, UPSC & more.
           </p>
 
           <div className="card" style={{ padding: 0, overflow: "hidden" }}>
             {freeResources.map((res, i) => (
               <a
                 key={res.id}
-                href={ambassador.social.telegram}
+                href={ambassador.social.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -78,20 +79,20 @@ export default function ResourcesPage() {
             style={{ padding: 24, marginTop: 24, textAlign: "center" }}
           >
             <h2 style={{ fontSize: 18, fontWeight: 700, marginBottom: 8 }}>
-              Join Telegram for Instant Access
+              Get Resources on WhatsApp
             </h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20 }}>
-              Get all resources, coupon updates, and study guidance in one place.
+              Get all resources, PW coupon code updates, and study guidance directly on WhatsApp.
             </p>
             <a
-              href={ambassador.social.telegram}
+              href={ambassador.social.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              id="resources-telegram"
-              className="btn-primary"
+              id="resources-whatsapp"
+              className="btn-whatsapp"
               style={{ display: "inline-flex" }}
             >
-              Join Telegram Channel
+              💬 Chat on WhatsApp
             </a>
           </div>
         </div>

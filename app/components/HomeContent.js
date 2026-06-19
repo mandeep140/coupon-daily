@@ -16,11 +16,11 @@ const FAQ_DATA = [
   },
   {
     q: "Are these PW coupon codes verified?",
-    a: "Yes, all coupons listed here are 100% verified and come directly from Physics Wallah through the official Ambassador program. They are tested and updated daily.",
+    a: "Yes, all coupons listed here are 100% verified and come directly from Physics Wallah through the official Campus Ambassador program. They are tested and updated regularly.",
   },
   {
     q: "How much discount can I get with a PW coupon code?",
-    a: "You can save ₹150 to ₹5000 on PW batches using Priyanshu's exclusive coupon codes for JEE, NEET, Foundation, and Skill courses.",
+    a: "You can save ₹150 to ₹5000 on PW batches using Priyanshu's exclusive coupon codes for JEE, NEET, GATE, UPSC, Foundation, and Skill courses.",
   },
   {
     q: "Do PW coupon codes expire?",
@@ -32,11 +32,11 @@ const FAQ_DATA = [
   },
   {
     q: "Can I get PW coupon codes for JEE and NEET both?",
-    a: "Yes! Priyanshu provides separate coupon codes for JEE (Lakshya, Arjuna JEE), NEET (Arjuna NEET), Foundation, and Skill batches. Use category filter on the Coupons page.",
+    a: "Yes! Priyanshu provides separate coupon codes for JEE (Lakshya, Arjuna JEE), NEET (Arjuna NEET), Foundation, GATE, UPSC and Skill batches. Use category filter on the Coupons page.",
   },
   {
     q: "Can I contact Priyanshu directly?",
-    a: "Absolutely! You can reach out on Telegram or WhatsApp anytime. Priyanshu personally helps with course selection, coupon queries, and study guidance.",
+    a: "Absolutely! You can reach out on WhatsApp anytime. Priyanshu personally helps with course selection, coupon queries, and study guidance.",
   },
 ];
 
@@ -90,7 +90,8 @@ export default function HomeContent() {
 
           <div className="hero-top">
             <div className="hero-badge-strip">
-              <span className="hero-badge">✓ Official PW Ambassador</span>
+              <span className="hero-badge">✓ Official PW Campus Ambassador</span>
+              <span className="hero-badge">✓ IIT Patna</span>
               <span className="hero-badge">✓ Updated Daily</span>
               <span className="hero-badge">✓ 100% Verified</span>
             </div>
@@ -99,7 +100,7 @@ export default function HomeContent() {
               PW Coupon Code 2026 – Save Up to ₹5000 on PW Courses
             </h1>
             <p className="hero-subtext">
-              Exclusive Physics Wallah coupon codes by Priyanshu – India&apos;s #1 PW Brand Ambassador from Bihar. Get verified discount codes for JEE, NEET, Foundation &amp; Skill batches.
+              Exclusive Physics Wallah coupon codes by Priyanshu — India&apos;s #1 PW Campus Ambassador &amp; Student of IIT Patna. Get verified discount codes for JEE, NEET, GATE, UPSC, SSC, Foundation &amp; Skill batches.
             </p>
           </div>
 
@@ -113,9 +114,15 @@ export default function HomeContent() {
             <Link href="/coupons" id="hero-view-all" className="btn-primary">
               View All Coupon Codes
             </Link>
-            <Link href="/courses" id="hero-browse-courses" className="btn-secondary">
-              Browse PW Courses
-            </Link>
+            <a
+              href={ambassador.social.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              id="hero-whatsapp"
+              className="btn-whatsapp"
+            >
+              WhatsApp for Code
+            </a>
           </div>
 
           <div className="hero-stats-row">
@@ -143,10 +150,10 @@ export default function HomeContent() {
         <div className="container">
           <div className="trust-strip">
             {[
-              "Official PW Ambassador",
+              "Official PW Campus Ambassador",
+              "Student of IIT Patna",
               "Codes Updated Daily",
               "Student First Guidance",
-              "Official PW Course Links",
             ].map((text, i) => (
               <div key={i} className="trust-strip-item">
                 <span className="trust-check">✓</span>
@@ -159,12 +166,12 @@ export default function HomeContent() {
 
       <section className="section section-border" aria-labelledby="ambassador-heading">
         <div className="container">
-          <h2 id="ambassador-heading" className="section-heading">About Priyanshu – Your PW Ambassador</h2>
+          <h2 id="ambassador-heading" className="section-heading">About Priyanshu – Your PW Campus Ambassador</h2>
           <div className="ambassador-card">
             <div className="ambassador-img-wrap">
               <Image
-                src="/priyanshu.png"
-                alt="Priyanshu – India's #1 PW Brand Ambassador Bihar"
+                src="/priyanshu.jpg"
+                alt="Priyanshu Shekhar – India's #1 PW Campus Ambassador, IIT Patna"
                 width={120}
                 height={120}
                 style={{ width: "100%", height: "100%", objectFit: "cover" }}
@@ -175,7 +182,8 @@ export default function HomeContent() {
                 <h3 style={{ fontSize: 17, fontWeight: 700 }}>{ambassador.name}</h3>
                 <span className="verified-badge">✓ Verified</span>
               </div>
-              <p style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 8 }}>{ambassador.title}</p>
+              <p style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 4 }}>{ambassador.title}</p>
+              <p style={{ fontSize: 13, color: "var(--success)", fontWeight: 600, marginBottom: 8 }}>🎓 Student of IIT Patna</p>
               <p style={{ fontSize: 14, color: "var(--text-secondary)", lineHeight: 1.6 }}>
                 {ambassador.bio}
               </p>
@@ -184,13 +192,13 @@ export default function HomeContent() {
                   Read Full Story →
                 </Link>
                 <a
-                  href={ambassador.social.telegram}
+                  href={ambassador.social.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-primary"
+                  className="btn-whatsapp"
                   style={{ fontSize: 13 }}
                 >
-                  Join Telegram
+                  Chat on WhatsApp
                 </a>
               </div>
             </div>
@@ -238,12 +246,12 @@ export default function HomeContent() {
           <h2 id="why-trust-heading" className="section-heading">Why Students Trust Priyanshu</h2>
           <div className="trust-grid">
             {[
-              { title: "Official PW Ambassador", desc: "Directly appointed by Physics Wallah. 100% authorised." },
+              { title: "Official PW Campus Ambassador", desc: "Directly appointed by Physics Wallah. 100% authorised." },
               { title: "#1 in India", desc: "Ranked #1 among all PW Brand Ambassadors in India." },
+              { title: "IIT Patna Student", desc: "Currently studying at IIT Patna — guides from personal experience." },
               { title: "50,000+ Students", desc: "Helped over 50,000 students get discounts on PW courses." },
               { title: "Real Verified Codes", desc: "All codes are tested before being published. No fakes." },
-              { title: "Free Guidance", desc: "Personal help choosing the right PW batch for your goal." },
-              { title: "Daily Updates", desc: "Codes and course info refreshed every day." },
+              { title: "Daily Updates", desc: "Codes and course info refreshed regularly." },
             ].map((item, i) => (
               <div key={i} className="trust-feature-card">
                 <div className="trust-feature-check">✓</div>
@@ -260,31 +268,41 @@ export default function HomeContent() {
       <section className="section-dark" style={{ padding: "48px 0" }} aria-labelledby="community-heading">
         <div className="container" style={{ textAlign: "center" }}>
           <h2 id="community-heading" style={{ fontSize: 22, fontWeight: 700, marginBottom: 8 }}>
-            Get PW Coupon Codes Instantly on Telegram
+            Get PW Coupon Codes Instantly
           </h2>
           <p style={{ fontSize: 15, marginBottom: 28 }}>
-            Join 50,000+ students. Get the latest PW coupon codes, exam updates, and free study resources.
+            Join 50,000+ students. Get the latest PW coupon codes, exam updates, and free study resources directly on WhatsApp.
           </p>
           <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-            <a
-              href={ambassador.social.telegram}
-              target="_blank"
-              rel="noopener noreferrer"
-              id="join-telegram"
-              className="btn-primary"
-              style={{ flex: "0 1 180px" }}
-            >
-              Join Telegram Channel
-            </a>
             <a
               href={ambassador.social.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
               id="join-whatsapp"
-              className="btn-outline-yellow"
-              style={{ flex: "0 1 180px", color: "#FFFFFF", borderColor: "#FFFFFF" }}
+              className="btn-whatsapp"
+              style={{ flex: "0 1 180px" }}
             >
-              Join WhatsApp Group
+              Join WhatsApp
+            </a>
+            <a
+              href={ambassador.social.youtube}
+              target="_blank"
+              rel="noopener noreferrer"
+              id="join-youtube"
+              className="btn-youtube"
+              style={{ flex: "0 1 180px" }}
+            >
+              ▶ YouTube Channel
+            </a>
+            <a
+              href={ambassador.social.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              id="join-instagram"
+              className="btn-instagram"
+              style={{ flex: "0 1 180px" }}
+            >
+              Instagram
             </a>
           </div>
         </div>
@@ -306,13 +324,13 @@ export default function HomeContent() {
           <h2 id="about-pw-heading" className="section-heading">About Physics Wallah (PW) Coupon Codes</h2>
           <div style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.8 }}>
             <p style={{ marginBottom: 12 }}>
-              Physics Wallah (PW) is India&apos;s largest online education platform, offering courses for JEE, NEET, UPSC, Foundation, and Skill development. PW courses are among the most affordable quality education available in India.
+              Physics Wallah (PW) is India&apos;s largest online education platform, offering courses for JEE, NEET, GATE, UPSC, Foundation, SSC, Banking, MBA, CA, UGC NET and Skill development.
             </p>
             <p style={{ marginBottom: 12 }}>
-              With a PW coupon code from Priyanshu, you can save an additional ₹150 to ₹5000 on top of the already affordable prices. These codes work on popular batches like Lakshya JEE, Arjuna NEET, Vidyapeeth Foundation, and many more.
+              With a PW coupon code from Priyanshu, you can save an additional ₹150 to ₹5000 on popular batches like Lakshya JEE, Arjuna NEET, GATE Wallah, PW OnlyIAS, SSC Wallah, and many more.
             </p>
             <p>
-              As Bihar&apos;s #1 PW Brand Ambassador and India&apos;s top-ranked ambassador, Priyanshu provides verified, working coupon codes that are updated daily. All codes are directly obtained from Physics Wallah&apos;s official ambassador program.
+              As India&apos;s #1 PW Campus Ambassador and a proud student of IIT Patna, Priyanshu provides verified, working coupon codes updated daily. All codes are directly obtained from Physics Wallah&apos;s official campus ambassador program.
             </p>
           </div>
         </div>

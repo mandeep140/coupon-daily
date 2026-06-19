@@ -4,31 +4,31 @@ import data from "../../public/data/coupons.json";
 const { ambassador } = data;
 
 export const metadata = {
-  title: "About Priyanshu – Bihar's #1 PW Brand Ambassador",
+  title: "About Priyanshu – India's #1 PW Campus Ambassador | IIT Patna",
   description:
-    "Meet Priyanshu, India's #1 PW (Physics Wallah) Brand Ambassador from Bihar. Helping 50,000+ students save on PW courses. Read his story, achievements, and mission.",
+    "Meet Priyanshu Shekhar, India's #1 PW Campus Ambassador and proud student of IIT Patna. Helping 50,000+ students save on PW courses with verified coupon codes. Read his story and mission.",
   keywords: [
-    "Priyanshu PW Ambassador",
-    "PW brand ambassador Bihar",
+    "Priyanshu Shekhar PW Ambassador",
+    "PW campus ambassador IIT Patna",
     "India number 1 PW ambassador",
     "Priyanshu Physics Wallah",
-    "PW ambassador story",
-    "Priyanshu Bihar",
+    "Priyanshu IIT Patna",
+    "PW campus ambassador story",
   ],
   alternates: {
     canonical: "https://priyanshu-pw.vercel.app/about",
   },
   openGraph: {
-    title: "About Priyanshu – Bihar's #1 PW Brand Ambassador",
+    title: "About Priyanshu – India's #1 PW Campus Ambassador | IIT Patna",
     description:
-      "Meet Priyanshu, India's #1 PW Ambassador. Helped 50,000+ students save ₹2.5 Cr+ on PW courses. Read his story and mission.",
+      "Meet Priyanshu Shekhar, India's #1 PW Campus Ambassador & IIT Patna student. Helped 50,000+ students save ₹2.5 Cr+ on PW courses. Read his story and mission.",
     url: "https://priyanshu-pw.vercel.app/about",
     images: [
       {
-        url: "/logo.png.png",
+        url: "/logo.png",
         width: 1200,
         height: 630,
-        alt: "Priyanshu – India's #1 PW Brand Ambassador",
+        alt: "Priyanshu Shekhar – India's #1 PW Campus Ambassador, IIT Patna",
       },
     ],
   },
@@ -37,18 +37,32 @@ export const metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Priyanshu",
-  jobTitle: "PW Brand Ambassador",
+  name: "Priyanshu Shekhar",
+  jobTitle: "PW Campus Ambassador",
   description: ambassador.bio,
   url: "https://priyanshu-pw.vercel.app/about",
-  image: "https://priyanshu-pw.vercel.app/priyanshu.png",
+  image: "https://priyanshu-pw.vercel.app/priyanshu.jpg",
   sameAs: [
-    ambassador.social.telegram,
+    ambassador.social.youtube,
     ambassador.social.instagram,
   ],
-  knowsAbout: ["JEE Preparation", "NEET Preparation", "PW Courses", "Education Discounts"],
-  award: "#1 PW Brand Ambassador in India",
+  alumniOf: {
+    "@type": "CollegeOrUniversity",
+    name: "IIT Patna",
+    url: "https://www.iitp.ac.in",
+  },
+  knowsAbout: ["JEE Preparation", "NEET Preparation", "GATE Preparation", "PW Courses", "Education Discounts"],
+  award: "#1 PW Campus Ambassador in India",
 };
+
+const galleryPhotos = [
+  { src: "/photos/1.png", alt: "" },
+  { src: "/photos/2.png", alt: "" },
+  { src: "/photos/3.png", alt: "" },
+  { src: "/photos/4.png", alt: "" },
+  { src: "/photos/5.png", alt: "" },
+  { src: "/photos/6.png", alt: "" },
+];
 
 export default function AboutPage() {
   return (
@@ -59,63 +73,86 @@ export default function AboutPage() {
       />
 
       <div style={{ paddingBottom: 80 }}>
-        <section style={{ padding: "24px 0 40px" }}>
+        <section style={{ padding: "32px 0 0" }}>
           <div className="container">
             <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 24 }}>About Me</h1>
 
-
-            <div style={{ marginBottom: 24 }}>
-              <div
-                style={{
-                  width: "100%",
-                  maxWidth: 300,
-                  aspectRatio: "3 / 4",
-                  borderRadius: 16,
-                  overflow: "hidden",
-                }}
-              >
+            <div className="about-profile-card">
+              <div className="about-avatar-wrap">
                 <Image
-                  src="/priyanshu.png"
-                  alt="Priyanshu – PW Brand Ambassador Bihar"
+                  src="/priyanshu.jpg"
+                  alt="Priyanshu Shekhar – PW Campus Ambassador, IIT Patna"
                   width={300}
                   height={400}
                   style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
                 />
               </div>
+              <div className="about-profile-body">
+                <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", marginBottom: 6 }}>
+                  <h2 style={{ fontSize: 22, fontWeight: 700 }}>{ambassador.name}</h2>
+                  <span className="verified-badge">✓ Official PW Verified</span>
+                </div>
+                <p style={{ fontSize: 15, color: "var(--text-secondary)", marginBottom: 4 }}>
+                  {ambassador.title}
+                </p>
+                <p style={{ fontSize: 14, color: "var(--success)", fontWeight: 600, marginBottom: 16 }}>
+                  🎓 Student of IIT Patna
+                </p>
+                <p style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.7, marginBottom: 16 }}>
+                  {ambassador.bio}
+                </p>
+                <p style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.7, marginBottom: 24 }}>
+                  As a student at IIT Patna, I understand the importance of quality education. I&apos;ve made it my mission to ensure every student across India can access Physics Wallah&apos;s world-class courses at the best possible price using my exclusive PW coupon codes.
+                </p>
+
+                <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+                  <a
+                    href={ambassador.social.whatsapp}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    id="about-whatsapp"
+                    className="btn-whatsapp"
+                    style={{ fontSize: 14 }}
+                  >
+                    WhatsApp
+                  </a>
+                  <a
+                    href={ambassador.social.youtube}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    id="about-youtube"
+                    className="btn-youtube"
+                    style={{ fontSize: 14 }}
+                  >
+                    ▶ YouTube
+                  </a>
+                  <a
+                    href={ambassador.social.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    id="about-instagram"
+                    className="btn-instagram"
+                    style={{ fontSize: 14 }}
+                  >
+                    Instagram
+                  </a>
+                </div>
+              </div>
             </div>
+          </div>
+        </section>
 
-
-            <h2 style={{ fontSize: 22, fontWeight: 700, marginBottom: 4 }}>{ambassador.name}</h2>
-            <p style={{ fontSize: 15, color: "var(--text-secondary)", marginBottom: 8 }}>
-              {ambassador.title}
-            </p>
-            <span
-              className="verified-badge"
-              style={{ marginBottom: 20, display: "inline-flex" }}
-            >
-              ✓ Official PW Verified
-            </span>
-
-
-            <p style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.7, marginBottom: 16, marginTop: 20 }}>
-              {ambassador.bio}
-            </p>
-
-            <p style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.7, marginBottom: 32 }}>
-              I started my journey with PW as a student and today, I&apos;m proud to be recognized
-              as the No.1 PW Ambassador in India. My goal is simple — to make quality education
-              affordable for every student.
-            </p>
-
-
-            <h3 style={{ fontSize: 18, fontWeight: 700, marginBottom: 16 }}>Achievements</h3>
-            <div style={{ display: "flex", flexDirection: "column", marginBottom: 32 }}>
+        <section className="section section-border">
+          <div className="container">
+            <h2 style={{ fontSize: 20, fontWeight: 700, marginBottom: 16 }}>Achievements</h2>
+            <div style={{ display: "flex", flexDirection: "column", marginBottom: 0 }}>
               {[
-                "#1 Rank in PW Ambassador Program",
+                "#1 Rank in PW Campus Ambassador Program",
+                "Student of IIT Patna",
                 "Helped 50,000+ students across India",
                 "₹2.5 Cr+ total savings for students",
-                "100% verified coupon codes",
-                "Operating from Bihar, serving India",
+                "100% verified PW coupon codes",
+                "Covering JEE, NEET, GATE, UPSC, SSC & more batches",
               ].map((text, i, arr) => (
                 <div
                   key={i}
@@ -133,33 +170,75 @@ export default function AboutPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </section>
 
+        <section className="section section-border" id="gallery" aria-labelledby="gallery-heading">
+          <div className="container">
+            <h2 id="gallery-heading" style={{ fontSize: 20, fontWeight: 700, marginBottom: 4 }}>
+              My PW Journey – Photos
+            </h2>
+            <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20 }}>
+              Moments from PW events, campus activities and student interactions
+            </p>
+            <div className="gallery-grid">
+              {galleryPhotos.map((photo, i) => (
+                <div key={i} className="gallery-item">
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    width={400}
+                    height={300}
+                    style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+                  />
+                  <div className="gallery-overlay">
+                    <span className="gallery-caption">{photo.alt}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <p style={{ fontSize: 13, color: "var(--text-muted)", marginTop: 16 }}>
+              More photos coming soon. Follow on{" "}
+              <a
+                href={ambassador.social.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: "var(--text-secondary)", fontWeight: 600 }}
+              >
+                Instagram
+              </a>{" "}
+              for live updates.
+            </p>
+          </div>
+        </section>
 
+        <section className="section section-border">
+          <div className="container">
             <div className="card" style={{ padding: 24, textAlign: "center" }}>
-              <h3 style={{ fontSize: 18, fontWeight: 700, marginBottom: 4 }}>Need Help?</h3>
+              <h2 style={{ fontSize: 18, fontWeight: 700, marginBottom: 4 }}>Need Help?</h2>
               <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20 }}>
-                Reach out anytime for course guidance or coupon queries.
+                Reach out anytime for course guidance, PW coupon codes, or study queries.
               </p>
-              <div style={{ display: "flex", gap: 12, justifyContent: "center" }}>
+              <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
                 <a
                   href={ambassador.social.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
-                  id="about-whatsapp"
-                  className="btn-secondary"
+                  id="contact-whatsapp"
+                  className="btn-whatsapp"
                   style={{ flex: "0 1 160px", fontSize: 14 }}
                 >
                   WhatsApp
                 </a>
                 <a
-                  href={ambassador.social.telegram}
+                  href={ambassador.social.youtube}
                   target="_blank"
                   rel="noopener noreferrer"
-                  id="about-telegram"
-                  className="btn-primary"
+                  id="contact-youtube"
+                  className="btn-youtube"
                   style={{ flex: "0 1 160px", fontSize: 14 }}
                 >
-                  Telegram
+                  ▶ YouTube
                 </a>
               </div>
             </div>
