@@ -4,7 +4,7 @@ import { useState } from "react";
 import data from "../../public/data/coupons.json";
 import CouponCard from "./CouponCard";
 
-const { coupons } = data;
+const { coupons, ambassador } = data;
 
 const CATEGORY_TABS = [
   { key: "all", label: "All" },
@@ -58,6 +58,31 @@ export default function CouponsContent() {
             All coupons are verified and updated daily.
           </p>
 
+          <div style={{ padding: "16px 24px", textAlign: "center", gap: 10 }}>
+            <p style={{ fontSize: 18, fontWeight: 600, color: "var(--text-primary)" }}>
+              If you have any doubt, contact me on whatsapp for assistance
+            </p>
+            <div style={{ display: "flex", gap: 10, justifyContent: "center", alignItems: "center", margin: "16px 0" }}>
+              <a
+                href={ambassador.social.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                id="hero-whatsapp"
+                className="btn-whatsapp"
+              >
+                WhatsApp
+              </a>
+              <a
+                href={ambassador.social.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                id="hero-instagram"
+                className="btn-instagram"
+              >
+                Instagram
+              </a>
+            </div>
+          </div>
 
           <div className="tabs-container" role="tablist" aria-label="Coupon categories">
             {CATEGORY_TABS.map((tab) => (

@@ -8,13 +8,13 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://priyanshu-pw.vercel.app/#person",
+      "@id": "https://www.coupondaily.in/#person",
       name: "Priyanshu Shekhar",
       jobTitle: "PW Campus Ambassador",
       description:
         "India's #1 PW Campus Ambassador from IIT Patna. Ranked #1 among all PW campus ambassadors. Helping 50,000+ students save ₹2.5 Cr+ on PW courses with verified coupon codes.",
-      url: "https://priyanshu-pw.vercel.app/about",
-      image: "https://priyanshu-pw.vercel.app/priyanshu.jpg",
+      url: "https://www.coupondaily.in/about",
+      image: "https://www.coupondaily.in/priyanshu.jpg",
       sameAs: ["https://youtube.com/@priyanshushekharpw", "https://www.instagram.com/priyanshuiitp"],
       knowsAbout: [
         "PW Coupon Code",
@@ -28,38 +28,38 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://priyanshu-pw.vercel.app/#website",
-      url: "https://priyanshu-pw.vercel.app",
+      "@id": "https://www.coupondaily.in/#website",
+      url: "https://www.coupondaily.in/",
       name: "Priyanshu PW – PW Coupon Code 2026",
       description:
         "Get exclusive PW coupon codes for JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. Save ₹150 to ₹5000 using Priyanshu's verified Physics Wallah coupon codes. India's #1 PW Campus Ambassador from IIT Patna.",
-      publisher: { "@id": "https://priyanshu-pw.vercel.app/#person" },
+      publisher: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       potentialAction: {
         "@type": "SearchAction",
-        target: "https://priyanshu-pw.vercel.app/coupons?q={search_term_string}",
+        target: "https://www.coupondaily.in/coupons?q={search_term_string}",
         "query-input": "required name=search_term_string",
       },
     },
     {
       "@type": "WebPage",
-      "@id": "https://priyanshu-pw.vercel.app/#webpage",
-      url: "https://priyanshu-pw.vercel.app",
+      "@id": "https://www.coupondaily.in/#webpage",
+      url: "https://www.coupondaily.in/",
       name: "PW Coupon Code 2026 – Physics Wallah Coupon | Priyanshu",
       description:
         "Exclusive PW coupon codes by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna. Save up to ₹5000 on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified, updated daily.",
-      isPartOf: { "@id": "https://priyanshu-pw.vercel.app/#website" },
-      author: { "@id": "https://priyanshu-pw.vercel.app/#person" },
+      isPartOf: { "@id": "https://www.coupondaily.in/#website" },
+      author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       dateModified: new Date().toISOString().split("T")[0],
     },
     {
       "@type": "ItemList",
-      "@id": "https://priyanshu-pw.vercel.app/#couponlist",
+      "@id": "https://www.coupondaily.in/#couponlist",
       name: "PW Coupon Codes 2026 by Priyanshu – Verified & Working",
       description:
         "Complete list of active PW coupon codes for JEE, NEET, Foundation and Skill batches – updated daily by India's #1 PW Ambassador",
-      url: "https://priyanshu-pw.vercel.app/coupons",
+      url: "https://www.coupondaily.in/coupons",
       numberOfItems: coupons.length,
       itemListElement: coupons.map((coupon, index) => ({
         "@type": "ListItem",
@@ -68,12 +68,12 @@ const jsonLd = {
           "@type": "Offer",
           name: `PW Coupon Code ${coupon.code} – ${coupon.discount}`,
           description: `Physics Wallah coupon code ${coupon.code} gives ${coupon.discount} ${coupon.description} by Priyanshu`,
-          url: "https://priyanshu-pw.vercel.app/coupons",
+          url: "https://www.coupondaily.in/coupons",
           priceSpecification: { "@type": "PriceSpecification", priceCurrency: "INR" },
           seller: {
             "@type": "Person",
             name: "Priyanshu",
-            url: "https://priyanshu-pw.vercel.app/about",
+            url: "https://www.coupondaily.in/about",
           },
           validThrough: coupon.expiresAt,
           availability: coupon.isActive
@@ -84,7 +84,7 @@ const jsonLd = {
     },
     {
       "@type": "FAQPage",
-      "@id": "https://priyanshu-pw.vercel.app/#faq",
+      "@id": "https://www.coupondaily.in/#faq",
       mainEntity: [
         {
           "@type": "Question",

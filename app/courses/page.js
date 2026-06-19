@@ -18,7 +18,7 @@ export const metadata = {
     "PW course discount",
   ],
   alternates: {
-    canonical: "https://priyanshu-pw.vercel.app/courses",
+    canonical: "https://www.coupondaily.in/courses",
   },
   openGraph: {
     title: "Top PW Courses 2026 – JEE, NEET, Foundation | Priyanshu PW",
@@ -32,7 +32,7 @@ export const metadata = {
     ],
     description:
       "Browse the best Physics Wallah courses. Get exclusive discounts using Priyanshu's verified coupon codes. JEE, NEET, Foundation & CUET batches.",
-    url: "https://priyanshu-pw.vercel.app/courses",
+    url: "https://www.coupondaily.in/courses",
   },
 };
 
@@ -41,7 +41,7 @@ const jsonLd = {
   "@type": "ItemList",
   name: "Top PW Courses by Priyanshu",
   description: "Best Physics Wallah courses for JEE, NEET, Foundation and CUET preparation",
-  url: "https://priyanshu-pw.vercel.app/courses",
+  url: "https://www.coupondaily.in/courses",
   numberOfItems: batches.length,
   itemListElement: batches.map((batch, index) => ({
     "@type": "ListItem",

@@ -1,5 +1,5 @@
 export default function sitemap() {
-  const baseUrl = "https://priyanshu-pw.vercel.app";
+  const baseUrl = "https://www.coupondaily.in/";
   const lastModified = new Date().toISOString();
 
   return [
@@ -14,6 +14,12 @@ export default function sitemap() {
       lastModified,
       changeFrequency: "daily",
       priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/pw-coupon-code`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.95,
     },
     {
       url: `${baseUrl}/courses`,

@@ -20,7 +20,7 @@
     {
       "id": "arjun150",
       "code": "9523XHAX",
-      "discount": "₹150 OFF",
+      "discount": "Upto ₹5000 OFF",
       "discountValue": 150,
       "discountType": "flat",
       "description": "On All PW Courses",
@@ -50,7 +50,7 @@
     {
       "id": "arjun300",
       "code": "9523XHAX",
-      "discount": "₹300 OFF",
+      "discount": "₹200 OFF",
       "discountValue": 300,
       "discountType": "flat",
       "description": "On Orders Above ₹2999",
@@ -65,7 +65,7 @@
     {
       "id": "arjun500",
       "code": "9523XHAX",
-      "discount": "₹500 OFF",
+      "discount": "₹200 OFF",
       "discountValue": 500,
       "discountType": "flat",
       "description": "On Orders Above ₹4999",
@@ -80,7 +80,7 @@
     {
       "id": "jee150",
       "code": "9523XHAX",
-      "discount": "₹150 OFF",
+      "discount": "₹200 OFF",
       "discountValue": 150,
       "discountType": "flat",
       "description": "JEE Batches Only",
@@ -125,7 +125,7 @@
     {
       "id": "skill250",
       "code": "9523XHAX",
-      "discount": "₹250 OFF",
+      "discount": "₹1000 OFF",
       "discountValue": 250,
       "discountType": "flat",
       "description": "PW Skills Batches",
@@ -140,7 +140,7 @@
     {
       "id": "gate150",
       "code": "9523XHAX",
-      "discount": "₹150 OFF",
+      "discount": "₹400 OFF",
       "discountValue": 150,
       "discountType": "flat",
       "description": "GATE Wallah Batches",
@@ -155,7 +155,7 @@
     {
       "id": "upsc200",
       "code": "9523XHAX",
-      "discount": "₹200 OFF",
+      "discount": "₹500 OFF",
       "discountValue": 200,
       "discountType": "flat",
       "description": "UPSC / OnlyIAS Batches",
@@ -170,7 +170,7 @@
     {
       "id": "ssc150",
       "code": "9523XHAX",
-      "discount": "₹150 OFF",
+      "discount": "₹300 OFF",
       "discountValue": 150,
       "discountType": "flat",
       "description": "SSC Wallah Batches",
@@ -185,7 +185,7 @@
     {
       "id": "mba150",
       "code": "9523XHAX",
-      "discount": "₹150 OFF",
+      "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
       "description": "MBA Wallah Batches",
@@ -200,7 +200,7 @@
     {
       "id": "banking150",
       "code": "9523XHAX",
-      "discount": "₹150 OFF",
+      "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
       "description": "Banking Wallah Batches",
@@ -230,7 +230,7 @@
     {
       "id": "ugcnet150",
       "code": "9523XHAX",
-      "discount": "₹150 OFF",
+      "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
       "description": "UGC NET / CSIR NET Batches",
@@ -245,7 +245,7 @@
     {
       "id": "clat150",
       "code": "9523XHAX",
-      "discount": "₹150 OFF",
+      "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
       "description": "CLAT Batches",
@@ -260,7 +260,7 @@
     {
       "id": "iitjam150",
       "code": "9523XHAX",
-      "discount": "₹150 OFF",
+      "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
       "description": "IIT JAM Batches",
@@ -275,7 +275,7 @@
     {
       "id": "railway150",
       "code": "9523XHAX",
-      "discount": "₹150 OFF",
+      "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
       "description": "Railway Exam Batches",
@@ -294,11 +294,11 @@
       "name": "Lakshya JEE 2026",
       "subtitle": "Class 12th | JEE",
       "category": "jee",
-      "originalPrice": 4000,
-      "discountedPrice": 3599,
+      "originalPrice": 6000,
+      "discountedPrice": 4600,
       "couponCode": "9523XHAX",
       "features": [
-        "Complete 2 Year Program",
+        "Complete 1 Year Program",
         "Live + Recorded Lectures",
         "PYQs + Tests + Notes"
       ],
@@ -313,11 +313,11 @@
       "name": "Arjuna JEE 2026",
       "subtitle": "Class 11th | JEE",
       "category": "jee",
-      "originalPrice": 4500,
-      "discountedPrice": 3289,
+      "originalPrice": 6000,
+      "discountedPrice": 4600,
       "couponCode": "9523XHAX",
       "features": [
-        "Complete 2 Year Program",
+        "Complete 1 Year Program",
         "Live + Recorded Lectures",
         "PYQs + Tests + Notes"
       ],
@@ -332,11 +332,11 @@
       "name": "Lakshya NEET 2026",
       "subtitle": "Class 12th | NEET",
       "category": "neet",
-      "originalPrice": 4500,
-      "discountedPrice": 3799,
+      "originalPrice": 6000,
+      "discountedPrice": 4699,
       "couponCode": "9523XHAX",
       "features": [
-        "Complete 2 Year Program",
+        "Complete 1 Year Program",
         "Live + Recorded Lectures",
         "PYQs + Tests + Notes"
       ],
@@ -351,11 +351,11 @@
       "name": "Arjuna NEET 2026",
       "subtitle": "Class 11th | NEET",
       "category": "neet",
-      "originalPrice": 4000,
-      "discountedPrice": 3199,
+      "originalPrice": 6000,
+      "discountedPrice": 4800,
       "couponCode": "9523XHAX",
       "features": [
-        "Complete 2 Year Program",
+        "Complete 1 Year Program",
         "Live + Recorded Lectures",
         "PYQs + Tests + Notes"
       ],
@@ -448,8 +448,8 @@
       "name": "Priya Sharma",
       "avatar": "PS",
       "rating": 5,
-      "review": "Thanks to Priyanshu bhaiya, I got ₹500 off on Lakshya batch. His coupons really work!",
-      "saved": "₹500",
+      "review": "Thanks to Priyanshu bhaiya, I got ₹200 off on Lakshya batch. His coupons really work!",
+      "saved": "₹200",
       "course": "Lakshya JEE 2026",
       "date": "2026-05-10"
     },
@@ -459,7 +459,7 @@
       "avatar": "RV",
       "rating": 5,
       "review": "Best PW campus ambassador! Genuine discounts and honest reviews. Helped me a lot.",
-      "saved": "₹300",
+      "saved": "₹200",
       "course": "Arjuna NEET 2026",
       "date": "2026-05-08"
     },
@@ -479,7 +479,7 @@
       "avatar": "SG",
       "rating": 5,
       "review": "Amazing coupons! Got huge discount on Lakshya NEET batch. Priyanshu bhaiya is the best!",
-      "saved": "₹500",
+      "saved": "₹200",
       "course": "Lakshya NEET 2026",
       "date": "2026-05-01"
     },
@@ -488,8 +488,8 @@
       "name": "Aryan Kumar",
       "avatar": "AK",
       "rating": 5,
-      "review": "100% working coupon code. Saved ₹300 on my JEE batch. Highly recommended!",
-      "saved": "₹300",
+      "review": "100% working coupon code. Saved ₹200 on my JEE batch. Highly recommended!",
+      "saved": "₹200",
       "course": "Arjuna JEE 2026",
       "date": "2026-04-28"
     },
@@ -499,7 +499,7 @@
       "avatar": "KM",
       "rating": 5,
       "review": "Verified coupons that actually work. Thanks Priyanshu for making education affordable!",
-      "saved": "₹150",
+      "saved": "₹400",
       "course": "GATE Wallah 2026",
       "date": "2026-04-25"
     }

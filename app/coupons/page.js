@@ -94,7 +94,7 @@ export const metadata = {
     "PW coupon code",
   ],
   alternates: {
-    canonical: "https://priyanshu-pw.vercel.app/coupons",
+    canonical: "https://www.coupondaily.in/coupons",
   },
   openGraph: {
     title: "PW Coupon Codes 2026 – Verified & Working | Priyanshu PW",
@@ -108,7 +108,7 @@ export const metadata = {
     ],
     description:
       "All active Physics Wallah coupon codes. Save ₹150 to ₹5000 on JEE, NEET, Foundation & Skill batches. 100% verified by India's #1 PW Ambassador.",
-    url: "https://priyanshu-pw.vercel.app/coupons",
+    url: "https://www.coupondaily.in/coupons",
   },
 };
 
@@ -118,7 +118,7 @@ const jsonLd = {
   "@type": "ItemList",
   name: "PW Coupon Codes by Priyanshu – All Active Coupons",
   description: "Complete list of active PW coupon codes for JEE, NEET, Foundation and Skill batches",
-  url: "https://priyanshu-pw.vercel.app/coupons",
+  url: "https://www.coupondaily.in/coupons",
   numberOfItems: coupons.length,
   itemListElement: coupons.map((coupon, index) => ({
     "@type": "ListItem",
@@ -127,7 +127,7 @@ const jsonLd = {
       "@type": "Offer",
       name: `${coupon.code} – ${coupon.discount} on PW Courses`,
       description: `PW coupon code ${coupon.code} gives ${coupon.discount} ${coupon.description}`,
-      url: "https://priyanshu-pw.vercel.app/coupons",
+      url: "https://www.coupondaily.in/coupons",
       priceSpecification: { "@type": "PriceSpecification", priceCurrency: "INR" },
       seller: { "@type": "Person", name: "Priyanshu" },
       validThrough: coupon.expiresAt,

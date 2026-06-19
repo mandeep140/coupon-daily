@@ -11,7 +11,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://priyanshu-pw.vercel.app"),
+  metadataBase: new URL("https://www.coupondaily.in/"),
   title: {
     default: "PW Coupon Code 2026 – Physics Wallah Coupon | Priyanshu PW",
     template: "%s | Priyanshu PW – India's #1 PW Campus Ambassador",
@@ -105,7 +105,7 @@ export const metadata = {
     "Arjuna NEET coupon",
     "PW batch discount",
   ],
-  authors: [{ name: "Priyanshu Shekhar", url: "https://priyanshu-pw.vercel.app/about" }],
+  authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   creator: "Priyanshu Shekhar",
   publisher: "Priyanshu PW",
   category: "Education",
@@ -117,7 +117,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://priyanshu-pw.vercel.app",
+    url: "https://www.coupondaily.in/",
     siteName: "Priyanshu PW – PW Coupon Codes 2026",
     title: "PW Coupon Code 2026 – Physics Wallah Coupon | Priyanshu PW",
     description:
@@ -150,13 +150,16 @@ export const metadata = {
     },
   },
   alternates: {
-    canonical: "https://priyanshu-pw.vercel.app",
+    canonical: "https://www.coupondaily.in/",
   },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={inter.variable}>
+      <head>
+        <meta name="google-site-verification" content="hNBkaQckF8aTXyFe45mLUIPi8Kpe4caz3og19JcGLxo" />
+      </head>
       <body>
         <SiteHeader />
         <main id="main-content" role="main" style={{ minHeight: "calc(100vh - 60px)" }}>

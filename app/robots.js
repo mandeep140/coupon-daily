@@ -7,7 +7,7 @@ export default function robots() {
         disallow: ["/api/", "/_next/"],
       },
     ],
-    sitemap: "https://priyanshu-pw.vercel.app/sitemap.xml",
-    host: "https://priyanshu-pw.vercel.app",
+    sitemap: "https://www.coupondaily.in/sitemap.xml",
+    host: "https://www.coupondaily.in/",
   };
 }

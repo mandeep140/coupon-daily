@@ -16,13 +16,13 @@ export const metadata = {
     "PW campus ambassador story",
   ],
   alternates: {
-    canonical: "https://priyanshu-pw.vercel.app/about",
+    canonical: "https://www.coupondaily.in/about",
   },
   openGraph: {
     title: "About Priyanshu – India's #1 PW Campus Ambassador | IIT Patna",
     description:
       "Meet Priyanshu Shekhar, India's #1 PW Campus Ambassador & IIT Patna student. Helped 50,000+ students save ₹2.5 Cr+ on PW courses. Read his story and mission.",
-    url: "https://priyanshu-pw.vercel.app/about",
+    url: "https://www.coupondaily.in/about",
     images: [
       {
         url: "/logo.png",
@@ -40,8 +40,8 @@ const jsonLd = {
   name: "Priyanshu Shekhar",
   jobTitle: "PW Campus Ambassador",
   description: ambassador.bio,
-  url: "https://priyanshu-pw.vercel.app/about",
-  image: "https://priyanshu-pw.vercel.app/priyanshu.jpg",
+  url: "https://www.coupondaily.in/about",
+  image: "https://www.coupondaily.in/priyanshu.jpg",
   sameAs: [
     ambassador.social.youtube,
     ambassador.social.instagram,

@@ -110,6 +110,12 @@ export default function HomeContent() {
             ))}
           </div>
 
+          <div style={{ padding: "16px 0 24px", textAlign: "center" }}>
+            <p style={{ fontSize: 18, fontWeight: 600, color: "var(--text-primary)", marginBottom: 20 }}>
+              If you have any doubt, contact me on whatsapp for assistance
+            </p>
+          </div>
+
           <div className="hero-cta-row">
             <Link href="/coupons" id="hero-view-all" className="btn-primary">
               View All Coupon Codes

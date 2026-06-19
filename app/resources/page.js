@@ -18,7 +18,7 @@ export const metadata = {
     "exam updates 2026",
   ],
   alternates: {
-    canonical: "https://priyanshu-pw.vercel.app/resources",
+    canonical: "https://www.coupondaily.in/resources",
   },
   openGraph: {
     title: "Free Study Resources – JEE & NEET | Priyanshu PW",
@@ -32,7 +32,7 @@ export const metadata = {
     ],
     description:
       "Free study resources by Priyanshu, India's #1 PW Campus Ambassador from IIT Patna – notes, PYQs, exam updates & more. Chat on WhatsApp for instant access.",
-    url: "https://priyanshu-pw.vercel.app/resources",
+    url: "https://www.coupondaily.in/resources",
   },
 };
 

@@ -7,6 +7,7 @@ export default function SiteFooter() {
   const quickLinks = [
     { href: "/", label: "Home" },
     { href: "/coupons", label: "Coupons" },
+    { href: "/pw-coupon-code", label: "PW Coupon Code" },
     { href: "/courses", label: "Courses" },
     { href: "/resources", label: "Resources" },
     { href: "/about", label: "About" },
