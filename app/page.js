@@ -115,7 +115,7 @@ const jsonLd = {
           name: "What is the best PW coupon code for JEE 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The best PW coupon codes for JEE 2026 include ARJUN150, ARJUN200, and other codes by Priyanshu which give ₹150 to ₹50000 off on Lakshya JEE and Arjuna JEE batches and other batches.",
+            text: "The best PW coupon code for JEE 2026 is 9523XHAX by Priyanshu which gives ₹150 to ₹500 off on Lakshya JEE, Arjuna JEE batches and other batches.",
           },
         },
         {
