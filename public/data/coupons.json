@@ -19,7 +19,7 @@
   "coupons": [
     {
       "id": "arjun150",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "Upto ₹5000 OFF",
       "discountValue": 150,
       "discountType": "flat",
@@ -34,7 +34,7 @@
     },
     {
       "id": "arjun200",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹200 OFF",
       "discountValue": 200,
       "discountType": "flat",
@@ -49,7 +49,7 @@
     },
     {
       "id": "arjun300",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹200 OFF",
       "discountValue": 300,
       "discountType": "flat",
@@ -64,7 +64,7 @@
     },
     {
       "id": "arjun500",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹200 OFF",
       "discountValue": 500,
       "discountType": "flat",
@@ -79,7 +79,7 @@
     },
     {
       "id": "jee150",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹200 OFF",
       "discountValue": 150,
       "discountType": "flat",
@@ -94,7 +94,7 @@
     },
     {
       "id": "neet200",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹200 OFF",
       "discountValue": 200,
       "discountType": "flat",
@@ -109,7 +109,7 @@
     },
     {
       "id": "foundation100",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹100 OFF",
       "discountValue": 100,
       "discountType": "flat",
@@ -124,7 +124,7 @@
     },
     {
       "id": "skill250",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹1000 OFF",
       "discountValue": 250,
       "discountType": "flat",
@@ -139,7 +139,7 @@
     },
     {
       "id": "gate150",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹400 OFF",
       "discountValue": 150,
       "discountType": "flat",
@@ -154,7 +154,7 @@
     },
     {
       "id": "upsc200",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹500 OFF",
       "discountValue": 200,
       "discountType": "flat",
@@ -169,7 +169,7 @@
     },
     {
       "id": "ssc150",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹300 OFF",
       "discountValue": 150,
       "discountType": "flat",
@@ -184,7 +184,7 @@
     },
     {
       "id": "mba150",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
@@ -199,7 +199,7 @@
     },
     {
       "id": "banking150",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
@@ -214,7 +214,7 @@
     },
     {
       "id": "ca200",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹200 OFF",
       "discountValue": 200,
       "discountType": "flat",
@@ -229,7 +229,7 @@
     },
     {
       "id": "ugcnet150",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
@@ -244,7 +244,7 @@
     },
     {
       "id": "clat150",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
@@ -259,7 +259,7 @@
     },
     {
       "id": "iitjam150",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
@@ -274,7 +274,7 @@
     },
     {
       "id": "railway150",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹250 OFF",
       "discountValue": 150,
       "discountType": "flat",
@@ -296,7 +296,7 @@
       "category": "jee",
       "originalPrice": 6000,
       "discountedPrice": 4600,
-      "couponCode": "9523XHAX",
+      "couponCode": "5233SHIK",
       "features": [
         "Complete 1 Year Program",
         "Live + Recorded Lectures",
@@ -315,7 +315,7 @@
       "category": "jee",
       "originalPrice": 6000,
       "discountedPrice": 4600,
-      "couponCode": "9523XHAX",
+      "couponCode": "5233SHIK",
       "features": [
         "Complete 1 Year Program",
         "Live + Recorded Lectures",
@@ -334,7 +334,7 @@
       "category": "neet",
       "originalPrice": 6000,
       "discountedPrice": 4699,
-      "couponCode": "9523XHAX",
+      "couponCode": "5233SHIK",
       "features": [
         "Complete 1 Year Program",
         "Live + Recorded Lectures",
@@ -353,7 +353,7 @@
       "category": "neet",
       "originalPrice": 6000,
       "discountedPrice": 4800,
-      "couponCode": "9523XHAX",
+      "couponCode": "5233SHIK",
       "features": [
         "Complete 1 Year Program",
         "Live + Recorded Lectures",
@@ -372,7 +372,7 @@
       "category": "foundation",
       "originalPrice": 2500,
       "discountedPrice": 1999,
-      "couponCode": "9523XHAX",
+      "couponCode": "5233SHIK",
       "features": [
         "Board + Competitive Prep",
         "Live + Recorded Lectures",
@@ -391,7 +391,7 @@
       "category": "gate",
       "originalPrice": 6000,
       "discountedPrice": 4999,
-      "couponCode": "9523XHAX",
+      "couponCode": "5233SHIK",
       "features": [
         "Complete GATE Preparation",
         "Live + Recorded Lectures",
@@ -410,7 +410,7 @@
       "category": "upsc",
       "originalPrice": 8000,
       "discountedPrice": 6499,
-      "couponCode": "9523XHAX",
+      "couponCode": "5233SHIK",
       "features": [
         "Complete UPSC Preparation",
         "Live + Recorded Lectures",
@@ -429,7 +429,7 @@
       "category": "ssc",
       "originalPrice": 3000,
       "discountedPrice": 2499,
-      "couponCode": "9523XHAX",
+      "couponCode": "5233SHIK",
       "features": [
         "Complete SSC Preparation",
         "Live + Recorded Lectures",

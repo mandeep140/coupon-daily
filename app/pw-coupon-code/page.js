@@ -3,7 +3,7 @@ import PWCouponCodeContent from "../components/PWCouponCodeContent";
 export const metadata = {
   title: "PW Coupon Code 2026 – Upto ₹5000 Discount on All Courses | Priyanshu",
   description:
-    "Get the latest PW coupon code 9523XHAX by Priyanshu – India's #1 PW Brand Ambassador. Upto ₹5000 discount on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified universal coupon code.",
+    "Get the latest PW coupon code 5233SHIK by Priyanshu – India's #1 PW Brand Ambassador. Upto ₹5000 discount on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified universal coupon code.",
   keywords: [
     "pw coupon code",
     "pw coupon code 2026",
@@ -23,7 +23,7 @@ export const metadata = {
     "physics wallah discount",
     "pw coupon code all batches",
     "pw brand ambassador code",
-    "9523XHAX",
+    "5233SHIK",
     "PW coupon code 2026",
     "Physics Wallah coupon",
     "PW discount code",
@@ -119,7 +119,7 @@ export const metadata = {
     siteName: "Priyanshu PW – PW Coupon Codes 2026",
     title: "PW Coupon Code 2026 – Upto ₹5000 Discount on All PW Courses",
     description:
-      "Use PW coupon code 9523XHAX by Priyanshu – India's #1 PW Brand Ambassador – and get upto ₹5000 off on all Physics Wallah batches. Applicable on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill courses.",
+      "Use PW coupon code 5233SHIK by Priyanshu – India's #1 PW Brand Ambassador – and get upto ₹5000 off on all Physics Wallah batches. Applicable on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill courses.",
     images: [
       {
         url: "/logo.png",
@@ -133,7 +133,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "PW Coupon Code 2026 – Upto ₹5000 Off on All PW Courses",
     description:
-      "Get PW coupon code 9523XHAX by Priyanshu – India's #1 PW Brand Ambassador. Upto ₹5000 discount on all PW batches.",
+      "Get PW coupon code 5233SHIK by Priyanshu – India's #1 PW Brand Ambassador. Upto ₹5000 discount on all PW batches.",
     images: ["/logo.png"],
   },
 };
@@ -184,7 +184,7 @@ const jsonLd = {
           name: "What is Priyanshu's PW coupon code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Priyanshu's PW coupon code is 9523XHAX. It is a universal coupon code applicable on all PW batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
+            text: "Priyanshu's PW coupon code is 5233SHIK. It is a universal coupon code applicable on all PW batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
           },
         },
         {
@@ -200,7 +200,7 @@ const jsonLd = {
           name: "Is PW coupon code applicable on all batches?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes, Priyanshu's PW coupon code 9523XHAX is a universal code applicable on all PW batches including Lakshya JEE, Arjuna NEET, GATE Wallah, PW OnlyIAS, SSC Wallah, Banking Wallah, Foundation batches, and more.",
+            text: "Yes, Priyanshu's PW coupon code 5233SHIK is a universal code applicable on all PW batches including Lakshya JEE, Arjuna NEET, GATE Wallah, PW OnlyIAS, SSC Wallah, Banking Wallah, Foundation batches, and more.",
           },
         },
         {
@@ -216,9 +216,9 @@ const jsonLd = {
     {
       "@type": "Offer",
       "@id": "https://www.coupondaily.in/pw-coupon-code#offer",
-      name: "PW Coupon Code 9523XHAX – Upto ₹5000 OFF on All PW Courses",
+      name: "PW Coupon Code 5233SHIK – Upto ₹5000 OFF on All PW Courses",
       description:
-        "Universal PW coupon code 9523XHAX by Priyanshu. Get upto ₹5000 discount on all Physics Wallah online batches.",
+        "Universal PW coupon code 5233SHIK by Priyanshu. Get upto ₹5000 discount on all Physics Wallah online batches.",
       url: "https://www.coupondaily.in/pw-coupon-code",
       priceSpecification: {
         "@type": "PriceSpecification",
