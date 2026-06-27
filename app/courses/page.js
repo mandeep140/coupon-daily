@@ -27,7 +27,7 @@ export const metadata = {
         url: "/logo.png",
         width: 1200,
         height: 630,
-        alt: "Priyanshu – India's #1 PW Brand Ambassador",
+        alt: "Priyanshu – India's #1 PW campus ambassador",
       }
     ],
     description:

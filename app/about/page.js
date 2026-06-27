@@ -15,19 +15,21 @@ export const metadata = {
     "Priyanshu IIT Patna",
     "PW campus ambassador story",
   ],
+  authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: {
     canonical: "https://www.coupondaily.in/about",
   },
   openGraph: {
+    type: "profile",
     title: "About Priyanshu – India's #1 PW Campus Ambassador | IIT Patna",
     description:
       "Meet Priyanshu Shekhar, India's #1 PW Campus Ambassador & IIT Patna student. Helped 50,000+ students save ₹2.5 Cr+ on PW courses. Read his story and mission.",
     url: "https://www.coupondaily.in/about",
     images: [
       {
-        url: "/logo.png",
-        width: 1200,
-        height: 630,
+        url: "/priyanshu.jpg",
+        width: 800,
+        height: 800,
         alt: "Priyanshu Shekhar – India's #1 PW Campus Ambassador, IIT Patna",
       },
     ],
@@ -36,32 +38,79 @@ export const metadata = {
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Priyanshu Shekhar",
-  jobTitle: "PW Campus Ambassador",
-  description: ambassador.bio,
-  url: "https://www.coupondaily.in/about",
-  image: "https://www.coupondaily.in/priyanshu.jpg",
-  sameAs: [
-    ambassador.social.youtube,
-    ambassador.social.instagram,
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://www.coupondaily.in/about#profilepage",
+      url: "https://www.coupondaily.in/about",
+      name: "About Priyanshu Shekhar – India's #1 PW Campus Ambassador",
+      description: "Official profile of Priyanshu Shekhar, India's #1 PW Campus Ambassador from IIT Patna.",
+      mainEntity: { "@id": "https://www.coupondaily.in/#person" },
+      inLanguage: "en-IN",
+      isPartOf: { "@id": "https://www.coupondaily.in/#website" },
+      dateModified: new Date().toISOString().split("T")[0],
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.coupondaily.in/#person",
+      name: "Priyanshu Shekhar",
+      jobTitle: "PW Campus Ambassador",
+      description: ambassador.bio,
+      url: "https://www.coupondaily.in/about",
+      image: "https://www.coupondaily.in/priyanshu.jpg",
+      sameAs: [
+        ambassador.social.youtube,
+        ambassador.social.instagram,
+        "https://www.coupondaily.in/about",
+      ],
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "IIT Patna",
+        url: "https://www.iitp.ac.in",
+      },
+      memberOf: {
+        "@type": "Organization",
+        name: "Physics Wallah Campus Ambassador Program",
+        url: "https://pw.live",
+      },
+      knowsAbout: [
+        "PW Coupon Code",
+        "JEE Preparation",
+        "NEET Preparation",
+        "GATE Preparation",
+        "PW Courses",
+        "Education Discounts",
+      ],
+      award: "#1 PW Campus Ambassador in India",
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.coupondaily.in/about#breadcrumb",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://www.coupondaily.in",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "About Priyanshu",
+          item: "https://www.coupondaily.in/about",
+        },
+      ],
+    },
   ],
-  alumniOf: {
-    "@type": "CollegeOrUniversity",
-    name: "IIT Patna",
-    url: "https://www.iitp.ac.in",
-  },
-  knowsAbout: ["JEE Preparation", "NEET Preparation", "GATE Preparation", "PW Courses", "Education Discounts"],
-  award: "#1 PW Campus Ambassador in India",
 };
 
 const galleryPhotos = [
-  { src: "/photos/1.png", alt: "" },
-  { src: "/photos/2.png", alt: "" },
-  { src: "/photos/3.png", alt: "" },
-  { src: "/photos/4.png", alt: "" },
-  { src: "/photos/5.png", alt: "" },
-  { src: "/photos/6.png", alt: "" },
+  { src: "/photos/1.png", alt: "Priyanshu Shekhar at PW Campus Ambassador Event" },
+  { src: "/photos/2.png", alt: "Priyanshu with PW students at IIT Patna" },
+  { src: "/photos/3.png", alt: "Priyanshu Shekhar – #1 PW Campus Ambassador India" },
+  { src: "/photos/4.png", alt: "Priyanshu at Physics Wallah student interaction" },
+  { src: "/photos/5.png", alt: "Priyanshu Shekhar guiding students on PW courses" },
+  { src: "/photos/6.png", alt: "Priyanshu at PW Ambassador recognition ceremony" },
 ];
 
 export default function AboutPage() {

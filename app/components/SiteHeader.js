@@ -6,10 +6,10 @@ import { usePathname } from "next/navigation";
 
 const NAV_ITEMS = [
   { href: "/", label: "Home" },
-  { href: "/coupons", label: "Coupons" },
   { href: "/pw-coupon-code", label: "PW Coupon" },
+  { href: "/coupons", label: "All Coupons" },
+  { href: "/pw-ambassador-code", label: "Ambassador Code" },
   { href: "/courses", label: "Courses" },
-  { href: "/resources", label: "Resources" },
   { href: "/about", label: "About" },
 ];
 
@@ -28,7 +28,7 @@ export default function SiteHeader() {
               gap: 10,
               textDecoration: "none",
             }}
-            aria-label="Go to home page"
+            aria-label="CouponDaily – Go to homepage"
           >
             <div
               style={{
@@ -41,9 +41,10 @@ export default function SiteHeader() {
             >
               <Image
                 src="/priyanshu.jpg"
-                alt="Priyanshu PW"
+                alt="Priyanshu Shekhar – India's #1 PW Campus Ambassador"
                 width={32}
                 height={32}
+                priority
                 style={{ width: "100%", height: "100%", objectFit: "cover" }}
               />
             </div>
@@ -51,7 +52,6 @@ export default function SiteHeader() {
               PW with Priyanshu
             </span>
           </Link>
-
 
           <nav
             aria-label="Desktop navigation"
@@ -67,13 +67,14 @@ export default function SiteHeader() {
                   key={item.href}
                   href={item.href}
                   style={{
-                    fontSize: 14,
+                    fontSize: 13,
                     fontWeight: isActive ? 600 : 400,
                     color: isActive ? "var(--text-primary)" : "var(--text-secondary)",
                     textDecoration: "none",
-                    padding: "6px 12px",
+                    padding: "6px 10px",
                     borderRadius: 8,
                     background: isActive ? "var(--pw-yellow-light)" : "transparent",
+                    whiteSpace: "nowrap",
                   }}
                   aria-current={isActive ? "page" : undefined}
                 >

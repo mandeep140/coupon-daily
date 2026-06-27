@@ -4,14 +4,28 @@ import data from "../../public/data/coupons.json";
 const { ambassador } = data;
 
 export default function SiteFooter() {
-  const quickLinks = [
-    { href: "/", label: "Home" },
-    { href: "/coupons", label: "Coupons" },
+  const couponLinks = [
     { href: "/pw-coupon-code", label: "PW Coupon Code" },
-    { href: "/courses", label: "Courses" },
-    { href: "/resources", label: "Resources" },
-    { href: "/about", label: "About" },
-    { href: "/about#gallery", label: "Gallery" },
+    { href: "/pw-ambassador-code", label: "Ambassador Code" },
+    { href: "/pw-discount-code", label: "PW Discount Code" },
+    { href: "/physics-wallah-coupon-code", label: "Physics Wallah Coupon" },
+    { href: "/coupons", label: "All Coupons" },
+  ];
+
+  const examLinks = [
+    { href: "/pw-jee-coupon-code", label: "JEE Coupon Code" },
+    { href: "/pw-neet-coupon-code", label: "NEET Coupon Code" },
+    { href: "/pw-gate-coupon-code", label: "GATE Coupon Code" },
+    { href: "/pw-upsc-coupon-code", label: "UPSC Coupon Code" },
+    { href: "/pw-ssc-coupon-code", label: "SSC Coupon Code" },
+    { href: "/pw-skills-coupon-code", label: "Skills Coupon Code" },
+  ];
+
+  const guideLinks = [
+    { href: "/how-to-use-pw-coupon-code", label: "How to Use PW Coupon" },
+    { href: "/courses", label: "PW Courses" },
+    { href: "/resources", label: "Free Resources" },
+    { href: "/about", label: "About Priyanshu" },
   ];
 
   const socialLinks = [
@@ -20,15 +34,19 @@ export default function SiteFooter() {
     { label: "Instagram", href: ambassador.social.instagram },
   ];
 
+  const currentYear = new Date().getFullYear();
+  const lastUpdated = new Date().toLocaleDateString("en-IN", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
+
   return (
     <footer className="site-footer" role="contentinfo">
       <div className="container">
 
-        <div style={{ marginBottom: 24 }}>
-          <Link
-            href="/"
-            style={{ textDecoration: "none" }}
-          >
+        <div style={{ marginBottom: 28 }}>
+          <Link href="/" style={{ textDecoration: "none" }}>
             <div style={{ fontSize: 16, fontWeight: 700, color: "var(--text-primary)", marginBottom: 4 }}>
               PW with Priyanshu
             </div>
@@ -36,23 +54,26 @@ export default function SiteFooter() {
           <div style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 2 }}>
             India&apos;s #1 PW Campus Ambassador
           </div>
-          <div style={{ fontSize: 13, color: "var(--text-secondary)" }}>
+          <div style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 2 }}>
             Student of IIT Patna
+          </div>
+          <div style={{ fontSize: 12, color: "var(--text-muted)", marginTop: 6 }}>
+            Last updated: {lastUpdated}
           </div>
         </div>
 
-        <div style={{ display: "flex", gap: 40, flexWrap: "wrap", marginBottom: 24 }}>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))", gap: 28, marginBottom: 28 }}>
 
           <div>
-            <div style={{ fontSize: 12, fontWeight: 700, color: "var(--text-primary)", marginBottom: 12, textTransform: "uppercase", letterSpacing: "0.06em" }}>
-              Quick Links
+            <div style={{ fontSize: 11, fontWeight: 700, color: "var(--text-primary)", marginBottom: 12, textTransform: "uppercase", letterSpacing: "0.07em" }}>
+              Coupon Codes
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-              {quickLinks.map((link) => (
+              {couponLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  style={{ color: "var(--text-secondary)", fontSize: 14, textDecoration: "none" }}
+                  style={{ color: "var(--text-secondary)", fontSize: 13, textDecoration: "none" }}
                 >
                   {link.label}
                 </Link>
@@ -61,7 +82,41 @@ export default function SiteFooter() {
           </div>
 
           <div>
-            <div style={{ fontSize: 12, fontWeight: 700, color: "var(--text-primary)", marginBottom: 12, textTransform: "uppercase", letterSpacing: "0.06em" }}>
+            <div style={{ fontSize: 11, fontWeight: 700, color: "var(--text-primary)", marginBottom: 12, textTransform: "uppercase", letterSpacing: "0.07em" }}>
+              By Exam
+            </div>
+            <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+              {examLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  style={{ color: "var(--text-secondary)", fontSize: 13, textDecoration: "none" }}
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <div style={{ fontSize: 11, fontWeight: 700, color: "var(--text-primary)", marginBottom: 12, textTransform: "uppercase", letterSpacing: "0.07em" }}>
+              Guides & More
+            </div>
+            <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+              {guideLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  style={{ color: "var(--text-secondary)", fontSize: 13, textDecoration: "none" }}
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <div style={{ fontSize: 11, fontWeight: 700, color: "var(--text-primary)", marginBottom: 12, textTransform: "uppercase", letterSpacing: "0.07em" }}>
               Connect
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
@@ -71,22 +126,27 @@ export default function SiteFooter() {
                   href={link.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  style={{ color: "var(--text-secondary)", fontSize: 14, textDecoration: "none", display: "flex", alignItems: "center", gap: 6 }}
+                  style={{ color: "var(--text-secondary)", fontSize: 13, textDecoration: "none" }}
                 >
-                  <span>{link.icon}</span>
                   {link.label}
                 </a>
               ))}
             </div>
           </div>
-        </div>
 
+        </div>
 
         <div style={{ height: 1, background: "var(--border)", marginBottom: 16 }} />
 
-        <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-          © 2026 PW with Priyanshu. All rights reserved. India&apos;s #1 PW Campus Ambassador from IIT Patna.
-        </p>
+        <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 8 }}>
+          <p style={{ fontSize: 12, color: "var(--text-muted)" }}>
+            © {currentYear} PW with Priyanshu. All rights reserved.
+          </p>
+          <p style={{ fontSize: 12, color: "var(--text-muted)" }}>
+            India&apos;s #1 PW Campus Ambassador from IIT Patna.
+          </p>
+        </div>
+
       </div>
     </footer>
   );

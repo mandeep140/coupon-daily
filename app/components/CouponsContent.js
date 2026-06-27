@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import data from "../../public/data/coupons.json";
 import CouponCard from "./CouponCard";
 
@@ -50,6 +51,16 @@ export default function CouponsContent() {
   return (
     <div style={{ paddingBottom: 80 }}>
       <section style={{ padding: "24px 0 16px" }}>
+        <div style={{ padding: "12px 0" }}>
+          <div className="container">
+            <nav aria-label="Breadcrumb" style={{ fontSize: 13, color: "var(--text-muted)" }}>
+              <Link href="/" style={{ color: "var(--text-muted)", textDecoration: "none" }}>Home</Link>
+              <span style={{ margin: "0 6px" }}>›</span>
+              <span style={{ color: "var(--text-secondary)" }}>Coupon Code</span>
+            </nav>
+          </div>
+        </div>
+
         <div className="container">
           <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 8 }}>
             Latest Working Coupons

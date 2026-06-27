@@ -18,12 +18,12 @@
   },
   "coupons": [
     {
-      "id": "arjun150",
+      "id": "pw-all-upto5000",
       "code": "5233SHIK",
       "discount": "Upto ₹5000 OFF",
-      "discountValue": 150,
-      "discountType": "flat",
-      "description": "On All PW Courses",
+      "discountValue": 5000,
+      "discountType": "tiered",
+      "description": "On All PW Courses – Discount scales with course price",
       "minOrderValue": 0,
       "badge": "Best Seller",
       "badgeColor": "gold",
@@ -33,7 +33,22 @@
       "category": "all"
     },
     {
-      "id": "arjun200",
+      "id": "pw-tier-150",
+      "code": "5233SHIK",
+      "discount": "₹150 OFF",
+      "discountValue": 150,
+      "discountType": "flat",
+      "description": "On Orders Below ₹1999",
+      "minOrderValue": 0,
+      "badge": "Starter",
+      "badgeColor": "blue",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 100,
+      "category": "all"
+    },
+    {
+      "id": "pw-tier-200",
       "code": "5233SHIK",
       "discount": "₹200 OFF",
       "discountValue": 200,
@@ -48,9 +63,9 @@
       "category": "all"
     },
     {
-      "id": "arjun300",
+      "id": "pw-tier-300",
       "code": "5233SHIK",
-      "discount": "₹200 OFF",
+      "discount": "₹300 OFF",
       "discountValue": 300,
       "discountType": "flat",
       "description": "On Orders Above ₹2999",
@@ -63,27 +78,27 @@
       "category": "all"
     },
     {
-      "id": "arjun500",
+      "id": "pw-tier-500",
       "code": "5233SHIK",
-      "discount": "₹200 OFF",
+      "discount": "₹500 OFF",
       "discountValue": 500,
       "discountType": "flat",
       "description": "On Orders Above ₹4999",
       "minOrderValue": 4999,
-      "badge": "Limited Time",
-      "badgeColor": "red",
+      "badge": "Best Value",
+      "badgeColor": "gold",
       "isActive": true,
       "expiresAt": "2026-12-31",
-      "successRate": 95,
+      "successRate": 96,
       "category": "all"
     },
     {
       "id": "jee150",
       "code": "5233SHIK",
-      "discount": "₹200 OFF",
-      "discountValue": 150,
-      "discountType": "flat",
-      "description": "JEE Batches Only",
+      "discount": "₹150–₹500 OFF",
+      "discountValue": 500,
+      "discountType": "tiered",
+      "description": "JEE Batches – Lakshya JEE & Arjuna JEE",
       "minOrderValue": 0,
       "badge": "JEE Special",
       "badgeColor": "blue",
@@ -95,10 +110,10 @@
     {
       "id": "neet200",
       "code": "5233SHIK",
-      "discount": "₹200 OFF",
-      "discountValue": 200,
-      "discountType": "flat",
-      "description": "NEET Batches Only",
+      "discount": "₹150–₹500 OFF",
+      "discountValue": 500,
+      "discountType": "tiered",
+      "description": "NEET Batches – Lakshya NEET & Arjuna NEET",
       "minOrderValue": 0,
       "badge": "NEET Special",
       "badgeColor": "green",
@@ -110,10 +125,10 @@
     {
       "id": "foundation100",
       "code": "5233SHIK",
-      "discount": "₹100 OFF",
-      "discountValue": 100,
-      "discountType": "flat",
-      "description": "Foundation Batches (Class 6-10)",
+      "discount": "₹100–₹300 OFF",
+      "discountValue": 300,
+      "discountType": "tiered",
+      "description": "Foundation Batches (Class 6–10)",
       "minOrderValue": 0,
       "badge": "Foundation",
       "badgeColor": "purple",
@@ -125,10 +140,10 @@
     {
       "id": "skill250",
       "code": "5233SHIK",
-      "discount": "₹1000 OFF",
-      "discountValue": 250,
-      "discountType": "flat",
-      "description": "PW Skills Batches",
+      "discount": "₹250–₹1000 OFF",
+      "discountValue": 1000,
+      "discountType": "tiered",
+      "description": "PW Skills Courses – Coding, Finance & More",
       "minOrderValue": 1999,
       "badge": "Skill",
       "badgeColor": "orange",
@@ -140,9 +155,9 @@
     {
       "id": "gate150",
       "code": "5233SHIK",
-      "discount": "₹400 OFF",
-      "discountValue": 150,
-      "discountType": "flat",
+      "discount": "₹150–₹500 OFF",
+      "discountValue": 500,
+      "discountType": "tiered",
       "description": "GATE Wallah Batches",
       "minOrderValue": 0,
       "badge": "GATE Special",
@@ -155,10 +170,10 @@
     {
       "id": "upsc200",
       "code": "5233SHIK",
-      "discount": "₹500 OFF",
-      "discountValue": 200,
-      "discountType": "flat",
-      "description": "UPSC / OnlyIAS Batches",
+      "discount": "₹200–₹500 OFF",
+      "discountValue": 500,
+      "discountType": "tiered",
+      "description": "UPSC / PW OnlyIAS Batches",
       "minOrderValue": 0,
       "badge": "UPSC Special",
       "badgeColor": "green",
@@ -170,10 +185,10 @@
     {
       "id": "ssc150",
       "code": "5233SHIK",
-      "discount": "₹300 OFF",
-      "discountValue": 150,
-      "discountType": "flat",
-      "description": "SSC Wallah Batches",
+      "discount": "₹150–₹300 OFF",
+      "discountValue": 300,
+      "discountType": "tiered",
+      "description": "SSC Wallah Batches – CGL, CHSL & More",
       "minOrderValue": 0,
       "badge": "SSC Special",
       "badgeColor": "orange",
@@ -185,9 +200,9 @@
     {
       "id": "mba150",
       "code": "5233SHIK",
-      "discount": "₹250 OFF",
-      "discountValue": 150,
-      "discountType": "flat",
+      "discount": "₹150–₹300 OFF",
+      "discountValue": 300,
+      "discountType": "tiered",
       "description": "MBA Wallah Batches",
       "minOrderValue": 0,
       "badge": "MBA Special",
@@ -200,9 +215,9 @@
     {
       "id": "banking150",
       "code": "5233SHIK",
-      "discount": "₹250 OFF",
-      "discountValue": 150,
-      "discountType": "flat",
+      "discount": "₹150–₹300 OFF",
+      "discountValue": 300,
+      "discountType": "tiered",
       "description": "Banking Wallah Batches",
       "minOrderValue": 0,
       "badge": "Banking",
@@ -215,10 +230,10 @@
     {
       "id": "ca200",
       "code": "5233SHIK",
-      "discount": "₹200 OFF",
-      "discountValue": 200,
-      "discountType": "flat",
-      "description": "CA Wallah Batches",
+      "discount": "₹150–₹300 OFF",
+      "discountValue": 300,
+      "discountType": "tiered",
+      "description": "CA Wallah Batches – Foundation, Inter & Final",
       "minOrderValue": 0,
       "badge": "CA Special",
       "badgeColor": "gold",
@@ -230,9 +245,9 @@
     {
       "id": "ugcnet150",
       "code": "5233SHIK",
-      "discount": "₹250 OFF",
-      "discountValue": 150,
-      "discountType": "flat",
+      "discount": "₹150–₹300 OFF",
+      "discountValue": 300,
+      "discountType": "tiered",
       "description": "UGC NET / CSIR NET Batches",
       "minOrderValue": 0,
       "badge": "UGC NET",
@@ -245,10 +260,10 @@
     {
       "id": "clat150",
       "code": "5233SHIK",
-      "discount": "₹250 OFF",
-      "discountValue": 150,
-      "discountType": "flat",
-      "description": "CLAT Batches",
+      "discount": "₹150–₹250 OFF",
+      "discountValue": 250,
+      "discountType": "tiered",
+      "description": "CLAT Wallah Batches",
       "minOrderValue": 0,
       "badge": "CLAT",
       "badgeColor": "purple",
@@ -260,9 +275,9 @@
     {
       "id": "iitjam150",
       "code": "5233SHIK",
-      "discount": "₹250 OFF",
-      "discountValue": 150,
-      "discountType": "flat",
+      "discount": "₹150–₹300 OFF",
+      "discountValue": 300,
+      "discountType": "tiered",
       "description": "IIT JAM Batches",
       "minOrderValue": 0,
       "badge": "IIT JAM",
@@ -275,10 +290,10 @@
     {
       "id": "railway150",
       "code": "5233SHIK",
-      "discount": "₹250 OFF",
-      "discountValue": 150,
-      "discountType": "flat",
-      "description": "Railway Exam Batches",
+      "discount": "₹150–₹250 OFF",
+      "discountValue": 250,
+      "discountType": "tiered",
+      "description": "Railway Exam Batches – RRB, NTPC & More",
       "minOrderValue": 0,
       "badge": "Railway",
       "badgeColor": "orange",
@@ -292,13 +307,13 @@
     {
       "id": "lakshya-jee-2026",
       "name": "Lakshya JEE 2026",
-      "subtitle": "Class 12th | JEE",
+      "subtitle": "Class 12th | JEE Main + Advanced",
       "category": "jee",
       "originalPrice": 6000,
-      "discountedPrice": 4600,
+      "discountedPrice": 5500,
       "couponCode": "5233SHIK",
       "features": [
-        "Complete 1 Year Program",
+        "Complete 1-Year Program",
         "Live + Recorded Lectures",
         "PYQs + Tests + Notes"
       ],
@@ -311,13 +326,13 @@
     {
       "id": "arjuna-jee-2026",
       "name": "Arjuna JEE 2026",
-      "subtitle": "Class 11th | JEE",
+      "subtitle": "Class 11th | JEE Main + Advanced",
       "category": "jee",
       "originalPrice": 6000,
-      "discountedPrice": 4600,
+      "discountedPrice": 5500,
       "couponCode": "5233SHIK",
       "features": [
-        "Complete 1 Year Program",
+        "Complete 1-Year Program",
         "Live + Recorded Lectures",
         "PYQs + Tests + Notes"
       ],
@@ -330,13 +345,13 @@
     {
       "id": "lakshya-neet-2026",
       "name": "Lakshya NEET 2026",
-      "subtitle": "Class 12th | NEET",
+      "subtitle": "Class 12th | NEET UG",
       "category": "neet",
       "originalPrice": 6000,
-      "discountedPrice": 4699,
+      "discountedPrice": 5500,
       "couponCode": "5233SHIK",
       "features": [
-        "Complete 1 Year Program",
+        "Complete 1-Year Program",
         "Live + Recorded Lectures",
         "PYQs + Tests + Notes"
       ],
@@ -349,13 +364,13 @@
     {
       "id": "arjuna-neet-2026",
       "name": "Arjuna NEET 2026",
-      "subtitle": "Class 11th | NEET",
+      "subtitle": "Class 11th | NEET UG",
       "category": "neet",
       "originalPrice": 6000,
-      "discountedPrice": 4800,
+      "discountedPrice": 5500,
       "couponCode": "5233SHIK",
       "features": [
-        "Complete 1 Year Program",
+        "Complete 1-Year Program",
         "Live + Recorded Lectures",
         "PYQs + Tests + Notes"
       ],
@@ -367,11 +382,11 @@
     },
     {
       "id": "foundation-class-9-10",
-      "name": "Foundation Class 9-10",
-      "subtitle": "Class 9 & 10 | Foundation",
+      "name": "Foundation Class 9–10",
+      "subtitle": "Class 9 & 10 | Board + Competitive",
       "category": "foundation",
       "originalPrice": 2500,
-      "discountedPrice": 1999,
+      "discountedPrice": 2300,
       "couponCode": "5233SHIK",
       "features": [
         "Board + Competitive Prep",
@@ -387,10 +402,10 @@
     {
       "id": "gate-2026",
       "name": "GATE Wallah 2026",
-      "subtitle": "Engineering | GATE",
+      "subtitle": "Engineering Graduates | GATE",
       "category": "gate",
       "originalPrice": 6000,
-      "discountedPrice": 4999,
+      "discountedPrice": 5500,
       "couponCode": "5233SHIK",
       "features": [
         "Complete GATE Preparation",
@@ -406,10 +421,10 @@
     {
       "id": "upsc-2026",
       "name": "PW OnlyIAS UPSC 2026",
-      "subtitle": "Civil Services | UPSC",
+      "subtitle": "Civil Services | UPSC Prelims + Mains",
       "category": "upsc",
       "originalPrice": 8000,
-      "discountedPrice": 6499,
+      "discountedPrice": 7500,
       "couponCode": "5233SHIK",
       "features": [
         "Complete UPSC Preparation",
@@ -425,10 +440,10 @@
     {
       "id": "ssc-2026",
       "name": "SSC Wallah 2026",
-      "subtitle": "SSC CGL, CHSL & More",
+      "subtitle": "SSC CGL, CHSL, CPO & More",
       "category": "ssc",
       "originalPrice": 3000,
-      "discountedPrice": 2499,
+      "discountedPrice": 2700,
       "couponCode": "5233SHIK",
       "features": [
         "Complete SSC Preparation",
@@ -440,6 +455,82 @@
       "isActive": true,
       "pwUrl": "https://pw.live/study/batches/all/ssc",
       "thumbnail": "/images/ssc-batch.jpg"
+    },
+    {
+      "id": "banking-2026",
+      "name": "Banking Wallah 2026",
+      "subtitle": "IBPS PO, SBI PO, RBI & More",
+      "category": "banking",
+      "originalPrice": 3000,
+      "discountedPrice": 2700,
+      "couponCode": "5233SHIK",
+      "features": [
+        "Complete Banking Exam Prep",
+        "Live + Recorded Lectures",
+        "Mock Tests + Notes"
+      ],
+      "badge": "Banking",
+      "badgeColor": "blue",
+      "isActive": true,
+      "pwUrl": "https://pw.live/study/batches/all/banking",
+      "thumbnail": "/images/banking-batch.jpg"
+    },
+    {
+      "id": "mba-2026",
+      "name": "MBA Wallah 2026",
+      "subtitle": "CAT, XAT, SNAP & More",
+      "category": "mba",
+      "originalPrice": 4000,
+      "discountedPrice": 3700,
+      "couponCode": "5233SHIK",
+      "features": [
+        "Complete MBA Entrance Prep",
+        "Live + Recorded Lectures",
+        "Mock Tests + Notes"
+      ],
+      "badge": "MBA",
+      "badgeColor": "purple",
+      "isActive": true,
+      "pwUrl": "https://pw.live/study/batches/all/mba",
+      "thumbnail": "/images/mba-batch.jpg"
+    },
+    {
+      "id": "ca-foundation",
+      "name": "CA Wallah Foundation",
+      "subtitle": "CA Foundation | ICAI",
+      "category": "ca",
+      "originalPrice": 5000,
+      "discountedPrice": 4700,
+      "couponCode": "5233SHIK",
+      "features": [
+        "Complete CA Foundation Prep",
+        "Live + Recorded Lectures",
+        "Mock Tests + Notes"
+      ],
+      "badge": "CA Special",
+      "badgeColor": "gold",
+      "isActive": true,
+      "pwUrl": "https://pw.live/study/batches/all/ca",
+      "thumbnail": "/images/ca-batch.jpg"
+    },
+    {
+      "id": "skills-coding",
+      "name": "PW Skills – Coding",
+      "subtitle": "Full Stack Development | Data Science",
+      "category": "skill",
+      "originalPrice": 8000,
+      "discountedPrice": 7000,
+      "couponCode": "5233SHIK",
+      "features": [
+        "Industry-Ready Curriculum",
+        "Live + Recorded Lectures",
+        "Projects + Placement Support"
+      ],
+      "badge": "Skill",
+      "badgeColor": "blue",
+      "isActive": true,
+      "pwUrl": "https://pwskills.com",
+      "thumbnail": "/images/skills-batch.jpg"
     }
   ],
   "reviews": [
@@ -459,7 +550,7 @@
       "avatar": "RV",
       "rating": 5,
       "review": "Best PW campus ambassador! Genuine discounts and honest reviews. Helped me a lot.",
-      "saved": "₹200",
+      "saved": "₹300",
       "course": "Arjuna NEET 2026",
       "date": "2026-05-08"
     },
@@ -479,7 +570,7 @@
       "avatar": "SG",
       "rating": 5,
       "review": "Amazing coupons! Got huge discount on Lakshya NEET batch. Priyanshu bhaiya is the best!",
-      "saved": "₹200",
+      "saved": "₹300",
       "course": "Lakshya NEET 2026",
       "date": "2026-05-01"
     },
@@ -488,7 +579,7 @@
       "name": "Aryan Kumar",
       "avatar": "AK",
       "rating": 5,
-      "review": "100% working coupon code. Saved ₹200 on my JEE batch. Highly recommended!",
+      "review": "100% working coupon code. Saved on my JEE batch. Highly recommended!",
       "saved": "₹200",
       "course": "Arjuna JEE 2026",
       "date": "2026-04-28"
@@ -499,7 +590,7 @@
       "avatar": "KM",
       "rating": 5,
       "review": "Verified coupons that actually work. Thanks Priyanshu for making education affordable!",
-      "saved": "₹400",
+      "saved": "₹500",
       "course": "GATE Wallah 2026",
       "date": "2026-04-25"
     }
@@ -507,28 +598,33 @@
   "freeResources": [
     {
       "id": 1,
-      "title": "Study Notes",
-      "description": "Chapter-wise notes for JEE & NEET"
+      "title": "JEE Study Notes",
+      "description": "Chapter-wise notes for JEE Main & Advanced — Physics, Chemistry, Maths"
     },
     {
       "id": 2,
-      "title": "PYQ Papers",
-      "description": "Previous Year Question Papers"
+      "title": "NEET PYQ Papers",
+      "description": "Previous Year Question Papers for NEET 2020–2025 with solutions"
     },
     {
       "id": 3,
       "title": "Study Planner",
-      "description": "Month-wise study schedule"
+      "description": "Month-wise study schedule for JEE & NEET aspirants"
     },
     {
       "id": 4,
-      "title": "Exam Updates",
-      "description": "Latest exam notifications"
+      "title": "GATE Resources",
+      "description": "Topic-wise notes and important formulas for GATE exam"
     },
     {
       "id": 5,
+      "title": "Exam Updates 2026",
+      "description": "Latest JEE, NEET, GATE and UPSC exam notifications and schedule"
+    },
+    {
+      "id": 6,
       "title": "Topper Interviews",
-      "description": "Success stories & strategies"
+      "description": "Success strategies from JEE & NEET toppers — tips and study plans"
     }
   ]
 }

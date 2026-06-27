@@ -58,7 +58,7 @@ const BLOG_SECTIONS = [
   {
     id: "what-is-pw-coupon-code",
     heading: "What is a PW Coupon Code?",
-    content: `A PW coupon code is a discount code officially issued by Physics Wallah through its Brand Ambassador Program. These codes are shared by top-performing Brand Ambassadors who help students across India get access to PW courses at lower prices.
+    content: `A PW coupon code is a discount code officially issued by Physics Wallah through its campus ambassador Program. These codes are shared by top-performing campus ambassadors who help students across India get access to PW courses at lower prices.
 
 When you enter a PW coupon code at checkout on pw.live, you get an instant discount on the course or batch you are buying. The savings can range from Rs. 150 to Rs. 5000, depending on the course price.
 
@@ -66,8 +66,8 @@ PW coupon codes are completely free to use. There is no hidden charge, no regist
   },
   {
     id: "what-is-brand-ambassador-code",
-    heading: "PW Brand Ambassador Code Explained",
-    content: `Physics Wallah runs an official Brand Ambassador Program where top students from colleges and universities across India are appointed as PW Brand Ambassadors. Each ambassador gets a unique coupon code to share with other students.
+    heading: "PW campus ambassador Code Explained",
+    content: `Physics Wallah runs an official campus ambassador Program where top students from colleges and universities across India are appointed as PW campus ambassadors. Each ambassador gets a unique coupon code to share with other students.
 
 Priyanshu Shekhar is ranked number one in this program across all of India. Physics Wallah has officially recognised him as the top-performing ambassador in the country. His coupon code, 5233SHIK, is a universal code that works on every course and batch listed on pw.live.
 
@@ -75,10 +75,10 @@ Most coupon codes you come across online are either expired, limited to one spec
   },
   {
     id: "about-priyanshu",
-    heading: "Who is Priyanshu? India's Number One PW Brand Ambassador",
-    content: `Priyanshu Shekhar is a student at IIT Patna and holds the number one rank among all PW Brand Ambassadors in India. This ranking is officially given by Physics Wallah based on performance in the ambassador program.
+    heading: "Who is Priyanshu? India's Number One PW campus ambassador",
+    content: `Priyanshu Shekhar is a student at IIT Patna and holds the number one rank among all PW campus ambassadors in India. This ranking is officially given by Physics Wallah based on performance in the ambassador program.
 
-Priyanshu is ranked number one among all PW Brand Ambassadors in India. He is currently studying at IIT Patna. He has helped over 50,000 students save money on PW courses. Total savings across all students he has assisted is over Rs. 2.5 Crore. All coupon codes he shares are tested and verified before being published.
+Priyanshu is ranked number one among all PW campus ambassadors in India. He is currently studying at IIT Patna. He has helped over 50,000 students save money on PW courses. Total savings across all students he has assisted is over Rs. 2.5 Crore. All coupon codes he shares are tested and verified before being published.
 
 He is also available on WhatsApp for anyone who needs help picking the right course or has trouble applying the coupon code.`,
   },
@@ -105,7 +105,7 @@ So the more expensive the course, the more you save. For long-term batches like 
 const FAQ_DATA = [
   {
     q: "What is the PW coupon code for 2026?",
-    a: "The PW coupon code for 2026 is 5233SHIK by Priyanshu, who is India's number one PW Brand Ambassador. It gives upto Rs. 5000 off on all PW courses and batches.",
+    a: "The PW coupon code for 2026 is 5233SHIK by Priyanshu, who is India's number one PW campus ambassador. It gives upto Rs. 5000 off on all PW courses and batches.",
   },
   {
     q: "Is 5233SHIK applicable on all PW courses?",
@@ -117,7 +117,7 @@ const FAQ_DATA = [
   },
   {
     q: "Is Priyanshu's PW coupon code genuine?",
-    a: "Yes. Priyanshu is India's number one official PW Brand Ambassador, ranked number one among all ambassadors by Physics Wallah itself. His coupon code comes directly from PW's official ambassador program.",
+    a: "Yes. Priyanshu is India's number one official PW campus ambassador, ranked number one among all ambassadors by Physics Wallah itself. His coupon code comes directly from PW's official ambassador program.",
   },
   {
     q: "Can I contact Priyanshu if I have any trouble?",
@@ -158,10 +158,20 @@ function CouponHero() {
 
   return (
     <section className="pw-blog-hero" aria-label="PW Coupon Code">
+      <div style={{ padding: "12px 0" }}>
+        <div className="container">
+          <nav aria-label="Breadcrumb" style={{ fontSize: 13, color: "var(--text-muted)" }}>
+            <Link href="/" style={{ color: "var(--text-muted)", textDecoration: "none" }}>Home</Link>
+            <span style={{ margin: "0 6px" }}>›</span>
+            <span style={{ color: "var(--text-secondary)" }}>PW Coupon Code</span>
+          </nav>
+        </div>
+      </div>
+
       <div className="container">
         <div className="pw-blog-hero-inner">
           <div className="pw-blog-badges">
-            <span className="hero-badge">Official Brand Ambassador Code</span>
+            <span className="hero-badge">Official campus ambassador Code</span>
             <span className="hero-badge">Works on All Batches</span>
             <span className="hero-badge">100% Verified</span>
             <span className="hero-badge">Free to Use</span>
@@ -175,7 +185,7 @@ function CouponHero() {
           </h1>
 
           <p className="pw-blog-subtext">
-            Use coupon code <strong>5233SHIK</strong> by Priyanshu, India&apos;s number one PW Brand Ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. One code. All courses.
+            Use coupon code <strong>5233SHIK</strong> by Priyanshu, India&apos;s number one PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. One code. All courses.
           </p>
 
           <div className="pw-coupon-showcase">
@@ -355,14 +365,14 @@ export default function PWCouponCodeContent() {
           </div>
 
           <section id="about-priyanshu-ambassador" className="pw-blog-section section-border">
-            <h2 className="pw-blog-section-heading">About Priyanshu, India&apos;s Number One PW Brand Ambassador</h2>
+            <h2 className="pw-blog-section-heading">About Priyanshu, India&apos;s Number One PW campus ambassador</h2>
             <div className="pw-ambassador-blog-card">
               <div className="pw-ambassador-blog-info">
                 <div className="pw-ambassador-blog-name">Priyanshu Shekhar</div>
-                <div className="pw-ambassador-blog-title">India&apos;s Number One PW Brand Ambassador and Top Performer</div>
+                <div className="pw-ambassador-blog-title">India&apos;s Number One PW campus ambassador and Top Performer</div>
                 <div className="pw-ambassador-blog-tag">Student of IIT Patna</div>
                 <p className="pw-ambassador-blog-bio">
-                  Priyanshu Shekhar is India&apos;s top-ranked Brand Ambassador for Physics Wallah. He was appointed directly by PW and has helped over 50,000 students across India save money on PW courses using his verified coupon codes. Being a student at IIT Patna, he understands what students need and helps them make the right decisions about course selection and enrollment.
+                  Priyanshu Shekhar is India&apos;s top-ranked campus ambassador for Physics Wallah. He was appointed directly by PW and has helped over 50,000 students across India save money on PW courses using his verified coupon codes. Being a student at IIT Patna, he understands what students need and helps them make the right decisions about course selection and enrollment.
                 </p>
                 <div className="pw-ambassador-blog-stats">
                   <div className="pw-amb-stat"><span>#1</span><small>PW Ambassador in India</small></div>

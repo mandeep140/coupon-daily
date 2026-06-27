@@ -1696,3 +1696,158 @@ h6 {
   color: #4ade80;
   margin-top: 14px;
 }
+
+/* ── WhatsApp Button ─────────────────────────────────────────── */
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #25D366;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 14px 24px;
+  border-radius: var(--radius-btn);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  text-decoration: none;
+  min-height: 48px;
+}
+.btn-whatsapp:hover { background: #1ebe5a; }
+
+/* ── Site Header ────────────────────────────────────────────── */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+}
+
+/* ── Site Footer ────────────────────────────────────────────── */
+.site-footer {
+  background: var(--bg-light);
+  border-top: 1px solid var(--border);
+  padding: 40px 0 32px;
+  margin-top: 40px;
+}
+
+/* ── Section helpers ────────────────────────────────────────── */
+.section {
+  padding: 40px 0;
+}
+.section-border {
+  border-bottom: 1px solid var(--border);
+}
+.section-dark {
+  background: var(--pw-black);
+  color: #FFFFFF;
+  padding: 48px 0;
+}
+.section-dark h2 { color: #FFFFFF; }
+.section-heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+/* ── Stat pills ─────────────────────────────────────────────── */
+.stat-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.stat-pill-value {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+.stat-pill-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-align: center;
+}
+
+/* ── Trust feature cards ────────────────────────────────────── */
+.trust-feature-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  transition: box-shadow 0.2s ease;
+}
+.trust-feature-card:hover { box-shadow: var(--shadow-card-hover); }
+.trust-feature-check {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--success);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ── Desktop nav helper ─────────────────────────────────────── */
+.desktop-nav {
+  display: none;
+  gap: 4px;
+  align-items: center;
+}
+@media (min-width: 768px) {
+  .desktop-nav { display: flex; }
+}
+
+/* ── Coupon cards grid ──────────────────────────────────────── */
+.coupons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+.coupon-card {
+  background: var(--bg-white);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.coupon-badge {
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--pw-yellow);
+  color: var(--pw-black);
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 100px;
+  width: fit-content;
+}
+.coupon-code {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--pw-black);
+}
+.coupon-discount {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--success);
+}
+.coupon-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+.coupon-copy-btn {
+  margin-top: 8px;
+  font-size: 14px;
+  padding: 10px 20px;
+  min-height: 40px;
+}

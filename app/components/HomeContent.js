@@ -253,7 +253,7 @@ export default function HomeContent() {
           <div className="trust-grid">
             {[
               { title: "Official PW Campus Ambassador", desc: "Directly appointed by Physics Wallah. 100% authorised." },
-              { title: "#1 in India", desc: "Ranked #1 among all PW Brand Ambassadors in India." },
+              { title: "#1 in India", desc: "Ranked #1 among all PW campus ambassadors in India." },
               { title: "IIT Patna Student", desc: "Currently studying at IIT Patna — guides from personal experience." },
               { title: "50,000+ Students", desc: "Helped over 50,000 students get discounts on PW courses." },
               { title: "Real Verified Codes", desc: "All codes are tested before being published. No fakes." },

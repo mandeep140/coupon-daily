@@ -89,7 +89,7 @@ export const metadata = {
     "pw coupon code ssc",
     "pw railway coupon code",
     "pw iit jee coupon code",
-    "PW brand ambassador",
+    "PW campus ambassador",
     "PW campus ambassador IIT Patna",
     "Priyanshu PW",
     "Priyanshu Shekhar IIT Patna",

@@ -8,6 +8,6 @@ export default function robots() {
       },
     ],
     sitemap: "https://www.coupondaily.in/sitemap.xml",
-    host: "https://www.coupondaily.in/",
+    host: "https://www.coupondaily.in",
   };
 }
