@@ -5,7 +5,7 @@ import Link from "next/link";
 import data from "../../public/data/coupons.json";
 
 const { ambassador } = data;
-const COUPON_CODE = "5233SHIK";
+const COUPON_CODE = "1662PRFB";
 
 function FAQItem({ question, answer }) {
   const [open, setOpen] = useState(false);

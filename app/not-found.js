@@ -33,7 +33,7 @@ export default function NotFound() {
         <p style={{ marginTop: 32, fontSize: 13, color: "var(--text-muted)" }}>
           Looking for a PW coupon code?{" "}
           <Link href="/pw-coupon-code" style={{ color: "var(--text-primary)", fontWeight: 600 }}>
-            Use code 5233SHIK
+            Use code 1662PRFB
           </Link>{" "}
           for up to ₹5000 off.
         </p>

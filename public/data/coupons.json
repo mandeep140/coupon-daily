@@ -19,7 +19,7 @@
   "coupons": [
     {
       "id": "pw-all-upto5000",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "Upto ₹5000 OFF",
       "discountValue": 5000,
       "discountType": "tiered",
@@ -34,7 +34,7 @@
     },
     {
       "id": "pw-tier-150",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150 OFF",
       "discountValue": 150,
       "discountType": "flat",
@@ -49,7 +49,7 @@
     },
     {
       "id": "pw-tier-200",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹200 OFF",
       "discountValue": 200,
       "discountType": "flat",
@@ -64,7 +64,7 @@
     },
     {
       "id": "pw-tier-300",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹300 OFF",
       "discountValue": 300,
       "discountType": "flat",
@@ -79,7 +79,7 @@
     },
     {
       "id": "pw-tier-500",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹500 OFF",
       "discountValue": 500,
       "discountType": "flat",
@@ -94,7 +94,7 @@
     },
     {
       "id": "jee150",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150–₹500 OFF",
       "discountValue": 500,
       "discountType": "tiered",
@@ -109,7 +109,7 @@
     },
     {
       "id": "neet200",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150–₹500 OFF",
       "discountValue": 500,
       "discountType": "tiered",
@@ -124,7 +124,7 @@
     },
     {
       "id": "foundation100",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹100–₹300 OFF",
       "discountValue": 300,
       "discountType": "tiered",
@@ -139,7 +139,7 @@
     },
     {
       "id": "skill250",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹250–₹1000 OFF",
       "discountValue": 1000,
       "discountType": "tiered",
@@ -154,7 +154,7 @@
     },
     {
       "id": "gate150",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150–₹500 OFF",
       "discountValue": 500,
       "discountType": "tiered",
@@ -169,7 +169,7 @@
     },
     {
       "id": "upsc200",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹200–₹500 OFF",
       "discountValue": 500,
       "discountType": "tiered",
@@ -184,7 +184,7 @@
     },
     {
       "id": "ssc150",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150–₹300 OFF",
       "discountValue": 300,
       "discountType": "tiered",
@@ -199,7 +199,7 @@
     },
     {
       "id": "mba150",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150–₹300 OFF",
       "discountValue": 300,
       "discountType": "tiered",
@@ -214,7 +214,7 @@
     },
     {
       "id": "banking150",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150–₹300 OFF",
       "discountValue": 300,
       "discountType": "tiered",
@@ -229,7 +229,7 @@
     },
     {
       "id": "ca200",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150–₹300 OFF",
       "discountValue": 300,
       "discountType": "tiered",
@@ -244,7 +244,7 @@
     },
     {
       "id": "ugcnet150",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150–₹300 OFF",
       "discountValue": 300,
       "discountType": "tiered",
@@ -259,7 +259,7 @@
     },
     {
       "id": "clat150",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150–₹250 OFF",
       "discountValue": 250,
       "discountType": "tiered",
@@ -274,7 +274,7 @@
     },
     {
       "id": "iitjam150",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150–₹300 OFF",
       "discountValue": 300,
       "discountType": "tiered",
@@ -289,7 +289,7 @@
     },
     {
       "id": "railway150",
-      "code": "5233SHIK",
+      "code": "1662PRFB",
       "discount": "₹150–₹250 OFF",
       "discountValue": 250,
       "discountType": "tiered",
@@ -311,7 +311,7 @@
       "category": "jee",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -330,7 +330,7 @@
       "category": "jee",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -349,7 +349,7 @@
       "category": "neet",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -368,7 +368,7 @@
       "category": "neet",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -387,7 +387,7 @@
       "category": "foundation",
       "originalPrice": 2500,
       "discountedPrice": 2300,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Board + Competitive Prep",
         "Live + Recorded Lectures",
@@ -406,7 +406,7 @@
       "category": "gate",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Complete GATE Preparation",
         "Live + Recorded Lectures",
@@ -425,7 +425,7 @@
       "category": "upsc",
       "originalPrice": 8000,
       "discountedPrice": 7500,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Complete UPSC Preparation",
         "Live + Recorded Lectures",
@@ -444,7 +444,7 @@
       "category": "ssc",
       "originalPrice": 3000,
       "discountedPrice": 2700,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Complete SSC Preparation",
         "Live + Recorded Lectures",
@@ -463,7 +463,7 @@
       "category": "banking",
       "originalPrice": 3000,
       "discountedPrice": 2700,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Complete Banking Exam Prep",
         "Live + Recorded Lectures",
@@ -482,7 +482,7 @@
       "category": "mba",
       "originalPrice": 4000,
       "discountedPrice": 3700,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Complete MBA Entrance Prep",
         "Live + Recorded Lectures",
@@ -501,7 +501,7 @@
       "category": "ca",
       "originalPrice": 5000,
       "discountedPrice": 4700,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Complete CA Foundation Prep",
         "Live + Recorded Lectures",
@@ -520,7 +520,7 @@
       "category": "skill",
       "originalPrice": 8000,
       "discountedPrice": 7000,
-      "couponCode": "5233SHIK",
+      "couponCode": "1662PRFB",
       "features": [
         "Industry-Ready Curriculum",
         "Live + Recorded Lectures",

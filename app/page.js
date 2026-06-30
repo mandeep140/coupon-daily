@@ -159,7 +159,7 @@ const jsonLd = {
           name: "What is the best PW coupon code for JEE 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The best PW coupon code for JEE 2026 is 5233SHIK by Priyanshu, which gives ₹150 to ₹500 off on Lakshya JEE, Arjuna JEE and all other JEE batches on pw.live.",
+            text: "The best PW coupon code for JEE 2026 is 1662PRFB by Priyanshu, which gives ₹150 to ₹500 off on Lakshya JEE, Arjuna JEE and all other JEE batches on pw.live.",
           },
         },
         {
@@ -167,7 +167,7 @@ const jsonLd = {
           name: "What is the best PW coupon code for NEET 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "For NEET 2026, use Priyanshu's verified PW coupon code 5233SHIK for Arjuna NEET, Lakshya NEET and other NEET preparation batches to save ₹150 to ₹500 on Physics Wallah courses.",
+            text: "For NEET 2026, use Priyanshu's verified PW coupon code 1662PRFB for Arjuna NEET, Lakshya NEET and other NEET preparation batches to save ₹150 to ₹500 on Physics Wallah courses.",
           },
         },
         {
@@ -175,7 +175,7 @@ const jsonLd = {
           name: "Does the PW coupon code work on all batches?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. The code 5233SHIK is a universal PW coupon code that works on every batch on pw.live including JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway and Skill courses.",
+            text: "Yes. The code 1662PRFB is a universal PW coupon code that works on every batch on pw.live including JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway and Skill courses.",
           },
         },
         {
