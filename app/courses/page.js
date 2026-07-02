@@ -4,34 +4,35 @@ import data from "../../public/data/coupons.json";
 const { batches } = data;
 
 export const metadata = {
-  title: "Top PW Courses 2026 – JEE, NEET, Foundation & CUET",
+  title: "Verified Physics Wallah Courses & Batches 2026: Save up to ₹5000",
   description:
-    "Browse the best Physics Wallah (PW) courses for JEE, NEET, Foundation, and CUET preparation. Get exclusive discounts using Priyanshu's verified coupon codes.",
+    "Explore the best Physics Wallah (PW) courses for 2026 including Lakshya JEE, Arjuna NEET, UPSC, and Foundation batches. Apply verified discount codes to save money today.",
   keywords: [
     "PW courses 2026",
     "Physics Wallah JEE batch",
     "Lakshya JEE 2026",
     "Arjuna NEET 2026",
     "PW Foundation batch",
-    "Physics Wallah CUET",
+    "Physics Wallah UPSC",
     "best PW batch",
     "PW course discount",
+    "verified PW codes"
   ],
   alternates: {
     canonical: "https://www.coupondaily.in/courses",
   },
   openGraph: {
-    title: "Top PW Courses 2026 – JEE, NEET, Foundation | Priyanshu PW",
+    title: "Verified Physics Wallah Courses & Batches 2026",
     images: [
       {
-        url: "/logo.png",
+        url: "https://www.coupondaily.in/logo.png",
         width: 1200,
         height: 630,
-        alt: "Priyanshu – India's #1 PW campus ambassador",
+        alt: "Physics Wallah Courses 2026",
       }
     ],
     description:
-      "Browse the best Physics Wallah courses. Get exclusive discounts using Priyanshu's verified coupon codes. JEE, NEET, Foundation & CUET batches.",
+      "Explore the best Physics Wallah courses for 2026. Get exclusive discounts using verified coupon codes for JEE, NEET, and UPSC batches.",
     url: "https://www.coupondaily.in/courses",
   },
 };

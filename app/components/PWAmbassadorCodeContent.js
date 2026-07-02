@@ -1,8 +1,7 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
 import data from "../../public/data/coupons.json";
+import FaqAccordion from "./FaqAccordion";
+import CopyCouponButton from "./CopyCouponButton";
 
 const { ambassador } = data;
 const COUPON_CODE = "1662PRFB";
@@ -38,29 +37,9 @@ const FAQ_DATA = [
   },
 ];
 
-function FAQItem({ question, answer }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <div className="faq-item">
-      <button className="faq-question" onClick={() => setOpen(!open)}>
-        <span>{question}</span>
-        <span className={`faq-chevron ${open ? "open" : ""}`}>▾</span>
-      </button>
-      {open && <div className="faq-answer">{answer}</div>}
-    </div>
-  );
-}
+
 
 export default function PWAmbassadorCodeContent() {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopy = () => {
-    navigator.clipboard.writeText(COUPON_CODE).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2500);
-    });
-  };
-
   return (
     <div style={{ paddingBottom: 80 }}>
 
@@ -97,14 +76,13 @@ export default function PWAmbassadorCodeContent() {
             <div className="pw-coupon-showcase-label">Your PW Ambassador Code</div>
             <div className="pw-coupon-showcase-code">{COUPON_CODE}</div>
             <div className="pw-coupon-showcase-discount">₹150–₹500 OFF on All PW Courses</div>
-            <button
-              onClick={handleCopy}
+            <CopyCouponButton
+              couponCode={COUPON_CODE}
               id="amb-copy-btn"
-              className={`pw-coupon-copy-btn ${copied ? "copy-success" : ""}`}
-              aria-label="Copy PW ambassador code 1662PRFB"
-            >
-              {copied ? "Copied! Apply on pw.live" : "Copy Ambassador Code"}
-            </button>
+              className="pw-coupon-copy-btn"
+              label="Copy Ambassador Code"
+              successLabel="Copied! Apply on pw.live"
+            />
             <div className="pw-coupon-showcase-note">
               Works on JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA & more
             </div>
@@ -275,7 +253,7 @@ export default function PWAmbassadorCodeContent() {
           <h2 id="faq-amb" className="section-heading">Frequently Asked Questions — PW Ambassador Code</h2>
           <div>
             {FAQ_DATA.map((item, i) => (
-              <FAQItem key={i} question={item.q} answer={item.a} />
+              <FaqAccordion key={i} question={item.q} answer={item.a} />
             ))}
           </div>
         </div>

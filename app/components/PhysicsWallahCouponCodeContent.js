@@ -1,8 +1,7 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
 import data from "../../public/data/coupons.json";
+import FaqAccordion from "./FaqAccordion";
+import CopyCouponButton from "./CopyCouponButton";
 
 const { ambassador, coupons } = data;
 const COUPON_CODE = "1662PRFB";
@@ -38,29 +37,9 @@ const FAQS = [
   },
 ];
 
-function FAQItem({ question, answer }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <div className="faq-item">
-      <button className="faq-question" onClick={() => setOpen(!open)}>
-        <span>{question}</span>
-        <span className={`faq-chevron ${open ? "open" : ""}`}>▾</span>
-      </button>
-      {open && <div className="faq-answer">{answer}</div>}
-    </div>
-  );
-}
+
 
 export default function PhysicsWallahCouponCodeContent() {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopy = () => {
-    navigator.clipboard.writeText(COUPON_CODE).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2500);
-    });
-  };
-
   return (
     <div style={{ paddingBottom: 80 }}>
 
@@ -97,14 +76,13 @@ export default function PhysicsWallahCouponCodeContent() {
             <div className="pw-coupon-showcase-label">Physics Wallah Coupon Code 2026</div>
             <div className="pw-coupon-showcase-code">{COUPON_CODE}</div>
             <div className="pw-coupon-showcase-discount">Upto ₹5000 OFF — All Physics Wallah Courses</div>
-            <button
-              onClick={handleCopy}
+            <CopyCouponButton
+              couponCode={COUPON_CODE}
               id="pw-copy-btn"
-              className={`pw-coupon-copy-btn ${copied ? "copy-success" : ""}`}
-              aria-label="Copy Physics Wallah coupon code 1662PRFB"
-            >
-              {copied ? "Copied! Apply on pw.live" : "Copy Physics Wallah Coupon Code"}
-            </button>
+              className="pw-coupon-copy-btn"
+              label="Copy Physics Wallah Coupon Code"
+              successLabel="Copied! Apply on pw.live"
+            />
             <div className="pw-coupon-showcase-note">
               Works on JEE, NEET, GATE, UPSC, SSC, Foundation, Skill & more
             </div>
@@ -157,13 +135,10 @@ export default function PhysicsWallahCouponCodeContent() {
                 <div className="coupon-code">{coupon.code}</div>
                 <div className="coupon-discount">{coupon.discount}</div>
                 <div className="coupon-desc">{coupon.description}</div>
-                <button
-                  onClick={handleCopy}
-                  className={`btn-primary coupon-copy-btn ${copied ? "copy-success" : ""}`}
-                  aria-label={`Copy Physics Wallah coupon code ${coupon.code}`}
-                >
-                  {copied ? "Copied!" : "Copy Code"}
-                </button>
+                <CopyCouponButton
+                  couponCode={coupon.code}
+                  className="btn-primary coupon-copy-btn"
+                />
               </div>
             ))}
           </div>
@@ -211,7 +186,7 @@ export default function PhysicsWallahCouponCodeContent() {
           <h2 id="pw-faq" className="section-heading">Frequently Asked Questions — Physics Wallah Coupon Code</h2>
           <div>
             {FAQS.map((item, i) => (
-              <FAQItem key={i} question={item.q} answer={item.a} />
+              <FaqAccordion key={i} question={item.q} answer={item.a} />
             ))}
           </div>
         </div>

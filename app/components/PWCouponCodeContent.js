@@ -1,8 +1,7 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
 import data from "../../public/data/coupons.json";
+import FaqAccordion from "./FaqAccordion";
+import CopyCouponButton from "./CopyCouponButton";
 
 const { ambassador } = data;
 
@@ -133,29 +132,7 @@ const FAQ_DATA = [
   },
 ];
 
-function FAQItem({ question, answer }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <div className="faq-item">
-      <button className="faq-question" onClick={() => setOpen(!open)}>
-        <span>{question}</span>
-        <span className={`faq-chevron ${open ? "open" : ""}`}>&#9662;</span>
-      </button>
-      {open && <div className="faq-answer">{answer}</div>}
-    </div>
-  );
-}
-
 function CouponHero() {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopy = () => {
-    navigator.clipboard.writeText(COUPON_CODE).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2500);
-    });
-  };
-
   return (
     <section className="pw-blog-hero" aria-label="PW Coupon Code">
       <div style={{ padding: "12px 0" }}>
@@ -192,14 +169,13 @@ function CouponHero() {
             <div className="pw-coupon-showcase-label">Your PW Coupon Code</div>
             <div className="pw-coupon-showcase-code">{COUPON_CODE}</div>
             <div className="pw-coupon-showcase-discount">Upto Rs. 5000 OFF on All PW Courses</div>
-            <button
-              onClick={handleCopy}
+            <CopyCouponButton
+              couponCode={COUPON_CODE}
               id="hero-copy-coupon-btn"
-              className={`pw-coupon-copy-btn ${copied ? "copy-success" : ""}`}
-              aria-label="Copy PW coupon code 1662PRFB"
-            >
-              {copied ? "Copied! Apply on pw.live" : "Copy Coupon Code"}
-            </button>
+              className="pw-coupon-copy-btn"
+              label="Copy Coupon Code"
+              successLabel="Copied! Apply on pw.live"
+            />
             <div className="pw-coupon-showcase-note">
               Works on all PW batches including JEE, NEET, GATE, UPSC, SSC and more
             </div>
@@ -402,7 +378,7 @@ export default function PWCouponCodeContent() {
             <h2 className="pw-blog-section-heading">Frequently Asked Questions About PW Coupon Code</h2>
             <div>
               {FAQ_DATA.map((item, i) => (
-                <FAQItem key={i} question={item.q} answer={item.a} />
+                <FaqAccordion key={i} question={item.q} answer={item.a} />
               ))}
             </div>
           </section>

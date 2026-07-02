@@ -3,6 +3,31 @@ import data from "../public/data/coupons.json";
 
 const { coupons } = data;
 
+export const metadata = {
+  title: "Verified Physics Wallah Coupon Codes: Save Up to ₹5000 | 2026",
+  description: "Looking for a working Physics Wallah discount code for 2026? Get 100% verified coupons for NEET, JEE, and UPSC batches. Save money on your PW subscription today!",
+  keywords: ["Physics Wallah coupon code", "PW promo code 2026", "PW discount code", "Lakshya JEE coupon", "Arjuna NEET discount", "Physics Wallah offers", "pw coupon code", "physics wallah coupon code"],
+  openGraph: {
+    title: "Verified Physics Wallah Coupon Codes: Save Up to ₹5000 | 2026",
+    description: "Get 100% verified coupons for NEET, JEE, and UPSC batches. Save money on your PW subscription today!",
+    url: "https://www.coupondaily.in",
+    siteName: "CouponDaily",
+    images: [
+      {
+        url: "https://www.coupondaily.in/logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Physics Wallah Verified Coupons",
+      },
+    ],
+    locale: "en_IN",
+    type: "website",
+  },
+  alternates: {
+    canonical: "https://www.coupondaily.in",
+  },
+};
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [

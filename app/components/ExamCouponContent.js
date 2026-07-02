@@ -1,24 +1,10 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
 import data from "../../public/data/coupons.json";
+import FaqAccordion from "./FaqAccordion";
+import CopyCouponButton from "./CopyCouponButton";
 
 const { ambassador } = data;
 const COUPON_CODE = "1662PRFB";
-
-function FAQItem({ question, answer }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <div className="faq-item">
-      <button className="faq-question" onClick={() => setOpen(!open)}>
-        <span>{question}</span>
-        <span className={`faq-chevron ${open ? "open" : ""}`}>▾</span>
-      </button>
-      {open && <div className="faq-answer">{answer}</div>}
-    </div>
-  );
-}
 
 /**
  * Reusable exam-specific coupon page component.
@@ -47,15 +33,6 @@ export default function ExamCouponContent({
   discountText,
   relatedLinks = [],
 }) {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopy = () => {
-    navigator.clipboard.writeText(COUPON_CODE).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2500);
-    });
-  };
-
   return (
     <div style={{ paddingBottom: 80 }}>
 
@@ -90,14 +67,13 @@ export default function ExamCouponContent({
             <div className="pw-coupon-showcase-label">PW {examName} Coupon Code</div>
             <div className="pw-coupon-showcase-code">{COUPON_CODE}</div>
             <div className="pw-coupon-showcase-discount">{discountText}</div>
-            <button
-              onClick={handleCopy}
+            <CopyCouponButton
+              couponCode={COUPON_CODE}
               id={`${examName.toLowerCase()}-copy-btn`}
-              className={`pw-coupon-copy-btn ${copied ? "copy-success" : ""}`}
-              aria-label={`Copy PW ${examName} coupon code ${COUPON_CODE}`}
-            >
-              {copied ? "Copied! Apply on pw.live" : `Copy ${examName} Coupon Code`}
-            </button>
+              className="pw-coupon-copy-btn"
+              label={`Copy ${examName} Coupon Code`}
+              successLabel="Copied! Apply on pw.live"
+            />
             <div className="pw-coupon-showcase-note">
               Works on all PW {examName} batches on pw.live
             </div>
@@ -231,7 +207,7 @@ export default function ExamCouponContent({
           </h2>
           <div>
             {faq.map((item, i) => (
-              <FAQItem key={i} question={item.q} answer={item.a} />
+              <FaqAccordion key={i} question={item.q} answer={item.a} />
             ))}
           </div>
         </div>

@@ -1,7 +1,6 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
+import FaqAccordion from "./FaqAccordion";
+import CopyCouponButton from "./CopyCouponButton";
 import data from "../../public/data/coupons.json";
 import ReviewCard from "./ReviewCard";
 import BatchCard from "./BatchCard";
@@ -40,29 +39,7 @@ const FAQ_DATA = [
   },
 ];
 
-function FAQItem({ question, answer }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <div className="faq-item">
-      <button className="faq-question" onClick={() => setOpen(!open)}>
-        <span>{question}</span>
-        <span className={`faq-chevron ${open ? "open" : ""}`}>▾</span>
-      </button>
-      {open && <div className="faq-answer">{answer}</div>}
-    </div>
-  );
-}
-
 function HeroCouponCard({ coupon }) {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopy = () => {
-    navigator.clipboard.writeText(coupon.code).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    });
-  };
-
   return (
     <div className="hero-coupon-card">
       <div className="hero-coupon-left">
@@ -70,13 +47,11 @@ function HeroCouponCard({ coupon }) {
         <div className="hero-coupon-discount">{coupon.discount}</div>
         <div className="hero-coupon-desc">{coupon.description}</div>
       </div>
-      <button
-        onClick={handleCopy}
-        className={`hero-coupon-btn ${copied ? "copy-success" : ""}`}
-        aria-label={`Copy coupon code ${coupon.code}`}
-      >
-        {copied ? "✓ Copied!" : "Copy Code"}
-      </button>
+      <CopyCouponButton 
+        couponCode={coupon.code} 
+        id={`hero-copy-${coupon.id}`} 
+        className="hero-coupon-btn" 
+      />
     </div>
   );
 }
@@ -100,7 +75,10 @@ export default function HomeContent() {
               PW Coupon Code 2026 – Save Up to ₹5000 on PW Courses
             </h1>
             <p className="hero-subtext">
-              Exclusive Physics Wallah coupon codes by Priyanshu — India&apos;s #1 PW Campus Ambassador &amp; Student of IIT Patna. Get verified discount codes for JEE, NEET, GATE, UPSC, SSC, Foundation &amp; Skill batches.
+              Looking for the latest and verified PW Coupon Code 2026 to save big on your online coaching fees? You're in the right place. We bring you the most trusted and updated Physics Wallah promo codes that help students unlock massive discounts on top-selling batches, test series, and study materials.
+            </p>
+            <p className="hero-subtext" style={{marginTop: "12px"}}>
+              Whether you are preparing for competitive exams like JEE Main, JEE Advanced, NEET UG, UPSC, SSC, Banking, GATE, CUET, MBA CAT, NDA, professional courses such as CA and CS, these exclusive PW discount codes can help you reduce your learning costs by up to 99%.
             </p>
           </div>
 
@@ -319,7 +297,7 @@ export default function HomeContent() {
           <h2 id="faq-heading" className="section-heading">Frequently Asked Questions about PW Coupon Codes</h2>
           <div>
             {FAQ_DATA.map((item, i) => (
-              <FAQItem key={i} question={item.q} answer={item.a} />
+              <FaqAccordion key={i} question={item.q} answer={item.a} />
             ))}
           </div>
         </div>
