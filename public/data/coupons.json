@@ -301,6 +301,21 @@
       "expiresAt": "2026-12-31",
       "successRate": 96,
       "category": "railway"
+    },
+    {
+      "id": "vidyapeeth-offline",
+      "code": "9523XHAX",
+      "discount": "Max Discount",
+      "discountValue": 500,
+      "discountType": "tiered",
+      "description": "Physics Wallah Vidyapeeth Offline Centers",
+      "minOrderValue": 0,
+      "badge": "Offline",
+      "badgeColor": "red",
+      "isActive": true,
+      "expiresAt": "2026-12-31",
+      "successRate": 98,
+      "category": "vidyapeeth"
     }
   ],
   "batches": [

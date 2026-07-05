@@ -19,6 +19,7 @@ export default function SiteFooter() {
     { href: "/pw-upsc-coupon-code", label: "UPSC Coupon Code" },
     { href: "/pw-ssc-coupon-code", label: "SSC Coupon Code" },
     { href: "/pw-skills-coupon-code", label: "Skills Coupon Code" },
+    { href: "/pw-vidyapeeth-coupon-code", label: "Vidyapeeth Coupon" },
   ];
 
   const guideLinks = [

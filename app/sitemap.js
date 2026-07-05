@@ -80,6 +80,12 @@ export default function sitemap() {
       priority: 0.78,
     },
     {
+      url: `${baseUrl}/pw-vidyapeeth-coupon-code`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.82,
+    },
+    {
       url: `${baseUrl}/how-to-use-pw-coupon-code`,
       lastModified,
       changeFrequency: "monthly",
