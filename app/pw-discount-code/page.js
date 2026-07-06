@@ -3,7 +3,7 @@ import PWCouponCodeContent from "../components/PWCouponCodeContent";
 export const metadata = {
   title: "PW Discount Code 2026 – Save Upto ₹5000 on Physics Wallah Courses | Priyanshu",
   description:
-    "Get PW discount code 9523XHAX by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Skill and more.",
+    "Get PW discount code 0031LEEL by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Skill and more.",
   keywords: [
     "PW discount code",
     "Physics Wallah discount code",
@@ -25,7 +25,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW Discount Code 2026 – Save Upto ₹5000 on Physics Wallah Courses",
     description:
-      "Use PW discount code 9523XHAX by Priyanshu and save up to ₹5000 on all PW courses. India's #1 PW campus ambassador from IIT Patna.",
+      "Use PW discount code 0031LEEL by Priyanshu and save up to ₹5000 on all PW courses. India's #1 PW campus ambassador from IIT Patna.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW Discount Code" }],
   },
 };
@@ -39,7 +39,7 @@ const jsonLd = {
       url: "https://www.coupondaily.in/pw-discount-code",
       name: "PW Discount Code 2026 – Save Upto ₹5000 on Physics Wallah Courses",
       description:
-        "PW discount code 9523XHAX by Priyanshu gives up to ₹5000 off on all Physics Wallah batches.",
+        "PW discount code 0031LEEL by Priyanshu gives up to ₹5000 off on all Physics Wallah batches.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -58,8 +58,8 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-discount-code#coupon",
-      name: "PW Discount Code 9523XHAX – Upto ₹5000 OFF on All PW Courses",
-      discountCode: "9523XHAX",
+      name: "PW Discount Code 0031LEEL – Upto ₹5000 OFF on All PW Courses",
+      discountCode: "0031LEEL",
       url: "https://www.coupondaily.in/pw-discount-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -71,12 +71,12 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the best PW discount code for 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "The best PW discount code for 2026 is 9523XHAX by Priyanshu – India's #1 PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all Physics Wallah courses." },
+          acceptedAnswer: { "@type": "Answer", text: "The best PW discount code for 2026 is 0031LEEL by Priyanshu – India's #1 PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all Physics Wallah courses." },
         },
         {
           "@type": "Question",
           name: "How is a PW discount code different from a coupon code?",
-          acceptedAnswer: { "@type": "Answer", text: "The terms are used interchangeably. Whether called a PW discount code, PW coupon code, or PW promo code — they all refer to the same thing: a code entered at checkout on pw.live to reduce your course price. Priyanshu's code 9523XHAX works for all of them." },
+          acceptedAnswer: { "@type": "Answer", text: "The terms are used interchangeably. Whether called a PW discount code, PW coupon code, or PW promo code — they all refer to the same thing: a code entered at checkout on pw.live to reduce your course price. Priyanshu's code 0031LEEL works for all of them." },
         },
       ],
     },
