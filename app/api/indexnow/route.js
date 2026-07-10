@@ -1,0 +1,130 @@
+/**
+ * IndexNow API Route
+ *
+ * Submits URLs to Bing (IndexNow) for immediate crawling.
+ *
+ * Usage (POST):
+ *   POST /api/indexnow
+ *   Body: { "urls": ["https://www.coupondaily.in/pw-coupon-code"] }
+ *   OR omit body to submit all main URLs.
+ *
+ * Security: Protected by INDEXNOW_SECRET environment variable.
+ * Set INDEXNOW_SECRET in Vercel environment variables.
+ *
+ * Reference: https://www.indexnow.org/documentation
+ */
+
+const INDEXNOW_KEY = "a8ea9833fc881344aa073e5814e69f05";
+const BASE_URL = "https://www.coupondaily.in";
+
+const DEFAULT_URLS = [
+  `${BASE_URL}`,
+  `${BASE_URL}/pw-coupon-code`,
+  `${BASE_URL}/coupons`,
+  `${BASE_URL}/pw-ambassador-code`,
+  `${BASE_URL}/pw-jee-coupon-code`,
+  `${BASE_URL}/pw-neet-coupon-code`,
+  `${BASE_URL}/pw-gate-coupon-code`,
+  `${BASE_URL}/pw-upsc-coupon-code`,
+  `${BASE_URL}/pw-ssc-coupon-code`,
+  `${BASE_URL}/pw-skills-coupon-code`,
+  `${BASE_URL}/pw-vidyapeeth-coupon-code`,
+  `${BASE_URL}/physics-wallah-coupon-code`,
+  `${BASE_URL}/how-to-use-pw-coupon-code`,
+  `${BASE_URL}/how-we-verify`,
+  `${BASE_URL}/about`,
+  `${BASE_URL}/courses`,
+  `${BASE_URL}/resources`,
+  `${BASE_URL}/editorial-policy`,
+  `${BASE_URL}/affiliate-disclosure`,
+  `${BASE_URL}/privacy-policy`,
+];
+
+export async function POST(request) {
+  // Optional: protect with a secret header for automated triggers
+  const secret = process.env.INDEXNOW_SECRET;
+  if (secret) {
+    const authHeader = request.headers.get("x-indexnow-secret");
+    if (authHeader !== secret) {
+      return new Response(JSON.stringify({ error: "Unauthorized" }), {
+        status: 401,
+        headers: { "Content-Type": "application/json" },
+      });
+    }
+  }
+
+  let urlsToSubmit = DEFAULT_URLS;
+
+  try {
+    const body = await request.json().catch(() => null);
+    if (body?.urls && Array.isArray(body.urls) && body.urls.length > 0) {
+      urlsToSubmit = body.urls;
+    }
+  } catch {
+    // Use default URLs if body parsing fails
+  }
+
+  const payload = {
+    host: "www.coupondaily.in",
+    key: INDEXNOW_KEY,
+    keyLocation: `${BASE_URL}/${INDEXNOW_KEY}.txt`,
+    urlList: urlsToSubmit,
+  };
+
+  try {
+    const response = await fetch("https://api.indexnow.org/indexnow", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json; charset=utf-8",
+      },
+      body: JSON.stringify(payload),
+    });
+
+    const statusText = response.status === 200
+      ? "Success"
+      : response.status === 202
+      ? "Accepted"
+      : `HTTP ${response.status}`;
+
+    return new Response(
+      JSON.stringify({
+        success: response.ok || response.status === 202,
+        status: response.status,
+        statusText,
+        urlsSubmitted: urlsToSubmit.length,
+        urls: urlsToSubmit,
+      }),
+      {
+        status: 200,
+        headers: { "Content-Type": "application/json" },
+      }
+    );
+  } catch (error) {
+    return new Response(
+      JSON.stringify({
+        success: false,
+        error: error.message,
+        urlsSubmitted: 0,
+      }),
+      {
+        status: 500,
+        headers: { "Content-Type": "application/json" },
+      }
+    );
+  }
+}
+
+export async function GET() {
+  return new Response(
+    JSON.stringify({
+      message: "IndexNow API. Use POST to submit URLs.",
+      key: INDEXNOW_KEY,
+      keyLocation: `${BASE_URL}/${INDEXNOW_KEY}.txt`,
+      totalUrls: DEFAULT_URLS.length,
+    }),
+    {
+      status: 200,
+      headers: { "Content-Type": "application/json" },
+    }
+  );
+}

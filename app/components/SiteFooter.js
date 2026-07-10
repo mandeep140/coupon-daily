@@ -7,9 +7,9 @@ export default function SiteFooter() {
   const couponLinks = [
     { href: "/pw-coupon-code", label: "PW Coupon Code" },
     { href: "/pw-ambassador-code", label: "Ambassador Code" },
-    { href: "/pw-discount-code", label: "PW Discount Code" },
     { href: "/physics-wallah-coupon-code", label: "Physics Wallah Coupon" },
     { href: "/coupons", label: "All Coupons" },
+    { href: "/how-to-use-pw-coupon-code", label: "How to Use PW Coupon" },
   ];
 
   const examLinks = [
@@ -23,10 +23,17 @@ export default function SiteFooter() {
   ];
 
   const guideLinks = [
-    { href: "/how-to-use-pw-coupon-code", label: "How to Use PW Coupon" },
     { href: "/courses", label: "PW Courses" },
     { href: "/resources", label: "Free Resources" },
     { href: "/about", label: "About Priyanshu" },
+    { href: "/editorial-policy", label: "Editorial Policy" },
+    { href: "/how-we-verify", label: "How We Verify" },
+  ];
+
+  const legalLinks = [
+    { href: "/privacy-policy", label: "Privacy Policy" },
+    { href: "/affiliate-disclosure", label: "Affiliate Disclosure" },
+    { href: "/editorial-policy", label: "Editorial Policy" },
   ];
 
   const socialLinks = [
@@ -137,15 +144,39 @@ export default function SiteFooter() {
 
         </div>
 
+        {/* Affiliate Disclosure */}
+        <div style={{ padding: "16px", background: "var(--bg-light)", borderRadius: 10, marginBottom: 20, border: "1px solid var(--border)" }}>
+          <p style={{ fontSize: 12, color: "var(--text-muted)", lineHeight: 1.6 }}>
+            <strong style={{ color: "var(--text-secondary)" }}>Affiliate Disclosure:</strong>{" "}
+            CouponDaily participates in affiliate programs. We may earn a commission when users purchase through certain links. This never affects our coupon verification process, recommendations, or editorial decisions.{" "}
+            <Link href="/affiliate-disclosure" style={{ color: "var(--text-secondary)", fontWeight: 600, textDecoration: "underline" }}>
+              Read full disclosure →
+            </Link>
+          </p>
+        </div>
+
         <div style={{ height: 1, background: "var(--border)", marginBottom: 16 }} />
 
-        <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 8 }}>
+        <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 8, marginBottom: 12 }}>
           <p style={{ fontSize: 12, color: "var(--text-muted)" }}>
-            © {currentYear} PW with Priyanshu. All rights reserved.
+            © {currentYear} CouponDaily / PW with Priyanshu. All rights reserved.
           </p>
           <p style={{ fontSize: 12, color: "var(--text-muted)" }}>
             India&apos;s #1 PW Campus Ambassador from IIT Patna.
           </p>
+        </div>
+
+        {/* Legal Links */}
+        <div style={{ display: "flex", gap: 16, flexWrap: "wrap" }}>
+          {legalLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              style={{ fontSize: 12, color: "var(--text-muted)", textDecoration: "none" }}
+            >
+              {link.label}
+            </Link>
+          ))}
         </div>
 
       </div>

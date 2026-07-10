@@ -1,20 +1,18 @@
 export default function ReviewCard({ review }) {
+  const formattedDate = review.date
+    ? new Date(review.date).toLocaleDateString("en-IN", {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+      })
+    : null;
+
   return (
     <article
       className="card"
       style={{ padding: 20 }}
-      itemScope
-      itemType="https://schema.org/Review"
+      aria-label={`Review by ${review.name}`}
     >
-      <div
-        itemProp="itemReviewed"
-        itemScope
-        itemType="https://schema.org/Organization"
-      >
-        <meta itemProp="name" content="PW with Priyanshu" />
-        <meta itemProp="url" content="https://www.coupondaily.in" />
-      </div>
-
       <div
         style={{
           display: "flex",
@@ -43,25 +41,17 @@ export default function ReviewCard({ review }) {
         </div>
 
         <div style={{ flex: 1 }}>
-          <div
-            itemProp="author"
-            itemScope
-            itemType="https://schema.org/Person"
-            style={{ fontWeight: 700, fontSize: 15 }}
-          >
-            <span itemProp="name">{review.name}</span>
+          <div style={{ fontWeight: 700, fontSize: 15 }}>
+            {review.name}
           </div>
 
           <div
-            itemProp="reviewRating"
-            itemScope
-            itemType="https://schema.org/Rating"
             className="stars"
             style={{ fontSize: 13 }}
+            aria-label={`${review.rating} out of 5 stars`}
           >
-            <meta itemProp="ratingValue" content={String(review.rating)} />
-            <meta itemProp="bestRating" content="5" />
             {"★".repeat(review.rating)}
+            {"☆".repeat(5 - review.rating)}
           </div>
         </div>
 
@@ -80,7 +70,6 @@ export default function ReviewCard({ review }) {
       </div>
 
       <p
-        itemProp="reviewBody"
         style={{
           fontSize: 14,
           color: "var(--text-secondary)",
@@ -91,14 +80,21 @@ export default function ReviewCard({ review }) {
         &ldquo;{review.review}&rdquo;
       </p>
 
-      <p
-        style={{
-          fontSize: 13,
-          color: "var(--text-muted)",
-        }}
-      >
-        {review.course}
-      </p>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 4 }}>
+        <p
+          style={{
+            fontSize: 13,
+            color: "var(--text-muted)",
+          }}
+        >
+          {review.course}
+        </p>
+        {formattedDate && (
+          <time dateTime={review.date} style={{ fontSize: 12, color: "var(--text-muted)" }}>
+            {formattedDate}
+          </time>
+        )}
+      </div>
     </article>
   );
 }

@@ -4,9 +4,9 @@ import data from "../../public/data/coupons.json";
 const { ambassador } = data;
 
 export const metadata = {
-  title: "About Priyanshu – India's #1 PW Campus Ambassador | IIT Patna",
+  title: "About Priyanshu Shekhar – India's #1 PW Campus Ambassador | IIT Patna",
   description:
-    "Meet Priyanshu Shekhar, India's #1 PW Campus Ambassador and proud student of IIT Patna. Helping 50,000+ students save on PW courses with verified coupon codes. Read his story and mission.",
+    "Meet Priyanshu Shekhar, India's #1 PW Campus Ambassador and proud student of IIT Patna. Helping 50,000+ students save on PW courses with verified coupon codes. Read his story, achievements, and mission.",
   keywords: [
     "Priyanshu Shekhar PW Ambassador",
     "PW campus ambassador IIT Patna",
@@ -14,6 +14,7 @@ export const metadata = {
     "Priyanshu Physics Wallah",
     "Priyanshu IIT Patna",
     "PW campus ambassador story",
+    "Priyanshu Shekhar coupon code",
   ],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: {
@@ -21,15 +22,15 @@ export const metadata = {
   },
   openGraph: {
     type: "profile",
-    title: "About Priyanshu – India's #1 PW Campus Ambassador | IIT Patna",
+    title: "About Priyanshu Shekhar – India's #1 PW Campus Ambassador | IIT Patna",
     description:
       "Meet Priyanshu Shekhar, India's #1 PW Campus Ambassador & IIT Patna student. Helped 50,000+ students save ₹2.5 Cr+ on PW courses. Read his story and mission.",
     url: "https://www.coupondaily.in/about",
     images: [
       {
-        url: "/priyanshu.jpg",
-        width: 800,
-        height: 800,
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
         alt: "Priyanshu Shekhar – India's #1 PW Campus Ambassador, IIT Patna",
       },
     ],
@@ -43,21 +44,29 @@ const jsonLd = {
       "@type": "ProfilePage",
       "@id": "https://www.coupondaily.in/about#profilepage",
       url: "https://www.coupondaily.in/about",
-      name: "About Priyanshu Shekhar – India's #1 PW Campus Ambassador",
-      description: "Official profile of Priyanshu Shekhar, India's #1 PW Campus Ambassador from IIT Patna.",
+      name: "About Priyanshu Shekhar – India's #1 PW Campus Ambassador, IIT Patna",
+      description: "Official profile of Priyanshu Shekhar, India's #1 PW Campus Ambassador from IIT Patna. Helping 50,000+ students save on Physics Wallah courses.",
       mainEntity: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
+      datePublished: "2024-01-01",
       dateModified: new Date().toISOString().split("T")[0],
     },
     {
       "@type": "Person",
       "@id": "https://www.coupondaily.in/#person",
       name: "Priyanshu Shekhar",
-      jobTitle: "PW Campus Ambassador",
+      givenName: "Priyanshu",
+      familyName: "Shekhar",
+      jobTitle: "PW Campus Ambassador – India's #1 Ranked",
       description: ambassador.bio,
       url: "https://www.coupondaily.in/about",
-      image: "https://www.coupondaily.in/priyanshu.jpg",
+      image: {
+        "@type": "ImageObject",
+        url: "https://www.coupondaily.in/priyanshu.jpg",
+        width: 400,
+        height: 400,
+      },
       sameAs: [
         ambassador.social.youtube,
         ambassador.social.instagram,
@@ -67,8 +76,15 @@ const jsonLd = {
         "@type": "CollegeOrUniversity",
         name: "IIT Patna",
         url: "https://www.iitp.ac.in",
+        sameAs: "https://en.wikipedia.org/wiki/IIT_Patna",
       },
-      memberOf: {
+      affiliation: {
+        "@type": "Organization",
+        name: "Physics Wallah",
+        url: "https://pw.live",
+        sameAs: "https://en.wikipedia.org/wiki/Physics_Wallah",
+      },
+      worksFor: {
         "@type": "Organization",
         name: "Physics Wallah Campus Ambassador Program",
         url: "https://pw.live",
@@ -79,9 +95,12 @@ const jsonLd = {
         "NEET Preparation",
         "GATE Preparation",
         "PW Courses",
-        "Education Discounts",
+        "Education Discounts India",
+        "IIT Patna",
+        "Physics Wallah Batches",
       ],
-      award: "#1 PW Campus Ambassador in India",
+      award: "#1 PW Campus Ambassador in India – officially ranked by Physics Wallah",
+      nationality: "Indian",
     },
     {
       "@type": "BreadcrumbList",
@@ -96,7 +115,7 @@ const jsonLd = {
         {
           "@type": "ListItem",
           position: 2,
-          name: "About Priyanshu",
+          name: "About Priyanshu Shekhar",
           item: "https://www.coupondaily.in/about",
         },
       ],
@@ -124,7 +143,7 @@ export default function AboutPage() {
       <div style={{ paddingBottom: 80 }}>
         <section style={{ padding: "32px 0 0" }}>
           <div className="container">
-            <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 24 }}>About Me</h1>
+            <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 24 }}>About Priyanshu Shekhar – India&apos;s #1 PW Campus Ambassador</h1>
 
             <div className="about-profile-card">
               <div className="about-avatar-wrap">
@@ -193,7 +212,7 @@ export default function AboutPage() {
 
         <section className="section section-border">
           <div className="container">
-            <h2 style={{ fontSize: 20, fontWeight: 700, marginBottom: 16 }}>Achievements</h2>
+            <h2 style={{ fontSize: 20, fontWeight: 700, marginBottom: 16 }}>Achievements &amp; Recognition</h2>
             <div style={{ display: "flex", flexDirection: "column", marginBottom: 0 }}>
               {[
                 "#1 Rank in PW Campus Ambassador Program",
@@ -225,7 +244,7 @@ export default function AboutPage() {
         <section className="section section-border" id="gallery" aria-labelledby="gallery-heading">
           <div className="container">
             <h2 id="gallery-heading" style={{ fontSize: 20, fontWeight: 700, marginBottom: 4 }}>
-              My PW Journey – Photos
+              PW Journey – Events, Students &amp; Milestones
             </h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20 }}>
               Moments from PW events, campus activities and student interactions

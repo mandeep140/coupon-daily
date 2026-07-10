@@ -25,7 +25,7 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      "script-src 'self' 'unsafe-inline'",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com",
       "img-src 'self' data: https:",
@@ -36,13 +36,41 @@ const securityHeaders = [
 ];
 
 const nextConfig = {
+  async redirects() {
+    return [
+      // 301 redirect: /pw-discount-code → /pw-coupon-code (duplicate content fix)
+      {
+        source: "/pw-discount-code",
+        destination: "/pw-coupon-code",
+        permanent: true,
+      },
+      // Normalise trailing slash variants
+      {
+        source: "/pw-coupon-code/",
+        destination: "/pw-coupon-code",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
         source: "/(.*)",
         headers: securityHeaders,
       },
+      // Cache static assets aggressively
+      {
+        source: "/og-image.png",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        ],
+      },
     ];
+  },
+  images: {
+    formats: ["image/avif", "image/webp"],
+    deviceSizes: [390, 640, 768, 1024, 1200],
+    imageSizes: [32, 64, 96, 128, 256],
   },
 };
 

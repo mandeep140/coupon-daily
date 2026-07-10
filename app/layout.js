@@ -8,10 +8,11 @@ const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
   display: "swap",
+  preload: true,
 });
 
 export const metadata = {
-  metadataBase: new URL("https://www.coupondaily.in/"),
+  metadataBase: new URL("https://www.coupondaily.in"),
   title: {
     default: "PW Coupon Code 2026 – Physics Wallah Coupon | Priyanshu PW",
     template: "%s | Priyanshu PW – India's #1 PW Campus Ambassador",
@@ -50,45 +51,6 @@ export const metadata = {
     "pw new coupon code",
     "pw 500 coupon code",
     "physics wallah discount coupon code",
-    "pw ca coupon code",
-    "pw onlyias coupon code",
-    "pw jee batch coupon code",
-    "pw uday batch coupon code",
-    "pw iit jam coupon code",
-    "pw csir net coupon code",
-    "pw bpsc coupon code",
-    "pw ugc net coupon code",
-    "ssc wallah coupon code",
-    "mba wallah coupon code",
-    "pw mba coupon code",
-    "pw coupon code neet",
-    "pw gate batch coupon code",
-    "coupon for physics wallah",
-    "banking wallah coupon code",
-    "physics wallah batch coupon code",
-    "physics wallah promo code",
-    "pw wallah coupon code",
-    "discount code for pw",
-    "pw ssc coupon code",
-    "pw coupon code 300 off",
-    "latest pw coupon code",
-    "pw coupon code jee",
-    "pw banking coupon code",
-    "pw clat coupon code",
-    "pw power batch coupon code",
-    "pw coupon code for jee",
-    "pw coupon code gate",
-    "pw gate course coupon code",
-    "pw ca wallah coupon code",
-    "pw coupon code upsc",
-    "pw gate wallah coupon code",
-    "pw coupon code 1500 off",
-    "pw mba wallah coupon code",
-    "pw coupon code for upsc",
-    "pw coupon code new",
-    "pw coupon code ssc",
-    "pw railway coupon code",
-    "pw iit jee coupon code",
     "PW campus ambassador",
     "PW campus ambassador IIT Patna",
     "Priyanshu PW",
@@ -107,7 +69,7 @@ export const metadata = {
   ],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   creator: "Priyanshu Shekhar",
-  publisher: "Priyanshu PW",
+  publisher: "CouponDaily",
   category: "Education",
   icons: {
     icon: "/logo.png",
@@ -117,17 +79,17 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://www.coupondaily.in/",
-    siteName: "Priyanshu PW – PW Coupon Codes 2026",
+    url: "https://www.coupondaily.in",
+    siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW Coupon Code 2026 – Physics Wallah Coupon | Priyanshu PW",
     description:
       "PW Coupon Code 2026: Get Physics Wallah coupon codes upto ₹5000 OFF on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. Verified by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna.",
     images: [
       {
-        url: "/logo.png",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "PW Coupon Code 2026 – Priyanshu PW Campus Ambassador IIT Patna",
+        alt: "CouponDaily – PW Coupon Code 2026 – Save Up To ₹5000 on Physics Wallah",
       },
     ],
   },
@@ -136,7 +98,7 @@ export const metadata = {
     title: "PW Coupon Code 2026 – Physics Wallah Coupon",
     description:
       "Get Physics Wallah coupon codes upto ₹5000 OFF. Verified by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna. Updated daily!",
-    images: ["/logo.png"],
+    images: ["/og-image.png"],
   },
   robots: {
     index: true,
@@ -150,15 +112,20 @@ export const metadata = {
     },
   },
   alternates: {
-    canonical: "https://www.coupondaily.in/",
+    canonical: "https://www.coupondaily.in",
+    languages: {
+      "en-IN": "https://www.coupondaily.in",
+    },
   },
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en-IN" className={inter.variable}>
       <head>
         <meta name="google-site-verification" content="hNBkaQckF8aTXyFe45mLUIPi8Kpe4caz3og19JcGLxo" />
+        <meta name="theme-color" content="#F8C400" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
       </head>
       <body>
         <SiteHeader />

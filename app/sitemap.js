@@ -3,14 +3,15 @@ export default function sitemap() {
   const lastModified = new Date().toISOString();
 
   return [
+    // Tier 1: Highest priority
     {
       url: baseUrl,
       lastModified,
       changeFrequency: "daily",
       priority: 1.0,
       images: [
+        `${baseUrl}/og-image.png`,
         `${baseUrl}/priyanshu.jpg`,
-        `${baseUrl}/logo.png`,
       ],
     },
     {
@@ -18,31 +19,21 @@ export default function sitemap() {
       lastModified,
       changeFrequency: "daily",
       priority: 0.95,
+      images: [`${baseUrl}/og-image.png`],
     },
     {
       url: `${baseUrl}/coupons`,
       lastModified,
       changeFrequency: "daily",
-      priority: 0.9,
+      priority: 0.90,
     },
     {
       url: `${baseUrl}/pw-ambassador-code`,
       lastModified,
       changeFrequency: "weekly",
-      priority: 0.9,
+      priority: 0.90,
     },
-    {
-      url: `${baseUrl}/pw-discount-code`,
-      lastModified,
-      changeFrequency: "weekly",
-      priority: 0.88,
-    },
-    {
-      url: `${baseUrl}/physics-wallah-coupon-code`,
-      lastModified,
-      changeFrequency: "weekly",
-      priority: 0.87,
-    },
+    // Tier 2: Exam-specific pages
     {
       url: `${baseUrl}/pw-jee-coupon-code`,
       lastModified,
@@ -85,17 +76,31 @@ export default function sitemap() {
       changeFrequency: "weekly",
       priority: 0.82,
     },
+    // Tier 3: Physics Wallah brand pages
+    {
+      url: `${baseUrl}/physics-wallah-coupon-code`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.87,
+    },
+    // Tier 4: Guides and informational
     {
       url: `${baseUrl}/how-to-use-pw-coupon-code`,
       lastModified,
       changeFrequency: "monthly",
-      priority: 0.75,
+      priority: 0.80,
+    },
+    {
+      url: `${baseUrl}/how-we-verify`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.72,
     },
     {
       url: `${baseUrl}/courses`,
       lastModified,
       changeFrequency: "weekly",
-      priority: 0.7,
+      priority: 0.70,
     },
     {
       url: `${baseUrl}/resources`,
@@ -103,15 +108,34 @@ export default function sitemap() {
       changeFrequency: "weekly",
       priority: 0.65,
     },
+    // Tier 5: About and trust pages
     {
       url: `${baseUrl}/about`,
       lastModified,
       changeFrequency: "monthly",
-      priority: 0.6,
+      priority: 0.65,
       images: [
         `${baseUrl}/priyanshu.jpg`,
         ...Array.from({ length: 6 }, (_, i) => `${baseUrl}/photos/${i + 1}.png`),
       ],
+    },
+    {
+      url: `${baseUrl}/editorial-policy`,
+      lastModified,
+      changeFrequency: "yearly",
+      priority: 0.50,
+    },
+    {
+      url: `${baseUrl}/affiliate-disclosure`,
+      lastModified,
+      changeFrequency: "yearly",
+      priority: 0.45,
+    },
+    {
+      url: `${baseUrl}/privacy-policy`,
+      lastModified,
+      changeFrequency: "yearly",
+      priority: 0.40,
     },
   ];
 }

@@ -158,6 +158,7 @@ export default function HomeContent() {
                 alt="Priyanshu Shekhar – India's #1 PW Campus Ambassador, IIT Patna"
                 width={120}
                 height={120}
+                priority
                 style={{ width: "100%", height: "100%", objectFit: "cover" }}
               />
             </div>
@@ -312,8 +313,37 @@ export default function HomeContent() {
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
-              Finding the Right Batch and Discount
+              PW Coupon Code Discount Structure
             </h3>
+            <p style={{ marginBottom: 12 }}>
+              The code <strong>5233SHIK</strong> works on a tiered discount model. The more expensive your course, the more you save. Here is the exact discount structure:
+            </p>
+            <div style={{ overflowX: "auto", marginBottom: 16 }}>
+              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }} aria-label="PW coupon code discount tiers">
+                <thead>
+                  <tr style={{ background: "var(--pw-yellow-light)", borderBottom: "2px solid var(--pw-yellow)" }}>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Order Value</th>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Discount</th>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Applicable Batches</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    { order: "Any order", discount: "₹150 OFF", batches: "All PW courses (minimum discount)" },
+                    { order: "Above ₹1,999", discount: "₹200 OFF", batches: "Foundation, Skill, Banking, SSC batches" },
+                    { order: "Above ₹2,999", discount: "₹300 OFF", batches: "Mid-range JEE, NEET, GATE batches" },
+                    { order: "Above ₹4,999", discount: "₹500 OFF", batches: "Lakshya JEE, GATE Wallah, PW OnlyIAS UPSC" },
+                    { order: "Premium batches", discount: "Up to ₹5,000 OFF", batches: "Select long-term premium programs" },
+                  ].map((row, i) => (
+                    <tr key={i} style={{ borderBottom: "1px solid var(--border)", background: i % 2 === 0 ? "var(--bg-white)" : "var(--bg-light)" }}>
+                      <td style={{ padding: "10px 14px", color: "var(--text-primary)", fontWeight: 600 }}>{row.order}</td>
+                      <td style={{ padding: "10px 14px", color: "var(--success)", fontWeight: 700 }}>{row.discount}</td>
+                      <td style={{ padding: "10px 14px", color: "var(--text-secondary)" }}>{row.batches}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
             <p style={{ marginBottom: 16 }}>
               Whether you&apos;re an engineering aspirant aiming for the IITs or a medical hopeful preparing for NEET, finding the right batch is crucial. For instance, class 11 and 12 students typically enroll in the Arjuna and Lakshya batches. If you are targeting engineering, make sure to check out our dedicated <Link href="/pw-jee-coupon-code" style={{ fontWeight: 600, textDecoration: "underline", color: "inherit" }}>PW JEE coupon code</Link> page to secure the best price for your preparation journey. Similarly, future doctors can find maximum savings for their batches on our <Link href="/pw-neet-coupon-code" style={{ fontWeight: 600, textDecoration: "underline", color: "inherit" }}>PW NEET coupon code</Link> guide.
             </p>
