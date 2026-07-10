@@ -4,24 +4,24 @@ import FaqAccordion from "./FaqAccordion";
 import CopyCouponButton from "./CopyCouponButton";
 
 const { ambassador, coupons } = data;
-const COUPON_CODE = "0031LEEL";
+const COUPON_CODE = "5233SHIK";
 
 const FAQS = [
   {
     q: "What is the Physics Wallah coupon code for 2026?",
-    a: "The Physics Wallah coupon code for 2026 is 0031LEEL, shared by Priyanshu Shekhar — India's #1 ranked PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live.",
+    a: "The Physics Wallah coupon code for 2026 is 5233SHIK, shared by Priyanshu Shekhar — India's #1 ranked PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live.",
   },
   {
     q: "Does the Physics Wallah coupon code work on all courses?",
-    a: "Yes. The code 0031LEEL is a universal Physics Wallah coupon code that works on every course and batch on pw.live — including JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation, and Skill courses.",
+    a: "Yes. The code 5233SHIK is a universal Physics Wallah coupon code that works on every course and batch on pw.live — including JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation, and Skill courses.",
   },
   {
     q: "Is there a Physics Wallah coupon code for JEE 2026?",
-    a: "Yes. The code 0031LEEL works on all JEE batches on Physics Wallah — Lakshya JEE, Arjuna JEE, Power Batch, and dropper batches. Apply it at checkout on pw.live.",
+    a: "Yes. The code 5233SHIK works on all JEE batches on Physics Wallah — Lakshya JEE, Arjuna JEE, Power Batch, and dropper batches. Apply it at checkout on pw.live.",
   },
   {
     q: "Is there a Physics Wallah coupon code for NEET 2026?",
-    a: "Yes. Code 0031LEEL also works on all NEET batches — Lakshya NEET, Arjuna NEET, Yakeen NEET, and Power Batch NEET.",
+    a: "Yes. Code 5233SHIK also works on all NEET batches — Lakshya NEET, Arjuna NEET, Yakeen NEET, and Power Batch NEET.",
   },
   {
     q: "How much discount does the Physics Wallah coupon code give?",
@@ -29,11 +29,11 @@ const FAQS = [
   },
   {
     q: "Where do I apply the Physics Wallah coupon code?",
-    a: "On the checkout page at pw.live, after selecting your batch. Look for the Coupon Code or Have a Code? field, type 0031LEEL, and click Apply.",
+    a: "On the checkout page at pw.live, after selecting your batch. Look for the Coupon Code or Have a Code? field, type 5233SHIK, and click Apply.",
   },
   {
     q: "Is Priyanshu an official Physics Wallah ambassador?",
-    a: "Yes. Priyanshu Shekhar is an officially appointed Physics Wallah campus ambassador and India's #1 ranked ambassador. His code 0031LEEL is part of PW's official campus ambassador program.",
+    a: "Yes. Priyanshu Shekhar is an officially appointed Physics Wallah campus ambassador and India's #1 ranked ambassador. His code 5233SHIK is part of PW's official campus ambassador program.",
   },
 ];
 
@@ -68,7 +68,7 @@ export default function PhysicsWallahCouponCodeContent() {
               Physics Wallah Coupon Code 2026 — Get Upto ₹5000 Off on All PW Courses
             </h1>
             <p className="hero-subtext">
-              The most trusted Physics Wallah coupon code is <strong>0031LEEL</strong> — shared by Priyanshu Shekhar, India&apos;s #1 PW campus ambassador from IIT Patna. Valid for JEE, NEET, GATE, UPSC, SSC, Foundation, Skill and every other batch on pw.live. Updated: {new Date().toLocaleDateString("en-IN", { month: "long", year: "numeric" })}.
+              The most trusted Physics Wallah coupon code is <strong>5233SHIK</strong> — shared by Priyanshu Shekhar, India&apos;s #1 PW campus ambassador from IIT Patna. Valid for JEE, NEET, GATE, UPSC, SSC, Foundation, Skill and every other batch on pw.live. Updated: {new Date().toLocaleDateString("en-IN", { month: "long", year: "numeric" })}.
             </p>
           </div>
 
@@ -115,7 +115,7 @@ export default function PhysicsWallahCouponCodeContent() {
               Physics Wallah (PW) is India&apos;s leading ed-tech platform, founded by Alakh Pandey, offering affordable online education for JEE, NEET, GATE, UPSC, SSC, and a wide range of professional skill courses. With 5 crore+ learners, PW is one of India&apos;s most trusted educational brands.
             </p>
             <p style={{ marginBottom: 14 }}>
-              While PW courses are already affordable compared to offline coaching, using a Physics Wallah coupon code reduces the price further — by ₹150 to ₹5000 depending on the course. The code 0031LEEL from Priyanshu is the most widely used and verified PW coupon code in 2026.
+              While PW courses are already affordable compared to offline coaching, using a Physics Wallah coupon code reduces the price further — by ₹150 to ₹5000 depending on the course. The code 5233SHIK from Priyanshu is the most widely used and verified PW coupon code in 2026.
             </p>
             <p>
               Priyanshu Shekhar — a student at IIT Patna — is India&apos;s #1 officially ranked PW campus ambassador. He has helped over 50,000 students enrol in PW courses with this coupon, saving a combined ₹2.5 crore in course fees.
@@ -199,7 +199,7 @@ export default function PhysicsWallahCouponCodeContent() {
             Use Your Physics Wallah Coupon Code Now
           </h2>
           <p style={{ fontSize: 15, opacity: 0.85, marginBottom: 24 }}>
-            Code <strong>0031LEEL</strong> — valid on all PW batches through December 2026.
+            Code <strong>5233SHIK</strong> — valid on all PW batches through December 2026.
           </p>
           <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
             <a href="https://pw.live" target="_blank" rel="noopener noreferrer" className="btn-primary" id="pw-final-btn">
