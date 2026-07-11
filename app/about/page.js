@@ -50,7 +50,7 @@ const jsonLd = {
       inLanguage: "en-IN",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       datePublished: "2024-01-01",
-      dateModified: new Date().toISOString().split("T")[0],
+      dateModified: new Date().toISOString(),
     },
     {
       "@type": "Person",
