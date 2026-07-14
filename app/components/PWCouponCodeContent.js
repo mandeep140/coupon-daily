@@ -161,10 +161,6 @@ function CouponHero() {
             on All PW Courses
           </h1>
 
-          <p className="pw-blog-subtext">
-            Use coupon code <strong>5233SHIK</strong> by Priyanshu, India&apos;s number one PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. One code. All courses.
-          </p>
-
           <div className="pw-coupon-showcase">
             <div className="pw-coupon-showcase-label">Your PW Coupon Code</div>
             <div className="pw-coupon-showcase-code">{COUPON_CODE}</div>
@@ -180,6 +176,10 @@ function CouponHero() {
               Works on all PW batches including JEE, NEET, GATE, UPSC, SSC and more
             </div>
           </div>
+
+          <p className="pw-blog-subtext">
+            Use coupon code <strong>5233SHIK</strong> by Priyanshu, India&apos;s number one PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. One code. All courses.
+          </p>
 
           <div className="pw-blog-cta-row">
             <a
