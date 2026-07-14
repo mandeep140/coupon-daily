@@ -74,6 +74,11 @@ export default function HomeContent() {
             <h1 className="hero-h1">
               PW Coupon Code 2026 – Save Up to ₹5000 on PW Courses
             </h1>
+            <div className="hero-coupons-grid" aria-label="Latest PW coupon codes">
+              {coupons.slice(0, 4).map((coupon) => (
+                <HeroCouponCard key={coupon.id} coupon={coupon} />
+              ))}
+            </div>
             <p className="hero-subtext">
               Looking for the latest and verified PW Coupon Code 2026 to save big on your online coaching fees? You're in the right place. We bring you the most trusted and updated Physics Wallah promo codes that help students unlock massive discounts on top-selling batches, test series, and study materials.
             </p>
@@ -82,11 +87,6 @@ export default function HomeContent() {
             </p>
           </div>
 
-          <div className="hero-coupons-grid" aria-label="Latest PW coupon codes">
-            {coupons.slice(0, 4).map((coupon) => (
-              <HeroCouponCard key={coupon.id} coupon={coupon} />
-            ))}
-          </div>
 
           <div style={{ padding: "16px 0 24px", textAlign: "center" }}>
             <p style={{ fontSize: 18, fontWeight: 600, color: "var(--text-primary)", marginBottom: 20 }}>
