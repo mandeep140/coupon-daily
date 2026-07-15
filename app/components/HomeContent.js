@@ -316,7 +316,7 @@ export default function HomeContent() {
               PW Coupon Code Discount Structure
             </h3>
             <p style={{ marginBottom: 12 }}>
-              The code <strong>5233SHIK</strong> works on a tiered discount model. The more expensive your course, the more you save. Here is the exact discount structure:
+              The code <strong>1662SOET</strong> works on a tiered discount model. The more expensive your course, the more you save. Here is the exact discount structure:
             </p>
             <div style={{ overflowX: "auto", marginBottom: 16 }}>
               <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }} aria-label="PW coupon code discount tiers">
@@ -367,7 +367,7 @@ export default function HomeContent() {
               Why Trust Us?
             </h3>
             <p>
-              As India&apos;s #1 PW Campus Ambassador and a student at IIT Patna, my goal is to ensure nobody overpays for their education. The codes provided here—like <strong>5233SHIK</strong>—are 100% verified, updated daily, and sourced directly from Physics Wallah. Just pick the course that aligns with your goals, apply the code, and focus entirely on your studies.
+              As India&apos;s #1 PW Campus Ambassador and a student at IIT Patna, my goal is to ensure nobody overpays for their education. The codes provided here—like <strong>1662SOET</strong>—are 100% verified, updated daily, and sourced directly from Physics Wallah. Just pick the course that aligns with your goals, apply the code, and focus entirely on your studies.
             </p>
           </div>
         </div>

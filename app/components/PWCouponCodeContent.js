@@ -5,7 +5,7 @@ import CopyCouponButton from "./CopyCouponButton";
 
 const { ambassador } = data;
 
-const COUPON_CODE = "5233SHIK";
+const COUPON_CODE = "1662SOET";
 
 const ALL_BATCHES = [
   { name: "Lakshya JEE 2026", category: "JEE", badge: "Best Seller", color: "blue" },
@@ -46,10 +46,10 @@ const BADGE_COLORS = {
 };
 
 const HOW_TO_STEPS = [
-  { step: 1, title: "Copy the Code", desc: "Click the Copy Code button to copy 5233SHIK to your clipboard." },
+  { step: 1, title: "Copy the Code", desc: "Click the Copy Code button to copy 1662SOET to your clipboard." },
   { step: 2, title: "Visit pw.live", desc: "Go to pw.live or open the Physics Wallah app on your phone." },
   { step: 3, title: "Select Your Batch", desc: "Choose the course or batch you want to enrol in." },
-  { step: 4, title: "Apply at Checkout", desc: "Paste the code 5233SHIK in the coupon field and click Apply." },
+  { step: 4, title: "Apply at Checkout", desc: "Paste the code 1662SOET in the coupon field and click Apply." },
   { step: 5, title: "Get Your Discount", desc: "Your discount of upto Rs. 5000 will be applied right away." },
 ];
 
@@ -68,7 +68,7 @@ PW coupon codes are completely free to use. There is no hidden charge, no regist
     heading: "PW campus ambassador Code Explained",
     content: `Physics Wallah runs an official campus ambassador Program where top students from colleges and universities across India are appointed as PW campus ambassadors. Each ambassador gets a unique coupon code to share with other students.
 
-Priyanshu Shekhar is ranked number one in this program across all of India. Physics Wallah has officially recognised him as the top-performing ambassador in the country. His coupon code, 5233SHIK, is a universal code that works on every course and batch listed on pw.live.
+Priyanshu Shekhar is ranked number one in this program across all of India. Physics Wallah has officially recognised him as the top-performing ambassador in the country. His coupon code, 1662SOET, is a universal code that works on every course and batch listed on pw.live.
 
 Most coupon codes you come across online are either expired, limited to one specific batch, or completely fake. Priyanshu's code is directly issued by Physics Wallah and stays active throughout the year.`,
   },
@@ -83,17 +83,17 @@ He is also available on WhatsApp for anyone who needs help picking the right cou
   },
   {
     id: "universal-code",
-    heading: "Why 5233SHIK is a Universal PW Coupon Code",
-    content: `The code 5233SHIK works across every category of PW courses on pw.live. It does not matter whether you are preparing for JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation, or any Skill Development course. This one code applies to all of them.
+    heading: "Why 1662SOET is a Universal PW Coupon Code",
+    content: `The code 1662SOET works across every category of PW courses on pw.live. It does not matter whether you are preparing for JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation, or any Skill Development course. This one code applies to all of them.
 
-Most codes people find through random searches are either expired, tied to one specific batch, or simply do not exist. The code 5233SHIK is different because it comes directly from PW's official ambassador program, it works on all batches without any restriction, and it stays active and is updated when needed.
+Most codes people find through random searches are either expired, tied to one specific batch, or simply do not exist. The code 1662SOET is different because it comes directly from PW's official ambassador program, it works on all batches without any restriction, and it stays active and is updated when needed.
 
 If you are looking for the most reliable PW coupon code, this is the one to use.`,
   },
   {
     id: "discount-structure",
     heading: "How Much Discount Can You Get?",
-    content: `The coupon code 5233SHIK gives you a discount of upto Rs. 5000 on PW courses. The amount you save depends on the price of the course you are purchasing.
+    content: `The coupon code 1662SOET gives you a discount of upto Rs. 5000 on PW courses. The amount you save depends on the price of the course you are purchasing.
 
 Rs. 150 off on orders below Rs. 1999. Rs. 200 off on orders above Rs. 1999. Rs. 300 off on orders above Rs. 2999. Rs. 500 off on orders above Rs. 4999. Higher discounts are available on premium batches, going upto Rs. 5000.
 
@@ -104,15 +104,15 @@ So the more expensive the course, the more you save. For long-term batches like 
 const FAQ_DATA = [
   {
     q: "What is the PW coupon code for 2026?",
-    a: "The PW coupon code for 2026 is 5233SHIK by Priyanshu, who is India's number one PW campus ambassador. It gives upto Rs. 5000 off on all PW courses and batches.",
+    a: "The PW coupon code for 2026 is 1662SOET by Priyanshu, who is India's number one PW campus ambassador. It gives upto Rs. 5000 off on all PW courses and batches.",
   },
   {
-    q: "Is 5233SHIK applicable on all PW courses?",
-    a: "Yes. 5233SHIK is a universal PW coupon code that works on all Physics Wallah batches including JEE, NEET, GATE, UPSC, SSC, Foundation, Skill, Banking, CA, MBA, and more.",
+    q: "Is 1662SOET applicable on all PW courses?",
+    a: "Yes. 1662SOET is a universal PW coupon code that works on all Physics Wallah batches including JEE, NEET, GATE, UPSC, SSC, Foundation, Skill, Banking, CA, MBA, and more.",
   },
   {
     q: "How do I apply a PW coupon code on pw.live?",
-    a: "Go to pw.live and select the batch you want. Proceed to the checkout page, enter the coupon code 5233SHIK in the promo code field, and click Apply. The discount gets applied immediately.",
+    a: "Go to pw.live and select the batch you want. Proceed to the checkout page, enter the coupon code 1662SOET in the promo code field, and click Apply. The discount gets applied immediately.",
   },
   {
     q: "Is Priyanshu's PW coupon code genuine?",
@@ -128,7 +128,7 @@ const FAQ_DATA = [
   },
   {
     q: "How often is the PW coupon code updated?",
-    a: "The code 5233SHIK is active throughout 2026. If Physics Wallah makes any changes, Priyanshu updates the code on this website right away. You can also message him on WhatsApp to get the latest working code.",
+    a: "The code 1662SOET is active throughout 2026. If Physics Wallah makes any changes, Priyanshu updates the code on this website right away. You can also message him on WhatsApp to get the latest working code.",
   },
 ];
 
@@ -178,7 +178,7 @@ function CouponHero() {
           </div>
 
           <p className="pw-blog-subtext">
-            Use coupon code <strong>5233SHIK</strong> by Priyanshu, India&apos;s number one PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. One code. All courses.
+            Use coupon code <strong>1662SOET</strong> by Priyanshu, India&apos;s number one PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. One code. All courses.
           </p>
 
           <div className="pw-blog-cta-row">
@@ -282,9 +282,9 @@ export default function PWCouponCodeContent() {
           </section>
 
           <section id="pw-coupon-code-applicable-batches" className="pw-blog-section section-border">
-            <h2 className="pw-blog-section-heading">All PW Batches Where 5233SHIK Works</h2>
+            <h2 className="pw-blog-section-heading">All PW Batches Where 1662SOET Works</h2>
             <p className="pw-blog-section-intro">
-              The PW coupon code <strong>5233SHIK</strong> is a universal code. It works on every batch and course on Physics Wallah. Below is the full list of batches where you can apply this code.
+              The PW coupon code <strong>1662SOET</strong> is a universal code. It works on every batch and course on Physics Wallah. Below is the full list of batches where you can apply this code.
             </p>
 
             <div className="pw-batches-grid">
@@ -308,7 +308,7 @@ export default function PWCouponCodeContent() {
             </div>
 
             <div className="pw-batches-note">
-              <strong>Note:</strong> This list covers the most popular batches. The coupon code 5233SHIK works on all batches on pw.live, including any new ones added later. If your batch is not listed here, the code still works. You can message Priyanshu on WhatsApp to confirm.
+              <strong>Note:</strong> This list covers the most popular batches. The coupon code 1662SOET works on all batches on pw.live, including any new ones added later. If your batch is not listed here, the code still works. You can message Priyanshu on WhatsApp to confirm.
             </div>
           </section>
 

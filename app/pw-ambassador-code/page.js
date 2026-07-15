@@ -3,7 +3,7 @@ import PWAmbassadorCodeContent from "../components/PWAmbassadorCodeContent";
 export const metadata = {
   title: "PW Ambassador Code 2026 – Official PW Campus Ambassador Code | Priyanshu",
   description:
-    "Get the official PW ambassador code 5233SHIK by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Save ₹150 to ₹500 on all Physics Wallah courses. 100% verified, works on all batches.",
+    "Get the official PW ambassador code 1662SOET by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Save ₹150 to ₹500 on all Physics Wallah courses. 100% verified, works on all batches.",
   keywords: [
     "PW ambassador code",
     "PW campus ambassador code",
@@ -27,7 +27,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW Ambassador Code 2026 – Official Code by India's #1 PW Campus Ambassador",
     description:
-      "Get PW ambassador code 5233SHIK by Priyanshu – India's #1 PW campus ambassador from IIT Patna. ₹150–₹500 off on all Physics Wallah batches.",
+      "Get PW ambassador code 1662SOET by Priyanshu – India's #1 PW campus ambassador from IIT Patna. ₹150–₹500 off on all Physics Wallah batches.",
     images: [
       {
         url: "/priyanshu.jpg",
@@ -41,7 +41,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "PW Ambassador Code 2026 – Official PW Campus Ambassador Code",
     description:
-      "Get PW ambassador code 5233SHIK by Priyanshu – India's #1 PW campus ambassador. ₹150–₹500 off on all PW batches.",
+      "Get PW ambassador code 1662SOET by Priyanshu – India's #1 PW campus ambassador. ₹150–₹500 off on all PW batches.",
     images: ["/priyanshu.jpg"],
   },
 };
@@ -55,7 +55,7 @@ const jsonLd = {
       url: "https://www.coupondaily.in/pw-ambassador-code",
       name: "PW Ambassador Code 2026 – Official PW Campus Ambassador Code",
       description:
-        "Official PW campus ambassador code 5233SHIK by Priyanshu Shekhar, India's #1 PW campus ambassador from IIT Patna. Works on all Physics Wallah batches.",
+        "Official PW campus ambassador code 1662SOET by Priyanshu Shekhar, India's #1 PW campus ambassador from IIT Patna. Works on all Physics Wallah batches.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -74,10 +74,10 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-ambassador-code#coupon",
-      name: "PW Ambassador Code 5233SHIK – Official Campus Ambassador Code",
+      name: "PW Ambassador Code 1662SOET – Official Campus Ambassador Code",
       description:
         "Official PW campus ambassador code by Priyanshu Shekhar, India's #1 PW campus ambassador. Gives ₹150 to ₹500 off on all Physics Wallah courses on pw.live.",
-      discountCode: "5233SHIK",
+      discountCode: "1662SOET",
       url: "https://www.coupondaily.in/pw-ambassador-code",
       validThrough: "2026-12-31",
       offeredBy: {
@@ -104,7 +104,7 @@ const jsonLd = {
           name: "What is Priyanshu's PW ambassador code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Priyanshu's official PW ambassador code is 5233SHIK. He is India's #1 ranked PW campus ambassador, appointed directly by Physics Wallah.",
+            text: "Priyanshu's official PW ambassador code is 1662SOET. He is India's #1 ranked PW campus ambassador, appointed directly by Physics Wallah.",
           },
         },
         {
@@ -112,7 +112,7 @@ const jsonLd = {
           name: "Does the PW ambassador code work on all batches?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. The code 5233SHIK is a universal PW ambassador code that works on all batches on pw.live including JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation and Skill courses.",
+            text: "Yes. The code 1662SOET is a universal PW ambassador code that works on all batches on pw.live including JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation and Skill courses.",
           },
         },
       ],
