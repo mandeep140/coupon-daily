@@ -311,6 +311,54 @@ export default function HomeContent() {
             <p style={{ marginBottom: 16 }}>
               Preparing for competitive exams in India is a tough grind, and the last thing you should worry about is the cost of quality coaching. Physics Wallah (PW) has already revolutionized the ed-tech space with affordable pricing, but did you know you can reduce these costs even further? By using an official PW coupon code during checkout, you can unlock instant discounts on almost every batch available on the platform.
             </p>
+            <p style={{ marginBottom: 16 }}>
+              All coupon codes listed here are manually verified and work on both the Physics Wallah App and the official website. Instead of paying the full course fee, apply the latest PW referral and promo codes during checkout and enjoy affordable, high-quality education from India's leading ed-tech platform.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              How to Apply a PW Coupon Code in 2026
+            </h3>
+            <p style={{ marginBottom: 12 }}>
+              Applying a Physics Wallah coupon code is simple and takes only a few minutes. Follow these easy steps to activate your discount and get the best price on your favorite PW course or batch.
+            </p>
+            <ol style={{ paddingLeft: 20, marginBottom: 16, display: "flex", flexDirection: "column", gap: "8px" }}>
+              <li>Open the official <strong>Physics Wallah app</strong> or visit the official <strong>pw.live</strong> website.</li>
+              <li>Browse and select your preferred course or batch, such as NEET, JEE, UPSC, SSC, Banking, GATE, CA, CS, or CUET preparation programs.</li>
+              <li>Click on the <strong>"Buy Now"</strong> or <strong>"Enroll Now"</strong> button to continue to the checkout page.</li>
+              <li>On the payment screen, locate the <strong>"Apply Coupon"</strong> or <strong>"Have a Coupon Code?"</strong> section.</li>
+              <li>Copy a verified PW promo code such as <strong>1662SOET</strong> from our website.</li>
+              <li>Paste the coupon code into the discount box and click on the <strong>"Apply"</strong> button.</li>
+              <li>Once the coupon is successfully applied, the discounted amount will automatically appear in the final course price.</li>
+              <li>Complete the payment process and enjoy instant savings on your Physics Wallah course enrollment.</li>
+            </ol>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              Valid Offers for NEET, JEE, and UPSC Aspirants
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              Our comprehensive list covers every major stream for the academic year 2026. Aspirants targeting NEET and JEE can slash their batch fees significantly by applying the code <strong>1662SOET</strong>. Whether you are aiming for engineering through Lakshya JEE and Arjuna JEE, or preparing for medical entrance with Lakshya NEET and Arjuna NEET, this universal code ensures you never pay full price. We also provide high-value savings for UPSC and State PCS aspirants, making India's best administrative preparation more affordable.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              Discounts on GATE, CSIR NET, UGC NET, and IIT JAM
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              For students focusing on higher education and technical careers, we offer verified codes. Use <strong>1662SOET</strong> for GATE preparation to unlock massive savings. Additionally, the code works perfectly for CSIR NET, UGC NET, and IIT JAM, helping you start your journey toward a professorship or research career with a huge financial advantage.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              Offers for MBA, Law, CA, and CS Students
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              Physics Wallah is now a leader in professional courses. Use the ambassador code to get the highest discount on MBA, CAT, GMAT, and IPMAT batches. Law aspirants preparing for CLAT can also reduce their enrollment fees. For commerce students pursuing CA and CS, the code <strong>1662SOET</strong> provides an instant price drop, ensuring you get the best ROI on your education.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              Savings on School, Govt Exams, and PW Store
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              Don't pay full price for government job preparation. Use our special PW Coupon Code for Banking, SSC, Railways, Teaching, NDA, and All Govt Exams. We also cover specialized technical roles, including AE/JE, JAIIB, CAIIB, and Judiciary exams. Furthermore, if you are purchasing study materials, books, or modules at the PW Store, or looking for offline admissions at PW Vidyapeeth, you can leverage our codes to grab substantial rebates on center fees and materials.
+            </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
               PW Coupon Code Discount Structure
@@ -344,30 +392,12 @@ export default function HomeContent() {
                 </tbody>
               </table>
             </div>
-            <p style={{ marginBottom: 16 }}>
-              Whether you&apos;re an engineering aspirant aiming for the IITs or a medical hopeful preparing for NEET, finding the right batch is crucial. For instance, class 11 and 12 students typically enroll in the Arjuna and Lakshya batches. If you are targeting engineering, make sure to check out our dedicated <Link href="/pw-jee-coupon-code" style={{ fontWeight: 600, textDecoration: "underline", color: "inherit" }}>PW JEE coupon code</Link> page to secure the best price for your preparation journey. Similarly, future doctors can find maximum savings for their batches on our <Link href="/pw-neet-coupon-code" style={{ fontWeight: 600, textDecoration: "underline", color: "inherit" }}>PW NEET coupon code</Link> guide.
-            </p>
-
-            <p style={{ marginBottom: 16 }}>
-              But PW isn&apos;t just about JEE and NEET anymore. If you prefer a traditional classroom environment, the Vidyapeeth offline centers offer incredible infrastructure and doubt-solving facilities. You can apply our <Link href="/pw-vidyapeeth-coupon-code" style={{ fontWeight: 600, textDecoration: "underline", color: "inherit" }}>PW Vidyapeeth coupon code</Link> at the time of your offline admission to cut down on those center fees significantly.
-            </p>
-
-            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
-              Beyond Engineering and Medical
-            </h3>
-            <p style={{ marginBottom: 16 }}>
-              Physics Wallah has expanded its horizons to help graduates and professionals as well. If you are an engineering graduate looking to crack the GATE exam or secure a PSU job, the GATE Wallah batches are highly recommended. Don&apos;t forget to use a <Link href="/pw-gate-coupon-code" style={{ fontWeight: 600, textDecoration: "underline", color: "inherit" }}>PW GATE coupon code</Link> before making your payment.
-            </p>
-
-            <p style={{ marginBottom: 16 }}>
-              For civil services aspirants, the OnlyIAS collaboration brings top-tier UPSC coaching at unmatched prices. We track the latest <Link href="/pw-upsc-coupon-code" style={{ fontWeight: 600, textDecoration: "underline", color: "inherit" }}>PW UPSC coupon codes</Link> so you don&apos;t have to pay full price for these comprehensive programs. And if you&apos;re looking to upskill in tech, data science, or finance, the <Link href="/pw-skills-coupon-code" style={{ fontWeight: 600, textDecoration: "underline", color: "inherit" }}>PW Skills coupon code</Link> will help you access premium certification courses without breaking the bank.
-            </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
               Why Trust Us?
             </h3>
             <p>
-              As India&apos;s #1 PW Campus Ambassador and a student at IIT Patna, my goal is to ensure nobody overpays for their education. The codes provided here—like <strong>1662SOET</strong>—are 100% verified, updated daily, and sourced directly from Physics Wallah. Just pick the course that aligns with your goals, apply the code, and focus entirely on your studies.
+              As India's #1 PW Campus Ambassador and a student at IIT Patna, my goal is to ensure nobody overpays for their education. The codes provided here—like <strong>1662SOET</strong>—are 100% verified, updated daily, and sourced directly from Physics Wallah. Just pick the course that aligns with your goals, apply the code, and focus entirely on your studies.
             </p>
           </div>
         </div>
