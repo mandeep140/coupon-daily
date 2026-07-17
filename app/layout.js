@@ -3,7 +3,7 @@ import "./globals.css";
 import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/SiteFooter";
 import MobileNav from "./components/MobileNav";
-import { GoogleAnalytics } from "@next/third-parties/google";
+import Script from "next/script";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -127,6 +127,20 @@ export default function RootLayout({ children }) {
         <meta name="google-site-verification" content="hNBkaQckF8aTXyFe45mLUIPi8Kpe4caz3og19JcGLxo" />
         <meta name="theme-color" content="#F8C400" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+
+        <Script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-EW9D96EB4P"
+          strategy="afterInteractive"
+        />
+        <Script id="gtag" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-EW9D96EB4P');
+          `}
+        </Script>
       </head>
       <body>
         <SiteHeader />
@@ -135,7 +149,6 @@ export default function RootLayout({ children }) {
         </main>
         <SiteFooter />
         <MobileNav />
-        <GoogleAnalytics gaId="G-EW9D96EB4P" />
       </body>
     </html>
   );
