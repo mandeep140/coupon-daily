@@ -3,6 +3,7 @@ import "./globals.css";
 import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/SiteFooter";
 import MobileNav from "./components/MobileNav";
+import { GoogleAnalytics } from "@next/third-parties/google";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -134,6 +135,7 @@ export default function RootLayout({ children }) {
         </main>
         <SiteFooter />
         <MobileNav />
+        <GoogleAnalytics gaId="G-EW9D96EB4P" />
       </body>
     </html>
   );
