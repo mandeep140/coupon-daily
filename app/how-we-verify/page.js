@@ -130,7 +130,7 @@ const VERIFICATION_STEPS = [
     step: "Step 3",
     title: "Cross-Category Testing",
     icon: "📋",
-    desc: "For universal codes like 1662SOET, we test the code across multiple categories — at minimum JEE, NEET, and one other category (GATE or UPSC) — to confirm it is not restricted to a single batch or exam type.",
+    desc: "For universal codes like 8271WIBU, we test the code across multiple categories — at minimum JEE, NEET, and one other category (GATE or UPSC) — to confirm it is not restricted to a single batch or exam type.",
     detail: "Category-specific codes (e.g. a code that only works for GATE) are clearly labeled as such on the website.",
   },
   {
@@ -195,7 +195,7 @@ export default function HowWeVerifyPage() {
                 Most coupon websites do not verify the codes they publish. They collect codes from social media, other coupon sites, or bot-scraped sources — and publish them without ever testing whether they work. The result is that students waste time trying codes that expired months ago, are restricted to specific batches, or were never real to begin with.
               </p>
               <p>
-                CouponDaily is different because Priyanshu is an <strong>official PW Campus Ambassador</strong>. The coupon code 1662SOET is issued directly to him by Physics Wallah through the ambassador program. This means he is not guessing, searching, or compiling from third-party sources — the code comes from the same official source as Physics Wallah itself.
+                CouponDaily is different because Priyanshu is an <strong>official PW Campus Ambassador</strong>. The coupon code 8271WIBU is issued directly to him by Physics Wallah through the ambassador program. This means he is not guessing, searching, or compiling from third-party sources — the code comes from the same official source as Physics Wallah itself.
               </p>
             </div>
           </div>

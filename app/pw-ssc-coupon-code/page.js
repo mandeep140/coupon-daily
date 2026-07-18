@@ -2,14 +2,14 @@ import ExamCouponContent from "../components/ExamCouponContent";
 
 export const metadata = {
   title: "PW SSC Coupon Code 2026 – SSC Wallah Discount | Priyanshu",
-  description: "Get PW SSC coupon code 1662SOET by Priyanshu – India's #1 PW campus ambassador. Save ₹150–₹300 on SSC Wallah batches for CGL, CHSL, CPO & more. 100% verified.",
+  description: "Get PW SSC coupon code 8271WIBU by Priyanshu – India's #1 PW campus ambassador. Save ₹150–₹300 on SSC Wallah batches for CGL, CHSL, CPO & more. 100% verified.",
   keywords: ["PW SSC coupon code", "SSC Wallah coupon code", "ssc wallah discount code", "pw ssc batch coupon", "physics wallah SSC coupon", "SSC Wallah promo code"],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-ssc-coupon-code" },
   openGraph: {
     type: "article", locale: "en_IN", url: "https://www.coupondaily.in/pw-ssc-coupon-code",
     title: "PW SSC Coupon Code 2026 – Discount on SSC Wallah Batches",
-    description: "Use PW SSC coupon code 1662SOET by Priyanshu and save on SSC Wallah CGL, CHSL, CPO batches on pw.live.",
+    description: "Use PW SSC coupon code 8271WIBU by Priyanshu and save on SSC Wallah CGL, CHSL, CPO batches on pw.live.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW SSC Coupon Code" }],
   },
 };
@@ -37,8 +37,8 @@ const jsonLd = {
     },
     {
       "@type": "Coupon", "@id": "https://www.coupondaily.in/pw-ssc-coupon-code#coupon",
-      name: "PW SSC Coupon Code 1662SOET – Discount on SSC Wallah Batches",
-      discountCode: "1662SOET", url: "https://www.coupondaily.in/pw-ssc-coupon-code",
+      name: "PW SSC Coupon Code 8271WIBU – Discount on SSC Wallah Batches",
+      discountCode: "8271WIBU", url: "https://www.coupondaily.in/pw-ssc-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
@@ -52,11 +52,11 @@ export default function PWSscCouponCodePage() {
       <ExamCouponContent
         examName="SSC"
         h1="PW SSC Coupon Code 2026 – Discount on SSC Wallah CGL, CHSL & CPO Batches"
-        subtitle="Use PW SSC coupon code 1662SOET by Priyanshu – India's #1 PW campus ambassador – and save ₹150 to ₹300 on SSC Wallah batches for CGL, CHSL, CPO, MTS, GD and more on pw.live."
+        subtitle="Use PW SSC coupon code 8271WIBU by Priyanshu – India's #1 PW campus ambassador – and save ₹150 to ₹300 on SSC Wallah batches for CGL, CHSL, CPO, MTS, GD and more on pw.live."
         heroBadge="SSC Special"
         pwUrl="https://pw.live/study/batches/all/ssc"
         discountText="₹150–₹300 OFF on All SSC Wallah Batches"
-        introText={`SSC Wallah by Physics Wallah offers targeted preparation courses for the most popular SSC examinations — CGL, CHSL, CPO, MTS, and GD Constable. The batches combine live classes, recorded sessions, mock tests, and previous year paper analysis.\n\nApply PW SSC coupon code 1662SOET at checkout on pw.live to save ₹150 to ₹300 on any SSC Wallah batch. SSC courses are typically priced in the ₹1999–₹3999 range, so you can save ₹200 to ₹300 depending on which course you choose.\n\nMessage Priyanshu on WhatsApp if you need help choosing between SSC CGL and CHSL batches, or if you want a quick comparison of batch features.`}
+        introText={`SSC Wallah by Physics Wallah offers targeted preparation courses for the most popular SSC examinations — CGL, CHSL, CPO, MTS, and GD Constable. The batches combine live classes, recorded sessions, mock tests, and previous year paper analysis.\n\nApply PW SSC coupon code 8271WIBU at checkout on pw.live to save ₹150 to ₹300 on any SSC Wallah batch. SSC courses are typically priced in the ₹1999–₹3999 range, so you can save ₹200 to ₹300 depending on which course you choose.\n\nMessage Priyanshu on WhatsApp if you need help choosing between SSC CGL and CHSL batches, or if you want a quick comparison of batch features.`}
         batches={[
           { name: "SSC CGL 2026", category: "SSC Combined Graduate Level" },
           { name: "SSC CHSL 2026", category: "SSC Combined Higher Secondary Level" },
@@ -66,10 +66,10 @@ export default function PWSscCouponCodePage() {
           { name: "SSC JE 2026", category: "SSC Junior Engineer" },
         ]}
         faq={[
-          { q: "What is the PW SSC coupon code for 2026?", a: "The PW SSC coupon code for 2026 is 1662SOET by Priyanshu. It saves ₹150–₹300 on SSC Wallah CGL, CHSL, CPO and all other SSC batches on pw.live." },
-          { q: "Does 1662SOET work on SSC CGL batch?", a: "Yes. The code 1662SOET works on SSC CGL, CHSL, CPO, MTS, GD and all other SSC Wallah batches on pw.live." },
-          { q: "How much can I save on SSC Wallah with the coupon?", a: "SSC Wallah batches are typically priced between ₹1999 and ₹3999. Using code 1662SOET gives you ₹200–₹300 off depending on the batch price." },
-          { q: "Is SSC Wallah the same as Physics Wallah?", a: "SSC Wallah is Physics Wallah's dedicated SSC preparation brand. All courses are on pw.live and accept the same PW coupon code 1662SOET." },
+          { q: "What is the PW SSC coupon code for 2026?", a: "The PW SSC coupon code for 2026 is 8271WIBU by Priyanshu. It saves ₹150–₹300 on SSC Wallah CGL, CHSL, CPO and all other SSC batches on pw.live." },
+          { q: "Does 8271WIBU work on SSC CGL batch?", a: "Yes. The code 8271WIBU works on SSC CGL, CHSL, CPO, MTS, GD and all other SSC Wallah batches on pw.live." },
+          { q: "How much can I save on SSC Wallah with the coupon?", a: "SSC Wallah batches are typically priced between ₹1999 and ₹3999. Using code 8271WIBU gives you ₹200–₹300 off depending on the batch price." },
+          { q: "Is SSC Wallah the same as Physics Wallah?", a: "SSC Wallah is Physics Wallah's dedicated SSC preparation brand. All courses are on pw.live and accept the same PW coupon code 8271WIBU." },
         ]}
         relatedLinks={[
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS UPSC batch discounts" },
