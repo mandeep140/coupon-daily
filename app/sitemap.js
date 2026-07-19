@@ -137,5 +137,30 @@ export default function sitemap() {
       changeFrequency: "yearly",
       priority: 0.40,
     },
+    // Tier 6: Blog pages
+    {
+      url: `${baseUrl}/blog`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.80,
+    },
+    {
+      url: `${baseUrl}/blog/pw-coupon-code-kaise-use-kare-2026`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
+    {
+      url: `${baseUrl}/blog/physics-wallah-goat-sale-july-2026`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
+    {
+      url: `${baseUrl}/blog/5-ways-to-save-money-on-pw-courses`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
   ];
 }

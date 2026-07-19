@@ -10,6 +10,7 @@ const NAV_ITEMS = [
   { href: "/coupons", label: "All Coupons" },
   { href: "/pw-ambassador-code", label: "Ambassador Code" },
   { href: "/courses", label: "Courses" },
+  { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
 ];
 

@@ -23,6 +23,10 @@ export default function SiteFooter() {
   ];
 
   const guideLinks = [
+    { href: "/blog", label: "Blog" },
+    { href: "/blog/pw-coupon-code-kaise-use-kare-2026", label: "How to Use PW Coupon" },
+    { href: "/blog/physics-wallah-goat-sale-july-2026", label: "PW GOAT Sale 2026" },
+    { href: "/blog/5-ways-to-save-money-on-pw-courses", label: "5 Ways to Save" },
     { href: "/courses", label: "PW Courses" },
     { href: "/resources", label: "Free Resources" },
     { href: "/about", label: "About Priyanshu" },

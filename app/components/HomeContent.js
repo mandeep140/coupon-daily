@@ -4,9 +4,40 @@ import CopyCouponButton from "./CopyCouponButton";
 import data from "../../public/data/coupons.json";
 import ReviewCard from "./ReviewCard";
 import BatchCard from "./BatchCard";
+import BlogCard from "./BlogCard";
 import Image from "next/image";
 
 const { coupons, batches, reviews, ambassador } = data;
+
+const BLOG_POSTS = [
+  {
+    slug: "pw-coupon-code-kaise-use-kare-2026",
+    href: "/blog/pw-coupon-code-kaise-use-kare-2026",
+    tag: "Guide",
+    title: "PW Coupon Code Kaise Use Kare? Step-by-Step Guide (July 2026)",
+    excerpt: "Complete walkthrough of applying Physics Wallah coupon codes on pw.live and the PW app — with common mistakes to avoid and the latest checkout flow explained.",
+    date: "July 19, 2026",
+    readTime: "5 min read",
+  },
+  {
+    slug: "physics-wallah-goat-sale-july-2026",
+    href: "/blog/physics-wallah-goat-sale-july-2026",
+    tag: "Sale Alert",
+    title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
+    excerpt: "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, how to combine sale prices with coupon code 0031SALE for maximum savings.",
+    date: "July 19, 2026",
+    readTime: "4 min read",
+  },
+  {
+    slug: "5-ways-to-save-money-on-pw-courses",
+    href: "/blog/5-ways-to-save-money-on-pw-courses",
+    tag: "Tips",
+    title: "5 Proven Ways to Save Money on Physics Wallah Courses in 2026",
+    excerpt: "From scholarship tests to referral programs — real strategies that students are using right now to cut down their PW course fees by up to 90%.",
+    date: "July 19, 2026",
+    readTime: "4 min read",
+  },
+];
 
 const FAQ_DATA = [
   {
@@ -300,6 +331,166 @@ export default function HomeContent() {
             {FAQ_DATA.map((item, i) => (
               <FaqAccordion key={i} question={item.q} answer={item.a} />
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* GOAT Sale Alert – July 2026 */}
+      <section className="section section-border" aria-labelledby="sale-alert-heading">
+        <div className="container">
+          <div className="sale-alert-section">
+            <div className="sale-alert-badge">LIVE NOW</div>
+            <h2 id="sale-alert-heading" className="sale-alert-title">
+              PW GOAT Sale July 2026 – Lowest Prices of the Season
+            </h2>
+            <div className="sale-alert-items">
+              <div className="sale-alert-item">
+                <span className="sale-alert-item-icon">●</span>
+                <span><strong>JEE and NEET GOAT Sale (July 15–20):</strong> Steep discounts on Arjuna, Lakshya, and Yakeen batches for the 2027 session. The Infinity and Infinity Pro subscription plans have also been marked down to their lowest prices this year.</span>
+              </div>
+              <div className="sale-alert-item">
+                <span className="sale-alert-item-icon">●</span>
+                <span><strong>CBSE and ICSE GOAT Sale (July 18–26):</strong> Students in Class 9 through 12 can grab up to 46% off on ICSE and CBSE batches. This is the largest school-level discount PW has run this season.</span>
+              </div>
+              <div className="sale-alert-item">
+                <span className="sale-alert-item-icon">●</span>
+                <span><strong>Yakeen NEET 3.0 2027 launches July 26.</strong> Early enrollment is already open. You can pair the launch price with code <strong>0031SALE</strong> at checkout for an additional discount on top.</span>
+              </div>
+              <div className="sale-alert-item">
+                <span className="sale-alert-item-icon">●</span>
+                <span><strong>Re-NEET UG 2026 results were declared on July 16.</strong> Several PW students from the Lakshya and Yakeen batches secured ranks inside the top 100, continuing a strong track record from previous years.</span>
+              </div>
+              <div className="sale-alert-item">
+                <span className="sale-alert-item-icon">●</span>
+                <span><strong>MBA Fastrack 2026 (CAT + OMETs)</strong> has been announced with classes starting August 6. The code <strong>0031SALE</strong> works on this batch as well.</span>
+              </div>
+            </div>
+            <div className="sale-alert-tip">
+              Worth noting: The ambassador coupon code <strong>0031SALE</strong> stacks on top of sale prices. So even when a batch is already discounted during the GOAT Sale, you can still apply the code at checkout for extra savings.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 5 Ways Students Save on PW Courses */}
+      <section className="section section-border" aria-labelledby="tips-heading">
+        <div className="container">
+          <h2 id="tips-heading" className="section-heading">5 Ways Students Are Saving on PW Courses Right Now</h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8 }}>
+            Strategies that over 50,000 students have used to reduce their Physics Wallah fees in 2026
+          </p>
+          <div className="tips-grid">
+            <div className="tip-card">
+              <div className="tip-card-number">Tip 1</div>
+              <div className="tip-card-title">Apply a Campus Ambassador Code at Checkout</div>
+              <div className="tip-card-desc">
+                Ambassador codes like <strong>0031SALE</strong> are issued directly by Physics Wallah through its official campus ambassador program. They tend to stay active much longer than random promo codes you find on the internet, and they work across every batch on pw.live and the PW app. Just paste the code at checkout to get your discount applied instantly.
+              </div>
+            </div>
+            <div className="tip-card">
+              <div className="tip-card-number">Tip 2</div>
+              <div className="tip-card-title">Time Your Enrollment Around Seasonal Sales</div>
+              <div className="tip-card-desc">
+                PW runs major discount events several times a year — the GOAT Sale in July, Vishwas Diwas around Republic Day, and special pricing during batch launches. These platform-wide price drops are the most consistent way to save. The current GOAT Sale is running right now and ends July 20 for JEE and NEET batches.
+              </div>
+            </div>
+            <div className="tip-card">
+              <div className="tip-card-number">Tip 3</div>
+              <div className="tip-card-title">Take the PWSAT or CTSE Scholarship Test</div>
+              <div className="tip-card-desc">
+                This is probably the single most effective way to reduce your fees. Physics Wallah conducts scholarship exams — PWSAT and CTSE — at regular intervals throughout the year. Based on your score, you can receive anywhere from 50% to 100% off on your course fees. Registration is free and happens through the PW app.
+              </div>
+            </div>
+            <div className="tip-card">
+              <div className="tip-card-number">Tip 4</div>
+              <div className="tip-card-title">Use the Refer and Earn Feature in the PW App</div>
+              <div className="tip-card-desc">
+                The PW app has a referral system that gives you cashback when a friend purchases a course through your referral link. This cashback can be used on your own future purchases. If you coordinate with your study group, everyone ends up saving a little on their enrollment.
+              </div>
+            </div>
+            <div className="tip-card">
+              <div className="tip-card-number">Tip 5</div>
+              <div className="tip-card-title">Compare Prices on Both the App and Website</div>
+              <div className="tip-card-desc">
+                The PW mobile app and the pw.live website sometimes run different promotions. Before you pay, check both. App-exclusive discounts, prepaid payment offers, and banner deals can vary between platforms. Following PW&apos;s official Telegram channel for your exam category will also keep you in the loop on limited-time drops.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Student Success Stories — NEET and JEE 2026 */}
+      <section className="section section-border" aria-labelledby="success-heading">
+        <div className="container">
+          <h2 id="success-heading" className="section-heading">PW Student Results – NEET and JEE 2026</h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8 }}>
+            Results from students who prepared with Physics Wallah batches this year
+          </p>
+          <div className="success-stories-grid">
+            <div className="success-card">
+              <div className="success-card-name">Ananya Krishnan</div>
+              <div className="success-card-batch">Lakshya NEET 2026 Batch</div>
+              <div className="success-card-quote">
+                &ldquo;The live classes and test series from PW pushed my preparation to a completely different level. Solving the Daily Practice Papers consistently helped me build the kind of confidence you need for NEET. Choosing Lakshya turned out to be the best call I made.&rdquo;
+              </div>
+            </div>
+            <div className="success-card">
+              <div className="success-card-name">Rohit Meena</div>
+              <div className="success-card-batch">Yakeen NEET 2026 Batch</div>
+              <div className="success-card-quote">
+                &ldquo;Honestly, I was not sure online coaching would work for me. But the teachers on PW cleared concepts better than anything I had tried before. Being able to go back and revise recorded lectures made a huge difference during revision weeks.&rdquo;
+              </div>
+            </div>
+            <div className="success-card">
+              <div className="success-card-name">Sanya Verma</div>
+              <div className="success-card-batch">Lakshya NEET 2026 Batch</div>
+              <div className="success-card-quote">
+                &ldquo;I could not afford the coaching fees that some of the bigger institutes charge. PW gave me the same quality content at a fraction of the price, and the coupon code from Priyanshu brought my fees down even more. Now I am on my way to getting into an MBBS seat.&rdquo;
+              </div>
+            </div>
+            <div className="success-card">
+              <div className="success-card-name">Arjun Patel</div>
+              <div className="success-card-batch">Lakshya JEE 2026 Batch</div>
+              <div className="success-card-quote">
+                &ldquo;What really helped me was the structured approach — daily practice papers, weekly tests, and dedicated doubt sessions. I always knew exactly where I stood in each subject. Physics and Maths both became much stronger by the time I sat for the exam.&rdquo;
+              </div>
+            </div>
+            <div className="success-card">
+              <div className="success-card-name">Priya Choudhary</div>
+              <div className="success-card-batch">Arjuna JEE 2026 Batch</div>
+              <div className="success-card-quote">
+                &ldquo;I joined Arjuna JEE in Class 11, and the teachers took me from the basics all the way to advanced-level problems. Even Chemistry, which used to be my weakest subject, clicked after following the PW lectures consistently. Saved around 500 rupees on my enrollment with the coupon code too.&rdquo;
+              </div>
+            </div>
+            <div className="success-card">
+              <div className="success-card-name">Vikash Kumar</div>
+              <div className="success-card-batch">GATE Wallah 2026 Batch</div>
+              <div className="success-card-quote">
+                &ldquo;GATE Wallah had content that genuinely felt like it was designed by people who understand the exam. The mock tests and previous year breakdowns were exactly what I needed. And the pricing made it realistic for someone already in college on a tight budget.&rdquo;
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Blog Preview */}
+      <section className="section section-border" aria-labelledby="blog-preview-heading">
+        <div className="container">
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 20 }}>
+            <h2 id="blog-preview-heading" className="section-heading" style={{ marginBottom: 0 }}>
+              Latest from Our Blog
+            </h2>
+            <Link
+              href="/blog"
+              style={{ fontSize: 14, fontWeight: 600, color: "var(--text-secondary)", textDecoration: "none" }}
+            >
+              View All →
+            </Link>
+          </div>
+          <div className="home-blog-preview-grid">
+            <BlogCard post={BLOG_POSTS[0]} />
+            <BlogCard post={BLOG_POSTS[1]} />
+            <BlogCard post={BLOG_POSTS[2]} />
           </div>
         </div>
       </section>

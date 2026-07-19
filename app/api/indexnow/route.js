@@ -38,6 +38,10 @@ const DEFAULT_URLS = [
   `${BASE_URL}/editorial-policy`,
   `${BASE_URL}/affiliate-disclosure`,
   `${BASE_URL}/privacy-policy`,
+  `${BASE_URL}/blog`,
+  `${BASE_URL}/blog/pw-coupon-code-kaise-use-kare-2026`,
+  `${BASE_URL}/blog/physics-wallah-goat-sale-july-2026`,
+  `${BASE_URL}/blog/5-ways-to-save-money-on-pw-courses`,
 ];
 
 export async function POST(request) {
@@ -83,8 +87,8 @@ export async function POST(request) {
     const statusText = response.status === 200
       ? "Success"
       : response.status === 202
-      ? "Accepted"
-      : `HTTP ${response.status}`;
+        ? "Accepted"
+        : `HTTP ${response.status}`;
 
     return new Response(
       JSON.stringify({

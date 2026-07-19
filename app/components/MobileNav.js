@@ -7,7 +7,7 @@ const NAV_ITEMS = [
   { href: "/", label: "Home", icon: "⌂" },
   { href: "/pw-coupon-code", label: "Coupon", icon: "%" },
   { href: "/coupons", label: "Coupons", icon: "✂" },
-  { href: "/courses", label: "Courses", icon: "▶" },
+  { href: "/blog", label: "Blog", icon: "✎" },
   { href: "/about", label: "About", icon: "●" },
 ];
 
