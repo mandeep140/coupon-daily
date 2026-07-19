@@ -2,14 +2,14 @@ import ExamCouponContent from "../components/ExamCouponContent";
 
 export const metadata = {
   title: "PW UPSC Coupon Code 2026 – PW OnlyIAS Discount | Priyanshu",
-  description: "Get PW UPSC coupon code 8271WIBU by Priyanshu – India's #1 PW campus ambassador. Save ₹150–₹500 on PW OnlyIAS batches for UPSC Prelims & Mains. 100% verified.",
+  description: "Get PW UPSC coupon code 0031SALE by Priyanshu – India's #1 PW campus ambassador. Save ₹150–₹500 on PW OnlyIAS batches for UPSC Prelims & Mains. 100% verified.",
   keywords: ["PW UPSC coupon code", "PW OnlyIAS coupon code", "OnlyIAS discount code", "pw upsc batch coupon", "physics wallah UPSC coupon", "PW OnlyIAS promo code"],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-upsc-coupon-code" },
   openGraph: {
     type: "article", locale: "en_IN", url: "https://www.coupondaily.in/pw-upsc-coupon-code",
     title: "PW UPSC Coupon Code 2026 – Discount on PW OnlyIAS Batches",
-    description: "Use PW UPSC coupon code 8271WIBU by Priyanshu and save on PW OnlyIAS UPSC batches on pw.live.",
+    description: "Use PW UPSC coupon code 0031SALE by Priyanshu and save on PW OnlyIAS UPSC batches on pw.live.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW UPSC Coupon Code" }],
   },
 };
@@ -37,15 +37,15 @@ const jsonLd = {
     },
     {
       "@type": "Coupon", "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#coupon",
-      name: "PW UPSC Coupon Code 8271WIBU – Discount on PW OnlyIAS Batches",
-      discountCode: "8271WIBU", url: "https://www.coupondaily.in/pw-upsc-coupon-code",
+      name: "PW UPSC Coupon Code 0031SALE – Discount on PW OnlyIAS Batches",
+      discountCode: "0031SALE", url: "https://www.coupondaily.in/pw-upsc-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
     {
       "@type": "FAQPage", "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#faq",
       mainEntity: [
-        { "@type": "Question", name: "What is the PW OnlyIAS coupon code?", acceptedAnswer: { "@type": "Answer", text: "The PW OnlyIAS coupon code is 8271WIBU by Priyanshu. Apply it at checkout on pw.live to get ₹150–₹500 off on UPSC batches." } },
+        { "@type": "Question", name: "What is the PW OnlyIAS coupon code?", acceptedAnswer: { "@type": "Answer", text: "The PW OnlyIAS coupon code is 0031SALE by Priyanshu. Apply it at checkout on pw.live to get ₹150–₹500 off on UPSC batches." } },
       ],
     },
   ],
@@ -58,11 +58,11 @@ export default function PWUpscCouponCodePage() {
       <ExamCouponContent
         examName="UPSC"
         h1="PW UPSC Coupon Code 2026 – Discount on PW OnlyIAS Batches for UPSC CSE"
-        subtitle="Use PW UPSC coupon code 8271WIBU by Priyanshu – India's #1 PW campus ambassador – and save ₹150 to ₹500 on PW OnlyIAS UPSC batches for Prelims, Mains and optional subjects on pw.live."
+        subtitle="Use PW UPSC coupon code 0031SALE by Priyanshu – India's #1 PW campus ambassador – and save ₹150 to ₹500 on PW OnlyIAS UPSC batches for Prelims, Mains and optional subjects on pw.live."
         heroBadge="UPSC Special"
         pwUrl="https://pw.live/study/batches/all/upsc"
         discountText="₹200–₹500 OFF on All PW OnlyIAS Batches"
-        introText={`PW OnlyIAS is Physics Wallah's dedicated Civil Services preparation brand, offering comprehensive UPSC CSE batches that cover Prelims (GS + CSAT) and Mains (all GS papers, Essay, and optional subjects).\n\nApply PW UPSC coupon code 8271WIBU at checkout on pw.live to save ₹150 to ₹500 on any OnlyIAS batch. Most UPSC courses are priced above ₹4999, qualifying you for the maximum ₹500 discount.\n\nPriyanshu can help you pick the right UPSC batch based on your preparation stage — whether you're a fresh aspirant or attempting UPSC for the second or third time. Message him on WhatsApp before enrolling.`}
+        introText={`PW OnlyIAS is Physics Wallah's dedicated Civil Services preparation brand, offering comprehensive UPSC CSE batches that cover Prelims (GS + CSAT) and Mains (all GS papers, Essay, and optional subjects).\n\nApply PW UPSC coupon code 0031SALE at checkout on pw.live to save ₹150 to ₹500 on any OnlyIAS batch. Most UPSC courses are priced above ₹4999, qualifying you for the maximum ₹500 discount.\n\nPriyanshu can help you pick the right UPSC batch based on your preparation stage — whether you're a fresh aspirant or attempting UPSC for the second or third time. Message him on WhatsApp before enrolling.`}
         batches={[
           { name: "PW OnlyIAS UPSC CSE 2026", category: "Prelims + Mains | Complete Program" },
           { name: "PW OnlyIAS Prelims Only 2026", category: "GS + CSAT | Prelims-Focused" },
@@ -72,11 +72,11 @@ export default function PWUpscCouponCodePage() {
           { name: "PW OnlyIAS Optional – PSIR", category: "Political Science & IR | Mains" },
         ]}
         faq={[
-          { q: "What is the PW OnlyIAS coupon code for 2026?", a: "The PW OnlyIAS UPSC coupon code for 2026 is 8271WIBU by Priyanshu. It gives ₹150–₹500 off on all PW OnlyIAS UPSC batches on pw.live." },
-          { q: "Does 8271WIBU work on PW OnlyIAS Prelims batch?", a: "Yes. The code 8271WIBU works on PW OnlyIAS Prelims, Mains, complete program batches, and all optional subject courses." },
-          { q: "How much can I save on a PW OnlyIAS course?", a: "Most PW OnlyIAS courses are priced above ₹4999, so using code 8271WIBU saves ₹500 at checkout." },
-          { q: "Is PW OnlyIAS the same as Physics Wallah UPSC?", a: "Yes. PW OnlyIAS is Physics Wallah's official UPSC preparation brand. All courses are on pw.live and accept the same PW coupon code 8271WIBU." },
-          { q: "Can I use the UPSC coupon code on the app?", a: "Yes. Enter 8271WIBU in the coupon/promo field during checkout on pw.live or the PW mobile app." },
+          { q: "What is the PW OnlyIAS coupon code for 2026?", a: "The PW OnlyIAS UPSC coupon code for 2026 is 0031SALE by Priyanshu. It gives ₹150–₹500 off on all PW OnlyIAS UPSC batches on pw.live." },
+          { q: "Does 0031SALE work on PW OnlyIAS Prelims batch?", a: "Yes. The code 0031SALE works on PW OnlyIAS Prelims, Mains, complete program batches, and all optional subject courses." },
+          { q: "How much can I save on a PW OnlyIAS course?", a: "Most PW OnlyIAS courses are priced above ₹4999, so using code 0031SALE saves ₹500 at checkout." },
+          { q: "Is PW OnlyIAS the same as Physics Wallah UPSC?", a: "Yes. PW OnlyIAS is Physics Wallah's official UPSC preparation brand. All courses are on pw.live and accept the same PW coupon code 0031SALE." },
+          { q: "Can I use the UPSC coupon code on the app?", a: "Yes. Enter 0031SALE in the coupon/promo field during checkout on pw.live or the PW mobile app." },
         ]}
         relatedLinks={[
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "GATE Wallah batch discounts" },
