@@ -24,7 +24,7 @@ const BLOG_POSTS = [
     href: "/blog/physics-wallah-goat-sale-july-2026",
     tag: "Sale Alert",
     title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
-    excerpt: "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, how to combine sale prices with coupon code 0031SALE for maximum savings.",
+    excerpt: "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, how to combine sale prices with coupon code 5346BHAN for maximum savings.",
     date: "July 19, 2026",
     readTime: "4 min read",
   },
@@ -354,7 +354,7 @@ export default function HomeContent() {
               </div>
               <div className="sale-alert-item">
                 <span className="sale-alert-item-icon">●</span>
-                <span><strong>Yakeen NEET 3.0 2027 launches July 26.</strong> Early enrollment is already open. You can pair the launch price with code <strong>0031SALE</strong> at checkout for an additional discount on top.</span>
+                <span><strong>Yakeen NEET 3.0 2027 launches July 26.</strong> Early enrollment is already open. You can pair the launch price with code <strong>5346BHAN</strong> at checkout for an additional discount on top.</span>
               </div>
               <div className="sale-alert-item">
                 <span className="sale-alert-item-icon">●</span>
@@ -362,11 +362,11 @@ export default function HomeContent() {
               </div>
               <div className="sale-alert-item">
                 <span className="sale-alert-item-icon">●</span>
-                <span><strong>MBA Fastrack 2026 (CAT + OMETs)</strong> has been announced with classes starting August 6. The code <strong>0031SALE</strong> works on this batch as well.</span>
+                <span><strong>MBA Fastrack 2026 (CAT + OMETs)</strong> has been announced with classes starting August 6. The code <strong>5346BHAN</strong> works on this batch as well.</span>
               </div>
             </div>
             <div className="sale-alert-tip">
-              Worth noting: The ambassador coupon code <strong>0031SALE</strong> stacks on top of sale prices. So even when a batch is already discounted during the GOAT Sale, you can still apply the code at checkout for extra savings.
+              Worth noting: The ambassador coupon code <strong>5346BHAN</strong> stacks on top of sale prices. So even when a batch is already discounted during the GOAT Sale, you can still apply the code at checkout for extra savings.
             </div>
           </div>
         </div>
@@ -384,7 +384,7 @@ export default function HomeContent() {
               <div className="tip-card-number">Tip 1</div>
               <div className="tip-card-title">Apply a Campus Ambassador Code at Checkout</div>
               <div className="tip-card-desc">
-                Ambassador codes like <strong>0031SALE</strong> are issued directly by Physics Wallah through its official campus ambassador program. They tend to stay active much longer than random promo codes you find on the internet, and they work across every batch on pw.live and the PW app. Just paste the code at checkout to get your discount applied instantly.
+                Ambassador codes like <strong>5346BHAN</strong> are issued directly by Physics Wallah through its official campus ambassador program. They tend to stay active much longer than random promo codes you find on the internet, and they work across every batch on pw.live and the PW app. Just paste the code at checkout to get your discount applied instantly.
               </div>
             </div>
             <div className="tip-card">
@@ -517,7 +517,7 @@ export default function HomeContent() {
               <li>Browse and select your preferred course or batch, such as NEET, JEE, UPSC, SSC, Banking, GATE, CA, CS, or CUET preparation programs.</li>
               <li>Click on the <strong>"Buy Now"</strong> or <strong>"Enroll Now"</strong> button to continue to the checkout page.</li>
               <li>On the payment screen, locate the <strong>"Apply Coupon"</strong> or <strong>"Have a Coupon Code?"</strong> section.</li>
-              <li>Copy a verified PW promo code such as <strong>0031SALE</strong> from our website.</li>
+              <li>Copy a verified PW promo code such as <strong>5346BHAN</strong> from our website.</li>
               <li>Paste the coupon code into the discount box and click on the <strong>"Apply"</strong> button.</li>
               <li>Once the coupon is successfully applied, the discounted amount will automatically appear in the final course price.</li>
               <li>Complete the payment process and enjoy instant savings on your Physics Wallah course enrollment.</li>
@@ -527,21 +527,21 @@ export default function HomeContent() {
               Valid Offers for NEET, JEE, and UPSC Aspirants
             </h3>
             <p style={{ marginBottom: 16 }}>
-              Our comprehensive list covers every major stream for the academic year 2026. Aspirants targeting NEET and JEE can slash their batch fees significantly by applying the code <strong>0031SALE</strong>. Whether you are aiming for engineering through Lakshya JEE and Arjuna JEE, or preparing for medical entrance with Lakshya NEET and Arjuna NEET, this universal code ensures you never pay full price. We also provide high-value savings for UPSC and State PCS aspirants, making India's best administrative preparation more affordable.
+              Our comprehensive list covers every major stream for the academic year 2026. Aspirants targeting NEET and JEE can slash their batch fees significantly by applying the code <strong>5346BHAN</strong>. Whether you are aiming for engineering through Lakshya JEE and Arjuna JEE, or preparing for medical entrance with Lakshya NEET and Arjuna NEET, this universal code ensures you never pay full price. We also provide high-value savings for UPSC and State PCS aspirants, making India's best administrative preparation more affordable.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
               Discounts on GATE, CSIR NET, UGC NET, and IIT JAM
             </h3>
             <p style={{ marginBottom: 16 }}>
-              For students focusing on higher education and technical careers, we offer verified codes. Use <strong>0031SALE</strong> for GATE preparation to unlock massive savings. Additionally, the code works perfectly for CSIR NET, UGC NET, and IIT JAM, helping you start your journey toward a professorship or research career with a huge financial advantage.
+              For students focusing on higher education and technical careers, we offer verified codes. Use <strong>5346BHAN</strong> for GATE preparation to unlock massive savings. Additionally, the code works perfectly for CSIR NET, UGC NET, and IIT JAM, helping you start your journey toward a professorship or research career with a huge financial advantage.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
               Offers for MBA, Law, CA, and CS Students
             </h3>
             <p style={{ marginBottom: 16 }}>
-              Physics Wallah is now a leader in professional courses. Use the ambassador code to get the highest discount on MBA, CAT, GMAT, and IPMAT batches. Law aspirants preparing for CLAT can also reduce their enrollment fees. For commerce students pursuing CA and CS, the code <strong>0031SALE</strong> provides an instant price drop, ensuring you get the best ROI on your education.
+              Physics Wallah is now a leader in professional courses. Use the ambassador code to get the highest discount on MBA, CAT, GMAT, and IPMAT batches. Law aspirants preparing for CLAT can also reduce their enrollment fees. For commerce students pursuing CA and CS, the code <strong>5346BHAN</strong> provides an instant price drop, ensuring you get the best ROI on your education.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
@@ -555,7 +555,7 @@ export default function HomeContent() {
               PW Coupon Code Discount Structure
             </h3>
             <p style={{ marginBottom: 12 }}>
-              The code <strong>0031SALE</strong> works on a tiered discount model. The more expensive your course, the more you save. Here is the exact discount structure:
+              The code <strong>5346BHAN</strong> works on a tiered discount model. The more expensive your course, the more you save. Here is the exact discount structure:
             </p>
             <div style={{ overflowX: "auto", marginBottom: 16 }}>
               <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }} aria-label="PW coupon code discount tiers">
@@ -588,7 +588,7 @@ export default function HomeContent() {
               Why Trust Us?
             </h3>
             <p>
-              As India's #1 PW Campus Ambassador and a student at IIT Patna, my goal is to ensure nobody overpays for their education. The codes provided here—like <strong>0031SALE</strong>—are 100% verified, updated daily, and sourced directly from Physics Wallah. Just pick the course that aligns with your goals, apply the code, and focus entirely on your studies.
+              As India's #1 PW Campus Ambassador and a student at IIT Patna, my goal is to ensure nobody overpays for their education. The codes provided here—like <strong>5346BHAN</strong>—are 100% verified, updated daily, and sourced directly from Physics Wallah. Just pick the course that aligns with your goals, apply the code, and focus entirely on your studies.
             </p>
           </div>
         </div>

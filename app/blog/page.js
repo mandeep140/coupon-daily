@@ -41,7 +41,7 @@ const BLOG_POSTS = [
     tag: "Sale Alert",
     title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
     excerpt:
-      "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, how to combine sale prices with coupon code 0031SALE for maximum savings.",
+      "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, how to combine sale prices with coupon code 5346BHAN for maximum savings.",
     date: "July 19, 2026",
     readTime: "4 min read",
   },
