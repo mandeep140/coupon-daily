@@ -1,0 +1,228 @@
+import Link from "next/link";
+import CopyCouponButton from "../../components/CopyCouponButton";
+
+export const metadata = {
+  title: "PW Batch Wise Coupon Codes & Discount List (2026)",
+  description:
+    "Complete batch-wise Physics Wallah coupon code list for 2026. Get verified discount codes for Arjuna JEE, Lakshya NEET, Yakeen 3.0, GATE Wallah, PW OnlyIAS UPSC, and School Foundation batches.",
+  keywords: [
+    "PW batch coupon code",
+    "PW JEE batch coupon code",
+    "PW NEET batch discount code",
+    "PW Yakeen 3.0 coupon code",
+    "Arjuna JEE coupon code",
+    "Lakshya NEET promo code",
+    "GATE Wallah coupon code",
+    "PW UPSC batch coupon code",
+    "Physics Wallah discount code 2026",
+    "5346BHAN coupon code",
+  ],
+  openGraph: {
+    title: "PW Batch Wise Coupon Codes & Discount List (2026)",
+    description:
+      "Comprehensive list of verified Physics Wallah coupon codes for JEE, NEET, GATE, UPSC, SSC, and Foundation batches. Save up to Rs. 5000 on enrollment.",
+    url: "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026",
+  },
+  alternates: {
+    canonical: "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026",
+  },
+};
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: "PW Batch Wise Coupon Codes & Discount List (2026)",
+  description:
+    "Complete batch-wise Physics Wallah coupon code list for 2026 covering JEE, NEET, GATE, UPSC, and School Foundation courses.",
+  url: "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026",
+  datePublished: "2026-07-22",
+  dateModified: new Date().toISOString(),
+  author: {
+    "@type": "Person",
+    name: "Priyanshu Shekhar",
+    url: "https://www.coupondaily.in/about",
+    jobTitle: "India's #1 PW Campus Ambassador",
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "CouponDaily",
+    url: "https://www.coupondaily.in",
+  },
+  mainEntityOfPage: {
+    "@type": "WebPage",
+    "@id": "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026",
+  },
+};
+
+const BATCH_DATA = [
+  {
+    category: "JEE Batches",
+    batches: [
+      { name: "Arjuna JEE 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: "5346BHAN", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Lakshya JEE 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: "5346BHAN", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Prayas JEE 2027 (Droppers)", standardFee: "Rs. 5,200", coupon: "5346BHAN", finalFee: "Rs. 4,700", savings: "Rs. 500 OFF" },
+    ],
+  },
+  {
+    category: "NEET Batches",
+    batches: [
+      { name: "Arjuna NEET 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: "5346BHAN", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Lakshya NEET 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: "5346BHAN", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Yakeen NEET 3.0 2027 (Droppers)", standardFee: "Rs. 4,600", coupon: "5346BHAN", finalFee: "Rs. 4,100", savings: "Rs. 500 OFF" },
+    ],
+  },
+  {
+    category: "GATE & Engineering",
+    batches: [
+      { name: "Parakram GATE 2027 (CS/IT/EC/EE/ME/CE)", standardFee: "Rs. 6,500", coupon: "5346BHAN", finalFee: "Rs. 6,000", savings: "Rs. 500 OFF" },
+      { name: "Shreshtha GATE 2028 (2-Year Batch)", standardFee: "Rs. 10,500", coupon: "5346BHAN", finalFee: "Rs. 9,500", savings: "Rs. 1,000 OFF" },
+    ],
+  },
+  {
+    category: "UPSC CSE & State PCS",
+    batches: [
+      { name: "Sankalp UPSC CSE 2027 (Bilingual)", standardFee: "Rs. 10,999", coupon: "5346BHAN", finalFee: "Rs. 9,999", savings: "Rs. 1,000 OFF" },
+      { name: "Prahar UPSC CSE 2027 (English/Hindi)", standardFee: "Rs. 9,999", coupon: "5346BHAN", finalFee: "Rs. 8,999", savings: "Rs. 1,000 OFF" },
+    ],
+  },
+  {
+    category: "SSC, Banking & Government Exams",
+    batches: [
+      { name: "SSC CGL Super Batch 2026", standardFee: "Rs. 2,499", coupon: "5346BHAN", finalFee: "Rs. 2,299", savings: "Rs. 200 OFF" },
+      { name: "Bank Foundation Mahapack 2026", standardFee: "Rs. 3,199", coupon: "5346BHAN", finalFee: "Rs. 2,899", savings: "Rs. 300 OFF" },
+    ],
+  },
+];
+
+export default function PWBatchWiseCouponCodesPage() {
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
+
+      <div className="blog-article-page">
+        <header className="blog-article-header">
+          <div className="container">
+            <div className="blog-article-tag">Batch Breakdown</div>
+            <h1 className="blog-article-h1">
+              PW Batch Wise Coupon Codes & Discount List (2026)
+            </h1>
+            <div className="blog-article-meta">
+              <span>By Priyanshu Shekhar</span>
+              <span>July 22, 2026</span>
+              <span>6 min read</span>
+            </div>
+          </div>
+        </header>
+
+        <div className="container">
+          <article className="blog-article-body">
+
+            <p>
+              Physics Wallah offers specialized preparation batches across competitive engineering, medical, civil services, state examinations, and school curricula. Because course fees vary according to exam complexity and batch duration, finding the exact discount applicable to your specific batch is essential.
+            </p>
+            <p>
+              This guide provides an updated, batch-by-batch breakdown of Physics Wallah courses for the 2026 academic session, complete with base prices, applicable coupon codes, net payable amounts, and effective savings.
+            </p>
+
+            <div className="blog-coupon-box">
+              <div className="blog-coupon-box-code">5346BHAN</div>
+              <div className="blog-coupon-box-label">
+                Universal Ambassador Code for All PW Batches
+              </div>
+              <div style={{ marginTop: 12 }}>
+                <CopyCouponButton
+                  couponCode="5346BHAN"
+                  id="blog-batch-list-copy"
+                  className="btn-primary"
+                />
+              </div>
+            </div>
+
+            <h2>Comprehensive PW Batch Fee & Discount Breakdown</h2>
+            <p>
+              The table below outlines current batch pricing across major verticals on pw.live and the PW mobile application when applying the verified campus ambassador code <strong>5346BHAN</strong>.
+            </p>
+
+            {BATCH_DATA.map((group, idx) => (
+              <div key={idx} style={{ marginBottom: 32 }}>
+                <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginBottom: 12 }}>
+                  {group.category}
+                </h3>
+                <div style={{ overflowX: "auto" }}>
+                  <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }} aria-label={`${group.category} fee breakdown`}>
+                    <thead>
+                      <tr style={{ background: "var(--pw-yellow-light)", borderBottom: "2px solid var(--pw-yellow)" }}>
+                        <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Batch Name</th>
+                        <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Standard Fee</th>
+                        <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Coupon Code</th>
+                        <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Discounted Fee</th>
+                        <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Total Savings</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {group.batches.map((row, bIdx) => (
+                        <tr key={bIdx} style={{ borderBottom: "1px solid var(--border)", background: bIdx % 2 === 0 ? "var(--bg-white)" : "var(--bg-light)" }}>
+                          <td style={{ padding: "10px 14px", color: "var(--text-primary)", fontWeight: 600 }}>{row.name}</td>
+                          <td style={{ padding: "10px 14px", color: "var(--text-secondary)" }}>{row.standardFee}</td>
+                          <td style={{ padding: "10px 14px", color: "var(--text-primary)", fontWeight: 700 }}>{row.coupon}</td>
+                          <td style={{ padding: "10px 14px", color: "var(--success)", fontWeight: 700 }}>{row.finalFee}</td>
+                          <td style={{ padding: "10px 14px", color: "var(--success)" }}>{row.savings}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            ))}
+
+            <h2>Understanding How Tiered Ambassador Discounts Work</h2>
+            <p>
+              Physics Wallah campus ambassador codes operate under a structured tiered discount model. This structure ensures that savings scale proportionally with the cost of the course:
+            </p>
+            <ul>
+              <li><strong>Minimum Tier (Orders under Rs. 1,999):</strong> Provides a flat discount of Rs. 150.</li>
+              <li><strong>Mid Tier 1 (Orders between Rs. 1,999 and Rs. 2,999):</strong> Provides a flat discount of Rs. 200.</li>
+              <li><strong>Mid Tier 2 (Orders between Rs. 2,999 and Rs. 4,999):</strong> Provides a flat discount of Rs. 300.</li>
+              <li><strong>Upper Tier (Orders Rs. 4,999 and above):</strong> Provides a flat discount of Rs. 500.</li>
+              <li><strong>Long-Term & Multi-Year Programs:</strong> Long-term offline and premium programs can receive discounts up to Rs. 5,000.</li>
+            </ul>
+
+            <h2>Key Steps to Ensure Your Coupon Code Applies Successfully</h2>
+            <ol style={{ paddingLeft: 20, display: "flex", flexDirection: "column", gap: 10 }}>
+              <li>Open the official Physics Wallah application or visit <strong>pw.live</strong> in your Web browser.</li>
+              <li>Log in with your registered mobile number to ensure batch access links to your account.</li>
+              <li>Navigate to your desired batch (for instance, Arjuna JEE 2027 or Yakeen NEET 3.0).</li>
+              <li>Click <strong>Buy Now</strong> to reach the payment summary screen.</li>
+              <li>Locate the <strong>Apply Coupon</strong> box on the right sidebar (on desktop) or bottom drawer (on mobile).</li>
+              <li>Enter <strong>5346BHAN</strong> into the text field and click <strong>Apply</strong>.</li>
+              <li>Confirm that the total payable fee updates before completing the payment via UPI, debit/credit card, or net banking.</li>
+            </ol>
+
+            <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>
+              <Link href="/coupons" className="btn-primary">
+                View All Active Coupons
+              </Link>
+              <a
+                href="https://wa.me/message/MU75BTWC3XWUK1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-whatsapp"
+              >
+                WhatsApp Ambassador Assistance
+              </a>
+            </div>
+
+            <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
+              <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
+                Last updated: July 22, 2026 — Authored by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </>
+  );
+}

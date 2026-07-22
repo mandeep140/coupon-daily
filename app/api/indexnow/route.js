@@ -42,6 +42,8 @@ const DEFAULT_URLS = [
   `${BASE_URL}/blog/pw-coupon-code-kaise-use-kare-2026`,
   `${BASE_URL}/blog/physics-wallah-goat-sale-july-2026`,
   `${BASE_URL}/blog/5-ways-to-save-money-on-pw-courses`,
+  `${BASE_URL}/blog/pw-batch-wise-coupon-codes-list-2026`,
+  `${BASE_URL}/blog/pw-vidyapeeth-offline-center-coupon-code-2026`
 ];
 
 export async function POST(request) {

@@ -3,11 +3,13 @@ import BlogCard from "../components/BlogCard";
 export const metadata = {
   title: "Blog – PW Coupon Code Tips, Guides & Latest Offers",
   description:
-    "Read the latest guides on how to use PW coupon codes, Physics Wallah sale updates, and proven tips to save money on your favourite PW courses. Fresh, updated content by Priyanshu – India's #1 PW Campus Ambassador.",
+    "Read the latest guides on how to use PW coupon codes, batch-wise discount lists, PW Vidyapeeth fee breakdowns, and proven tips to save money on Physics Wallah courses. Written by Priyanshu Shekhar, India's #1 PW Campus Ambassador from IIT Patna.",
   keywords: [
     "PW coupon code blog",
     "Physics Wallah coupon tips",
     "PW discount guide",
+    "PW batch wise coupon code",
+    "PW Vidyapeeth offline center coupon code",
     "PW GOAT Sale 2026",
     "how to use PW coupon code",
     "Physics Wallah savings tips",
@@ -16,7 +18,7 @@ export const metadata = {
   openGraph: {
     title: "Blog – PW Coupon Code Tips, Guides & Latest Offers",
     description:
-      "Fresh guides and tips on saving money with Physics Wallah coupon codes. Updated weekly by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna.",
+      "Fresh guides and tips on saving money with Physics Wallah coupon codes. Updated by Priyanshu Shekhar, India's #1 PW Campus Ambassador from IIT Patna.",
     url: "https://www.coupondaily.in/blog",
   },
   alternates: {
@@ -29,10 +31,30 @@ const BLOG_POSTS = [
     slug: "pw-coupon-code-kaise-use-kare-2026",
     href: "/blog/pw-coupon-code-kaise-use-kare-2026",
     tag: "Guide",
-    title: "PW Coupon Code Kaise Use Kare? Step-by-Step Guide (July 2026)",
+    title: "How to Use a PW Coupon Code – Step-by-Step Guide (July 2026)",
     excerpt:
-      "Complete walkthrough of applying Physics Wallah coupon codes on pw.live and the PW app — with common mistakes to avoid and the latest checkout flow explained.",
+      "Complete walkthrough of applying Physics Wallah coupon codes on pw.live and the PW app with common mistakes to avoid and the latest checkout flow explained.",
     date: "July 19, 2026",
+    readTime: "5 min read",
+  },
+  {
+    slug: "pw-batch-wise-coupon-codes-list-2026",
+    href: "/blog/pw-batch-wise-coupon-codes-list-2026",
+    tag: "Batch Breakdown",
+    title: "PW Batch Wise Coupon Codes & Discount List (2026)",
+    excerpt:
+      "Complete batch-wise Physics Wallah coupon code list for 2026 covering JEE, NEET, GATE, UPSC, SSC, and School Foundation courses with exact fee savings.",
+    date: "July 22, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-vidyapeeth-offline-center-coupon-code-2026",
+    href: "/blog/pw-vidyapeeth-offline-center-coupon-code-2026",
+    tag: "Offline Centers",
+    title: "PW Vidyapeeth Offline Center Fees & Discount Guide (2026)",
+    excerpt:
+      "Comprehensive breakdown of PW Vidyapeeth offline center fees across Kota, Patna, Delhi, and Lucknow, featuring PWSAT scholarship details and ambassador concessions.",
+    date: "July 22, 2026",
     readTime: "5 min read",
   },
   {
@@ -41,7 +63,7 @@ const BLOG_POSTS = [
     tag: "Sale Alert",
     title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
     excerpt:
-      "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, how to combine sale prices with coupon code 5346BHAN for maximum savings.",
+      "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, and how to combine sale prices with coupon code 5346BHAN for maximum savings.",
     date: "July 19, 2026",
     readTime: "4 min read",
   },
@@ -62,7 +84,7 @@ const blogJsonLd = {
   "@type": "Blog",
   name: "CouponDaily Blog – PW Coupon Code Tips & Guides",
   description:
-    "Latest guides, sale alerts, and money-saving tips for Physics Wallah students. Written by Priyanshu Shekhar – India's #1 PW Campus Ambassador from IIT Patna.",
+    "Latest guides, sale alerts, and money-saving tips for Physics Wallah students. Authored by Priyanshu Shekhar – India's #1 PW Campus Ambassador from IIT Patna.",
   url: "https://www.coupondaily.in/blog",
   author: {
     "@type": "Person",
@@ -104,7 +126,7 @@ export default function BlogPage() {
             </h1>
             <p className="blog-listing-sub">
               Fresh, regularly updated articles on how to save money on Physics
-              Wallah courses. Written by Priyanshu – India&apos;s #1 PW Campus
+              Wallah courses. Authored by Priyanshu Shekhar, India&apos;s #1 PW Campus
               Ambassador from IIT Patna.
             </p>
           </div>

@@ -162,5 +162,17 @@ export default function sitemap() {
       changeFrequency: "monthly",
       priority: 0.75,
     },
+    {
+      url: `${baseUrl}/blog/pw-batch-wise-coupon-codes-list-2026`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
+    {
+      url: `${baseUrl}/blog/pw-vidyapeeth-offline-center-coupon-code-2026`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
   ];
 }

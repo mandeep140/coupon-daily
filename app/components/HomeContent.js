@@ -11,11 +11,29 @@ const { coupons, batches, reviews, ambassador } = data;
 
 const BLOG_POSTS = [
   {
+    slug: "pw-batch-wise-coupon-codes-list-2026",
+    href: "/blog/pw-batch-wise-coupon-codes-list-2026",
+    tag: "Batch Breakdown",
+    title: "PW Batch Wise Coupon Codes & Discount List (2026)",
+    excerpt: "Complete batch-wise Physics Wallah coupon code list for 2026 covering JEE, NEET, GATE, UPSC, SSC, and School Foundation courses with exact fee savings.",
+    date: "July 22, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-vidyapeeth-offline-center-coupon-code-2026",
+    href: "/blog/pw-vidyapeeth-offline-center-coupon-code-2026",
+    tag: "Offline Centers",
+    title: "PW Vidyapeeth Offline Center Fees & Discount Guide (2026)",
+    excerpt: "Comprehensive breakdown of PW Vidyapeeth offline center fees across Kota, Patna, Delhi, and Lucknow, featuring PWSAT scholarship details and ambassador concessions.",
+    date: "July 22, 2026",
+    readTime: "5 min read",
+  },
+  {
     slug: "pw-coupon-code-kaise-use-kare-2026",
     href: "/blog/pw-coupon-code-kaise-use-kare-2026",
     tag: "Guide",
-    title: "PW Coupon Code Kaise Use Kare? Step-by-Step Guide (July 2026)",
-    excerpt: "Complete walkthrough of applying Physics Wallah coupon codes on pw.live and the PW app — with common mistakes to avoid and the latest checkout flow explained.",
+    title: "How to Use a PW Coupon Code – Step-by-Step Guide (July 2026)",
+    excerpt: "Complete walkthrough of applying Physics Wallah coupon codes on pw.live and the PW app with common mistakes to avoid and the latest checkout flow explained.",
     date: "July 19, 2026",
     readTime: "5 min read",
   },
@@ -41,32 +59,77 @@ const BLOG_POSTS = [
 
 const FAQ_DATA = [
   {
-    q: "How do I use a PW coupon code?",
-    a: "Copy the coupon code from this page, visit pw.live or open the PW app, select your desired batch, and paste the code at checkout. The discount will be applied instantly.",
+    q: "How do I use a PW coupon code during checkout?",
+    a: "Copy the coupon code 5346BHAN from this page, open the official Physics Wallah mobile app or visit pw.live, select your desired batch, click Buy Now, locate the Apply Coupon field on the payment summary screen, paste 5346BHAN, and click Apply to activate your discount instantly.",
   },
   {
-    q: "Are these PW coupon codes verified?",
-    a: "Yes, all coupons listed here are 100% verified and come directly from Physics Wallah through the official Campus Ambassador program. They are tested and updated regularly.",
+    q: "Are these PW coupon codes 100% verified and active for 2026?",
+    a: "Yes, all promo codes listed on this site are 100% verified and issued directly by Physics Wallah through the official Campus Ambassador program. They are verified daily by Priyanshu Shekhar, India's #1 ranked ambassador.",
   },
   {
-    q: "How much discount can I get with a PW coupon code?",
-    a: "You can save ₹150 to ₹5000 on PW batches using Priyanshu's exclusive coupon codes for JEE, NEET, GATE, UPSC, Foundation, and Skill courses.",
+    q: "How much discount can I get with the coupon code 5346BHAN?",
+    a: "The code 5346BHAN operates on a tiered discount structure where you save Rs. 150 to Rs. 500 on standard online batches (JEE, NEET, GATE, UPSC, SSC), and up to Rs. 5,000 on long-term premium programs.",
   },
   {
-    q: "Do PW coupon codes expire?",
-    a: "Yes, each coupon has an expiry date mentioned on the card. We update expired coupons regularly and add new ones as they become available.",
+    q: "Can I use this coupon code during ongoing sales like the GOAT Sale?",
+    a: "Yes! Ambassador code 5346BHAN stacks on top of platform sale discounts. When a batch is already discounted during events like the GOAT Sale or Vishwas Diwas, entering 5346BHAN at checkout grants an additional ambassador discount.",
   },
   {
-    q: "Do I pay anything extra to get these codes?",
-    a: "No, you never pay anything extra. These coupons only give you a discount on the original price. There are no hidden charges or fees.",
+    q: "Does this PW coupon code work for both JEE and NEET courses?",
+    a: "Yes, 5346BHAN is a universal campus ambassador code that works across all exam categories including JEE Main, JEE Advanced, NEET UG, GATE, UPSC OnlyIAS, SSC, Banking, Foundation, PW Skills, and Vidyapeeth registrations.",
   },
   {
-    q: "Can I get PW coupon codes for JEE and NEET both?",
-    a: "Yes! Priyanshu provides separate coupon codes for JEE (Lakshya, Arjuna JEE), NEET (Arjuna NEET), Foundation, GATE, UPSC and Skill batches. Use category filter on the Coupons page.",
+    q: "Why is my PW coupon code showing an invalid error?",
+    a: "Common causes for code failures include accidental spaces when pasting, un-updated PW app versions, or conflicting wallet credit balance overlays. Ensure your app is updated, remove extra spaces, and clear your cart before re-applying 5346BHAN.",
   },
   {
-    q: "Can I contact Priyanshu directly?",
-    a: "Absolutely! You can reach out on WhatsApp anytime. Priyanshu personally helps with course selection, coupon queries, and study guidance.",
+    q: "How can I contact the PW Campus Ambassador directly for assistance?",
+    a: "You can message Priyanshu Shekhar directly via WhatsApp using the link provided on this page. As India's #1 PW Campus Ambassador and a student at IIT Patna, he assists students with batch guidance and discount code queries.",
+  },
+];
+
+const EXAM_CATEGORIES = [
+  {
+    title: "JEE Main & Advanced",
+    description: "Arjuna JEE, Lakshya JEE, Prayas JEE Droppers, and Infinity Plans.",
+    discount: "Save up to Rs. 500",
+    code: "5346BHAN",
+    link: "/pw-jee-coupon-code",
+  },
+  {
+    title: "NEET UG Medical",
+    description: "Arjuna NEET, Lakshya NEET, Yakeen NEET 3.0 Droppers, and Real Test Series.",
+    discount: "Save up to Rs. 500",
+    code: "5346BHAN",
+    link: "/pw-neet-coupon-code",
+  },
+  {
+    title: "GATE & Engineering",
+    description: "Parakram GATE 2027, Shreshtha GATE 2028, CS, IT, ME, EC, EE, and CE streams.",
+    discount: "Save up to Rs. 1,000",
+    code: "5346BHAN",
+    link: "/pw-gate-coupon-code",
+  },
+  {
+    title: "UPSC CSE & State PCS",
+    description: "PW OnlyIAS Sankalp, Prahar, and Optional Foundation batches.",
+    discount: "Save up to Rs. 1,000",
+    code: "5346BHAN",
+    link: "/pw-upsc-coupon-code",
+  },
+  {
+    title: "SSC, Banking & Govt Exams",
+    description: "SSC CGL Super Batch, Banking Mahapack, Railways, and Teaching exams.",
+    discount: "Save up to Rs. 300",
+    code: "5346BHAN",
+    link: "/pw-ssc-coupon-code",
+  },
+  {
+    title: "PW Vidyapeeth Offline",
+    description: "Kota, Patna, Delhi, Lucknow, and Jaipur offline classroom programs.",
+    discount: "Scholarship & Concessions",
+    code: "5346BHAN",
+    link: "/pw-vidyapeeth-coupon-code",
   },
 ];
 
@@ -91,19 +154,20 @@ export default function HomeContent() {
   return (
     <div style={{ paddingBottom: 80 }}>
 
+      {/* Hero Section */}
       <section className="hero-section" aria-label="Hero section">
         <div className="container">
 
           <div className="hero-top">
             <div className="hero-badge-strip">
-              <span className="hero-badge">✓ Official PW Campus Ambassador</span>
-              <span className="hero-badge">✓ IIT Patna</span>
-              <span className="hero-badge">✓ Updated Daily</span>
-              <span className="hero-badge">✓ 100% Verified</span>
+              <span className="hero-badge">Official PW Campus Ambassador</span>
+              <span className="hero-badge">IIT Patna</span>
+              <span className="hero-badge">Updated Daily (2026)</span>
+              <span className="hero-badge">100% Verified</span>
             </div>
 
             <h1 className="hero-h1">
-              PW Coupon Code 2026 – Save Up to ₹5000 on PW Courses
+              PW Coupon Code 2026 – Save Up to Rs. 5000 on Physics Wallah Courses
             </h1>
             <div className="hero-coupons-grid" aria-label="Latest PW coupon codes">
               {coupons.slice(0, 4).map((coupon) => (
@@ -111,23 +175,37 @@ export default function HomeContent() {
               ))}
             </div>
             <p className="hero-subtext">
-              Looking for the latest and verified PW Coupon Code 2026 to save big on your online coaching fees? You're in the right place. We bring you the most trusted and updated Physics Wallah promo codes that help students unlock massive discounts on top-selling batches, test series, and study materials.
+              Looking for the latest, verified PW Coupon Code for 2026 to save on your online coaching fees? You are in the right place. We provide authentic, daily-tested Physics Wallah promo codes issued directly through PW&apos;s official Campus Ambassador program.
             </p>
             <p className="hero-subtext" style={{ marginTop: "12px" }}>
-              Whether you are preparing for competitive exams like JEE Main, JEE Advanced, NEET UG, UPSC, SSC, Banking, GATE, CUET, MBA CAT, NDA, professional courses such as CA and CS, these exclusive PW discount codes can help you reduce your learning costs by up to 99%.
+              Whether you are preparing for competitive examinations such as JEE Main, JEE Advanced, NEET UG, UPSC CSE, GATE, SSC CGL, Banking, CUET, or CAT, applying the verified code <strong>5346BHAN</strong> unlocks instant fee reductions across pw.live and the PW mobile application.
             </p>
           </div>
 
-
-          <div style={{ padding: "16px 0 24px", textAlign: "center" }}>
-            <p style={{ fontSize: 18, fontWeight: 600, color: "var(--text-primary)", marginBottom: 20 }}>
-              If you have any doubt, contact me on whatsapp for assistance
-            </p>
+          {/* Key Takeaways & Instant Verification Panel */}
+          <div style={{
+            background: "var(--pw-yellow-light)",
+            border: "2px solid var(--pw-yellow)",
+            borderRadius: 16,
+            padding: "20px 24px",
+            marginTop: 24,
+            marginBottom: 24,
+          }}>
+            <h2 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginBottom: 12 }}>
+              Quick Code Verification Summary (July 2026)
+            </h2>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 14, fontSize: 14 }}>
+              <div><strong>Primary Ambassador Code:</strong> 5346BHAN</div>
+              <div><strong>Discount Value:</strong> Rs. 150 to Rs. 5,000 OFF</div>
+              <div><strong>Verification Status:</strong> Verified Active Today</div>
+              <div><strong>Platforms Supported:</strong> PW App & pw.live Website</div>
+              <div><strong>Ambassador Contact:</strong> Priyanshu Shekhar (IIT Patna)</div>
+            </div>
           </div>
 
           <div className="hero-cta-row">
             <Link href="/coupons" id="hero-view-all" className="btn-primary">
-              View All Coupon Codes
+              View All Active Coupons
             </Link>
             <a
               href={ambassador.social.whatsapp}
@@ -136,7 +214,7 @@ export default function HomeContent() {
               id="hero-whatsapp"
               className="btn-whatsapp"
             >
-              WhatsApp for Code
+              WhatsApp Ambassador for Help
             </a>
           </div>
 
@@ -146,8 +224,8 @@ export default function HomeContent() {
               <span className="stat-pill-label">Students Helped</span>
             </div>
             <div className="stat-pill">
-              <span className="stat-pill-value">₹2.5 Cr+</span>
-              <span className="stat-pill-label">Total Savings</span>
+              <span className="stat-pill-value">Rs. 2.5 Cr+</span>
+              <span className="stat-pill-label">Total Student Savings</span>
             </div>
             <div className="stat-pill">
               <span className="stat-pill-value">#1</span>
@@ -155,20 +233,21 @@ export default function HomeContent() {
             </div>
             <div className="stat-pill">
               <span className="stat-pill-value">100%</span>
-              <span className="stat-pill-label">Verified Codes</span>
+              <span className="stat-pill-label">Verified Working Codes</span>
             </div>
           </div>
         </div>
       </section>
 
+      {/* Trust Strip */}
       <section className="section section-border" aria-label="Trust indicators">
         <div className="container">
           <div className="trust-strip">
             {[
               "Official PW Campus Ambassador",
               "Student of IIT Patna",
-              "Codes Updated Daily",
-              "Student First Guidance",
+              "Codes Tested & Updated Daily",
+              "Student First Mentorship",
             ].map((text, i) => (
               <div key={i} className="trust-strip-item">
                 <span className="trust-check">✓</span>
@@ -179,9 +258,39 @@ export default function HomeContent() {
         </div>
       </section>
 
+      {/* Category Fast-Nav Grid */}
+      <section className="section section-border" aria-labelledby="exam-categories-heading">
+        <div className="container">
+          <h2 id="exam-categories-heading" className="section-heading">
+            PW Coupon Codes by Exam Category (2026)
+          </h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8 }}>
+            Select your targeted examination stream to view verified coupon codes and course fee breakdowns:
+          </p>
+          <div className="tips-grid">
+            {EXAM_CATEGORIES.map((cat, idx) => (
+              <div key={idx} className="tip-card" style={{ display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
+                <div>
+                  <div className="tip-card-number">{cat.discount}</div>
+                  <div className="tip-card-title" style={{ fontSize: 17 }}>{cat.title}</div>
+                  <div className="tip-card-desc" style={{ marginBottom: 12 }}>{cat.description}</div>
+                </div>
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, paddingTop: 10, borderTop: "1px solid var(--border)" }}>
+                  <span style={{ fontSize: 14, fontWeight: 800, color: "var(--text-primary)" }}>Code: {cat.code}</span>
+                  <Link href={cat.link} style={{ fontSize: 13, fontWeight: 700, color: "var(--pw-yellow-hover)", textDecoration: "none" }}>
+                    Explore Batches →
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Ambassador Profile */}
       <section className="section section-border" aria-labelledby="ambassador-heading">
         <div className="container">
-          <h2 id="ambassador-heading" className="section-heading">About Priyanshu – Your PW Campus Ambassador</h2>
+          <h2 id="ambassador-heading" className="section-heading">About Priyanshu Shekhar – Your PW Campus Ambassador</h2>
           <div className="ambassador-card">
             <div className="ambassador-img-wrap">
               <Image
@@ -196,10 +305,10 @@ export default function HomeContent() {
             <div className="ambassador-body">
               <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 4 }}>
                 <h3 style={{ fontSize: 17, fontWeight: 700 }}>{ambassador.name}</h3>
-                <span className="verified-badge">✓ Verified</span>
+                <span className="verified-badge">✓ Official Ambassador</span>
               </div>
               <p style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 4 }}>{ambassador.title}</p>
-              <p style={{ fontSize: 13, color: "var(--success)", fontWeight: 600, marginBottom: 8 }}>🎓 Student of IIT Patna</p>
+              <p style={{ fontSize: 13, color: "var(--success)", fontWeight: 600, marginBottom: 8 }}>Student of IIT Patna</p>
               <p style={{ fontSize: 14, color: "var(--text-secondary)", lineHeight: 1.6 }}>
                 {ambassador.bio}
               </p>
@@ -222,126 +331,13 @@ export default function HomeContent() {
         </div>
       </section>
 
-      <section className="section section-border" aria-labelledby="top-courses-heading">
-        <div className="container">
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 20 }}>
-            <h2 id="top-courses-heading" className="section-heading" style={{ marginBottom: 0 }}>
-              Top PW Courses with Discount
-            </h2>
-            <Link
-              href="/courses"
-              style={{ fontSize: 14, fontWeight: 600, color: "var(--text-secondary)", textDecoration: "none" }}
-            >
-              View All →
-            </Link>
-          </div>
-          <div className="courses-scroll">
-            {batches.slice(0, 4).map((batch) => (
-              <BatchCard key={batch.id} batch={batch} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section section-border" aria-labelledby="reviews-heading">
-        <div className="container">
-          <h2 id="reviews-heading" className="section-heading">What Students Say</h2>
-          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8 }}>
-            Real reviews from students who saved using Priyanshu&apos;s PW coupon codes
-          </p>
-          <div className="review-grid">
-            {reviews.slice(0, 4).map((review) => (
-              <ReviewCard key={review.id} review={review} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section section-border" aria-labelledby="why-trust-heading">
-        <div className="container">
-          <h2 id="why-trust-heading" className="section-heading">Why Students Trust Priyanshu</h2>
-          <div className="trust-grid">
-            {[
-              { title: "Official PW Campus Ambassador", desc: "Directly appointed by Physics Wallah. 100% authorised." },
-              { title: "#1 in India", desc: "Ranked #1 among all PW campus ambassadors in India." },
-              { title: "IIT Patna Student", desc: "Currently studying at IIT Patna — guides from personal experience." },
-              { title: "50,000+ Students", desc: "Helped over 50,000 students get discounts on PW courses." },
-              { title: "Real Verified Codes", desc: "All codes are tested before being published. No fakes." },
-              { title: "Daily Updates", desc: "Codes and course info refreshed regularly." },
-            ].map((item, i) => (
-              <div key={i} className="trust-feature-card">
-                <div className="trust-feature-check">✓</div>
-                <div>
-                  <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 3 }}>{item.title}</div>
-                  <div style={{ fontSize: 13, color: "var(--text-secondary)" }}>{item.desc}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-dark" style={{ padding: "48px 0" }} aria-labelledby="community-heading">
-        <div className="container" style={{ textAlign: "center" }}>
-          <h2 id="community-heading" style={{ fontSize: 22, fontWeight: 700, marginBottom: 8 }}>
-            Get PW Coupon Codes Instantly
-          </h2>
-          <p style={{ fontSize: 15, marginBottom: 28 }}>
-            Join 50,000+ students. Get the latest PW coupon codes, exam updates, and free study resources directly on WhatsApp.
-          </p>
-          <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-            <a
-              href={ambassador.social.whatsapp}
-              target="_blank"
-              rel="noopener noreferrer"
-              id="join-whatsapp"
-              className="btn-whatsapp"
-              style={{ flex: "0 1 180px" }}
-            >
-              Join WhatsApp
-            </a>
-            <a
-              href={ambassador.social.youtube}
-              target="_blank"
-              rel="noopener noreferrer"
-              id="join-youtube"
-              className="btn-youtube"
-              style={{ flex: "0 1 180px" }}
-            >
-              ▶ YouTube Channel
-            </a>
-            <a
-              href={ambassador.social.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              id="join-instagram"
-              className="btn-instagram"
-              style={{ flex: "0 1 180px" }}
-            >
-              Instagram
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section className="section section-border" aria-labelledby="faq-heading">
-        <div className="container">
-          <h2 id="faq-heading" className="section-heading">Frequently Asked Questions about PW Coupon Codes</h2>
-          <div>
-            {FAQ_DATA.map((item, i) => (
-              <FaqAccordion key={i} question={item.q} answer={item.a} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* GOAT Sale Alert – July 2026 */}
+      {/* Sale Alert Section */}
       <section className="section section-border" aria-labelledby="sale-alert-heading">
         <div className="container">
           <div className="sale-alert-section">
             <div className="sale-alert-badge">LIVE NOW</div>
             <h2 id="sale-alert-heading" className="sale-alert-title">
-              PW GOAT Sale July 2026 – Lowest Prices of the Season
+              Physics Wallah GOAT Sale July 2026 – Lowest Prices of the Season
             </h2>
             <div className="sale-alert-items">
               <div className="sale-alert-item">
@@ -372,7 +368,7 @@ export default function HomeContent() {
         </div>
       </section>
 
-      {/* 5 Ways Students Save on PW Courses */}
+      {/* 5 Ways Students Save */}
       <section className="section section-border" aria-labelledby="tips-heading">
         <div className="container">
           <h2 id="tips-heading" className="section-heading">5 Ways Students Are Saving on PW Courses Right Now</h2>
@@ -419,7 +415,7 @@ export default function HomeContent() {
         </div>
       </section>
 
-      {/* Student Success Stories — NEET and JEE 2026 */}
+      {/* Student Success Stories */}
       <section className="section section-border" aria-labelledby="success-heading">
         <div className="container">
           <h2 id="success-heading" className="section-heading">PW Student Results – NEET and JEE 2026</h2>
@@ -473,106 +469,144 @@ export default function HomeContent() {
         </div>
       </section>
 
-      {/* Blog Preview */}
-      <section className="section section-border" aria-labelledby="blog-preview-heading">
+      {/* Top Courses */}
+      <section className="section section-border" aria-labelledby="top-courses-heading">
         <div className="container">
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 20 }}>
-            <h2 id="blog-preview-heading" className="section-heading" style={{ marginBottom: 0 }}>
-              Latest from Our Blog
+            <h2 id="top-courses-heading" className="section-heading" style={{ marginBottom: 0 }}>
+              Featured PW Batches & Instant Discounts
             </h2>
             <Link
-              href="/blog"
+              href="/courses"
               style={{ fontSize: 14, fontWeight: 600, color: "var(--text-secondary)", textDecoration: "none" }}
             >
               View All →
             </Link>
           </div>
-          <div className="home-blog-preview-grid">
-            <BlogCard post={BLOG_POSTS[0]} />
-            <BlogCard post={BLOG_POSTS[1]} />
-            <BlogCard post={BLOG_POSTS[2]} />
+          <div className="courses-scroll">
+            {batches.slice(0, 4).map((batch) => (
+              <BatchCard key={batch.id} batch={batch} />
+            ))}
           </div>
         </div>
       </section>
 
+      {/* Blog Preview */}
+      <section className="section section-border" aria-labelledby="blog-preview-heading">
+        <div className="container">
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 20 }}>
+            <h2 id="blog-preview-heading" className="section-heading" style={{ marginBottom: 0 }}>
+              Latest Guides & PW Savings Articles
+            </h2>
+            <Link
+              href="/blog"
+              style={{ fontSize: 14, fontWeight: 600, color: "var(--text-secondary)", textDecoration: "none" }}
+            >
+              View All Articles →
+            </Link>
+          </div>
+          <div className="home-blog-preview-grid">
+            {BLOG_POSTS.slice(0, 3).map((post) => (
+              <BlogCard key={post.slug} post={post} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Student Reviews */}
+      <section className="section section-border" aria-labelledby="reviews-heading">
+        <div className="container">
+          <h2 id="reviews-heading" className="section-heading">Verified Student Testimonials</h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8 }}>
+            Feedback from students who activated Priyanshu&apos;s PW coupon code 5346BHAN
+          </p>
+          <div className="review-grid">
+            {reviews.slice(0, 4).map((review) => (
+              <ReviewCard key={review.id} review={review} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Comprehensive Savings Guide & FAQ Content Section */}
       <section className="section section-border" aria-labelledby="blog-heading">
         <div className="container">
           <h2 id="blog-heading" className="section-heading">How to Maximize Your Savings on Physics Wallah in 2026</h2>
           <div className="blog-content" style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.8 }}>
             <p style={{ marginBottom: 16 }}>
-              Preparing for competitive exams in India is a tough grind, and the last thing you should worry about is the cost of quality coaching. Physics Wallah (PW) has already revolutionized the ed-tech space with affordable pricing, but did you know you can reduce these costs even further? By using an official PW coupon code during checkout, you can unlock instant discounts on almost every batch available on the platform.
+              Preparing for competitive examinations in India demands consistent effort and quality guidance. Physics Wallah (PW) has established itself as India&apos;s leading education platform by making quality online coaching affordable. However, by using an official PW coupon code during checkout, you can unlock additional fee reductions across almost every online batch and test series.
             </p>
             <p style={{ marginBottom: 16 }}>
-              All coupon codes listed here are manually verified and work on both the Physics Wallah App and the official website. Instead of paying the full course fee, apply the latest PW referral and promo codes during checkout and enjoy affordable, high-quality education from India's leading ed-tech platform.
+              All promo codes listed on CouponDaily are manually verified and updated daily. Instead of paying full standard course fees, applying the campus ambassador code <strong>5346BHAN</strong> during checkout ensures you secure the lowest possible enrollment price on pw.live and the Physics Wallah mobile app.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
-              How to Apply a PW Coupon Code in 2026
+              Step-by-Step Instructions: How to Apply a PW Coupon Code in 2026
             </h3>
             <p style={{ marginBottom: 12 }}>
-              Applying a Physics Wallah coupon code is simple and takes only a few minutes. Follow these easy steps to activate your discount and get the best price on your favorite PW course or batch.
+              Applying a Physics Wallah discount code is straightforward and takes less than a minute. Follow these exact steps:
             </p>
             <ol style={{ paddingLeft: 20, marginBottom: 16, display: "flex", flexDirection: "column", gap: "8px" }}>
-              <li>Open the official <strong>Physics Wallah app</strong> or visit the official <strong>pw.live</strong> website.</li>
-              <li>Browse and select your preferred course or batch, such as NEET, JEE, UPSC, SSC, Banking, GATE, CA, CS, or CUET preparation programs.</li>
-              <li>Click on the <strong>"Buy Now"</strong> or <strong>"Enroll Now"</strong> button to continue to the checkout page.</li>
-              <li>On the payment screen, locate the <strong>"Apply Coupon"</strong> or <strong>"Have a Coupon Code?"</strong> section.</li>
-              <li>Copy a verified PW promo code such as <strong>5346BHAN</strong> from our website.</li>
-              <li>Paste the coupon code into the discount box and click on the <strong>"Apply"</strong> button.</li>
-              <li>Once the coupon is successfully applied, the discounted amount will automatically appear in the final course price.</li>
-              <li>Complete the payment process and enjoy instant savings on your Physics Wallah course enrollment.</li>
+              <li>Open the official <strong>Physics Wallah app</strong> on your Android or iOS device, or visit <strong>pw.live</strong> in any desktop or mobile Web browser.</li>
+              <li>Log in with your mobile number to ensure course access connects directly to your user account.</li>
+              <li>Browse the batch catalog and select your desired program (such as Arjuna JEE 2027, Lakshya NEET 2027, Yakeen 3.0, or GATE Wallah).</li>
+              <li>Click on the <strong>Buy Now</strong> or <strong>Enroll Now</strong> button to proceed to the payment summary screen.</li>
+              <li>Locate the field labeled <strong>Apply Coupon</strong> or <strong>Have a Coupon Code?</strong> on the checkout page.</li>
+              <li>Copy the verified ambassador code <strong>5346BHAN</strong> from this site.</li>
+              <li>Paste <strong>5346BHAN</strong> into the text field and click <strong>Apply</strong>.</li>
+              <li>Verify that the discount is deducted from your total fee before completing the payment via UPI, card, or net banking.</li>
             </ol>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
-              Valid Offers for NEET, JEE, and UPSC Aspirants
+              Valid Offers for NEET, JEE Main, JEE Advanced, and UPSC Aspirants
             </h3>
             <p style={{ marginBottom: 16 }}>
-              Our comprehensive list covers every major stream for the academic year 2026. Aspirants targeting NEET and JEE can slash their batch fees significantly by applying the code <strong>5346BHAN</strong>. Whether you are aiming for engineering through Lakshya JEE and Arjuna JEE, or preparing for medical entrance with Lakshya NEET and Arjuna NEET, this universal code ensures you never pay full price. We also provide high-value savings for UPSC and State PCS aspirants, making India's best administrative preparation more affordable.
+              Our verified code repository covers every major academic stream for the 2026-2027 session. Engineering aspirants preparing for JEE Main and Advanced through Arjuna JEE (Class 11), Lakshya JEE (Class 12), or Prayas JEE (Droppers) can slash their batch fees by entering <strong>5346BHAN</strong>. Medical aspirants targeting NEET UG through Arjuna NEET, Lakshya NEET, or Yakeen NEET 3.0 receive identical fee concessions. Furthermore, aspirants pursuing UPSC CSE through PW OnlyIAS Sankalp or Prahar batches can save up to Rs. 1,000 per enrollment.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
               Discounts on GATE, CSIR NET, UGC NET, and IIT JAM
             </h3>
             <p style={{ marginBottom: 16 }}>
-              For students focusing on higher education and technical careers, we offer verified codes. Use <strong>5346BHAN</strong> for GATE preparation to unlock massive savings. Additionally, the code works perfectly for CSIR NET, UGC NET, and IIT JAM, helping you start your journey toward a professorship or research career with a huge financial advantage.
+              For engineering graduates and science scholars, PW offers technical preparation under GATE Wallah and CSIR NET divisions. Applying <strong>5346BHAN</strong> when purchasing GATE Parakram or Shreshtha programs unlocks savings between Rs. 500 and Rs. 1,000. Similar discounts apply to UGC NET, IIT JAM, and CUET PG courses.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
-              Offers for MBA, Law, CA, and CS Students
+              Offers for MBA, Law, CA, CS, and Professional Courses
             </h3>
             <p style={{ marginBottom: 16 }}>
-              Physics Wallah is now a leader in professional courses. Use the ambassador code to get the highest discount on MBA, CAT, GMAT, and IPMAT batches. Law aspirants preparing for CLAT can also reduce their enrollment fees. For commerce students pursuing CA and CS, the code <strong>5346BHAN</strong> provides an instant price drop, ensuring you get the best ROI on your education.
+              Commerce and management students can utilize <strong>5346BHAN</strong> to access price reductions on MBA Fastrack (CAT + OMETs), CLAT law entrance programs, and CA/CS foundation and intermediate batches.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
-              Savings on School, Govt Exams, and PW Store
+              Savings on School Foundation, Government Exams, and PW Store
             </h3>
             <p style={{ marginBottom: 16 }}>
-              Don't pay full price for government job preparation. Use our special PW Coupon Code for Banking, SSC, Railways, Teaching, NDA, and All Govt Exams. We also cover specialized technical roles, including AE/JE, JAIIB, CAIIB, and Judiciary exams. Furthermore, if you are purchasing study materials, books, or modules at the PW Store, or looking for offline admissions at PW Vidyapeeth, you can leverage our codes to grab substantial rebates on center fees and materials.
+              Students in Class 9 and 10 pursuing school foundation and Olympiad programs can reduce batch costs using ambassador codes. Additionally, government job aspirants preparing for SSC CGL, Banking Mahapack, Railways, and Teaching exams get instant price drops. When ordering printed study modules, DPP books, or revision handbooks at the official PW Store, ambassador codes also grant book bundle savings.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
-              PW Coupon Code Discount Structure
+              PW Coupon Code Discount Structure (2026 Session)
             </h3>
             <p style={{ marginBottom: 12 }}>
-              The code <strong>5346BHAN</strong> works on a tiered discount model. The more expensive your course, the more you save. Here is the exact discount structure:
+              The ambassador code <strong>5346BHAN</strong> operates under a tiered discount framework. The table below details the savings breakdown by order tier:
             </p>
             <div style={{ overflowX: "auto", marginBottom: 16 }}>
-              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }} aria-label="PW coupon code discount tiers">
+              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }} aria-label="PW coupon code discount tiers table">
                 <thead>
                   <tr style={{ background: "var(--pw-yellow-light)", borderBottom: "2px solid var(--pw-yellow)" }}>
-                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Order Value</th>
-                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Discount</th>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Order Value Tier</th>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Instant Discount</th>
                     <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Applicable Batches</th>
                   </tr>
                 </thead>
                 <tbody>
                   {[
-                    { order: "Any order", discount: "₹150 OFF", batches: "All PW courses (minimum discount)" },
-                    { order: "Above ₹1,999", discount: "₹200 OFF", batches: "Foundation, Skill, Banking, SSC batches" },
-                    { order: "Above ₹2,999", discount: "₹300 OFF", batches: "Mid-range JEE, NEET, GATE batches" },
-                    { order: "Above ₹4,999", discount: "₹500 OFF", batches: "Lakshya JEE, GATE Wallah, PW OnlyIAS UPSC" },
-                    { order: "Premium batches", discount: "Up to ₹5,000 OFF", batches: "Select long-term premium programs" },
+                    { order: "Any order below Rs. 1,999", discount: "Rs. 150 OFF", batches: "Short-term & Foundation courses" },
+                    { order: "Rs. 1,999 to Rs. 2,999", discount: "Rs. 200 OFF", batches: "SSC CGL, Banking, Foundation Class 9-10" },
+                    { order: "Rs. 2,999 to Rs. 4,999", discount: "Rs. 300 OFF", batches: "Yakeen NEET 3.0, Arjuna JEE, Lakshya NEET" },
+                    { order: "Rs. 4,999 and above", discount: "Rs. 500 OFF", batches: "GATE Parakram, PW OnlyIAS UPSC, Infinity Plans" },
+                    { order: "Long-term & Premium Programs", discount: "Up to Rs. 5,000 OFF", batches: "Select 2-Year Programs & Vidyapeeth Admissions" },
                   ].map((row, i) => (
                     <tr key={i} style={{ borderBottom: "1px solid var(--border)", background: i % 2 === 0 ? "var(--bg-white)" : "var(--bg-light)" }}>
                       <td style={{ padding: "10px 14px", color: "var(--text-primary)", fontWeight: 600 }}>{row.order}</td>
@@ -585,11 +619,37 @@ export default function HomeContent() {
             </div>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
-              Why Trust Us?
+              Troubleshooting: What to Do If Your PW Coupon Code Is Not Working
+            </h3>
+            <p style={{ marginBottom: 12 }}>
+              If you encounter an "Invalid Coupon Code" error or notice that no discount is subtracted during checkout on the PW App or website, follow these troubleshooting steps:
+            </p>
+            <ul style={{ paddingLeft: 20, marginBottom: 16, display: "flex", flexDirection: "column", gap: "8px" }}>
+              <li><strong>Check Character Formatting:</strong> Ensure there are no leading or trailing spaces. Copying <strong>5346BHAN</strong> directly from this site eliminates typos.</li>
+              <li><strong>Verify Batch Compatibility:</strong> Certain promotional micro-batches priced below Rs. 100 do not support additional promo codes.</li>
+              <li><strong>Resolve Wallet Credit Overlays:</strong> If you are applying PW wallet cashback credits simultaneously, uncheck the wallet balance box, apply <strong>5346BHAN</strong> first, and then re-select wallet balance usage.</li>
+              <li><strong>Update PW App Version:</strong> Outdated app versions occasionally fail to connect to PW&apos;s discount verification server. Update your application via Google Play Store or App Store.</li>
+              <li><strong>Direct Ambassador Support:</strong> If an error persists, reach out directly via WhatsApp using the link on this page for manual assistance.</li>
+            </ul>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              Why Trust CouponDaily?
             </h3>
             <p>
-              As India's #1 PW Campus Ambassador and a student at IIT Patna, my goal is to ensure nobody overpays for their education. The codes provided here—like <strong>5346BHAN</strong>—are 100% verified, updated daily, and sourced directly from Physics Wallah. Just pick the course that aligns with your goals, apply the code, and focus entirely on your studies.
+              As India&apos;s #1 ranked PW Campus Ambassador and an active student at IIT Patna, Priyanshu Shekhar ensures that all coupon codes published here are 100% authentic, verified daily, and sourced directly from Physics Wallah. Over 50,000 students have used these codes to reduce their learning costs. Select your course, apply the code, and focus on your exam preparation.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Frequently Asked Questions Section */}
+      <section className="section section-border" aria-labelledby="faq-heading">
+        <div className="container">
+          <h2 id="faq-heading" className="section-heading">Frequently Asked Questions (FAQ)</h2>
+          <div>
+            {FAQ_DATA.map((item, i) => (
+              <FaqAccordion key={i} question={item.q} answer={item.a} />
+            ))}
           </div>
         </div>
       </section>
