@@ -28,6 +28,56 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-coupon-code-not-working-fix",
+    href: "/blog/pw-coupon-code-not-working-fix",
+    tag: "Troubleshooting",
+    title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (July 2026)",
+    excerpt:
+      "7 real reasons your PW coupon code might fail at checkout — and step-by-step fixes for each one. Includes a verified working code.",
+    date: "July 25, 2026",
+    readTime: "5 min read",
+  },
+  {
+    slug: "lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027",
+    href: "/blog/lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027",
+    tag: "Batch Guide",
+    title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
+    excerpt:
+      "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 8291TDGZ.",
+    date: "July 25, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pwsat-scholarship-test-2026-complete-guide",
+    href: "/blog/pwsat-scholarship-test-2026-complete-guide",
+    tag: "Scholarship",
+    title: "PWSAT 2026 – Complete Guide to PW Scholarship Test (Eligibility, Dates & Savings)",
+    excerpt:
+      "Everything about the PWSAT — eligibility, registration, exam pattern, scholarship slabs up to 90%, and how to stack your scholarship with a coupon code.",
+    date: "July 25, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-coupon-code-vs-promo-code-vs-referral-code",
+    href: "/blog/pw-coupon-code-vs-promo-code-vs-referral-code",
+    tag: "Explainer",
+    title: "PW Coupon Code vs Promo Code vs Referral Code – What's the Difference?",
+    excerpt:
+      "Clear breakdown of the three types of PW discount codes — how each works, which saves you the most, and whether they can be stacked.",
+    date: "July 25, 2026",
+    readTime: "4 min read",
+  },
+  {
+    slug: "pw-foundation-coupon-code-class-6-to-10",
+    href: "/blog/pw-foundation-coupon-code-class-6-to-10",
+    tag: "Foundation",
+    title: "PW Foundation Coupon Code 2026 – Discount for Class 6, 7, 8, 9 & 10 Batches",
+    excerpt:
+      "How to save on PW Foundation batches for school students. Covers CBSE, ICSE, and State Board batches with parent-focused guidance.",
+    date: "July 25, 2026",
+    readTime: "5 min read",
+  },
+  {
     slug: "pw-coupon-code-kaise-use-kare-2026",
     href: "/blog/pw-coupon-code-kaise-use-kare-2026",
     tag: "Guide",

@@ -130,6 +130,26 @@ const FAQ_DATA = [
     q: "How often is the PW coupon code updated?",
     a: "The code 8291TDGZ is active throughout 2026. If Physics Wallah makes any changes, Priyanshu updates the code on this website right away. You can also message him on WhatsApp to get the latest working code.",
   },
+  {
+    q: "Does the PW coupon code work on the PW mobile app?",
+    a: "Yes. The code 8291TDGZ works on both the PW mobile app (available on Android and iOS) and the pw.live website. The checkout process is the same — select your batch, click Buy Now, paste the code in the coupon field, and click Apply.",
+  },
+  {
+    q: "What is the PW coupon code for NEET 2027?",
+    a: "The PW coupon code for NEET 2027 batches is 8291TDGZ. It works on Arjuna NEET 3.0 2027, Lakshya NEET 2027, and Yakeen NEET 3.0 2027. Apply it at checkout for Rs. 150 to Rs. 5000 off.",
+  },
+  {
+    q: "Is there a PW coupon code for JEE 2027 batches?",
+    a: "Yes. The code 8291TDGZ works on all JEE 2027 batches including Arjuna JEE 2027, Lakshya JEE 2027, and Prayas JEE 2027. It gives Rs. 500 off on batches priced above Rs. 4999.",
+  },
+  {
+    q: "Does the PW coupon code work for dropper batches?",
+    a: "Yes. The code 8291TDGZ works on Yakeen NEET (NEET droppers) and Prayas JEE (JEE droppers). These are intensive full-syllabus revision batches for students reattempting the exam after Class 12.",
+  },
+  {
+    q: "Can I use the PW coupon code during a sale like GOAT Sale?",
+    a: "Yes. The ambassador code 8291TDGZ stacks on top of sale prices. During the GOAT Sale, Vishwas Diwas, or any other PW sale event, you get the sale discount first, and then the coupon code provides an additional reduction at checkout.",
+  },
 ];
 
 function CouponHero() {
@@ -412,6 +432,42 @@ export default function PWCouponCodeContent() {
                   </a>
                 </div>
               </div>
+            </div>
+          </section>
+
+          <section id="pw-coupon-code-mobile-app" className="pw-blog-section section-border">
+            <h2 className="pw-blog-section-heading">How to Apply PW Coupon Code on PW App (Mobile)</h2>
+            <div className="pw-blog-section-body">
+              <p style={{ marginBottom: 14 }}>
+                Most PW students use the Physics Wallah mobile app for their studies. Since you are likely reading this on your phone right now, here is exactly how to apply the coupon code 8291TDGZ on the PW app:
+              </p>
+              <p style={{ marginBottom: 14 }}>
+                <strong>Step 1:</strong> Open the PW app and make sure you are logged in with your mobile number. <strong>Step 2:</strong> Browse through Batches or use the Search to find your desired batch — Arjuna NEET 2027, Lakshya JEE 2027, Yakeen 3.0, GATE Wallah, or any other. <strong>Step 3:</strong> Tap on the batch and then tap &quot;Buy Now&quot; or &quot;Enroll Now&quot;. <strong>Step 4:</strong> On the checkout screen, scroll down until you see &quot;Write Coupon Code&quot; or &quot;Apply Coupon&quot;. <strong>Step 5:</strong> Paste <strong>8291TDGZ</strong> and tap Apply. The discount shows immediately in your total.
+              </p>
+              <p style={{ marginBottom: 14 }}>
+                If the coupon field is not visible, try scrolling down on the payment screen — it is sometimes placed below the price breakdown on mobile screens. If you still cannot find it or the code gives an error, try switching to pw.live in your mobile browser. The code works on both platforms.
+              </p>
+            </div>
+          </section>
+
+          <section id="pw-coupon-code-2027-batches" className="pw-blog-section section-border">
+            <h2 className="pw-blog-section-heading">PW Coupon Code for 2027 Batches — JEE, NEET &amp; Dropper</h2>
+            <div className="pw-blog-section-body">
+              <p style={{ marginBottom: 14 }}>
+                With the 2026 exam cycle completed, Physics Wallah has launched its 2027 preparation batches. All of these new batches accept the coupon code <strong>8291TDGZ</strong> at checkout. Here is a quick overview of the key 2027 batches currently enrolling:
+              </p>
+              <p style={{ marginBottom: 14 }}>
+                <strong>NEET 2027:</strong> Arjuna NEET 3.0 2027 (Class 11 students), Lakshya NEET 2027 (Class 12 students), and Yakeen NEET 3.0 2027 (Droppers — launched July 26, 2026). All three accept the universal ambassador code.
+              </p>
+              <p style={{ marginBottom: 14 }}>
+                <strong>JEE 2027:</strong> Arjuna JEE 2027 (Class 11), Lakshya JEE 2027 (Class 12), and Prayas JEE 2027 (Droppers). Whether you choose the Base plan, Infinity, or Infinity Pro tier, the coupon code applies.
+              </p>
+              <p style={{ marginBottom: 14 }}>
+                <strong>GATE, UPSC &amp; Others:</strong> GATE Wallah 2027, PW OnlyIAS UPSC batches, SSC Wallah, Banking Wallah, MBA Wallah, and all other categories are also enrolling for the new session. The code 8291TDGZ works across all of them without any restriction.
+              </p>
+              <p style={{ marginBottom: 14 }}>
+                If you are not sure which batch is right for your situation — whether to choose Arjuna or Lakshya, whether to go with Infinity or Infinity Pro, or whether a dropper batch makes sense for you — message Priyanshu on WhatsApp. He helps students make these decisions every day.
+              </p>
             </div>
           </section>
 

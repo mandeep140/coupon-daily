@@ -11,6 +11,33 @@ const { coupons, batches, reviews, ambassador } = data;
 
 const BLOG_POSTS = [
   {
+    slug: "pw-coupon-code-not-working-fix",
+    href: "/blog/pw-coupon-code-not-working-fix",
+    tag: "Troubleshooting",
+    title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (July 2026)",
+    excerpt: "7 real reasons your PW coupon code might fail at checkout — and step-by-step fixes for each one. Includes a verified working code.",
+    date: "July 25, 2026",
+    readTime: "5 min read",
+  },
+  {
+    slug: "lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027",
+    href: "/blog/lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027",
+    tag: "Batch Guide",
+    title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
+    excerpt: "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 8291TDGZ.",
+    date: "July 25, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pwsat-scholarship-test-2026-complete-guide",
+    href: "/blog/pwsat-scholarship-test-2026-complete-guide",
+    tag: "Scholarship",
+    title: "PWSAT 2026 – Complete Guide to PW Scholarship Test (Eligibility, Dates & Savings)",
+    excerpt: "Everything about the PWSAT — eligibility, registration, exam pattern, scholarship slabs up to 90%, and how to stack your scholarship with a coupon code.",
+    date: "July 25, 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "pw-batch-wise-coupon-codes-list-2026",
     href: "/blog/pw-batch-wise-coupon-codes-list-2026",
     tag: "Batch Breakdown",
@@ -506,7 +533,7 @@ export default function HomeContent() {
             </Link>
           </div>
           <div className="home-blog-preview-grid">
-            {BLOG_POSTS.slice(0, 3).map((post) => (
+            {BLOG_POSTS.slice(0, 4).map((post) => (
               <BlogCard key={post.slug} post={post} />
             ))}
           </div>
@@ -638,6 +665,98 @@ export default function HomeContent() {
             <p>
               As India&apos;s #1 ranked PW Campus Ambassador and an active student at IIT Patna, Priyanshu Shekhar ensures that all coupon codes published here are 100% authentic, verified daily, and sourced directly from Physics Wallah. Over 50,000 students have used these codes to reduce their learning costs. Select your course, apply the code, and focus on your exam preparation.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* PW Coupon Code for Every Exam — Long-tail keyword content */}
+      <section className="section section-border" aria-labelledby="every-exam-heading">
+        <div className="container">
+          <h2 id="every-exam-heading" className="section-heading">PW Coupon Code for Every Exam and Batch in 2026–2027</h2>
+          <div className="blog-content" style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.8 }}>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 8, marginBottom: 12 }}>
+              PW Coupon Code for NEET 2027 — Arjuna NEET &amp; Yakeen NEET
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              Students targeting NEET UG 2027 can apply the PW coupon code <strong>8291TDGZ</strong> on all NEET preparation batches, including Arjuna NEET 3.0 2027 (for Class 11 students starting their journey), Lakshya NEET 2027 (for Class 12 students), and Yakeen NEET 3.0 2027 (for droppers and repeaters). The Yakeen NEET 3.0 2027 batch launched on July 26, 2026, and is enrolling now. For batches priced above Rs. 4,999, the code gives Rs. 500 off instantly. For the Infinity Pro plans, savings can go up to Rs. 5,000. The code works on both the PW app and pw.live website.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW Coupon Code for JEE 2027 — Lakshya JEE &amp; Arjuna JEE
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              For JEE Main and Advanced 2027 preparation, apply PW coupon code <strong>8291TDGZ</strong> on Arjuna JEE 2027 (Class 11), Lakshya JEE 2027 (Class 12), and Prayas JEE 2027 (Dropper batch). All three batch types accept the universal ambassador code. Whether you pick the Base plan, Infinity plan, or Infinity Pro plan, the code reduces the enrollment fee at checkout. JEE aspirants who enroll during seasonal sales like the GOAT Sale get double savings — the sale discount plus the ambassador code discount on top.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW Coupon Code for Droppers — Yakeen NEET &amp; Prayas JEE
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              If you are taking a drop year to reattempt NEET or JEE, the PW coupon code <strong>8291TDGZ</strong> works on all dropper batches. For NEET droppers, the Yakeen NEET 3.0 batch covers the entire Class 11 and 12 syllabus in an intensive, exam-focused format. For JEE droppers, the Prayas JEE batch serves the same purpose. Both batches are priced above Rs. 4,999, which means you automatically get Rs. 500 off with the ambassador code. Combined with any active sale, this brings the effective price down significantly.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW Coupon Code for Class 9, 10 &amp; Foundation Students
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              Physics Wallah&apos;s Foundation batches for Class 6 through Class 10 also accept the coupon code <strong>8291TDGZ</strong>. These batches cover CBSE, ICSE, and State Board syllabi while building early competitive exam readiness. For parents enrolling their children in Foundation courses, the code provides Rs. 150 to Rs. 300 off depending on the batch price. Since Foundation batches are already affordably priced, this percentage saving is often better than what JEE or NEET students get.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW Coupon Code on the PW App vs pw.live Website
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              Since most students access PW from their mobile phones, it is worth clarifying: the coupon code <strong>8291TDGZ</strong> works on both the Physics Wallah mobile app (Android and iOS) and the pw.live website. The checkout flow is nearly identical on both platforms — select your batch, click Buy Now, find the coupon code field, paste <strong>8291TDGZ</strong>, and click Apply. If the code does not work on one platform, try the other. In rare cases, temporary server-side issues may affect one platform but not the other. The app sometimes has exclusive banners and offers that the website does not show, so always check the app first when browsing on mobile.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW Coupon Code for PW Skills — Coding, Data Science &amp; Finance
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              PW Skills (pwskills.com) is Physics Wallah&apos;s professional development platform offering courses in Full Stack Web Development, Data Science, Machine Learning, Data Analytics, Finance, and DevOps. The same ambassador code <strong>8291TDGZ</strong> works on PW Skills courses. Since these courses are typically priced between Rs. 5,000 and Rs. 30,000, the savings from the code are among the most substantial — ranging from Rs. 500 to Rs. 1,000 per enrollment.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Latest PW Batches 2027 Section */}
+      <section className="section section-border" aria-labelledby="batches-2027-heading">
+        <div className="container">
+          <h2 id="batches-2027-heading" className="section-heading">Latest PW Batches for 2027 Session — All Accept Code 8291TDGZ</h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8 }}>
+            With the 2026 exam season concluded, Physics Wallah has shifted focus to 2027 preparation batches. Here are the key batches currently enrolling:
+          </p>
+          <div className="tips-grid">
+            {[
+              { name: "Arjuna NEET 3.0 2027", target: "Class 11 → NEET 2027", status: "Enrolling Now", started: "July 19, 2026" },
+              { name: "Yakeen NEET 3.0 2027", target: "Dropper → NEET 2027", status: "Enrolling Now", started: "July 26, 2026" },
+              { name: "Lakshya JEE 2027", target: "Class 12 → JEE 2027", status: "Enrolling Now", started: "June 2026" },
+              { name: "Arjuna JEE 2027", target: "Class 11 → JEE 2027", status: "Enrolling Now", started: "June 2026" },
+              { name: "Prayas JEE 2027", target: "Dropper → JEE 2027", status: "Enrolling Now", started: "July 2026" },
+              { name: "GATE Wallah 2027", target: "Engineering Graduates", status: "Enrolling Now", started: "July 2026" },
+            ].map((batch, i) => (
+              <div key={i} className="tip-card">
+                <div className="tip-card-number" style={{ color: "var(--success)" }}>✓ {batch.status}</div>
+                <div className="tip-card-title" style={{ fontSize: 16 }}>{batch.name}</div>
+                <div className="tip-card-desc">
+                  <strong>Target:</strong> {batch.target}<br />
+                  <strong>Classes started:</strong> {batch.started}<br />
+                  <strong>Coupon code:</strong> 8291TDGZ works — apply at checkout
+                </div>
+              </div>
+            ))}
+          </div>
+          <div style={{ textAlign: "center", marginTop: 20 }}>
+            <a
+              href="https://pw.live"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary"
+              id="batches-2027-pw-btn"
+            >
+              Browse All 2027 Batches on pw.live
+            </a>
           </div>
         </div>
       </section>

@@ -83,6 +83,12 @@ export default function sitemap() {
       changeFrequency: "weekly",
       priority: 0.87,
     },
+    {
+      url: `${baseUrl}/pw-promo-code`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
     // Tier 4: Guides and informational
     {
       url: `${baseUrl}/how-to-use-pw-coupon-code`,
@@ -143,6 +149,36 @@ export default function sitemap() {
       lastModified,
       changeFrequency: "weekly",
       priority: 0.80,
+    },
+    {
+      url: `${baseUrl}/blog/pw-coupon-code-not-working-fix`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
+    {
+      url: `${baseUrl}/blog/lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
+    {
+      url: `${baseUrl}/blog/pwsat-scholarship-test-2026-complete-guide`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
+    {
+      url: `${baseUrl}/blog/pw-coupon-code-vs-promo-code-vs-referral-code`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
+    {
+      url: `${baseUrl}/blog/pw-foundation-coupon-code-class-6-to-10`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.75,
     },
     {
       url: `${baseUrl}/blog/pw-coupon-code-kaise-use-kare-2026`,
