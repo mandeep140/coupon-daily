@@ -15,7 +15,7 @@ export const metadata = {
     "GATE Wallah coupon code",
     "PW UPSC batch coupon code",
     "Physics Wallah discount code 2026",
-    "5346BHAN coupon code",
+    "8291TDGZ coupon code",
   ],
   openGraph: {
     title: "PW Batch Wise Coupon Codes & Discount List (2026)",
@@ -58,38 +58,38 @@ const BATCH_DATA = [
   {
     category: "JEE Batches",
     batches: [
-      { name: "Arjuna JEE 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: "5346BHAN", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Lakshya JEE 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: "5346BHAN", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Prayas JEE 2027 (Droppers)", standardFee: "Rs. 5,200", coupon: "5346BHAN", finalFee: "Rs. 4,700", savings: "Rs. 500 OFF" },
+      { name: "Arjuna JEE 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: "8291TDGZ", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Lakshya JEE 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: "8291TDGZ", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Prayas JEE 2027 (Droppers)", standardFee: "Rs. 5,200", coupon: "8291TDGZ", finalFee: "Rs. 4,700", savings: "Rs. 500 OFF" },
     ],
   },
   {
     category: "NEET Batches",
     batches: [
-      { name: "Arjuna NEET 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: "5346BHAN", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Lakshya NEET 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: "5346BHAN", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Yakeen NEET 3.0 2027 (Droppers)", standardFee: "Rs. 4,600", coupon: "5346BHAN", finalFee: "Rs. 4,100", savings: "Rs. 500 OFF" },
+      { name: "Arjuna NEET 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: "8291TDGZ", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Lakshya NEET 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: "8291TDGZ", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Yakeen NEET 3.0 2027 (Droppers)", standardFee: "Rs. 4,600", coupon: "8291TDGZ", finalFee: "Rs. 4,100", savings: "Rs. 500 OFF" },
     ],
   },
   {
     category: "GATE & Engineering",
     batches: [
-      { name: "Parakram GATE 2027 (CS/IT/EC/EE/ME/CE)", standardFee: "Rs. 6,500", coupon: "5346BHAN", finalFee: "Rs. 6,000", savings: "Rs. 500 OFF" },
-      { name: "Shreshtha GATE 2028 (2-Year Batch)", standardFee: "Rs. 10,500", coupon: "5346BHAN", finalFee: "Rs. 9,500", savings: "Rs. 1,000 OFF" },
+      { name: "Parakram GATE 2027 (CS/IT/EC/EE/ME/CE)", standardFee: "Rs. 6,500", coupon: "8291TDGZ", finalFee: "Rs. 6,000", savings: "Rs. 500 OFF" },
+      { name: "Shreshtha GATE 2028 (2-Year Batch)", standardFee: "Rs. 10,500", coupon: "8291TDGZ", finalFee: "Rs. 9,500", savings: "Rs. 1,000 OFF" },
     ],
   },
   {
     category: "UPSC CSE & State PCS",
     batches: [
-      { name: "Sankalp UPSC CSE 2027 (Bilingual)", standardFee: "Rs. 10,999", coupon: "5346BHAN", finalFee: "Rs. 9,999", savings: "Rs. 1,000 OFF" },
-      { name: "Prahar UPSC CSE 2027 (English/Hindi)", standardFee: "Rs. 9,999", coupon: "5346BHAN", finalFee: "Rs. 8,999", savings: "Rs. 1,000 OFF" },
+      { name: "Sankalp UPSC CSE 2027 (Bilingual)", standardFee: "Rs. 10,999", coupon: "8291TDGZ", finalFee: "Rs. 9,999", savings: "Rs. 1,000 OFF" },
+      { name: "Prahar UPSC CSE 2027 (English/Hindi)", standardFee: "Rs. 9,999", coupon: "8291TDGZ", finalFee: "Rs. 8,999", savings: "Rs. 1,000 OFF" },
     ],
   },
   {
     category: "SSC, Banking & Government Exams",
     batches: [
-      { name: "SSC CGL Super Batch 2026", standardFee: "Rs. 2,499", coupon: "5346BHAN", finalFee: "Rs. 2,299", savings: "Rs. 200 OFF" },
-      { name: "Bank Foundation Mahapack 2026", standardFee: "Rs. 3,199", coupon: "5346BHAN", finalFee: "Rs. 2,899", savings: "Rs. 300 OFF" },
+      { name: "SSC CGL Super Batch 2026", standardFee: "Rs. 2,499", coupon: "8291TDGZ", finalFee: "Rs. 2,299", savings: "Rs. 200 OFF" },
+      { name: "Bank Foundation Mahapack 2026", standardFee: "Rs. 3,199", coupon: "8291TDGZ", finalFee: "Rs. 2,899", savings: "Rs. 300 OFF" },
     ],
   },
 ];
@@ -128,13 +128,13 @@ export default function PWBatchWiseCouponCodesPage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">5346BHAN</div>
+              <div className="blog-coupon-box-code">8291TDGZ</div>
               <div className="blog-coupon-box-label">
                 Universal Ambassador Code for All PW Batches
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="5346BHAN"
+                  couponCode="8291TDGZ"
                   id="blog-batch-list-copy"
                   className="btn-primary"
                 />
@@ -143,7 +143,7 @@ export default function PWBatchWiseCouponCodesPage() {
 
             <h2>Comprehensive PW Batch Fee & Discount Breakdown</h2>
             <p>
-              The table below outlines current batch pricing across major verticals on pw.live and the PW mobile application when applying the verified campus ambassador code <strong>5346BHAN</strong>.
+              The table below outlines current batch pricing across major verticals on pw.live and the PW mobile application when applying the verified campus ambassador code <strong>8291TDGZ</strong>.
             </p>
 
             {BATCH_DATA.map((group, idx) => (
@@ -197,7 +197,7 @@ export default function PWBatchWiseCouponCodesPage() {
               <li>Navigate to your desired batch (for instance, Arjuna JEE 2027 or Yakeen NEET 3.0).</li>
               <li>Click <strong>Buy Now</strong> to reach the payment summary screen.</li>
               <li>Locate the <strong>Apply Coupon</strong> box on the right sidebar (on desktop) or bottom drawer (on mobile).</li>
-              <li>Enter <strong>5346BHAN</strong> into the text field and click <strong>Apply</strong>.</li>
+              <li>Enter <strong>8291TDGZ</strong> into the text field and click <strong>Apply</strong>.</li>
               <li>Confirm that the total payable fee updates before completing the payment via UPI, debit/credit card, or net banking.</li>
             </ol>
 

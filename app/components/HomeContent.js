@@ -42,7 +42,7 @@ const BLOG_POSTS = [
     href: "/blog/physics-wallah-goat-sale-july-2026",
     tag: "Sale Alert",
     title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
-    excerpt: "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, how to combine sale prices with coupon code 5346BHAN for maximum savings.",
+    excerpt: "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, how to combine sale prices with coupon code 8291TDGZ for maximum savings.",
     date: "July 19, 2026",
     readTime: "4 min read",
   },
@@ -60,27 +60,27 @@ const BLOG_POSTS = [
 const FAQ_DATA = [
   {
     q: "How do I use a PW coupon code during checkout?",
-    a: "Copy the coupon code 5346BHAN from this page, open the official Physics Wallah mobile app or visit pw.live, select your desired batch, click Buy Now, locate the Apply Coupon field on the payment summary screen, paste 5346BHAN, and click Apply to activate your discount instantly.",
+    a: "Copy the coupon code 8291TDGZ from this page, open the official Physics Wallah mobile app or visit pw.live, select your desired batch, click Buy Now, locate the Apply Coupon field on the payment summary screen, paste 8291TDGZ, and click Apply to activate your discount instantly.",
   },
   {
     q: "Are these PW coupon codes 100% verified and active for 2026?",
     a: "Yes, all promo codes listed on this site are 100% verified and issued directly by Physics Wallah through the official Campus Ambassador program. They are verified daily by Priyanshu Shekhar, India's #1 ranked ambassador.",
   },
   {
-    q: "How much discount can I get with the coupon code 5346BHAN?",
-    a: "The code 5346BHAN operates on a tiered discount structure where you save Rs. 150 to Rs. 500 on standard online batches (JEE, NEET, GATE, UPSC, SSC), and up to Rs. 5,000 on long-term premium programs.",
+    q: "How much discount can I get with the coupon code 8291TDGZ?",
+    a: "The code 8291TDGZ operates on a tiered discount structure where you save Rs. 150 to Rs. 500 on standard online batches (JEE, NEET, GATE, UPSC, SSC), and up to Rs. 5,000 on long-term premium programs.",
   },
   {
     q: "Can I use this coupon code during ongoing sales like the GOAT Sale?",
-    a: "Yes! Ambassador code 5346BHAN stacks on top of platform sale discounts. When a batch is already discounted during events like the GOAT Sale or Vishwas Diwas, entering 5346BHAN at checkout grants an additional ambassador discount.",
+    a: "Yes! Ambassador code 8291TDGZ stacks on top of platform sale discounts. When a batch is already discounted during events like the GOAT Sale or Vishwas Diwas, entering 8291TDGZ at checkout grants an additional ambassador discount.",
   },
   {
     q: "Does this PW coupon code work for both JEE and NEET courses?",
-    a: "Yes, 5346BHAN is a universal campus ambassador code that works across all exam categories including JEE Main, JEE Advanced, NEET UG, GATE, UPSC OnlyIAS, SSC, Banking, Foundation, PW Skills, and Vidyapeeth registrations.",
+    a: "Yes, 8291TDGZ is a universal campus ambassador code that works across all exam categories including JEE Main, JEE Advanced, NEET UG, GATE, UPSC OnlyIAS, SSC, Banking, Foundation, PW Skills, and Vidyapeeth registrations.",
   },
   {
     q: "Why is my PW coupon code showing an invalid error?",
-    a: "Common causes for code failures include accidental spaces when pasting, un-updated PW app versions, or conflicting wallet credit balance overlays. Ensure your app is updated, remove extra spaces, and clear your cart before re-applying 5346BHAN.",
+    a: "Common causes for code failures include accidental spaces when pasting, un-updated PW app versions, or conflicting wallet credit balance overlays. Ensure your app is updated, remove extra spaces, and clear your cart before re-applying 8291TDGZ.",
   },
   {
     q: "How can I contact the PW Campus Ambassador directly for assistance?",
@@ -93,42 +93,42 @@ const EXAM_CATEGORIES = [
     title: "JEE Main & Advanced",
     description: "Arjuna JEE, Lakshya JEE, Prayas JEE Droppers, and Infinity Plans.",
     discount: "Save up to Rs. 500",
-    code: "5346BHAN",
+    code: "8291TDGZ",
     link: "/pw-jee-coupon-code",
   },
   {
     title: "NEET UG Medical",
     description: "Arjuna NEET, Lakshya NEET, Yakeen NEET 3.0 Droppers, and Real Test Series.",
     discount: "Save up to Rs. 500",
-    code: "5346BHAN",
+    code: "8291TDGZ",
     link: "/pw-neet-coupon-code",
   },
   {
     title: "GATE & Engineering",
     description: "Parakram GATE 2027, Shreshtha GATE 2028, CS, IT, ME, EC, EE, and CE streams.",
     discount: "Save up to Rs. 1,000",
-    code: "5346BHAN",
+    code: "8291TDGZ",
     link: "/pw-gate-coupon-code",
   },
   {
     title: "UPSC CSE & State PCS",
     description: "PW OnlyIAS Sankalp, Prahar, and Optional Foundation batches.",
     discount: "Save up to Rs. 1,000",
-    code: "5346BHAN",
+    code: "8291TDGZ",
     link: "/pw-upsc-coupon-code",
   },
   {
     title: "SSC, Banking & Govt Exams",
     description: "SSC CGL Super Batch, Banking Mahapack, Railways, and Teaching exams.",
     discount: "Save up to Rs. 300",
-    code: "5346BHAN",
+    code: "8291TDGZ",
     link: "/pw-ssc-coupon-code",
   },
   {
     title: "PW Vidyapeeth Offline",
     description: "Kota, Patna, Delhi, Lucknow, and Jaipur offline classroom programs.",
     discount: "Scholarship & Concessions",
-    code: "5346BHAN",
+    code: "8291TDGZ",
     link: "/pw-vidyapeeth-coupon-code",
   },
 ];
@@ -178,7 +178,7 @@ export default function HomeContent() {
               Looking for the latest, verified PW Coupon Code for 2026 to save on your online coaching fees? You are in the right place. We provide authentic, daily-tested Physics Wallah promo codes issued directly through PW&apos;s official Campus Ambassador program.
             </p>
             <p className="hero-subtext" style={{ marginTop: "12px" }}>
-              Whether you are preparing for competitive examinations such as JEE Main, JEE Advanced, NEET UG, UPSC CSE, GATE, SSC CGL, Banking, CUET, or CAT, applying the verified code <strong>5346BHAN</strong> unlocks instant fee reductions across pw.live and the PW mobile application.
+              Whether you are preparing for competitive examinations such as JEE Main, JEE Advanced, NEET UG, UPSC CSE, GATE, SSC CGL, Banking, CUET, or CAT, applying the verified code <strong>8291TDGZ</strong> unlocks instant fee reductions across pw.live and the PW mobile application.
             </p>
           </div>
 
@@ -195,7 +195,7 @@ export default function HomeContent() {
               Quick Code Verification Summary (July 2026)
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 14, fontSize: 14 }}>
-              <div><strong>Primary Ambassador Code:</strong> 5346BHAN</div>
+              <div><strong>Primary Ambassador Code:</strong> 8291TDGZ</div>
               <div><strong>Discount Value:</strong> Rs. 150 to Rs. 5,000 OFF</div>
               <div><strong>Verification Status:</strong> Verified Active Today</div>
               <div><strong>Platforms Supported:</strong> PW App & pw.live Website</div>
@@ -350,7 +350,7 @@ export default function HomeContent() {
               </div>
               <div className="sale-alert-item">
                 <span className="sale-alert-item-icon">●</span>
-                <span><strong>Yakeen NEET 3.0 2027 launches July 26.</strong> Early enrollment is already open. You can pair the launch price with code <strong>5346BHAN</strong> at checkout for an additional discount on top.</span>
+                <span><strong>Yakeen NEET 3.0 2027 launches July 26.</strong> Early enrollment is already open. You can pair the launch price with code <strong>8291TDGZ</strong> at checkout for an additional discount on top.</span>
               </div>
               <div className="sale-alert-item">
                 <span className="sale-alert-item-icon">●</span>
@@ -358,11 +358,11 @@ export default function HomeContent() {
               </div>
               <div className="sale-alert-item">
                 <span className="sale-alert-item-icon">●</span>
-                <span><strong>MBA Fastrack 2026 (CAT + OMETs)</strong> has been announced with classes starting August 6. The code <strong>5346BHAN</strong> works on this batch as well.</span>
+                <span><strong>MBA Fastrack 2026 (CAT + OMETs)</strong> has been announced with classes starting August 6. The code <strong>8291TDGZ</strong> works on this batch as well.</span>
               </div>
             </div>
             <div className="sale-alert-tip">
-              Worth noting: The ambassador coupon code <strong>5346BHAN</strong> stacks on top of sale prices. So even when a batch is already discounted during the GOAT Sale, you can still apply the code at checkout for extra savings.
+              Worth noting: The ambassador coupon code <strong>8291TDGZ</strong> stacks on top of sale prices. So even when a batch is already discounted during the GOAT Sale, you can still apply the code at checkout for extra savings.
             </div>
           </div>
         </div>
@@ -380,7 +380,7 @@ export default function HomeContent() {
               <div className="tip-card-number">Tip 1</div>
               <div className="tip-card-title">Apply a Campus Ambassador Code at Checkout</div>
               <div className="tip-card-desc">
-                Ambassador codes like <strong>5346BHAN</strong> are issued directly by Physics Wallah through its official campus ambassador program. They tend to stay active much longer than random promo codes you find on the internet, and they work across every batch on pw.live and the PW app. Just paste the code at checkout to get your discount applied instantly.
+                Ambassador codes like <strong>8291TDGZ</strong> are issued directly by Physics Wallah through its official campus ambassador program. They tend to stay active much longer than random promo codes you find on the internet, and they work across every batch on pw.live and the PW app. Just paste the code at checkout to get your discount applied instantly.
               </div>
             </div>
             <div className="tip-card">
@@ -518,7 +518,7 @@ export default function HomeContent() {
         <div className="container">
           <h2 id="reviews-heading" className="section-heading">Verified Student Testimonials</h2>
           <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8 }}>
-            Feedback from students who activated Priyanshu&apos;s PW coupon code 5346BHAN
+            Feedback from students who activated Priyanshu&apos;s PW coupon code 8291TDGZ
           </p>
           <div className="review-grid">
             {reviews.slice(0, 4).map((review) => (
@@ -537,7 +537,7 @@ export default function HomeContent() {
               Preparing for competitive examinations in India demands consistent effort and quality guidance. Physics Wallah (PW) has established itself as India&apos;s leading education platform by making quality online coaching affordable. However, by using an official PW coupon code during checkout, you can unlock additional fee reductions across almost every online batch and test series.
             </p>
             <p style={{ marginBottom: 16 }}>
-              All promo codes listed on CouponDaily are manually verified and updated daily. Instead of paying full standard course fees, applying the campus ambassador code <strong>5346BHAN</strong> during checkout ensures you secure the lowest possible enrollment price on pw.live and the Physics Wallah mobile app.
+              All promo codes listed on CouponDaily are manually verified and updated daily. Instead of paying full standard course fees, applying the campus ambassador code <strong>8291TDGZ</strong> during checkout ensures you secure the lowest possible enrollment price on pw.live and the Physics Wallah mobile app.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
@@ -552,8 +552,8 @@ export default function HomeContent() {
               <li>Browse the batch catalog and select your desired program (such as Arjuna JEE 2027, Lakshya NEET 2027, Yakeen 3.0, or GATE Wallah).</li>
               <li>Click on the <strong>Buy Now</strong> or <strong>Enroll Now</strong> button to proceed to the payment summary screen.</li>
               <li>Locate the field labeled <strong>Apply Coupon</strong> or <strong>Have a Coupon Code?</strong> on the checkout page.</li>
-              <li>Copy the verified ambassador code <strong>5346BHAN</strong> from this site.</li>
-              <li>Paste <strong>5346BHAN</strong> into the text field and click <strong>Apply</strong>.</li>
+              <li>Copy the verified ambassador code <strong>8291TDGZ</strong> from this site.</li>
+              <li>Paste <strong>8291TDGZ</strong> into the text field and click <strong>Apply</strong>.</li>
               <li>Verify that the discount is deducted from your total fee before completing the payment via UPI, card, or net banking.</li>
             </ol>
 
@@ -561,21 +561,21 @@ export default function HomeContent() {
               Valid Offers for NEET, JEE Main, JEE Advanced, and UPSC Aspirants
             </h3>
             <p style={{ marginBottom: 16 }}>
-              Our verified code repository covers every major academic stream for the 2026-2027 session. Engineering aspirants preparing for JEE Main and Advanced through Arjuna JEE (Class 11), Lakshya JEE (Class 12), or Prayas JEE (Droppers) can slash their batch fees by entering <strong>5346BHAN</strong>. Medical aspirants targeting NEET UG through Arjuna NEET, Lakshya NEET, or Yakeen NEET 3.0 receive identical fee concessions. Furthermore, aspirants pursuing UPSC CSE through PW OnlyIAS Sankalp or Prahar batches can save up to Rs. 1,000 per enrollment.
+              Our verified code repository covers every major academic stream for the 2026-2027 session. Engineering aspirants preparing for JEE Main and Advanced through Arjuna JEE (Class 11), Lakshya JEE (Class 12), or Prayas JEE (Droppers) can slash their batch fees by entering <strong>8291TDGZ</strong>. Medical aspirants targeting NEET UG through Arjuna NEET, Lakshya NEET, or Yakeen NEET 3.0 receive identical fee concessions. Furthermore, aspirants pursuing UPSC CSE through PW OnlyIAS Sankalp or Prahar batches can save up to Rs. 1,000 per enrollment.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
               Discounts on GATE, CSIR NET, UGC NET, and IIT JAM
             </h3>
             <p style={{ marginBottom: 16 }}>
-              For engineering graduates and science scholars, PW offers technical preparation under GATE Wallah and CSIR NET divisions. Applying <strong>5346BHAN</strong> when purchasing GATE Parakram or Shreshtha programs unlocks savings between Rs. 500 and Rs. 1,000. Similar discounts apply to UGC NET, IIT JAM, and CUET PG courses.
+              For engineering graduates and science scholars, PW offers technical preparation under GATE Wallah and CSIR NET divisions. Applying <strong>8291TDGZ</strong> when purchasing GATE Parakram or Shreshtha programs unlocks savings between Rs. 500 and Rs. 1,000. Similar discounts apply to UGC NET, IIT JAM, and CUET PG courses.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
               Offers for MBA, Law, CA, CS, and Professional Courses
             </h3>
             <p style={{ marginBottom: 16 }}>
-              Commerce and management students can utilize <strong>5346BHAN</strong> to access price reductions on MBA Fastrack (CAT + OMETs), CLAT law entrance programs, and CA/CS foundation and intermediate batches.
+              Commerce and management students can utilize <strong>8291TDGZ</strong> to access price reductions on MBA Fastrack (CAT + OMETs), CLAT law entrance programs, and CA/CS foundation and intermediate batches.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
@@ -589,7 +589,7 @@ export default function HomeContent() {
               PW Coupon Code Discount Structure (2026 Session)
             </h3>
             <p style={{ marginBottom: 12 }}>
-              The ambassador code <strong>5346BHAN</strong> operates under a tiered discount framework. The table below details the savings breakdown by order tier:
+              The ambassador code <strong>8291TDGZ</strong> operates under a tiered discount framework. The table below details the savings breakdown by order tier:
             </p>
             <div style={{ overflowX: "auto", marginBottom: 16 }}>
               <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }} aria-label="PW coupon code discount tiers table">
@@ -625,9 +625,9 @@ export default function HomeContent() {
               If you encounter an "Invalid Coupon Code" error or notice that no discount is subtracted during checkout on the PW App or website, follow these troubleshooting steps:
             </p>
             <ul style={{ paddingLeft: 20, marginBottom: 16, display: "flex", flexDirection: "column", gap: "8px" }}>
-              <li><strong>Check Character Formatting:</strong> Ensure there are no leading or trailing spaces. Copying <strong>5346BHAN</strong> directly from this site eliminates typos.</li>
+              <li><strong>Check Character Formatting:</strong> Ensure there are no leading or trailing spaces. Copying <strong>8291TDGZ</strong> directly from this site eliminates typos.</li>
               <li><strong>Verify Batch Compatibility:</strong> Certain promotional micro-batches priced below Rs. 100 do not support additional promo codes.</li>
-              <li><strong>Resolve Wallet Credit Overlays:</strong> If you are applying PW wallet cashback credits simultaneously, uncheck the wallet balance box, apply <strong>5346BHAN</strong> first, and then re-select wallet balance usage.</li>
+              <li><strong>Resolve Wallet Credit Overlays:</strong> If you are applying PW wallet cashback credits simultaneously, uncheck the wallet balance box, apply <strong>8291TDGZ</strong> first, and then re-select wallet balance usage.</li>
               <li><strong>Update PW App Version:</strong> Outdated app versions occasionally fail to connect to PW&apos;s discount verification server. Update your application via Google Play Store or App Store.</li>
               <li><strong>Direct Ambassador Support:</strong> If an error persists, reach out directly via WhatsApp using the link on this page for manual assistance.</li>
             </ul>
