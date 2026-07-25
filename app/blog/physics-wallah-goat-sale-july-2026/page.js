@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
   description:
-    "Full breakdown of the PW GOAT Sale July 2026 — sale dates, discounted JEE and NEET batches, Infinity plans, CBSE and ICSE offers, and how to stack coupon code 8291TDGZ for maximum savings. Updated July 19, 2026.",
+    "Full breakdown of the PW GOAT Sale July 2026 — sale dates, discounted JEE and NEET batches, Infinity plans, CBSE and ICSE offers, and how to stack coupon code 0031DEAL for maximum savings. Updated July 19, 2026.",
   keywords: [
     "PW GOAT Sale July 2026",
     "Physics Wallah GOAT Sale",
@@ -19,7 +19,7 @@ export const metadata = {
   openGraph: {
     title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
     description:
-      "Everything about the ongoing PW GOAT Sale. Sale dates, covered batches, and how to save extra with coupon code 8291TDGZ.",
+      "Everything about the ongoing PW GOAT Sale. Sale dates, covered batches, and how to save extra with coupon code 0031DEAL.",
     url: "https://www.coupondaily.in/blog/physics-wallah-goat-sale-july-2026",
   },
   alternates: {
@@ -32,7 +32,7 @@ const articleJsonLd = {
   "@type": "BlogPosting",
   headline: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
   description:
-    "Full breakdown of the PW GOAT Sale July 2026 — sale dates, discounted batches, and how to stack coupon code 8291TDGZ for maximum savings.",
+    "Full breakdown of the PW GOAT Sale July 2026 — sale dates, discounted batches, and how to stack coupon code 0031DEAL for maximum savings.",
   url: "https://www.coupondaily.in/blog/physics-wallah-goat-sale-july-2026",
   datePublished: "2026-07-19",
   dateModified: new Date().toISOString(),
@@ -130,19 +130,19 @@ export default function GoatSaleBlogPage() {
             <ol>
               <li>Go to pw.live or the PW app and select your batch — the sale price should already be visible</li>
               <li>Proceed to checkout and look for the Apply Coupon section</li>
-              <li>Paste <strong>8291TDGZ</strong> in the coupon box and hit Apply</li>
+              <li>Paste <strong>0031DEAL</strong> in the coupon box and hit Apply</li>
               <li>An additional Rs. 150 to Rs. 500 will be taken off the already-discounted price</li>
               <li>Verify the final amount and complete the payment</li>
             </ol>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8291TDGZ</div>
+              <div className="blog-coupon-box-code">0031DEAL</div>
               <div className="blog-coupon-box-label">
                 Use on top of GOAT Sale prices for additional savings
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8291TDGZ"
+                  couponCode="0031DEAL"
                   id="blog-goat-sale-copy"
                   className="btn-primary"
                 />
@@ -151,14 +151,14 @@ export default function GoatSaleBlogPage() {
 
             <h2>Other Offers Running Right Now</h2>
             <ul>
-              <li><strong>MBA Fastrack 2026 (CAT + OMETs):</strong> A new batch starting August 6, 2026. The code <strong>8291TDGZ</strong> works on this batch for an extra discount on early enrollment.</li>
+              <li><strong>MBA Fastrack 2026 (CAT + OMETs):</strong> A new batch starting August 6, 2026. The code <strong>0031DEAL</strong> works on this batch for an extra discount on early enrollment.</li>
               <li><strong>Free Batches:</strong> PW has launched several free batches including the MP ADPO 2026 Free Batch (started July 16). Check the app for similar free batches relevant to your state or exam.</li>
               <li><strong>PW Store Books:</strong> The Kitaab Utsav sale has ended (it ran until July 15), but regular discounts and prepaid offers on study materials are still available through the PW Store app.</li>
             </ul>
 
             <h2>My Recommendation</h2>
             <p>
-              If you are planning to enroll in a JEE or NEET batch for the 2027 session, do it before July 20. The GOAT Sale pricing combined with the <strong>8291TDGZ</strong> coupon code gives you the lowest total cost you are going to see for these batches this year. Once the sale ends, prices revert to their standard levels and there is no telling when the next comparable offer will come.
+              If you are planning to enroll in a JEE or NEET batch for the 2027 session, do it before July 20. The GOAT Sale pricing combined with the <strong>0031DEAL</strong> coupon code gives you the lowest total cost you are going to see for these batches this year. Once the sale ends, prices revert to their standard levels and there is no telling when the next comparable offer will come.
             </p>
             <p>
               For CBSE and ICSE students, you have until July 26, but I would recommend not waiting until the last day in case batch capacity fills up.

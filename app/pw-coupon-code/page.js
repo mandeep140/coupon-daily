@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata = {
   title: "PW Coupon Code 2026 – Upto ₹5000 Discount on All Courses | Priyanshu",
   description:
-    "Get PW coupon code 8291TDGZ by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Upto ₹5000 discount on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified universal coupon code.",
+    "Get PW coupon code 0031DEAL by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Upto ₹5000 discount on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified universal coupon code.",
   keywords: [
     "pw coupon code",
     "pw coupon code 2026",
@@ -20,7 +20,7 @@ export const metadata = {
     "pw foundation coupon code",
     "pw skills coupon code",
     "priyanshu pw coupon code",
-    "8291TDGZ",
+    "0031DEAL",
     "working pw coupon code",
     "latest pw coupon code",
     "coupon code for pw",
@@ -38,7 +38,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW Coupon Code 2026 – Upto ₹5000 Discount on All PW Courses",
     description:
-      "Use PW coupon code 8291TDGZ by Priyanshu – India's #1 PW campus ambassador – and get upto ₹5000 off on all Physics Wallah batches. JEE, NEET, GATE, UPSC, SSC, Foundation & Skill courses.",
+      "Use PW coupon code 0031DEAL by Priyanshu – India's #1 PW campus ambassador – and get upto ₹5000 off on all Physics Wallah batches. JEE, NEET, GATE, UPSC, SSC, Foundation & Skill courses.",
     images: [
       {
         url: "/priyanshu.jpg",
@@ -52,7 +52,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "PW Coupon Code 2026 – Upto ₹5000 Off on All PW Courses",
     description:
-      "Get PW coupon code 8291TDGZ by Priyanshu – India's #1 PW campus ambassador. Upto ₹5000 discount on all PW batches.",
+      "Get PW coupon code 0031DEAL by Priyanshu – India's #1 PW campus ambassador. Upto ₹5000 discount on all PW batches.",
     images: ["/priyanshu.jpg"],
   },
 };
@@ -66,7 +66,7 @@ const jsonLd = {
       url: "https://www.coupondaily.in/pw-coupon-code",
       name: "PW Coupon Code 2026 – Upto ₹5000 Discount on All Physics Wallah Courses",
       description:
-        "Complete guide to PW coupon codes by Priyanshu – India's #1 PW campus ambassador. Use code 8291TDGZ for up to ₹5000 off on all PW batches.",
+        "Complete guide to PW coupon codes by Priyanshu – India's #1 PW campus ambassador. Use code 0031DEAL for up to ₹5000 off on all PW batches.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -94,10 +94,10 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-coupon-code#coupon",
-      name: "PW Coupon Code 8291TDGZ – Upto ₹5000 OFF on All PW Courses",
+      name: "PW Coupon Code 0031DEAL – Upto ₹5000 OFF on All PW Courses",
       description:
-        "Universal PW coupon code 8291TDGZ by Priyanshu Shekhar, India's #1 PW campus ambassador. Get up to ₹5000 discount on all Physics Wallah online batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
-      discountCode: "8291TDGZ",
+        "Universal PW coupon code 0031DEAL by Priyanshu Shekhar, India's #1 PW campus ambassador. Get up to ₹5000 discount on all Physics Wallah online batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
+      discountCode: "0031DEAL",
       url: "https://www.coupondaily.in/pw-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: {
@@ -110,7 +110,7 @@ const jsonLd = {
     {
       "@type": "HowTo",
       "@id": "https://www.coupondaily.in/pw-coupon-code#howto",
-      name: "How to Use PW Coupon Code 8291TDGZ on pw.live",
+      name: "How to Use PW Coupon Code 0031DEAL on pw.live",
       description:
         "Step-by-step guide to apply Priyanshu's PW coupon code on pw.live and save up to ₹5000 on your course.",
       totalTime: "PT2M",
@@ -119,7 +119,7 @@ const jsonLd = {
           "@type": "HowToStep",
           position: 1,
           name: "Copy the Coupon Code",
-          text: "Click the Copy Code button on this page to copy the code 8291TDGZ to your clipboard.",
+          text: "Click the Copy Code button on this page to copy the code 0031DEAL to your clipboard.",
         },
         {
           "@type": "HowToStep",
@@ -137,7 +137,7 @@ const jsonLd = {
           "@type": "HowToStep",
           position: 4,
           name: "Apply the Code at Checkout",
-          text: "On the checkout screen, find the coupon or promo code field. Paste 8291TDGZ and click Apply.",
+          text: "On the checkout screen, find the coupon or promo code field. Paste 0031DEAL and click Apply.",
         },
         {
           "@type": "HowToStep",
@@ -156,15 +156,15 @@ const jsonLd = {
           name: "What is the PW coupon code for 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The PW coupon code for 2026 is 8291TDGZ by Priyanshu, who is India's number one PW campus ambassador. It gives upto ₹5000 off on all PW courses and batches on pw.live.",
+            text: "The PW coupon code for 2026 is 0031DEAL by Priyanshu, who is India's number one PW campus ambassador. It gives upto ₹5000 off on all PW courses and batches on pw.live.",
           },
         },
         {
           "@type": "Question",
-          name: "Is 8291TDGZ applicable on all PW courses?",
+          name: "Is 0031DEAL applicable on all PW courses?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. 8291TDGZ is a universal PW coupon code that works on all Physics Wallah batches including JEE, NEET, GATE, UPSC, SSC, Foundation, Skill, Banking, CA, MBA, UGC NET, IIT JAM, CLAT, Railway and more.",
+            text: "Yes. 0031DEAL is a universal PW coupon code that works on all Physics Wallah batches including JEE, NEET, GATE, UPSC, SSC, Foundation, Skill, Banking, CA, MBA, UGC NET, IIT JAM, CLAT, Railway and more.",
           },
         },
         {
@@ -172,7 +172,7 @@ const jsonLd = {
           name: "How do I apply a PW coupon code on pw.live?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Go to pw.live and select the batch you want. Proceed to the checkout page, enter the coupon code 8291TDGZ in the promo code field, and click Apply. The discount gets applied immediately.",
+            text: "Go to pw.live and select the batch you want. Proceed to the checkout page, enter the coupon code 0031DEAL in the promo code field, and click Apply. The discount gets applied immediately.",
           },
         },
         {
@@ -185,7 +185,7 @@ const jsonLd = {
         },
         {
           "@type": "Question",
-          name: "How much discount can I get with PW coupon code 8291TDGZ?",
+          name: "How much discount can I get with PW coupon code 0031DEAL?",
           acceptedAnswer: {
             "@type": "Answer",
             text: "The discount is tiered: ₹150 off on orders below ₹1999, ₹200 off on orders above ₹1999, ₹300 off on orders above ₹2999, and ₹500 off on orders above ₹4999. For premium long-term batches the savings can go up to ₹5000.",
@@ -204,7 +204,7 @@ const jsonLd = {
           name: "What if my PW coupon code is not working?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "If the code 8291TDGZ is not applying, message Priyanshu directly on WhatsApp. He will help you troubleshoot and confirm the latest working code for your specific batch.",
+            text: "If the code 0031DEAL is not applying, message Priyanshu directly on WhatsApp. He will help you troubleshoot and confirm the latest working code for your specific batch.",
           },
         },
         {
@@ -212,7 +212,7 @@ const jsonLd = {
           name: "Can I get a PW coupon code for JEE and NEET both?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. The code 8291TDGZ works on both JEE batches (Lakshya JEE, Arjuna JEE) and NEET batches (Lakshya NEET, Arjuna NEET). The same universal code applies to all exam categories.",
+            text: "Yes. The code 0031DEAL works on both JEE batches (Lakshya JEE, Arjuna JEE) and NEET batches (Lakshya NEET, Arjuna NEET). The same universal code applies to all exam categories.",
           },
         },
       ],

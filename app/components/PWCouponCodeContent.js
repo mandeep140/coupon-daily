@@ -5,7 +5,7 @@ import CopyCouponButton from "./CopyCouponButton";
 
 const { ambassador } = data;
 
-const COUPON_CODE = "8291TDGZ";
+const COUPON_CODE = "0031DEAL";
 
 const ALL_BATCHES = [
   { name: "Lakshya JEE 2026", category: "JEE", badge: "Best Seller", color: "blue" },
@@ -46,10 +46,10 @@ const BADGE_COLORS = {
 };
 
 const HOW_TO_STEPS = [
-  { step: 1, title: "Copy the Code", desc: "Click the Copy Code button to copy 8291TDGZ to your clipboard." },
+  { step: 1, title: "Copy the Code", desc: "Click the Copy Code button to copy 0031DEAL to your clipboard." },
   { step: 2, title: "Visit pw.live", desc: "Go to pw.live or open the Physics Wallah app on your phone." },
   { step: 3, title: "Select Your Batch", desc: "Choose the course or batch you want to enrol in." },
-  { step: 4, title: "Apply at Checkout", desc: "Paste the code 8291TDGZ in the coupon field and click Apply." },
+  { step: 4, title: "Apply at Checkout", desc: "Paste the code 0031DEAL in the coupon field and click Apply." },
   { step: 5, title: "Get Your Discount", desc: "Your discount of upto Rs. 5000 will be applied right away." },
 ];
 
@@ -68,7 +68,7 @@ PW coupon codes are completely free to use. There is no hidden charge, no regist
     heading: "PW campus ambassador Code Explained",
     content: `Physics Wallah runs an official campus ambassador Program where top students from colleges and universities across India are appointed as PW campus ambassadors. Each ambassador gets a unique coupon code to share with other students.
 
-Priyanshu Shekhar is ranked number one in this program across all of India. Physics Wallah has officially recognised him as the top-performing ambassador in the country. His coupon code, 8291TDGZ, is a universal code that works on every course and batch listed on pw.live.
+Priyanshu Shekhar is ranked number one in this program across all of India. Physics Wallah has officially recognised him as the top-performing ambassador in the country. His coupon code, 0031DEAL, is a universal code that works on every course and batch listed on pw.live.
 
 Most coupon codes you come across online are either expired, limited to one specific batch, or completely fake. Priyanshu's code is directly issued by Physics Wallah and stays active throughout the year.`,
   },
@@ -83,17 +83,17 @@ He is also available on WhatsApp for anyone who needs help picking the right cou
   },
   {
     id: "universal-code",
-    heading: "Why 8291TDGZ is a Universal PW Coupon Code",
-    content: `The code 8291TDGZ works across every category of PW courses on pw.live. It does not matter whether you are preparing for JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation, or any Skill Development course. This one code applies to all of them.
+    heading: "Why 0031DEAL is a Universal PW Coupon Code",
+    content: `The code 0031DEAL works across every category of PW courses on pw.live. It does not matter whether you are preparing for JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation, or any Skill Development course. This one code applies to all of them.
 
-Most codes people find through random searches are either expired, tied to one specific batch, or simply do not exist. The code 8291TDGZ is different because it comes directly from PW's official ambassador program, it works on all batches without any restriction, and it stays active and is updated when needed.
+Most codes people find through random searches are either expired, tied to one specific batch, or simply do not exist. The code 0031DEAL is different because it comes directly from PW's official ambassador program, it works on all batches without any restriction, and it stays active and is updated when needed.
 
 If you are looking for the most reliable PW coupon code, this is the one to use.`,
   },
   {
     id: "discount-structure",
     heading: "How Much Discount Can You Get?",
-    content: `The coupon code 8291TDGZ gives you a discount of upto Rs. 5000 on PW courses. The amount you save depends on the price of the course you are purchasing.
+    content: `The coupon code 0031DEAL gives you a discount of upto Rs. 5000 on PW courses. The amount you save depends on the price of the course you are purchasing.
 
 Rs. 150 off on orders below Rs. 1999. Rs. 200 off on orders above Rs. 1999. Rs. 300 off on orders above Rs. 2999. Rs. 500 off on orders above Rs. 4999. Higher discounts are available on premium batches, going upto Rs. 5000.
 
@@ -104,15 +104,15 @@ So the more expensive the course, the more you save. For long-term batches like 
 const FAQ_DATA = [
   {
     q: "What is the PW coupon code for 2026?",
-    a: "The PW coupon code for 2026 is 8291TDGZ by Priyanshu, who is India's number one PW campus ambassador. It gives upto Rs. 5000 off on all PW courses and batches.",
+    a: "The PW coupon code for 2026 is 0031DEAL by Priyanshu, who is India's number one PW campus ambassador. It gives upto Rs. 5000 off on all PW courses and batches.",
   },
   {
-    q: "Is 8291TDGZ applicable on all PW courses?",
-    a: "Yes. 8291TDGZ is a universal PW coupon code that works on all Physics Wallah batches including JEE, NEET, GATE, UPSC, SSC, Foundation, Skill, Banking, CA, MBA, and more.",
+    q: "Is 0031DEAL applicable on all PW courses?",
+    a: "Yes. 0031DEAL is a universal PW coupon code that works on all Physics Wallah batches including JEE, NEET, GATE, UPSC, SSC, Foundation, Skill, Banking, CA, MBA, and more.",
   },
   {
     q: "How do I apply a PW coupon code on pw.live?",
-    a: "Go to pw.live and select the batch you want. Proceed to the checkout page, enter the coupon code 8291TDGZ in the promo code field, and click Apply. The discount gets applied immediately.",
+    a: "Go to pw.live and select the batch you want. Proceed to the checkout page, enter the coupon code 0031DEAL in the promo code field, and click Apply. The discount gets applied immediately.",
   },
   {
     q: "Is Priyanshu's PW coupon code genuine?",
@@ -128,27 +128,27 @@ const FAQ_DATA = [
   },
   {
     q: "How often is the PW coupon code updated?",
-    a: "The code 8291TDGZ is active throughout 2026. If Physics Wallah makes any changes, Priyanshu updates the code on this website right away. You can also message him on WhatsApp to get the latest working code.",
+    a: "The code 0031DEAL is active throughout 2026. If Physics Wallah makes any changes, Priyanshu updates the code on this website right away. You can also message him on WhatsApp to get the latest working code.",
   },
   {
     q: "Does the PW coupon code work on the PW mobile app?",
-    a: "Yes. The code 8291TDGZ works on both the PW mobile app (available on Android and iOS) and the pw.live website. The checkout process is the same — select your batch, click Buy Now, paste the code in the coupon field, and click Apply.",
+    a: "Yes. The code 0031DEAL works on both the PW mobile app (available on Android and iOS) and the pw.live website. The checkout process is the same — select your batch, click Buy Now, paste the code in the coupon field, and click Apply.",
   },
   {
     q: "What is the PW coupon code for NEET 2027?",
-    a: "The PW coupon code for NEET 2027 batches is 8291TDGZ. It works on Arjuna NEET 3.0 2027, Lakshya NEET 2027, and Yakeen NEET 3.0 2027. Apply it at checkout for Rs. 150 to Rs. 5000 off.",
+    a: "The PW coupon code for NEET 2027 batches is 0031DEAL. It works on Arjuna NEET 3.0 2027, Lakshya NEET 2027, and Yakeen NEET 3.0 2027. Apply it at checkout for Rs. 150 to Rs. 5000 off.",
   },
   {
     q: "Is there a PW coupon code for JEE 2027 batches?",
-    a: "Yes. The code 8291TDGZ works on all JEE 2027 batches including Arjuna JEE 2027, Lakshya JEE 2027, and Prayas JEE 2027. It gives Rs. 500 off on batches priced above Rs. 4999.",
+    a: "Yes. The code 0031DEAL works on all JEE 2027 batches including Arjuna JEE 2027, Lakshya JEE 2027, and Prayas JEE 2027. It gives Rs. 500 off on batches priced above Rs. 4999.",
   },
   {
     q: "Does the PW coupon code work for dropper batches?",
-    a: "Yes. The code 8291TDGZ works on Yakeen NEET (NEET droppers) and Prayas JEE (JEE droppers). These are intensive full-syllabus revision batches for students reattempting the exam after Class 12.",
+    a: "Yes. The code 0031DEAL works on Yakeen NEET (NEET droppers) and Prayas JEE (JEE droppers). These are intensive full-syllabus revision batches for students reattempting the exam after Class 12.",
   },
   {
     q: "Can I use the PW coupon code during a sale like GOAT Sale?",
-    a: "Yes. The ambassador code 8291TDGZ stacks on top of sale prices. During the GOAT Sale, Vishwas Diwas, or any other PW sale event, you get the sale discount first, and then the coupon code provides an additional reduction at checkout.",
+    a: "Yes. The ambassador code 0031DEAL stacks on top of sale prices. During the GOAT Sale, Vishwas Diwas, or any other PW sale event, you get the sale discount first, and then the coupon code provides an additional reduction at checkout.",
   },
 ];
 
@@ -198,7 +198,7 @@ function CouponHero() {
           </div>
 
           <p className="pw-blog-subtext">
-            Use coupon code <strong>8291TDGZ</strong> by Priyanshu, India&apos;s number one PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. One code. All courses.
+            Use coupon code <strong>0031DEAL</strong> by Priyanshu, India&apos;s number one PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. One code. All courses.
           </p>
 
           <div className="pw-blog-cta-row">
@@ -285,7 +285,7 @@ export default function PWCouponCodeContent() {
             Why Use Our Physics Wallah Coupon Code?
           </h3>
           <p style={{ marginBottom: "16px" }}>
-            Finding a working <strong>Physics Wallah coupon code</strong> online can be frustrating. Many websites provide expired or fake codes. Our exclusive campus ambassador code <strong>8291TDGZ</strong> is officially recognized by Physics Wallah and remains active throughout the year. Here is why you should use it:
+            Finding a working <strong>Physics Wallah coupon code</strong> online can be frustrating. Many websites provide expired or fake codes. Our exclusive campus ambassador code <strong>0031DEAL</strong> is officially recognized by Physics Wallah and remains active throughout the year. Here is why you should use it:
           </p>
           <ul style={{ listStyleType: "disc", paddingLeft: "24px", marginBottom: "20px" }}>
             <li style={{ marginBottom: "8px" }}><strong>Universal Application:</strong> This single PW discount code works across all categories, including Vidyapeeth, Pathshala, and purely online batches on the PW App.</li>
@@ -304,11 +304,11 @@ export default function PWCouponCodeContent() {
             How to Apply the PW Discount Code on the App?
           </h3>
           <p style={{ marginBottom: "16px" }}>
-            If you are using the PW mobile app, the process is simple. Log in with your mobile number, browse your desired course (e.g., NEET or JEE), and click "Buy Now". On the checkout screen, scroll down to the "Write Coupon Code" section. Type <strong>8291TDGZ</strong> and click apply. The total amount payable will instantly reduce. Complete your payment via UPI, Card, or Net Banking.
+            If you are using the PW mobile app, the process is simple. Log in with your mobile number, browse your desired course (e.g., NEET or JEE), and click "Buy Now". On the checkout screen, scroll down to the "Write Coupon Code" section. Type <strong>0031DEAL</strong> and click apply. The total amount payable will instantly reduce. Complete your payment via UPI, Card, or Net Banking.
           </p>
 
           <p style={{ fontSize: "14px", color: "#64748b", marginTop: "30px", borderTop: "1px solid #e2e8f0", paddingTop: "20px" }}>
-            <em>Disclaimer: Discount amounts vary based on course fees. The PW coupon code 8291TDGZ is officially provided under the Campus Ambassador program. For any discrepancies or issues during checkout, you can reach out for free assistance.</em>
+            <em>Disclaimer: Discount amounts vary based on course fees. The PW coupon code 0031DEAL is officially provided under the Campus Ambassador program. For any discrepancies or issues during checkout, you can reach out for free assistance.</em>
           </p>
         </div>
       </section>
@@ -343,9 +343,9 @@ export default function PWCouponCodeContent() {
           </section>
 
           <section id="pw-coupon-code-applicable-batches" className="pw-blog-section section-border">
-            <h2 className="pw-blog-section-heading">All PW Batches Where 8291TDGZ Works</h2>
+            <h2 className="pw-blog-section-heading">All PW Batches Where 0031DEAL Works</h2>
             <p className="pw-blog-section-intro">
-              The PW coupon code <strong>8291TDGZ</strong> is a universal code. It works on every batch and course on Physics Wallah. Below is the full list of batches where you can apply this code.
+              The PW coupon code <strong>0031DEAL</strong> is a universal code. It works on every batch and course on Physics Wallah. Below is the full list of batches where you can apply this code.
             </p>
 
             <div className="pw-batches-grid">
@@ -369,7 +369,7 @@ export default function PWCouponCodeContent() {
             </div>
 
             <div className="pw-batches-note">
-              <strong>Note:</strong> This list covers the most popular batches. The coupon code 8291TDGZ works on all batches on pw.live, including any new ones added later. If your batch is not listed here, the code still works. You can message Priyanshu on WhatsApp to confirm.
+              <strong>Note:</strong> This list covers the most popular batches. The coupon code 0031DEAL works on all batches on pw.live, including any new ones added later. If your batch is not listed here, the code still works. You can message Priyanshu on WhatsApp to confirm.
             </div>
           </section>
 
@@ -439,10 +439,10 @@ export default function PWCouponCodeContent() {
             <h2 className="pw-blog-section-heading">How to Apply PW Coupon Code on PW App (Mobile)</h2>
             <div className="pw-blog-section-body">
               <p style={{ marginBottom: 14 }}>
-                Most PW students use the Physics Wallah mobile app for their studies. Since you are likely reading this on your phone right now, here is exactly how to apply the coupon code 8291TDGZ on the PW app:
+                Most PW students use the Physics Wallah mobile app for their studies. Since you are likely reading this on your phone right now, here is exactly how to apply the coupon code 0031DEAL on the PW app:
               </p>
               <p style={{ marginBottom: 14 }}>
-                <strong>Step 1:</strong> Open the PW app and make sure you are logged in with your mobile number. <strong>Step 2:</strong> Browse through Batches or use the Search to find your desired batch — Arjuna NEET 2027, Lakshya JEE 2027, Yakeen 3.0, GATE Wallah, or any other. <strong>Step 3:</strong> Tap on the batch and then tap &quot;Buy Now&quot; or &quot;Enroll Now&quot;. <strong>Step 4:</strong> On the checkout screen, scroll down until you see &quot;Write Coupon Code&quot; or &quot;Apply Coupon&quot;. <strong>Step 5:</strong> Paste <strong>8291TDGZ</strong> and tap Apply. The discount shows immediately in your total.
+                <strong>Step 1:</strong> Open the PW app and make sure you are logged in with your mobile number. <strong>Step 2:</strong> Browse through Batches or use the Search to find your desired batch — Arjuna NEET 2027, Lakshya JEE 2027, Yakeen 3.0, GATE Wallah, or any other. <strong>Step 3:</strong> Tap on the batch and then tap &quot;Buy Now&quot; or &quot;Enroll Now&quot;. <strong>Step 4:</strong> On the checkout screen, scroll down until you see &quot;Write Coupon Code&quot; or &quot;Apply Coupon&quot;. <strong>Step 5:</strong> Paste <strong>0031DEAL</strong> and tap Apply. The discount shows immediately in your total.
               </p>
               <p style={{ marginBottom: 14 }}>
                 If the coupon field is not visible, try scrolling down on the payment screen — it is sometimes placed below the price breakdown on mobile screens. If you still cannot find it or the code gives an error, try switching to pw.live in your mobile browser. The code works on both platforms.
@@ -454,7 +454,7 @@ export default function PWCouponCodeContent() {
             <h2 className="pw-blog-section-heading">PW Coupon Code for 2027 Batches — JEE, NEET &amp; Dropper</h2>
             <div className="pw-blog-section-body">
               <p style={{ marginBottom: 14 }}>
-                With the 2026 exam cycle completed, Physics Wallah has launched its 2027 preparation batches. All of these new batches accept the coupon code <strong>8291TDGZ</strong> at checkout. Here is a quick overview of the key 2027 batches currently enrolling:
+                With the 2026 exam cycle completed, Physics Wallah has launched its 2027 preparation batches. All of these new batches accept the coupon code <strong>0031DEAL</strong> at checkout. Here is a quick overview of the key 2027 batches currently enrolling:
               </p>
               <p style={{ marginBottom: 14 }}>
                 <strong>NEET 2027:</strong> Arjuna NEET 3.0 2027 (Class 11 students), Lakshya NEET 2027 (Class 12 students), and Yakeen NEET 3.0 2027 (Droppers — launched July 26, 2026). All three accept the universal ambassador code.
@@ -463,7 +463,7 @@ export default function PWCouponCodeContent() {
                 <strong>JEE 2027:</strong> Arjuna JEE 2027 (Class 11), Lakshya JEE 2027 (Class 12), and Prayas JEE 2027 (Droppers). Whether you choose the Base plan, Infinity, or Infinity Pro tier, the coupon code applies.
               </p>
               <p style={{ marginBottom: 14 }}>
-                <strong>GATE, UPSC &amp; Others:</strong> GATE Wallah 2027, PW OnlyIAS UPSC batches, SSC Wallah, Banking Wallah, MBA Wallah, and all other categories are also enrolling for the new session. The code 8291TDGZ works across all of them without any restriction.
+                <strong>GATE, UPSC &amp; Others:</strong> GATE Wallah 2027, PW OnlyIAS UPSC batches, SSC Wallah, Banking Wallah, MBA Wallah, and all other categories are also enrolling for the new session. The code 0031DEAL works across all of them without any restriction.
               </p>
               <p style={{ marginBottom: 14 }}>
                 If you are not sure which batch is right for your situation — whether to choose Arjuna or Lakshya, whether to go with Infinity or Infinity Pro, or whether a dropper batch makes sense for you — message Priyanshu on WhatsApp. He helps students make these decisions every day.

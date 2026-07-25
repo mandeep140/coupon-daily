@@ -43,7 +43,7 @@ const BLOG_POSTS = [
     tag: "Batch Guide",
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
     excerpt:
-      "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 8291TDGZ.",
+      "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 0031DEAL.",
     date: "July 25, 2026",
     readTime: "6 min read",
   },
@@ -113,7 +113,7 @@ const BLOG_POSTS = [
     tag: "Sale Alert",
     title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
     excerpt:
-      "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, and how to combine sale prices with coupon code 8291TDGZ for maximum savings.",
+      "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, and how to combine sale prices with coupon code 0031DEAL for maximum savings.",
     date: "July 19, 2026",
     readTime: "4 min read",
   },

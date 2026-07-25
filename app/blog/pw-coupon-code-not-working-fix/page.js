@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (July 2026)",
   description:
-    "PW coupon code not working? Here are 7 real reasons why your Physics Wallah coupon code might fail — and how to fix each one. Includes verified working code 8291TDGZ by Priyanshu. Updated July 2026.",
+    "PW coupon code not working? Here are 7 real reasons why your Physics Wallah coupon code might fail — and how to fix each one. Includes verified working code 0031DEAL by Priyanshu. Updated July 2026.",
   keywords: [
     "PW coupon code not working",
     "PW coupon code error",
@@ -15,7 +15,7 @@ export const metadata = {
     "PW discount code not working",
     "PW promo code not applying",
     "coupon code not working pw.live",
-    "8291TDGZ not working",
+    "0031DEAL not working",
   ],
   openGraph: {
     title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (July 2026)",
@@ -85,13 +85,13 @@ export default function PWCouponCodeNotWorkingPage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8291TDGZ</div>
+              <div className="blog-coupon-box-code">0031DEAL</div>
               <div className="blog-coupon-box-label">
                 Verified working code — tested today. Use this if your current code is failing.
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8291TDGZ"
+                  couponCode="0031DEAL"
                   id="blog-notworking-copy"
                   className="btn-primary"
                 />
@@ -103,12 +103,12 @@ export default function PWCouponCodeNotWorkingPage() {
               This is the number one reason. Most coupon aggregator websites list dozens of PW codes — and the majority of them are either expired, batch-specific codes from old promotions, or completely fabricated. Codes like NEET50, JEE100, or PHYSICS2026 that show up on random websites are almost never active.
             </p>
             <p>
-              <strong>Fix:</strong> Use a verified campus ambassador code instead of random codes from the internet. My code <strong>8291TDGZ</strong> is officially issued by Physics Wallah through the ambassador program. It is tested and confirmed working as of July 2026. If it ever stops working, I update this page immediately.
+              <strong>Fix:</strong> Use a verified campus ambassador code instead of random codes from the internet. My code <strong>0031DEAL</strong> is officially issued by Physics Wallah through the ambassador program. It is tested and confirmed working as of July 2026. If it ever stops working, I update this page immediately.
             </p>
 
             <h2>2. You Typed the Code Instead of Copy-Pasting</h2>
             <p>
-              This sounds trivial, but it causes more failures than you would expect. Coupon codes are case-sensitive and any small mistake — a zero instead of the letter O, a lowercase letter instead of uppercase — will cause the code to be rejected. The code <strong>8291TDGZ</strong> has both numbers and letters, so manual typing errors are very common.
+              This sounds trivial, but it causes more failures than you would expect. Coupon codes are case-sensitive and any small mistake — a zero instead of the letter O, a lowercase letter instead of uppercase — will cause the code to be rejected. The code <strong>0031DEAL</strong> has both numbers and letters, so manual typing errors are very common.
             </p>
             <p>
               <strong>Fix:</strong> Always copy the code using the Copy button on this page and paste it directly into the coupon field at checkout. Do not type it manually.
@@ -119,7 +119,7 @@ export default function PWCouponCodeNotWorkingPage() {
               Some PW coupon codes are designed to work only on specific batches or categories. For example, a code issued during a NEET-specific promotion might not work on a JEE or GATE batch. If you are trying to apply a batch-specific code on the wrong course, the system will reject it.
             </p>
             <p>
-              <strong>Fix:</strong> Use a universal code that works on all batches. The code <strong>8291TDGZ</strong> is a universal campus ambassador code — it works on every batch listed on pw.live, including JEE, NEET, GATE, UPSC, SSC, Foundation, PW Skills, Banking, CA, MBA, and all others. There are no batch restrictions.
+              <strong>Fix:</strong> Use a universal code that works on all batches. The code <strong>0031DEAL</strong> is a universal campus ambassador code — it works on every batch listed on pw.live, including JEE, NEET, GATE, UPSC, SSC, Foundation, PW Skills, Banking, CA, MBA, and all others. There are no batch restrictions.
             </p>
 
             <h2>4. You Already Used a Coupon Code on This Purchase</h2>
@@ -127,7 +127,7 @@ export default function PWCouponCodeNotWorkingPage() {
               PW typically allows only one coupon code per transaction. If you have already applied a different code (or if a sale discount has been automatically applied in a way that conflicts), the system may reject a second code. This sometimes happens during seasonal sales like the GOAT Sale or Vishwas Diwas when PW applies automatic discounts.
             </p>
             <p>
-              <strong>Fix:</strong> Remove any previously applied code first, then apply <strong>8291TDGZ</strong>. During sales, the ambassador code usually stacks on top of the sale price — but if the system shows an error, try refreshing the checkout page and applying the code again on a clean checkout.
+              <strong>Fix:</strong> Remove any previously applied code first, then apply <strong>0031DEAL</strong>. During sales, the ambassador code usually stacks on top of the sale price — but if the system shows an error, try refreshing the checkout page and applying the code again on a clean checkout.
             </p>
 
             <h2>5. You Are Applying the Code After Payment</h2>
@@ -143,7 +143,7 @@ export default function PWCouponCodeNotWorkingPage() {
               Occasionally, a code might behave differently on the PW app versus the pw.live website. This is usually a temporary glitch — not a permanent issue — but it confuses students who assume the code is broken.
             </p>
             <p>
-              <strong>Fix:</strong> If the code is not applying on the app, try the same code on pw.live in a mobile or desktop browser. If it fails on the website, try the app. In most cases, <strong>8291TDGZ</strong> works on both platforms without any issue. If neither works, clear your browser cache or update the PW app to the latest version.
+              <strong>Fix:</strong> If the code is not applying on the app, try the same code on pw.live in a mobile or desktop browser. If it fails on the website, try the app. In most cases, <strong>0031DEAL</strong> works on both platforms without any issue. If neither works, clear your browser cache or update the PW app to the latest version.
             </p>
 
             <h2>7. Temporary Server Glitch on PW&apos;s End</h2>
@@ -159,7 +159,7 @@ export default function PWCouponCodeNotWorkingPage() {
               Before you message me on WhatsApp (which you are welcome to do), run through this quick checklist:
             </p>
             <ol>
-              <li>Are you using <strong>8291TDGZ</strong>? (Not a random code from Google)</li>
+              <li>Are you using <strong>0031DEAL</strong>? (Not a random code from Google)</li>
               <li>Did you <strong>copy-paste</strong> it? (Not type manually)</li>
               <li>Is there <strong>no other code</strong> already applied?</li>
               <li>Are you on the <strong>checkout page</strong>? (Not the course listing page)</li>
