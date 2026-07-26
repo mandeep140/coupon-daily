@@ -3,7 +3,7 @@ import PhysicsWallahCouponCodeContent from "../components/PhysicsWallahCouponCod
 export const metadata = {
   title: "Physics Wallah Coupon Code 2026 – Upto ₹5000 Off on All PW Courses | Priyanshu",
   description:
-    "Get Physics Wallah coupon code 0031DEAL by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches. 100% verified, updated monthly.",
+    "Get Physics Wallah coupon code 1662SALE by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches. 100% verified, updated monthly.",
   keywords: [
     "Physics Wallah coupon code",
     "Physics Wallah coupon code 2026",
@@ -29,7 +29,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "Physics Wallah Coupon Code 2026 – Upto ₹5000 Off on All PW Courses",
     description:
-      "Use Physics Wallah coupon code 0031DEAL by Priyanshu and save ₹150 to ₹5000 on all PW batches. India's most trusted PW ambassador code.",
+      "Use Physics Wallah coupon code 1662SALE by Priyanshu and save ₹150 to ₹5000 on all PW batches. India's most trusted PW ambassador code.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – Physics Wallah Coupon Code" }],
   },
   twitter: {
@@ -48,7 +48,7 @@ const jsonLd = {
       url: "https://www.coupondaily.in/physics-wallah-coupon-code",
       name: "Physics Wallah Coupon Code 2026 – Upto ₹5000 Off on All PW Courses",
       description:
-        "Complete guide to Physics Wallah coupon codes by Priyanshu – India's #1 PW campus ambassador. Code 0031DEAL gives up to ₹5000 off on all PW batches.",
+        "Complete guide to Physics Wallah coupon codes by Priyanshu – India's #1 PW campus ambassador. Code 1662SALE gives up to ₹5000 off on all PW batches.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -66,8 +66,8 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/physics-wallah-coupon-code#coupon",
-      name: "Physics Wallah Coupon Code 0031DEAL – Upto ₹5000 Off on All Courses",
-      discountCode: "0031DEAL",
+      name: "Physics Wallah Coupon Code 1662SALE – Upto ₹5000 Off on All Courses",
+      discountCode: "1662SALE",
       url: "https://www.coupondaily.in/physics-wallah-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -79,17 +79,17 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the Physics Wallah coupon code for 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "The Physics Wallah coupon code for 2026 is 0031DEAL by Priyanshu, India's #1 PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live." },
+          acceptedAnswer: { "@type": "Answer", text: "The Physics Wallah coupon code for 2026 is 1662SALE by Priyanshu, India's #1 PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live." },
         },
         {
           "@type": "Question",
           name: "Does the Physics Wallah coupon code work on all batches?",
-          acceptedAnswer: { "@type": "Answer", text: "Yes. The code 0031DEAL is universal — it works on JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation and Skill batches." },
+          acceptedAnswer: { "@type": "Answer", text: "Yes. The code 1662SALE is universal — it works on JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation and Skill batches." },
         },
         {
           "@type": "Question",
           name: "Is there a Physics Wallah coupon code for JEE 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "Yes. Code 0031DEAL works on all JEE batches including Lakshya JEE 2026, Arjuna JEE 2026, Power Batch, and dropper batches on pw.live." },
+          acceptedAnswer: { "@type": "Answer", text: "Yes. Code 1662SALE works on all JEE batches including Lakshya JEE 2026, Arjuna JEE 2026, Power Batch, and dropper batches on pw.live." },
         },
       ],
     },

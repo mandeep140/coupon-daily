@@ -143,17 +143,17 @@ export default function PWVidyapeethOfflineGuidePage() {
 
             <h3>4. Using Campus Ambassador Referral Benefits</h3>
             <p>
-              When registering for offline Vidyapeeth admission through the PW mobile app or online portal, using an official ambassador code like <strong>0031DEAL</strong> registers your referral record, ensuring you qualify for maximum available promotional add-ons, test series access, and book bundle discounts.
+              When registering for offline Vidyapeeth admission through the PW mobile app or online portal, using an official ambassador code like <strong>1662SALE</strong> registers your referral record, ensuring you qualify for maximum available promotional add-ons, test series access, and book bundle discounts.
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">0031DEAL</div>
+              <div className="blog-coupon-box-code">1662SALE</div>
               <div className="blog-coupon-box-label">
                 Use when registering on PW App or website for Vidyapeeth & Online Courses
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="0031DEAL"
+                  couponCode="1662SALE"
                   id="blog-vidyapeeth-copy"
                   className="btn-primary"
                 />
