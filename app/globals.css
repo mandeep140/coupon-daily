@@ -2281,6 +2281,216 @@ h6 {
 }
 
 /* =====================
+   GURU PURNIMA SALE CATEGORIES
+   ===================== */
+
+.sale-category {
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+}
+
+.sale-category:last-child {
+  margin-bottom: 0;
+}
+
+.sale-category-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.sale-category-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.sale-category-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.sale-category-discount {
+  display: inline-block;
+  background: var(--success);
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+.batch-tags-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.batch-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--bg-light);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.batch-tag::before {
+  content: "✓";
+  color: var(--success);
+  font-weight: 800;
+  font-size: 11px;
+}
+
+/* =====================
+   NEW BATCH LAUNCHES SECTION
+   ===================== */
+
+.new-launch-section {
+  background: linear-gradient(135deg, #e8f5e9 0%, #f1f8e9 50%, #e8f5e9 100%);
+  border: 2px solid #66bb6a;
+  border-radius: 20px;
+  padding: 28px 24px;
+}
+
+.new-launch-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #43a047, #66bb6a);
+  color: #fff;
+  padding: 5px 14px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 12px;
+  animation: pulse-badge 2s ease-in-out infinite;
+}
+
+.new-launch-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+@media (min-width: 768px) {
+  .new-launch-title {
+    font-size: 24px;
+  }
+}
+
+.new-launch-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+@media (min-width: 768px) {
+  .new-launch-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.new-launch-card {
+  background: var(--bg-white);
+  border: 2px solid #a5d6a7;
+  border-radius: 16px;
+  padding: 22px 20px;
+  position: relative;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.new-launch-card:hover {
+  border-color: #43a047;
+  box-shadow: 0 4px 20px rgba(67, 160, 71, 0.12);
+}
+
+.new-launch-card-badge {
+  position: absolute;
+  top: -10px;
+  right: 16px;
+  background: linear-gradient(135deg, #ff6f00, #ff9800);
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.new-launch-card-emoji {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.new-launch-card-name {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.new-launch-card-discount {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--success);
+  margin-bottom: 10px;
+}
+
+.new-launch-card-details {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.new-launch-card-code {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--pw-yellow-light);
+  border: 1px solid var(--pw-yellow);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.new-launch-tip {
+  background: var(--bg-white);
+  border: 1px solid #66bb6a;
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-size: 14px;
+  color: #2e7d32;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* =====================
    SAVINGS TIPS SECTION
    ===================== */
 

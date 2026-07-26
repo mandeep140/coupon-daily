@@ -193,6 +193,12 @@ export default function sitemap() {
       priority: 0.75,
     },
     {
+      url: `${baseUrl}/blog/pw-guru-purnima-sale-july-2026`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
+    {
       url: `${baseUrl}/blog/5-ways-to-save-money-on-pw-courses`,
       lastModified,
       changeFrequency: "monthly",

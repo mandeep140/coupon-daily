@@ -10,7 +10,7 @@ export const metadata = {
     "PW discount guide",
     "PW batch wise coupon code",
     "PW Vidyapeeth offline center coupon code",
-    "PW GOAT Sale 2026",
+    "PW Guru Purnima Sale 2026",
     "how to use PW coupon code",
     "Physics Wallah savings tips",
     "PW course discount blog",
@@ -27,6 +27,16 @@ export const metadata = {
 };
 
 const BLOG_POSTS = [
+  {
+    slug: "pw-guru-purnima-sale-july-2026",
+    href: "/blog/pw-guru-purnima-sale-july-2026",
+    tag: "Sale Alert",
+    title: "PW Guru Purnima Sale July 2026 – UPSC & GATE Discounts + IIT JAM & MBA New Launches",
+    excerpt:
+      "Complete guide to the Guru Purnima Sale — Rs. 500 off on UPSC batches, Rs. 400 off on GATE batches, plus Rs. 250 off on new IIT JAM Saakaar 4.0 and MBA Fastrack 2026 launches.",
+    date: "July 26, 2026",
+    readTime: "5 min read",
+  },
   {
     slug: "pw-coupon-code-not-working-fix",
     href: "/blog/pw-coupon-code-not-working-fix",
