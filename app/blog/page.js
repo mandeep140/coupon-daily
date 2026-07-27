@@ -1,3 +1,4 @@
+import Link from "next/link";
 import BlogCard from "../components/BlogCard";
 
 export const metadata = {
@@ -27,6 +28,26 @@ export const metadata = {
 };
 
 const BLOG_POSTS = [
+  {
+    slug: "how-to-find-genuine-pw-coupon-codes",
+    href: "/blog/how-to-find-genuine-pw-coupon-codes",
+    tag: "Guide",
+    title: "How to Find and Identify Genuine PW Coupon Codes in 2026 – Complete Guide",
+    excerpt:
+      "Step-by-step guide to finding real, working Physics Wallah coupon codes and avoiding fake ones. Learn to verify sources, spot scams, and save safely.",
+    date: "July 27, 2026",
+    readTime: "8 min read",
+  },
+  {
+    slug: "best-time-to-buy-pw-courses-2026",
+    href: "/blog/best-time-to-buy-pw-courses-2026",
+    tag: "Strategy",
+    title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Discount Strategy",
+    excerpt:
+      "Complete PW sale calendar for 2026 with timing, discount levels, and a stacking strategy to combine sale prices with coupon code 0031SELL for maximum savings.",
+    date: "July 27, 2026",
+    readTime: "7 min read",
+  },
   {
     slug: "pw-guru-purnima-sale-july-2026",
     href: "/blog/pw-guru-purnima-sale-july-2026",
@@ -141,33 +162,52 @@ const BLOG_POSTS = [
 
 const blogJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Blog",
-  name: "CouponDaily Blog – PW Coupon Code Tips & Guides",
-  description:
-    "Latest guides, sale alerts, and money-saving tips for Physics Wallah students. Authored by Priyanshu Shekhar – India's #1 PW Campus Ambassador from IIT Patna.",
-  url: "https://www.coupondaily.in/blog",
-  author: {
-    "@type": "Person",
-    name: "Priyanshu Shekhar",
-    url: "https://www.coupondaily.in/about",
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "CouponDaily",
-    url: "https://www.coupondaily.in",
-  },
-  blogPost: BLOG_POSTS.map((post) => ({
-    "@type": "BlogPosting",
-    headline: post.title,
-    description: post.excerpt,
-    url: `https://www.coupondaily.in${post.href}`,
-    datePublished: "2026-07-19",
-    dateModified: new Date().toISOString(),
-    author: {
-      "@type": "Person",
-      name: "Priyanshu Shekhar",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.coupondaily.in/blog#webpage",
+      url: "https://www.coupondaily.in/blog",
+      name: "Blog – PW Coupon Code Tips, Guides & Latest Offers",
+      description:
+        "Latest guides, sale alerts, and money-saving tips for Physics Wallah students. Authored by Priyanshu Shekhar – India's #1 PW Campus Ambassador from IIT Patna.",
+      isPartOf: { "@id": "https://www.coupondaily.in/#website" },
+      author: { "@id": "https://www.coupondaily.in/#person" },
+      inLanguage: "en-IN",
+      dateModified: new Date().toISOString(),
     },
-  })),
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.coupondaily.in/blog#breadcrumb",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.coupondaily.in" },
+        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.coupondaily.in/blog" },
+      ],
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://www.coupondaily.in/blog#blog",
+      name: "CouponDaily Blog – PW Coupon Code Tips & Guides",
+      description:
+        "Latest guides, sale alerts, and money-saving tips for Physics Wallah students. Authored by Priyanshu Shekhar – India's #1 PW Campus Ambassador from IIT Patna.",
+      url: "https://www.coupondaily.in/blog",
+      author: { "@id": "https://www.coupondaily.in/#person" },
+      publisher: {
+        "@type": "Organization",
+        name: "CouponDaily",
+        url: "https://www.coupondaily.in",
+        logo: { "@type": "ImageObject", url: "https://www.coupondaily.in/og-image.png" },
+      },
+      blogPost: BLOG_POSTS.map((post) => ({
+        "@type": "BlogPosting",
+        headline: post.title,
+        description: post.excerpt,
+        url: `https://www.coupondaily.in${post.href}`,
+        datePublished: post.date,
+        dateModified: new Date().toISOString(),
+        author: { "@id": "https://www.coupondaily.in/#person" },
+      })),
+    },
+  ],
 };
 
 export default function BlogPage() {
@@ -179,6 +219,16 @@ export default function BlogPage() {
       />
 
       <div className="blog-listing">
+        <div style={{ padding: "10px 0", borderBottom: "1px solid var(--border)" }}>
+          <div className="container">
+            <nav aria-label="Breadcrumb" style={{ fontSize: 13, color: "var(--text-muted)" }}>
+              <Link href="/" style={{ color: "var(--text-muted)", textDecoration: "none" }}>Home</Link>
+              <span style={{ margin: "0 6px" }}>›</span>
+              <span style={{ color: "var(--text-secondary)" }}>Blog</span>
+            </nav>
+          </div>
+        </div>
+
         <section className="blog-listing-hero">
           <div className="container">
             <h1 className="blog-listing-h1">

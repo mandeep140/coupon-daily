@@ -11,6 +11,24 @@ const { coupons, batches, reviews, ambassador } = data;
 
 const BLOG_POSTS = [
   {
+    slug: "how-to-find-genuine-pw-coupon-codes",
+    href: "/blog/how-to-find-genuine-pw-coupon-codes",
+    tag: "Guide",
+    title: "How to Find and Identify Genuine PW Coupon Codes in 2026",
+    excerpt: "Step-by-step guide to finding real, working Physics Wallah coupon codes and avoiding fake ones. Learn to verify sources and save safely.",
+    date: "July 27, 2026",
+    readTime: "8 min read",
+  },
+  {
+    slug: "best-time-to-buy-pw-courses-2026",
+    href: "/blog/best-time-to-buy-pw-courses-2026",
+    tag: "Strategy",
+    title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Strategy",
+    excerpt: "Complete PW sale calendar for 2026 with discount stacking strategy to combine sale prices with coupon code 0031SELL for maximum savings.",
+    date: "July 27, 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "pw-guru-purnima-sale-july-2026",
     href: "/blog/pw-guru-purnima-sale-july-2026",
     tag: "Sale Alert",
@@ -840,6 +858,127 @@ export default function HomeContent() {
             >
               Browse All 2027 Batches on pw.live
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Batch and Category Directory — SEO Content */}
+      <section className="section section-border" aria-labelledby="batch-directory-heading">
+        <div className="container">
+          <h2 id="batch-directory-heading" className="section-heading">PW Coupon Code – Complete Batch and Category Directory (2026–2027)</h2>
+          <div className="blog-content" style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.8 }}>
+            <p style={{ marginBottom: 16 }}>
+              Physics Wallah has grown from a single YouTube channel into India&apos;s largest multi-category education platform. Today, PW offers structured coaching programs across more than 15 exam categories, covering engineering entrances, medical entrances, civil services, government jobs, professional certifications, and school-level foundations. The campus ambassador coupon code <strong>0031SELL</strong> works universally across every single category and batch listed below. There are no restrictions — whether you are preparing for JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA, CLAT, UGC NET, CSIR NET, IIT JAM, Railway, Defence, or Foundation courses, the code applies at checkout on both pw.live and the PW mobile app.
+            </p>
+            <p style={{ marginBottom: 24 }}>
+              The following directory provides a complete overview of every exam category on PW, the popular batches currently enrolling under each category, and the applicable coupon code discount. This information is updated regularly to reflect new batch launches, pricing changes, and seasonal offers.
+            </p>
+
+            <div style={{ overflowX: "auto", marginBottom: 24 }}>
+              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }} aria-label="PW batch and category directory table">
+                <thead>
+                  <tr style={{ background: "var(--pw-yellow-light)", borderBottom: "2px solid var(--pw-yellow)" }}>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Exam Category</th>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Popular Batches (2026–2027)</th>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Coupon Code</th>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Discount Range</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    { category: "JEE Main and JEE Advanced", batches: "Arjuna JEE 2027, Lakshya JEE 2027, Prayas JEE 2027 (Droppers), Infinity Pro Plans", code: "0031SELL", discount: "Rs. 150 to Rs. 500" },
+                    { category: "NEET UG (Medical)", batches: "Arjuna NEET 3.0 2027, Lakshya NEET 2027, Yakeen NEET 3.0 2027 (Droppers), Real Test Series", code: "0031SELL", discount: "Rs. 150 to Rs. 500" },
+                    { category: "GATE and ESE", batches: "Parakram 2.0 GATE 2027, Shreshth 2.0 GATE 2028, Nirmaan GATE 2029, Vijay GATE 2027, Branch-wise for CS, ME, EC, EE, CE, IN", code: "0031SELL", discount: "Rs. 300 to Rs. 1,000" },
+                    { category: "UPSC CSE and State PCS", batches: "OnlyIAS Sankalp 3.0, Prahar 4.0, Pinnacle 3.0, UPSC Prarambh 2029, Optional Foundation, State PCS", code: "0031SELL", discount: "Rs. 300 to Rs. 1,000" },
+                    { category: "SSC (Staff Selection Commission)", batches: "SSC CGL Super Batch, SSC CHSL, SSC MTS, SSC GD Constable, SSC CPO, Combined programs", code: "0031SELL", discount: "Rs. 150 to Rs. 300" },
+                    { category: "Banking and Insurance", batches: "SBI PO/Clerk, IBPS PO/Clerk, RBI Grade B, NABARD, Banking Mahapack, JAIIB, CAIIB", code: "0031SELL", discount: "Rs. 150 to Rs. 300" },
+                    { category: "Railway Exams", batches: "RRB NTPC, RRB Group D, RRB ALP, RRB JE, Railway Combined Batch", code: "0031SELL", discount: "Rs. 150 to Rs. 300" },
+                    { category: "Defence Exams", batches: "NDA, CDS, AFCAT, Territorial Army, Indian Navy, CAPF", code: "0031SELL", discount: "Rs. 150 to Rs. 300" },
+                    { category: "Teaching Exams", batches: "CTET, Super TET, KVS, DSSSB, State TET batches", code: "0031SELL", discount: "Rs. 150 to Rs. 300" },
+                    { category: "CA (Chartered Accountancy)", batches: "CA Foundation, CA Intermediate, CA Final, Subject-wise batches", code: "0031SELL", discount: "Rs. 200 to Rs. 500" },
+                    { category: "MBA and CAT", batches: "MBA Fastrack 2026 (CAT + OMETs), CAT Comprehensive, GMAT, IPMAT", code: "0031SELL", discount: "Rs. 200 to Rs. 500" },
+                    { category: "Law (CLAT and AILET)", batches: "CLAT Zenith, CLAT Foundation, AILET batch, Law entrance programs", code: "0031SELL", discount: "Rs. 150 to Rs. 500" },
+                    { category: "UGC NET and CSIR NET", batches: "Mission JRF Pro, Shodh batch, Paper 1 and Paper 2 subject-wise programs", code: "0031SELL", discount: "Rs. 200 to Rs. 500" },
+                    { category: "IIT JAM", batches: "IIT JAM Saakaar 4.0 (July 2026), Subject-wise for Physics, Chemistry, Maths, Biotechnology", code: "0031SELL", discount: "Rs. 200 to Rs. 500" },
+                    { category: "CUET UG and CUET PG", batches: "CUET UG domain-specific batches, CUET PG programs, General Test preparation", code: "0031SELL", discount: "Rs. 150 to Rs. 300" },
+                    { category: "Foundation (Class 6 to 10)", batches: "Class 6 to 10 Foundation for CBSE, ICSE, State Boards, Olympiad, Early JEE/NEET prep", code: "0031SELL", discount: "Rs. 150 to Rs. 300" },
+                    { category: "PW Vidyapeeth (Offline)", batches: "Kota, Patna, Delhi, Lucknow, Jaipur offline classroom programs for JEE and NEET", code: "0031SELL", discount: "Scholarship + Concessions" },
+                    { category: "PW Skills (Professional)", batches: "Full Stack Web Dev, Data Science, ML, Data Analytics, Java DSA, DevOps, Finance", code: "0031SELL", discount: "Rs. 500 to Rs. 1,000" },
+                    { category: "State-Specific Exams", batches: "Bihar Wallah, UP Wallah, West Bengal Wallah, Punjab Wallah, State PCS batches", code: "0031SELL", discount: "Rs. 150 to Rs. 300" },
+                  ].map((row, i) => (
+                    <tr key={i} style={{ borderBottom: "1px solid var(--border)", background: i % 2 === 0 ? "var(--bg-white)" : "var(--bg-light)" }}>
+                      <td style={{ padding: "10px 14px", color: "var(--text-primary)", fontWeight: 600 }}>{row.category}</td>
+                      <td style={{ padding: "10px 14px", color: "var(--text-secondary)", fontSize: 13 }}>{row.batches}</td>
+                      <td style={{ padding: "10px 14px", color: "var(--text-primary)", fontWeight: 700 }}>{row.code}</td>
+                      <td style={{ padding: "10px 14px", color: "var(--success)", fontWeight: 700, whiteSpace: "nowrap" }}>{row.discount}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW JEE Coupon Code – Arjuna, Lakshya, and Prayas Batches
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              Physics Wallah offers three primary batch types for JEE Main and JEE Advanced preparation. Arjuna JEE is designed for Class 11 students beginning their two-year JEE journey. Lakshya JEE is the flagship batch for Class 12 students preparing for JEE 2027 with an intensive, exam-focused approach. Prayas JEE is specifically built for dropper students reattempting JEE after completing Class 12. All three batch types, along with their Base, Infinity, and Infinity Pro plan variants, accept the campus ambassador coupon code 0031SELL at checkout. The discount ranges from Rs. 150 on lower-priced plans to Rs. 500 on premium Infinity plans.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW NEET Coupon Code – Arjuna, Lakshya, and Yakeen Batches
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              For NEET UG preparation, PW follows a similar batch structure. Arjuna NEET 3.0 2027 caters to Class 11 students starting early NEET preparation. Lakshya NEET 2027 serves Class 12 students with focused content. Yakeen NEET 3.0 2027 — which launched on July 26, 2026 — is the dropper batch for students repeating NEET. The coupon code 0031SELL works on all NEET batches across all plan tiers. Students enrolled in Real Test Series, chapter-wise test packages, or NEET crash courses can also apply the code.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW UPSC Coupon Code – OnlyIAS Sankalp, Prahar, and Pinnacle
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              PW OnlyIAS is the UPSC preparation division of Physics Wallah. It offers structured programs for UPSC CSE including Sankalp 3.0 for comprehensive prelims and mains preparation, Prahar 4.0 for focused mains answer writing and interview preparation, Pinnacle 3.0 for optional subject coaching, and UPSC Prarambh for beginners starting their IAS journey. The Guru Purnima Sale in July 2026 offers Rs. 500 off on UPSC batches — on top of which the ambassador code 0031SELL provides additional savings at checkout.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW SSC Coupon Code – CGL, CHSL, MTS, and Government Exams
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              SSC Wallah is Physics Wallah&apos;s government exam preparation vertical covering SSC CGL, SSC CHSL, SSC MTS, SSC GD Constable, and SSC CPO. Combined Super Batches that cover multiple SSC exams in a single enrollment are also available. These batches are among the most affordably priced on the platform, typically in the Rs. 2,000 to Rs. 4,000 range, making the Rs. 150 to Rs. 300 ambassador code discount a meaningful percentage saving.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW GATE Coupon Code – Parakram, Shreshth, and Nirmaan
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              GATE Wallah provides comprehensive GATE preparation across multiple engineering branches including Computer Science, Mechanical Engineering, Electrical Engineering, Electronics and Communication, Civil Engineering, and Instrumentation. The primary batches are Parakram 2.0 GATE 2027, Shreshth 2.0 GATE 2028, and Nirmaan GATE 2029. The Guru Purnima Sale currently offers Rs. 400 off on GATE batches, and using 0031SELL on top brings additional savings.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW Banking, Railway, Defence, and Teaching Exam Coupon Code
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              Beyond traditional competitive exams, Physics Wallah covers government job preparation through dedicated verticals. Banking Wallah handles SBI PO and Clerk, IBPS PO and Clerk, RBI, NABARD, and insurance exams. Railway Wallah covers RRB NTPC, Group D, ALP, and JE. Defence preparation includes NDA, CDS, AFCAT, and CAPF. Teaching exam preparation covers CTET, Super TET, KVS, DSSSB, and state-level TET exams. The coupon code 0031SELL applies to all these categories with discounts ranging from Rs. 150 to Rs. 300.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW CA, MBA, Law, UGC NET, and Professional Course Coupon Code
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              Physics Wallah has expanded into professional education with dedicated divisions for CA (Foundation, Intermediate, and Final), MBA entrance preparation (CAT, GMAT, IPMAT through MBA Fastrack), law entrance exams (CLAT Zenith, AILET), and research entrance exams (UGC NET, CSIR NET through Mission JRF Pro and Shodh batches). The newly launched IIT JAM Saakaar 4.0 batch also falls under this category. The ambassador code 0031SELL works on all these programs, providing Rs. 200 to Rs. 500 off depending on the course price.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW Foundation Coupon Code – Class 6 to 10 School Students
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              PW Foundation batches for Class 6 through Class 10 cover CBSE, ICSE, and State Board syllabi with additional modules for Olympiad preparation and early JEE/NEET readiness. For parents enrolling their children, the coupon code 0031SELL provides Rs. 150 to Rs. 300 off. Since these batches are already among the most affordable on the platform, the percentage discount is often better than what higher-priced JEE or NEET batches offer.
+            </p>
+
+            <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
+              PW Skills Coupon Code – Coding, Data Science, and Professional Development
+            </h3>
+            <p style={{ marginBottom: 16 }}>
+              PW Skills (pwskills.com) offers industry-relevant courses in Full Stack Web Development, Data Science, Machine Learning, Data Analytics, Java with DSA, DevOps Engineering, and Finance. These courses are typically priced between Rs. 5,000 and Rs. 30,000, making the ambassador code discount of Rs. 500 to Rs. 1,000 particularly valuable. The code 0031SELL works on PW Skills courses through the same checkout process as regular PW batches.
+            </p>
           </div>
         </div>
       </section>

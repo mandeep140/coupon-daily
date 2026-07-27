@@ -28,28 +28,51 @@ export const metadata = {
 
 const articleJsonLd = {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  headline: "How to Use PW Coupon Code – Step-by-Step Guide (July 2026)",
-  description:
-    "Learn exactly how to apply a Physics Wallah coupon code on pw.live and the PW app. Complete step-by-step guide with the latest checkout flow.",
-  url: "https://www.coupondaily.in/blog/pw-coupon-code-kaise-use-kare-2026",
-  datePublished: "2026-07-19",
-  dateModified: new Date().toISOString(),
-  author: {
-    "@type": "Person",
-    name: "Priyanshu Shekhar",
-    url: "https://www.coupondaily.in/about",
-    jobTitle: "India's #1 PW Campus Ambassador",
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "CouponDaily",
-    url: "https://www.coupondaily.in",
-  },
-  mainEntityOfPage: {
-    "@type": "WebPage",
-    "@id": "https://www.coupondaily.in/blog/pw-coupon-code-kaise-use-kare-2026",
-  },
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.coupondaily.in/blog/pw-coupon-code-kaise-use-kare-2026#article",
+      headline: "How to Use a PW Coupon Code – Step-by-Step Guide (July 2026)",
+      url: "https://www.coupondaily.in/blog/pw-coupon-code-kaise-use-kare-2026",
+      datePublished: "2026-07-19",
+      dateModified: new Date().toISOString(),
+      author: {
+        "@type": "Person",
+        name: "Priyanshu Shekhar",
+        url: "https://www.coupondaily.in/about",
+        jobTitle: "India's #1 PW Campus Ambassador",
+        affiliation: {
+          "@type": "Organization",
+          name: "Physics Wallah",
+          url: "https://pw.live",
+        },
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "CouponDaily",
+        url: "https://www.coupondaily.in",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://www.coupondaily.in/og-image.png",
+        },
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": "https://www.coupondaily.in/blog/pw-coupon-code-kaise-use-kare-2026",
+      },
+      isPartOf: { "@id": "https://www.coupondaily.in/#website" },
+      inLanguage: "en-IN",
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.coupondaily.in/blog/pw-coupon-code-kaise-use-kare-2026#breadcrumb",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.coupondaily.in" },
+        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.coupondaily.in/blog" },
+        { "@type": "ListItem", position: 3, name: "PW Coupon Code Kaise Use Kare", item: "https://www.coupondaily.in/blog/pw-coupon-code-kaise-use-kare-2026" },
+      ],
+    },
+  ],
 };
 
 export default function PWCouponCodeHowToUsePage() {
@@ -76,6 +99,14 @@ export default function PWCouponCodeHowToUsePage() {
         </header>
 
         <div className="container">
+
+        <nav aria-label="Breadcrumb" style={{ marginBottom: 16, fontSize: 13, color: "var(--text-secondary)" }}>
+            <Link href="/" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Home</Link>
+            <span style={{ margin: "0 6px" }}>›</span>
+            <Link href="/blog" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Blog</Link>
+            <span style={{ margin: "0 6px" }}>›</span>
+            <span style={{ color: "var(--text-primary)", fontWeight: 500 }}>PW Coupon Code Kaise Use Kare</span>
+          </nav>
           <article className="blog-article-body">
 
             <p>

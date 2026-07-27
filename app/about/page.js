@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import data from "../../public/data/coupons.json";
 
 const { ambassador } = data;
@@ -141,6 +142,16 @@ export default function AboutPage() {
       />
 
       <div style={{ paddingBottom: 80 }}>
+        <div style={{ padding: "10px 0", borderBottom: "1px solid var(--border)" }}>
+          <div className="container">
+            <nav aria-label="Breadcrumb" style={{ fontSize: 13, color: "var(--text-muted)" }}>
+              <Link href="/" style={{ color: "var(--text-muted)", textDecoration: "none" }}>Home</Link>
+              <span style={{ margin: "0 6px" }}>›</span>
+              <span style={{ color: "var(--text-secondary)" }}>About Priyanshu</span>
+            </nav>
+          </div>
+        </div>
+
         <section style={{ padding: "32px 0 0" }}>
           <div className="container">
             <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 24 }}>About Priyanshu Shekhar – India&apos;s #1 PW Campus Ambassador</h1>

@@ -43,50 +43,51 @@ export const metadata = {
 
 const articleJsonLd = {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  headline: "PW Guru Purnima Sale July 2026 – UPSC & GATE Batch Discounts + New Launches",
-  description:
-    "Complete guide to the Physics Wallah Guru Purnima Sale July 2026 — UPSC and GATE batch discounts plus IIT JAM and MBA Fastrack new launches.",
-  url: "https://www.coupondaily.in/blog/pw-guru-purnima-sale-july-2026",
-  datePublished: "2026-07-26",
-  dateModified: new Date().toISOString(),
-  wordCount: 1800,
-  articleSection: "Sale Alert",
-  inLanguage: "en-IN",
-  keywords: [
-    "PW Guru Purnima Sale",
-    "Physics Wallah UPSC discount",
-    "GATE Wallah discount",
-    "IIT JAM Saakaar 4.0",
-    "MBA Fastrack 2026",
-    "PW coupon code 0031SELL",
-  ],
-  image: {
-    "@type": "ImageObject",
-    url: "https://www.coupondaily.in/og-image.png",
-    width: 1200,
-    height: 630,
-  },
-  author: {
-    "@type": "Person",
-    name: "Priyanshu Shekhar",
-    url: "https://www.coupondaily.in/about",
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "CouponDaily",
-    url: "https://www.coupondaily.in",
-    logo: {
-      "@type": "ImageObject",
-      url: "https://www.coupondaily.in/og-image.png",
-      width: 1200,
-      height: 630,
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.coupondaily.in/blog/pw-guru-purnima-sale-july-2026#article",
+      headline: "PW Guru Purnima Sale July 2026 – UPSC &amp; GATE Discounts + New Launches",
+      url: "https://www.coupondaily.in/blog/pw-guru-purnima-sale-july-2026",
+      datePublished: "2026-07-26",
+      dateModified: new Date().toISOString(),
+      author: {
+        "@type": "Person",
+        name: "Priyanshu Shekhar",
+        url: "https://www.coupondaily.in/about",
+        jobTitle: "India's #1 PW Campus Ambassador",
+        affiliation: {
+          "@type": "Organization",
+          name: "Physics Wallah",
+          url: "https://pw.live",
+        },
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "CouponDaily",
+        url: "https://www.coupondaily.in",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://www.coupondaily.in/og-image.png",
+        },
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": "https://www.coupondaily.in/blog/pw-guru-purnima-sale-july-2026",
+      },
+      isPartOf: { "@id": "https://www.coupondaily.in/#website" },
+      inLanguage: "en-IN",
     },
-  },
-  mainEntityOfPage: {
-    "@type": "WebPage",
-    "@id": "https://www.coupondaily.in/blog/pw-guru-purnima-sale-july-2026",
-  },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.coupondaily.in/blog/pw-guru-purnima-sale-july-2026#breadcrumb",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.coupondaily.in" },
+        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.coupondaily.in/blog" },
+        { "@type": "ListItem", position: 3, name: "PW Guru Purnima Sale July 2026", item: "https://www.coupondaily.in/blog/pw-guru-purnima-sale-july-2026" },
+      ],
+    },
+  ],
 };
 
 export default function GuruPurnimaSaleBlogPage() {

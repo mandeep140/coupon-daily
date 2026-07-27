@@ -30,6 +30,8 @@ const DEFAULT_URLS = [
   `${BASE_URL}/pw-skills-coupon-code`,
   `${BASE_URL}/pw-vidyapeeth-coupon-code`,
   `${BASE_URL}/physics-wallah-coupon-code`,
+  `${BASE_URL}/pw-promo-code`,
+  `${BASE_URL}/pw-discount-code`,
   `${BASE_URL}/how-to-use-pw-coupon-code`,
   `${BASE_URL}/how-we-verify`,
   `${BASE_URL}/about`,
@@ -43,7 +45,15 @@ const DEFAULT_URLS = [
   `${BASE_URL}/blog/physics-wallah-goat-sale-july-2026`,
   `${BASE_URL}/blog/5-ways-to-save-money-on-pw-courses`,
   `${BASE_URL}/blog/pw-batch-wise-coupon-codes-list-2026`,
-  `${BASE_URL}/blog/pw-vidyapeeth-offline-center-coupon-code-2026`
+  `${BASE_URL}/blog/pw-vidyapeeth-offline-center-coupon-code-2026`,
+  `${BASE_URL}/blog/pw-coupon-code-not-working-fix`,
+  `${BASE_URL}/blog/lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027`,
+  `${BASE_URL}/blog/pwsat-scholarship-test-2026-complete-guide`,
+  `${BASE_URL}/blog/pw-coupon-code-vs-promo-code-vs-referral-code`,
+  `${BASE_URL}/blog/pw-foundation-coupon-code-class-6-to-10`,
+  `${BASE_URL}/blog/pw-guru-purnima-sale-july-2026`,
+  `${BASE_URL}/blog/how-to-find-genuine-pw-coupon-codes`,
+  `${BASE_URL}/blog/best-time-to-buy-pw-courses-2026`,
 ];
 
 export async function POST(request) {

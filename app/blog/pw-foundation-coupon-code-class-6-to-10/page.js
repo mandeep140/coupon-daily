@@ -32,28 +32,51 @@ export const metadata = {
 
 const articleJsonLd = {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  headline: "PW Foundation Coupon Code 2026 – Discount for Class 6, 7, 8, 9 & 10 Batches",
-  description:
-    "Complete guide to using PW coupon codes on Foundation batches for school students in Class 6 through 10.",
-  url: "https://www.coupondaily.in/blog/pw-foundation-coupon-code-class-6-to-10",
-  datePublished: "2026-07-25",
-  dateModified: new Date().toISOString(),
-  author: {
-    "@type": "Person",
-    name: "Priyanshu Shekhar",
-    url: "https://www.coupondaily.in/about",
-    jobTitle: "India's #1 PW Campus Ambassador",
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "CouponDaily",
-    url: "https://www.coupondaily.in",
-  },
-  mainEntityOfPage: {
-    "@type": "WebPage",
-    "@id": "https://www.coupondaily.in/blog/pw-foundation-coupon-code-class-6-to-10",
-  },
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.coupondaily.in/blog/pw-foundation-coupon-code-class-6-to-10#article",
+      headline: "PW Foundation Coupon Code 2026 – Discount for Class 6, 7, 8, 9 &amp; 10 Batches",
+      url: "https://www.coupondaily.in/blog/pw-foundation-coupon-code-class-6-to-10",
+      datePublished: "2026-07-25",
+      dateModified: new Date().toISOString(),
+      author: {
+        "@type": "Person",
+        name: "Priyanshu Shekhar",
+        url: "https://www.coupondaily.in/about",
+        jobTitle: "India's #1 PW Campus Ambassador",
+        affiliation: {
+          "@type": "Organization",
+          name: "Physics Wallah",
+          url: "https://pw.live",
+        },
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "CouponDaily",
+        url: "https://www.coupondaily.in",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://www.coupondaily.in/og-image.png",
+        },
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": "https://www.coupondaily.in/blog/pw-foundation-coupon-code-class-6-to-10",
+      },
+      isPartOf: { "@id": "https://www.coupondaily.in/#website" },
+      inLanguage: "en-IN",
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.coupondaily.in/blog/pw-foundation-coupon-code-class-6-to-10#breadcrumb",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.coupondaily.in" },
+        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.coupondaily.in/blog" },
+        { "@type": "ListItem", position: 3, name: "PW Foundation Coupon Code Class 6-10", item: "https://www.coupondaily.in/blog/pw-foundation-coupon-code-class-6-to-10" },
+      ],
+    },
+  ],
 };
 
 export default function PWFoundationCouponPage() {
@@ -80,6 +103,14 @@ export default function PWFoundationCouponPage() {
         </header>
 
         <div className="container">
+
+        <nav aria-label="Breadcrumb" style={{ marginBottom: 16, fontSize: 13, color: "var(--text-secondary)" }}>
+            <Link href="/" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Home</Link>
+            <span style={{ margin: "0 6px" }}>›</span>
+            <Link href="/blog" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Blog</Link>
+            <span style={{ margin: "0 6px" }}>›</span>
+            <span style={{ color: "var(--text-primary)", fontWeight: 500 }}>PW Foundation Coupon Code</span>
+          </nav>
           <article className="blog-article-body">
 
             <p>

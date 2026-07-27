@@ -30,28 +30,51 @@ export const metadata = {
 
 const articleJsonLd = {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  headline: "PW Batch Wise Coupon Codes & Discount List (2026)",
-  description:
-    "Complete batch-wise Physics Wallah coupon code list for 2026 covering JEE, NEET, GATE, UPSC, and School Foundation courses.",
-  url: "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026",
-  datePublished: "2026-07-22",
-  dateModified: new Date().toISOString(),
-  author: {
-    "@type": "Person",
-    name: "Priyanshu Shekhar",
-    url: "https://www.coupondaily.in/about",
-    jobTitle: "India's #1 PW Campus Ambassador",
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "CouponDaily",
-    url: "https://www.coupondaily.in",
-  },
-  mainEntityOfPage: {
-    "@type": "WebPage",
-    "@id": "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026",
-  },
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026#article",
+      headline: "PW Batch Wise Coupon Codes &amp; Discount List (2026)",
+      url: "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026",
+      datePublished: "2026-07-22",
+      dateModified: new Date().toISOString(),
+      author: {
+        "@type": "Person",
+        name: "Priyanshu Shekhar",
+        url: "https://www.coupondaily.in/about",
+        jobTitle: "India's #1 PW Campus Ambassador",
+        affiliation: {
+          "@type": "Organization",
+          name: "Physics Wallah",
+          url: "https://pw.live",
+        },
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "CouponDaily",
+        url: "https://www.coupondaily.in",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://www.coupondaily.in/og-image.png",
+        },
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026",
+      },
+      isPartOf: { "@id": "https://www.coupondaily.in/#website" },
+      inLanguage: "en-IN",
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026#breadcrumb",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.coupondaily.in" },
+        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.coupondaily.in/blog" },
+        { "@type": "ListItem", position: 3, name: "PW Batch Wise Coupon Codes 2026", item: "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026" },
+      ],
+    },
+  ],
 };
 
 const BATCH_DATA = [
@@ -118,6 +141,14 @@ export default function PWBatchWiseCouponCodesPage() {
         </header>
 
         <div className="container">
+
+        <nav aria-label="Breadcrumb" style={{ marginBottom: 16, fontSize: 13, color: "var(--text-secondary)" }}>
+            <Link href="/" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Home</Link>
+            <span style={{ margin: "0 6px" }}>›</span>
+            <Link href="/blog" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Blog</Link>
+            <span style={{ margin: "0 6px" }}>›</span>
+            <span style={{ color: "var(--text-primary)", fontWeight: 500 }}>PW Batch Wise Coupon Codes</span>
+          </nav>
           <article className="blog-article-body">
 
             <p>

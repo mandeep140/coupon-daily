@@ -216,5 +216,17 @@ export default function sitemap() {
       changeFrequency: "monthly",
       priority: 0.75,
     },
+    {
+      url: `${baseUrl}/blog/how-to-find-genuine-pw-coupon-codes`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.78,
+    },
+    {
+      url: `${baseUrl}/blog/best-time-to-buy-pw-courses-2026`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.78,
+    },
   ];
 }
