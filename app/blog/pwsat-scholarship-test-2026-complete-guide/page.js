@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "PWSAT 2026 – Complete Guide to PW Scholarship Test (Eligibility, Dates & Savings)",
   description:
-    "Everything about the PWSAT (Physics Wallah Scholarship Admission Test) 2026 — eligibility, registration, exam pattern, scholarship slabs, and how to stack your scholarship with coupon code 0031SELL for maximum savings.",
+    "Everything about the PWSAT (Physics Wallah Scholarship Admission Test) 2026 — eligibility, registration, exam pattern, scholarship slabs, and how to stack your scholarship with coupon code 0031NFLH for maximum savings.",
   keywords: [
     "PWSAT 2026",
     "PW scholarship test",
@@ -104,7 +104,7 @@ export default function PWSATScholarshipGuidePage() {
 
         <div className="container">
 
-        <nav aria-label="Breadcrumb" style={{ marginBottom: 16, fontSize: 13, color: "var(--text-secondary)" }}>
+          <nav aria-label="Breadcrumb" style={{ marginBottom: 16, fontSize: 13, color: "var(--text-secondary)" }}>
             <Link href="/" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Home</Link>
             <span style={{ margin: "0 6px" }}>›</span>
             <Link href="/blog" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Blog</Link>
@@ -193,20 +193,20 @@ export default function PWSATScholarshipGuidePage() {
             <ul>
               <li>Original batch price: <strong>Rs. 6,000</strong></li>
               <li>PWSAT scholarship (75% off): reduces price to <strong>Rs. 1,500</strong></li>
-              <li>Coupon code 0031SELL (Rs. 150 off on orders below Rs. 1,999): final price <strong>Rs. 1,350</strong></li>
+              <li>Coupon code 0031NFLH (Rs. 150 off on orders below Rs. 1,999): final price <strong>Rs. 1,350</strong></li>
             </ul>
             <p>
               That is a Rs. 6,000 batch for Rs. 1,350. If you combine this with enrollment during a sale event (GOAT Sale, Vishwas Diwas), the savings can be even higher. I have seen students get premium batches for under Rs. 1,000 using this triple-stack approach: scholarship + sale + ambassador code.
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">0031SELL</div>
+              <div className="blog-coupon-box-code">0031NFLH</div>
               <div className="blog-coupon-box-label">
                 Stack this on top of your PWSAT scholarship for additional savings
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="0031SELL"
+                  couponCode="0031NFLH"
                   id="blog-pwsat-copy"
                   className="btn-primary"
                 />
@@ -228,7 +228,7 @@ export default function PWSATScholarshipGuidePage() {
               There is genuinely no reason not to. The test is free, takes one hour, and the worst case scenario is that you score below the scholarship threshold and walk away with nothing lost. The best case is that you get 50–90% off your course fees. Even a 30% scholarship on a Rs. 6,000 course saves you Rs. 1,800 — more than most coupon codes can offer alone.
             </p>
             <p>
-              My recommendation: take the PWSAT first to secure whatever scholarship you qualify for, then use coupon code <strong>0031SELL</strong> at checkout for the additional ambassador discount. This combination gives you the absolute lowest price available on any PW course.
+              My recommendation: take the PWSAT first to secure whatever scholarship you qualify for, then use coupon code <strong>0031NFLH</strong> at checkout for the additional ambassador discount. This combination gives you the absolute lowest price available on any PW course.
             </p>
 
             <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>

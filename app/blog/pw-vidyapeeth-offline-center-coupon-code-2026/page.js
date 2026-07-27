@@ -101,7 +101,7 @@ export default function PWVidyapeethOfflineGuidePage() {
 
         <div className="container">
 
-        <nav aria-label="Breadcrumb" style={{ marginBottom: 16, fontSize: 13, color: "var(--text-secondary)" }}>
+          <nav aria-label="Breadcrumb" style={{ marginBottom: 16, fontSize: 13, color: "var(--text-secondary)" }}>
             <Link href="/" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Home</Link>
             <span style={{ margin: "0 6px" }}>›</span>
             <Link href="/blog" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Blog</Link>
@@ -174,17 +174,17 @@ export default function PWVidyapeethOfflineGuidePage() {
 
             <h3>4. Using Campus Ambassador Referral Benefits</h3>
             <p>
-              When registering for offline Vidyapeeth admission through the PW mobile app or online portal, using an official ambassador code like <strong>0031SELL</strong> registers your referral record, ensuring you qualify for maximum available promotional add-ons, test series access, and book bundle discounts.
+              When registering for offline Vidyapeeth admission through the PW mobile app or online portal, using an official ambassador code like <strong>0031NFLH</strong> registers your referral record, ensuring you qualify for maximum available promotional add-ons, test series access, and book bundle discounts.
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">0031SELL</div>
+              <div className="blog-coupon-box-code">0031NFLH</div>
               <div className="blog-coupon-box-label">
                 Use when registering on PW App or website for Vidyapeeth & Online Courses
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="0031SELL"
+                  couponCode="0031NFLH"
                   id="blog-vidyapeeth-copy"
                   className="btn-primary"
                 />

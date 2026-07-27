@@ -102,7 +102,7 @@ export default function PWCodeComparisonPage() {
 
         <div className="container">
 
-        <nav aria-label="Breadcrumb" style={{ marginBottom: 16, fontSize: 13, color: "var(--text-secondary)" }}>
+          <nav aria-label="Breadcrumb" style={{ marginBottom: 16, fontSize: 13, color: "var(--text-secondary)" }}>
             <Link href="/" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Home</Link>
             <span style={{ margin: "0 6px" }}>›</span>
             <Link href="/blog" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Blog</Link>
@@ -127,7 +127,7 @@ export default function PWCodeComparisonPage() {
               <li><strong>Works on:</strong> All batches and courses — universal</li>
               <li><strong>Discount range:</strong> Rs. 150 to Rs. 5,000 depending on course price</li>
               <li><strong>Reliability:</strong> Very high — ambassador codes are maintained and monitored by PW</li>
-              <li><strong>Example:</strong> <strong>0031SELL</strong> (Priyanshu&apos;s code — India&apos;s #1 PW ambassador)</li>
+              <li><strong>Example:</strong> <strong>0031NFLH</strong> (Priyanshu&apos;s code — India&apos;s #1 PW ambassador)</li>
             </ul>
 
             <h3>2. PW Promo Code (Promotional Code)</h3>
@@ -241,13 +241,13 @@ export default function PWCodeComparisonPage() {
             </ul>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">0031SELL</div>
+              <div className="blog-coupon-box-code">0031NFLH</div>
               <div className="blog-coupon-box-label">
                 Best all-round PW discount code — works on all batches, all year
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="0031SELL"
+                  couponCode="0031NFLH"
                   id="blog-codecomparison-copy"
                   className="btn-primary"
                 />

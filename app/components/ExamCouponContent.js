@@ -4,7 +4,7 @@ import FaqAccordion from "./FaqAccordion";
 import CopyCouponButton from "./CopyCouponButton";
 
 const { ambassador } = data;
-const COUPON_CODE = "0031SELL";
+const COUPON_CODE = "0031NFLH";
 
 /**
  * Reusable exam-specific coupon page component.
