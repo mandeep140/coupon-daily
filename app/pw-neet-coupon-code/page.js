@@ -3,7 +3,7 @@ import ExamCouponContent from "../components/ExamCouponContent";
 export const metadata = {
   title: "PW NEET Coupon Code 2026 – Lakshya NEET & Arjuna NEET Discount | Priyanshu",
   description:
-    "Get PW NEET coupon code 0031NFLH by Priyanshu – India's #1 PW campus ambassador. Save ₹150–₹500 on Lakshya NEET 2026, Arjuna NEET 2026 and all Physics Wallah NEET batches. 100% verified.",
+    "Get PW NEET coupon code 8644BHAS by Priyanshu – India's #1 PW campus ambassador. Save ₹150–₹500 on Lakshya NEET 2026, Arjuna NEET 2026 and all Physics Wallah NEET batches. 100% verified.",
   keywords: [
     "PW NEET coupon code",
     "pw neet coupon code 2026",
@@ -21,7 +21,7 @@ export const metadata = {
     url: "https://www.coupondaily.in/pw-neet-coupon-code",
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW NEET Coupon Code 2026 – Discount on Lakshya NEET & Arjuna NEET",
-    description: "Use PW NEET coupon code 0031NFLH by Priyanshu and save ₹150–₹500 on all PW NEET batches on pw.live.",
+    description: "Use PW NEET coupon code 8644BHAS by Priyanshu and save ₹150–₹500 on all PW NEET batches on pw.live.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW NEET Coupon Code" }],
   },
 };
@@ -52,8 +52,8 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-neet-coupon-code#coupon",
-      name: "PW NEET Coupon Code 0031NFLH – Discount on Lakshya NEET & Arjuna NEET",
-      discountCode: "0031NFLH",
+      name: "PW NEET Coupon Code 8644BHAS – Discount on Lakshya NEET & Arjuna NEET",
+      discountCode: "8644BHAS",
       url: "https://www.coupondaily.in/pw-neet-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -65,12 +65,12 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the PW NEET coupon code for 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "The PW NEET coupon code for 2026 is 0031NFLH by Priyanshu, India's #1 PW campus ambassador. It gives ₹150 to ₹500 off on Lakshya NEET 2026, Arjuna NEET 2026 and all other NEET batches on pw.live." },
+          acceptedAnswer: { "@type": "Answer", text: "The PW NEET coupon code for 2026 is 8644BHAS by Priyanshu, India's #1 PW campus ambassador. It gives ₹150 to ₹500 off on Lakshya NEET 2026, Arjuna NEET 2026 and all other NEET batches on pw.live." },
         },
         {
           "@type": "Question",
-          name: "Does the code 0031NFLH work on Arjuna NEET 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "Yes. Code 0031NFLH works on Arjuna NEET 2026, Lakshya NEET 2026, and all other NEET batches on pw.live. Apply it at the checkout to get the discount." },
+          name: "Does the code 8644BHAS work on Arjuna NEET 2026?",
+          acceptedAnswer: { "@type": "Answer", text: "Yes. Code 8644BHAS works on Arjuna NEET 2026, Lakshya NEET 2026, and all other NEET batches on pw.live. Apply it at the checkout to get the discount." },
         },
       ],
     },
@@ -81,13 +81,13 @@ const NEET_PAGE_DATA = {
   examName: "NEET",
   h1: "PW NEET Coupon Code 2026 – Discount on Lakshya NEET & Arjuna NEET Batches",
   subtitle:
-    "Use PW NEET coupon code 0031NFLH by Priyanshu – India's #1 PW campus ambassador from IIT Patna – and save ₹150 to ₹500 on Lakshya NEET 2026, Arjuna NEET 2026 and every Physics Wallah NEET batch.",
+    "Use PW NEET coupon code 8644BHAS by Priyanshu – India's #1 PW campus ambassador from IIT Patna – and save ₹150 to ₹500 on Lakshya NEET 2026, Arjuna NEET 2026 and every Physics Wallah NEET batch.",
   heroBadge: "NEET Special",
   pwUrl: "https://pw.live/study/batches/all/neet",
   discountText: "₹150–₹500 OFF on All PW NEET Batches",
   introText: `Physics Wallah's NEET preparation batches — Lakshya NEET and Arjuna NEET — are among the most popular and trusted programs for NEET UG aspirants in India. They cover all three subjects (Physics, Chemistry, Biology) with live lectures, NCERT-focused content, PYQ revision, and full-length mock tests.
 
-Use PW NEET coupon code 0031NFLH by Priyanshu at checkout on pw.live to immediately reduce the batch price by ₹150 to ₹500. The higher your batch fee, the more you save — Lakshya NEET and Arjuna NEET are typically priced above ₹4999, which qualifies for the maximum ₹500 discount.
+Use PW NEET coupon code 8644BHAS by Priyanshu at checkout on pw.live to immediately reduce the batch price by ₹150 to ₹500. The higher your batch fee, the more you save — Lakshya NEET and Arjuna NEET are typically priced above ₹4999, which qualifies for the maximum ₹500 discount.
 
 Priyanshu helps NEET aspirants choose the right batch based on their class year and preparation stage. Message him on WhatsApp to get a recommendation before enrolling.`,
   batches: [
@@ -101,23 +101,23 @@ Priyanshu helps NEET aspirants choose the right batch based on their class year 
   faq: [
     {
       q: "What is the PW NEET coupon code for 2026?",
-      a: "The PW NEET coupon code for 2026 is 0031NFLH by Priyanshu. It gives ₹150–₹500 off on Lakshya NEET, Arjuna NEET, Yakeen NEET and all other NEET batches on pw.live.",
+      a: "The PW NEET coupon code for 2026 is 8644BHAS by Priyanshu. It gives ₹150–₹500 off on Lakshya NEET, Arjuna NEET, Yakeen NEET and all other NEET batches on pw.live.",
     },
     {
-      q: "Does the code 0031NFLH work on Arjuna NEET 2026?",
-      a: "Yes. The code 0031NFLH works on Arjuna NEET 2026, Lakshya NEET 2026, Yakeen NEET 2026, and every other NEET batch on pw.live.",
+      q: "Does the code 8644BHAS work on Arjuna NEET 2026?",
+      a: "Yes. The code 8644BHAS works on Arjuna NEET 2026, Lakshya NEET 2026, Yakeen NEET 2026, and every other NEET batch on pw.live.",
     },
     {
       q: "Should I choose Lakshya NEET or Arjuna NEET?",
-      a: "Lakshya NEET is for Class 12 students preparing for NEET in the current cycle. Arjuna NEET is for Class 11 students starting their two-year journey. Both accept the code 0031NFLH. Message Priyanshu for a personalised recommendation.",
+      a: "Lakshya NEET is for Class 12 students preparing for NEET in the current cycle. Arjuna NEET is for Class 11 students starting their two-year journey. Both accept the code 8644BHAS. Message Priyanshu for a personalised recommendation.",
     },
     {
       q: "How much can I save on Lakshya NEET with the coupon code?",
-      a: "Lakshya NEET 2026 is priced above ₹4999, so the code 0031NFLH gives you ₹500 off instantly at checkout.",
+      a: "Lakshya NEET 2026 is priced above ₹4999, so the code 8644BHAS gives you ₹500 off instantly at checkout.",
     },
     {
       q: "Does the NEET coupon code work on the PW app?",
-      a: "Yes. Enter the code 0031NFLH in the promo/coupon code field during checkout on both pw.live and the PW mobile app.",
+      a: "Yes. Enter the code 8644BHAS in the promo/coupon code field during checkout on both pw.live and the PW mobile app.",
     },
   ],
   relatedLinks: [

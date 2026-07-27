@@ -6,7 +6,7 @@ const { coupons } = data;
 export const metadata = {
   title: "PW Coupon Code 2026 – Verified Physics Wallah Codes | Save Up to ₹5000",
   description:
-    "Get 100% verified Physics Wallah coupon code for 2026. Use code 0031NFLH by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna – and save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC batches. Updated daily.",
+    "Get 100% verified Physics Wallah coupon code for 2026. Use code 8644BHAS by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna – and save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC batches. Updated daily.",
   keywords: [
     "Physics Wallah coupon code",
     "PW coupon code 2026",
@@ -17,12 +17,12 @@ export const metadata = {
     "Physics Wallah offers",
     "pw coupon code",
     "physics wallah coupon code",
-    "0031NFLH coupon code",
+    "8644BHAS coupon code",
   ],
   openGraph: {
     title: "PW Coupon Code 2026 – Verified Physics Wallah Codes | Save Up to ₹5000",
     description:
-      "Get 100% verified Physics Wallah coupon codes for JEE, NEET, GATE, UPSC, SSC batches. Use code 0031NFLH by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna.",
+      "Get 100% verified Physics Wallah coupon codes for JEE, NEET, GATE, UPSC, SSC batches. Use code 8644BHAS by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna.",
     url: "https://www.coupondaily.in",
     siteName: "CouponDaily",
     images: [
@@ -201,7 +201,7 @@ const jsonLd = {
           name: "How to use PW coupon code by Priyanshu?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Copy the coupon code 0031NFLH from this website, go to pw.live or open the PW app, select your desired batch, and paste the code in the coupon field at checkout. Click Apply and the discount will be applied instantly. The code works on JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA and all other PW batches.",
+            text: "Copy the coupon code 8644BHAS from this website, go to pw.live or open the PW app, select your desired batch, and paste the code in the coupon field at checkout. Click Apply and the discount will be applied instantly. The code works on JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA and all other PW batches.",
           },
         },
         {
@@ -217,7 +217,7 @@ const jsonLd = {
           name: "How much discount can I get with PW coupon code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "You can save ₹150 to ₹5000 on PW batches using Priyanshu's exclusive coupon code 0031NFLH. The discount scales with the course price: ₹150 off on orders below ₹1999, ₹200 off on orders above ₹1999, ₹300 off on orders above ₹2999, and ₹500 off on orders above ₹4999. Premium batches can get higher savings up to ₹5000.",
+            text: "You can save ₹150 to ₹5000 on PW batches using Priyanshu's exclusive coupon code 8644BHAS. The discount scales with the course price: ₹150 off on orders below ₹1999, ₹200 off on orders above ₹1999, ₹300 off on orders above ₹2999, and ₹500 off on orders above ₹4999. Premium batches can get higher savings up to ₹5000.",
           },
         },
         {
@@ -225,7 +225,7 @@ const jsonLd = {
           name: "What is the best PW coupon code for JEE 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The best PW coupon code for JEE 2026 is 0031NFLH by Priyanshu. It gives ₹150 to ₹500 off on Lakshya JEE 2026, Arjuna JEE 2026, and all other JEE batches on pw.live. Since most JEE batches are priced above ₹4999, you will typically save ₹500 instantly at checkout.",
+            text: "The best PW coupon code for JEE 2026 is 8644BHAS by Priyanshu. It gives ₹150 to ₹500 off on Lakshya JEE 2026, Arjuna JEE 2026, and all other JEE batches on pw.live. Since most JEE batches are priced above ₹4999, you will typically save ₹500 instantly at checkout.",
           },
         },
         {
@@ -233,7 +233,7 @@ const jsonLd = {
           name: "What is the best PW coupon code for NEET 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "For NEET 2026, use Priyanshu's verified PW coupon code 0031NFLH. It works on Arjuna NEET, Lakshya NEET, and all other NEET preparation batches on pw.live. The discount is ₹150 to ₹500 depending on your batch price. Message Priyanshu on WhatsApp if you need help choosing between Arjuna and Lakshya NEET.",
+            text: "For NEET 2026, use Priyanshu's verified PW coupon code 8644BHAS. It works on Arjuna NEET, Lakshya NEET, and all other NEET preparation batches on pw.live. The discount is ₹150 to ₹500 depending on your batch price. Message Priyanshu on WhatsApp if you need help choosing between Arjuna and Lakshya NEET.",
           },
         },
         {
@@ -241,7 +241,7 @@ const jsonLd = {
           name: "Does the PW coupon code work on all batches?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. The code 0031NFLH is a universal PW coupon code that works on every batch and course on pw.live. This includes JEE (Lakshya JEE, Arjuna JEE), NEET (Lakshya NEET, Arjuna NEET), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, MBA Wallah, CA Wallah, UGC NET/CSIR NET, IIT JAM, CLAT, Railway Wallah, Foundation (Class 6-10), and all PW Skills courses. There are no batch restrictions.",
+            text: "Yes. The code 8644BHAS is a universal PW coupon code that works on every batch and course on pw.live. This includes JEE (Lakshya JEE, Arjuna JEE), NEET (Lakshya NEET, Arjuna NEET), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, MBA Wallah, CA Wallah, UGC NET/CSIR NET, IIT JAM, CLAT, Railway Wallah, Foundation (Class 6-10), and all PW Skills courses. There are no batch restrictions.",
           },
         },
         {
@@ -257,7 +257,7 @@ const jsonLd = {
           name: "What is a PW campus ambassador code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "A PW campus ambassador code is a unique discount code officially issued by Physics Wallah to its top-performing campus ambassadors. These ambassadors are real students appointed by PW through their official program. Priyanshu Shekhar is India's #1 ranked campus ambassador and his code 0031NFLH is issued directly by Physics Wallah. Unlike random coupon codes found online, an ambassador code is tied to a verified person you can contact directly on WhatsApp.",
+            text: "A PW campus ambassador code is a unique discount code officially issued by Physics Wallah to its top-performing campus ambassadors. These ambassadors are real students appointed by PW through their official program. Priyanshu Shekhar is India's #1 ranked campus ambassador and his code 8644BHAS is issued directly by Physics Wallah. Unlike random coupon codes found online, an ambassador code is tied to a verified person you can contact directly on WhatsApp.",
           },
         },
       ],
