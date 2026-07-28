@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
   description:
-    "Detailed comparison of Physics Wallah's Lakshya, Arjuna, and Yakeen batches for JEE and NEET 2027. Understand the differences in target audience, pace, pricing, and features — plus how to save with coupon code 8644BHAS.",
+    "Detailed comparison of Physics Wallah's Lakshya, Arjuna, and Yakeen batches for JEE and NEET 2027. Understand the differences in target audience, pace, pricing, and features — plus how to save with coupon code 8102CFOG.",
   keywords: [
     "Lakshya vs Arjuna",
     "Arjuna vs Lakshya",
@@ -167,9 +167,9 @@ export default function LakshyaVsArjunaVsYakeenPage() {
                   </tr>
                   <tr>
                     <td><strong>Coupon Code Works?</strong></td>
-                    <td>✓ Yes — 8644BHAS</td>
-                    <td>✓ Yes — 8644BHAS</td>
-                    <td>✓ Yes — 8644BHAS</td>
+                    <td>✓ Yes — 8102CFOG</td>
+                    <td>✓ Yes — 8102CFOG</td>
+                    <td>✓ Yes — 8102CFOG</td>
                   </tr>
                 </tbody>
               </table>
@@ -218,12 +218,12 @@ export default function LakshyaVsArjunaVsYakeenPage() {
               <li><strong>Infinity Pro:</strong> Everything in Infinity + personal mentorship, one-on-one sessions, offline test series access, and advanced analytics.</li>
             </ul>
             <p>
-              The coupon code <strong>8644BHAS</strong> works across all plan tiers. So whether you are enrolling in Arjuna Base or Lakshya Infinity Pro, the discount applies at checkout.
+              The coupon code <strong>8102CFOG</strong> works across all plan tiers. So whether you are enrolling in Arjuna Base or Lakshya Infinity Pro, the discount applies at checkout.
             </p>
 
             <h2>How Much Can You Save on Each Batch?</h2>
             <p>
-              The discount from code <strong>8644BHAS</strong> is tiered based on the course price:
+              The discount from code <strong>8102CFOG</strong> is tiered based on the course price:
             </p>
             <ul>
               <li>Any order — at least <strong>Rs. 150 off</strong></li>
@@ -237,13 +237,13 @@ export default function LakshyaVsArjunaVsYakeenPage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8644BHAS</div>
+              <div className="blog-coupon-box-code">8102CFOG</div>
               <div className="blog-coupon-box-label">
                 Works on Arjuna, Lakshya, Yakeen, Prayas, and all other PW batches
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8644BHAS"
+                  couponCode="8102CFOG"
                   id="blog-comparison-copy"
                   className="btn-primary"
                 />
