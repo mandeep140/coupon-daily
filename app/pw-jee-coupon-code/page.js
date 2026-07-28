@@ -3,7 +3,7 @@ import ExamCouponContent from "../components/ExamCouponContent";
 export const metadata = {
   title: "PW JEE Coupon Code 2026 – Lakshya JEE & Arjuna JEE Discount | Priyanshu",
   description:
-    "Get PW JEE coupon code 7542FDZM by Priyanshu – India's #1 PW campus ambassador. Save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2026 and all Physics Wallah JEE batches. 100% verified.",
+    "Get PW JEE coupon code 0031NFLH by Priyanshu – India's #1 PW campus ambassador. Save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2026 and all Physics Wallah JEE batches. 100% verified.",
   keywords: [
     "PW JEE coupon code",
     "pw jee coupon code 2026",
@@ -23,7 +23,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW JEE Coupon Code 2026 – Discount on Lakshya JEE & Arjuna JEE",
     description:
-      "Use PW JEE coupon code 7542FDZM by Priyanshu and save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2026 and all JEE batches on pw.live.",
+      "Use PW JEE coupon code 0031NFLH by Priyanshu and save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2026 and all JEE batches on pw.live.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW JEE Coupon Code" }],
   },
 };
@@ -54,9 +54,9 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-jee-coupon-code#coupon",
-      name: "PW JEE Coupon Code 7542FDZM – Discount on Lakshya JEE & Arjuna JEE",
-      description: "PW JEE coupon code 7542FDZM by Priyanshu gives ₹150–₹500 off on all Physics Wallah JEE batches including Lakshya JEE and Arjuna JEE.",
-      discountCode: "7542FDZM",
+      name: "PW JEE Coupon Code 0031NFLH – Discount on Lakshya JEE & Arjuna JEE",
+      description: "PW JEE coupon code 0031NFLH by Priyanshu gives ₹150–₹500 off on all Physics Wallah JEE batches including Lakshya JEE and Arjuna JEE.",
+      discountCode: "0031NFLH",
       url: "https://www.coupondaily.in/pw-jee-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -68,17 +68,17 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the PW JEE coupon code for 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "The PW JEE coupon code for 2026 is 7542FDZM by Priyanshu – India's #1 PW campus ambassador from IIT Patna. It gives ₹150 to ₹500 off on Lakshya JEE, Arjuna JEE and all other JEE batches on pw.live." },
+          acceptedAnswer: { "@type": "Answer", text: "The PW JEE coupon code for 2026 is 0031NFLH by Priyanshu – India's #1 PW campus ambassador from IIT Patna. It gives ₹150 to ₹500 off on Lakshya JEE, Arjuna JEE and all other JEE batches on pw.live." },
         },
         {
           "@type": "Question",
           name: "Does the PW coupon code work on Lakshya JEE 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "Yes. The code 7542FDZM by Priyanshu works on Lakshya JEE 2026, Arjuna JEE 2026, Lakshya JEE 2027, Arjuna JEE 2027, and all other JEE batches on pw.live. Apply the code at checkout to get the discount." },
+          acceptedAnswer: { "@type": "Answer", text: "Yes. The code 0031NFLH by Priyanshu works on Lakshya JEE 2026, Arjuna JEE 2026, Lakshya JEE 2027, Arjuna JEE 2027, and all other JEE batches on pw.live. Apply the code at checkout to get the discount." },
         },
         {
           "@type": "Question",
           name: "How much can I save on PW JEE batch using coupon code?",
-          acceptedAnswer: { "@type": "Answer", text: "Using the PW JEE coupon code 7542FDZM you can save ₹150 to ₹500 on JEE batches depending on the batch price. For Lakshya JEE — which is priced above ₹4999 — you save ₹500." },
+          acceptedAnswer: { "@type": "Answer", text: "Using the PW JEE coupon code 0031NFLH you can save ₹150 to ₹500 on JEE batches depending on the batch price. For Lakshya JEE — which is priced above ₹4999 — you save ₹500." },
         },
       ],
     },
@@ -89,13 +89,13 @@ const JEE_PAGE_DATA = {
   examName: "JEE",
   h1: "PW JEE Coupon Code 2026 – Discount on Lakshya JEE & Arjuna JEE Batches",
   subtitle:
-    "Use PW JEE coupon code 7542FDZM by Priyanshu – India's #1 PW campus ambassador from IIT Patna – and save ₹150 to ₹500 on Lakshya JEE 2026, Arjuna JEE 2026 and every other Physics Wallah JEE batch.",
+    "Use PW JEE coupon code 0031NFLH by Priyanshu – India's #1 PW campus ambassador from IIT Patna – and save ₹150 to ₹500 on Lakshya JEE 2026, Arjuna JEE 2026 and every other Physics Wallah JEE batch.",
   heroBadge: "JEE Special",
   pwUrl: "https://pw.live/study/batches/all/jee-main-advanced",
   discountText: "₹150–₹500 OFF on All PW JEE Batches",
   introText: `Physics Wallah offers some of the most comprehensive JEE preparation courses in India — from Lakshya JEE for Class 12 students to Arjuna JEE for Class 11 beginners. Both batches cover JEE Main and Advanced with live lectures, recorded sessions, PYQ practice, and periodic tests.
 
-Using the PW JEE coupon code 7542FDZM by Priyanshu, you can reduce the enrollment cost by ₹150 to ₹500 depending on the batch price. For a batch priced above ₹4999, the saving is ₹500 — which is a meaningful reduction on what is already one of India's most affordable JEE programs.
+Using the PW JEE coupon code 0031NFLH by Priyanshu, you can reduce the enrollment cost by ₹150 to ₹500 depending on the batch price. For a batch priced above ₹4999, the saving is ₹500 — which is a meaningful reduction on what is already one of India's most affordable JEE programs.
 
 Priyanshu is a student at IIT Patna and has personally used and evaluated PW's JEE content. He helps students pick between Lakshya and Arjuna JEE based on their current preparation level. You can message him on WhatsApp for a quick recommendation before enrolling.`,
   batches: [
@@ -109,23 +109,23 @@ Priyanshu is a student at IIT Patna and has personally used and evaluated PW's J
   faq: [
     {
       q: "What is the PW JEE coupon code for 2026?",
-      a: "The PW JEE coupon code for 2026 is 7542FDZM by Priyanshu. It gives ₹150 to ₹500 off on Lakshya JEE, Arjuna JEE and all other JEE batches on pw.live.",
+      a: "The PW JEE coupon code for 2026 is 0031NFLH by Priyanshu. It gives ₹150 to ₹500 off on Lakshya JEE, Arjuna JEE and all other JEE batches on pw.live.",
     },
     {
       q: "Does the PW coupon code work on Lakshya JEE 2026?",
-      a: "Yes. The code 7542FDZM works on Lakshya JEE 2026, Arjuna JEE 2026, Lakshya JEE 2027, and all other JEE batches. Apply it at checkout to reduce the price.",
+      a: "Yes. The code 0031NFLH works on Lakshya JEE 2026, Arjuna JEE 2026, Lakshya JEE 2027, and all other JEE batches. Apply it at checkout to reduce the price.",
     },
     {
       q: "Should I choose Lakshya JEE or Arjuna JEE?",
-      a: "Lakshya JEE is for Class 12 students targeting JEE in the current cycle. Arjuna JEE is for Class 11 students who want a two-year preparation. Both batches accept coupon code 7542FDZM. Message Priyanshu on WhatsApp if you need a personalised recommendation.",
+      a: "Lakshya JEE is for Class 12 students targeting JEE in the current cycle. Arjuna JEE is for Class 11 students who want a two-year preparation. Both batches accept coupon code 0031NFLH. Message Priyanshu on WhatsApp if you need a personalised recommendation.",
     },
     {
       q: "How much can I save on Lakshya JEE using coupon code?",
-      a: "Lakshya JEE 2026 is priced above ₹4999, which means code 7542FDZM gives you ₹500 off instantly at checkout on pw.live.",
+      a: "Lakshya JEE 2026 is priced above ₹4999, which means code 0031NFLH gives you ₹500 off instantly at checkout on pw.live.",
     },
     {
       q: "Can I use the PW JEE coupon code on the PW app?",
-      a: "Yes. The code 7542FDZM works both on pw.live (the website) and the Physics Wallah app. Enter it in the coupon or promo code field during checkout.",
+      a: "Yes. The code 0031NFLH works both on pw.live (the website) and the Physics Wallah app. Enter it in the coupon or promo code field during checkout.",
     },
     {
       q: "Is the PW JEE coupon code free to use?",
