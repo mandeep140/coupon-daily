@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Discount Strategy",
   description:
-    "When is the best time to buy Physics Wallah courses at the cheapest price? Complete PW sale calendar for 2026 covering GOAT Sale, Vishwas Diwas, Guru Purnima, batch launches, and seasonal offers. Learn how to combine sale prices with coupon code 8102CFOG for maximum savings.",
+    "When is the best time to buy Physics Wallah courses at the cheapest price? Complete PW sale calendar for 2026 covering GOAT Sale, Vishwas Diwas, Guru Purnima, batch launches, and seasonal offers. Learn how to combine sale prices with coupon code 6671SALE for maximum savings.",
   keywords: [
     "best time to buy PW courses",
     "PW sale calendar 2026",
@@ -123,13 +123,13 @@ export default function BestTimeToBuyPWCoursesPage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8102CFOG</div>
+              <div className="blog-coupon-box-code">6671SALE</div>
               <div className="blog-coupon-box-label">
                 This code works year-round, including during sales. Apply it on top of any sale discount for additional savings.
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8102CFOG"
+                  couponCode="6671SALE"
                   id="blog-best-time-copy"
                   className="btn-primary"
                 />
@@ -176,10 +176,10 @@ export default function BestTimeToBuyPWCoursesPage() {
 
             <h2>The Discount Stacking Strategy</h2>
             <p>
-              Here is the key insight that most students miss: you do not have to choose between a sale discount and a coupon code. The campus ambassador code <strong>8102CFOG</strong> stacks on top of sale prices. This means during any of the sale events listed above, you can first benefit from the platform-wide sale discount and then apply the ambassador code at checkout for an additional Rs. 150 to Rs. 500 off.
+              Here is the key insight that most students miss: you do not have to choose between a sale discount and a coupon code. The campus ambassador code <strong>6671SALE</strong> stacks on top of sale prices. This means during any of the sale events listed above, you can first benefit from the platform-wide sale discount and then apply the ambassador code at checkout for an additional Rs. 150 to Rs. 500 off.
             </p>
             <p>
-              For example, during the Guru Purnima Sale in July 2026, UPSC batches are discounted by Rs. 500. If you apply 8102CFOG at checkout on top of the sale price, you get an additional ambassador discount. Your total savings become the sale discount plus the ambassador code discount — effectively paying the lowest price the batch has ever been available at.
+              For example, during the Guru Purnima Sale in July 2026, UPSC batches are discounted by Rs. 500. If you apply 6671SALE at checkout on top of the sale price, you get an additional ambassador discount. Your total savings become the sale discount plus the ambassador code discount — effectively paying the lowest price the batch has ever been available at.
             </p>
 
             <h2>When Is the Absolute Best Time to Buy?</h2>
@@ -189,7 +189,7 @@ export default function BestTimeToBuyPWCoursesPage() {
 
             <h3>JEE and NEET Batches</h3>
             <p>
-              The cheapest prices for JEE and NEET batches typically appear during the PW Anniversary Sale in May-June and during new session launches. Since most JEE and NEET batches for the 2027 session launched between June and July 2026, the launch pricing is often the introductory rate. If you missed the launch window, the next best opportunities are the Independence Day Sale in August and the Diwali Sale in October-November. Throughout the year, apply 8102CFOG at checkout regardless of whether a sale is active.
+              The cheapest prices for JEE and NEET batches typically appear during the PW Anniversary Sale in May-June and during new session launches. Since most JEE and NEET batches for the 2027 session launched between June and July 2026, the launch pricing is often the introductory rate. If you missed the launch window, the next best opportunities are the Independence Day Sale in August and the Diwali Sale in October-November. Throughout the year, apply 6671SALE at checkout regardless of whether a sale is active.
             </p>
 
             <h3>GATE and UPSC Batches</h3>
@@ -223,7 +223,7 @@ export default function BestTimeToBuyPWCoursesPage() {
               <strong>Wait if:</strong> You know a sale event is happening within the next 7-10 days (such as the Guru Purnima Sale on July 29, 2026 that is currently live), you are considering a high-value batch where the sale discount would be Rs. 1,000 or more, or the batch has not started classes yet so you would not miss any content by waiting.
             </p>
             <p>
-              <strong>My honest recommendation:</strong> Do not wait more than two weeks for a sale. Missing two weeks of live classes and DPPs to save Rs. 300 is almost never worth it. Use the ambassador code 8102CFOG now, and if a sale happens later — you would have paid only Rs. 150 to Rs. 500 more than the sale price anyway. Your preparation time is worth more than that difference.
+              <strong>My honest recommendation:</strong> Do not wait more than two weeks for a sale. Missing two weeks of live classes and DPPs to save Rs. 300 is almost never worth it. Use the ambassador code 6671SALE now, and if a sale happens later — you would have paid only Rs. 150 to Rs. 500 more than the sale price anyway. Your preparation time is worth more than that difference.
             </p>
 
             <h2>Pro Tips for Getting the Lowest Price</h2>
@@ -243,7 +243,7 @@ export default function BestTimeToBuyPWCoursesPage() {
             <ul>
               <li><strong>Guru Purnima Sale:</strong> Rs. 500 off on UPSC batches (Prarambh 2029, Sankalp 3.0, Pinnacle 3.0, Prahar 4.0) and Rs. 400 off on GATE batches (Vijay GATE 2027, Nirmaan GATE 2029, Parakram 2.0, Shreshth 2.0).</li>
               <li><strong>New Batch Launch Discounts:</strong> IIT JAM Saakaar 4.0 and MBA Fastrack 2026 both have Rs. 250 launch discounts.</li>
-              <li><strong>Ambassador Code 8102CFOG:</strong> Active on all batches, all categories, all plans. Apply at checkout for Rs. 150 to Rs. 500 additional savings on top of sale prices.</li>
+              <li><strong>Ambassador Code 6671SALE:</strong> Active on all batches, all categories, all plans. Apply at checkout for Rs. 150 to Rs. 500 additional savings on top of sale prices.</li>
             </ul>
 
             <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>

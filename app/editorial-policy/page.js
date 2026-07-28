@@ -90,7 +90,7 @@ export default function EditorialPolicyPage() {
                   {
                     step: "Step 3",
                     title: "Category Confirmation",
-                    desc: "We confirm which batch categories the code applies to. Since 8102CFOG is a universal code, we test it across multiple categories (JEE, NEET, GATE, UPSC, SSC) to confirm universal applicability.",
+                    desc: "We confirm which batch categories the code applies to. Since 6671SALE is a universal code, we test it across multiple categories (JEE, NEET, GATE, UPSC, SSC) to confirm universal applicability.",
                   },
                   {
                     step: "Step 4",

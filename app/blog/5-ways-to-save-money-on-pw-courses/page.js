@@ -120,20 +120,20 @@ export default function FiveWaysToSaveBlogPage() {
               This is the most straightforward option. PW issues unique coupon codes to its official campus ambassadors. When you enter one of these codes at checkout — whether on the PW app or on pw.live — you get an instant price reduction. No forms to fill, no approval process. Just paste and pay less.
             </p>
             <p>
-              My code is <strong>8102CFOG</strong>, and it works on <strong>every batch</strong> that PW offers — JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA, Foundation, PW Skills, and everything in between. The discount ranges from Rs. 150 to Rs. 5,000 depending on the course price.
+              My code is <strong>6671SALE</strong>, and it works on <strong>every batch</strong> that PW offers — JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA, Foundation, PW Skills, and everything in between. The discount ranges from Rs. 150 to Rs. 5,000 depending on the course price.
             </p>
             <p>
               A lot of websites publish random coupon codes that are either expired, batch-specific, or just made up. The advantage of an ambassador code is that it is officially tied to a real person (me) who you can reach out to on WhatsApp if anything goes wrong. It is the most reliable type of PW discount code available online.
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8102CFOG</div>
+              <div className="blog-coupon-box-code">6671SALE</div>
               <div className="blog-coupon-box-label">
                 Works on all PW batches — Rs. 150 to Rs. 5,000 off
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8102CFOG"
+                  couponCode="6671SALE"
                   id="blog-5ways-copy"
                   className="btn-primary"
                 />
@@ -165,7 +165,7 @@ export default function FiveWaysToSaveBlogPage() {
               <li><strong>Festival Sales:</strong> Diwali, Holi, and Independence Day usually bring limited-time offers as well.</li>
             </ul>
             <p>
-              Here is the part that makes this especially valuable: <strong>the ambassador coupon code stacks on top of sale prices.</strong> So you can get the sale discount first, then apply <strong>8102CFOG</strong> for an additional reduction. Very few students know about this, but it is the most effective way to minimise your total cost.
+              Here is the part that makes this especially valuable: <strong>the ambassador coupon code stacks on top of sale prices.</strong> So you can get the sale discount first, then apply <strong>6671SALE</strong> for an additional reduction. Very few students know about this, but it is the most effective way to minimise your total cost.
             </p>
 
             <h2>4. Use the Refer and Earn Program</h2>
@@ -202,7 +202,7 @@ export default function FiveWaysToSaveBlogPage() {
               Here is a rough sense of how much each strategy can save you:
             </p>
             <ul>
-              <li>Ambassador code (8102CFOG): <strong>Rs. 150 to Rs. 5,000 off</strong></li>
+              <li>Ambassador code (6671SALE): <strong>Rs. 150 to Rs. 5,000 off</strong></li>
               <li>Seasonal sale (GOAT, Vishwas Diwas): <strong>20 to 40 percent off</strong></li>
               <li>PWSAT scholarship: <strong>50 to 100 percent fee waiver</strong></li>
               <li>Referral cashback: <strong>Rs. 100 to Rs. 500 per referral</strong></li>
