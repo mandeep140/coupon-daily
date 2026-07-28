@@ -4,7 +4,7 @@ import FaqAccordion from "./FaqAccordion";
 import CopyCouponButton from "./CopyCouponButton";
 
 const { ambassador } = data;
-const COUPON_CODE = "6671SALE";
+const COUPON_CODE = "7542FDZM";
 
 const FAQ_DATA = [
   {
@@ -13,15 +13,15 @@ const FAQ_DATA = [
   },
   {
     q: "What is Priyanshu's PW ambassador code?",
-    a: "Priyanshu's official PW ambassador code is 6671SALE. It is the code issued directly by Physics Wallah to him as India's #1 ranked campus ambassador. This code gives you ₹150 to ₹500 off on any PW batch on pw.live.",
+    a: "Priyanshu's official PW ambassador code is 7542FDZM. It is the code issued directly by Physics Wallah to him as India's #1 ranked campus ambassador. This code gives you ₹150 to ₹500 off on any PW batch on pw.live.",
   },
   {
     q: "How is an ambassador code different from a regular promo code?",
-    a: "A regular promo code is a generic marketing code that can be shared by anyone and often expires within days. A PW ambassador code is tied to an official campus ambassador — a specific student appointed by Physics Wallah. Priyanshu's code 6671SALE is backed by his #1 ranking in PW's ambassador program, which means it stays active, applies to all batches, and you can contact him directly if anything goes wrong.",
+    a: "A regular promo code is a generic marketing code that can be shared by anyone and often expires within days. A PW ambassador code is tied to an official campus ambassador — a specific student appointed by Physics Wallah. Priyanshu's code 7542FDZM is backed by his #1 ranking in PW's ambassador program, which means it stays active, applies to all batches, and you can contact him directly if anything goes wrong.",
   },
   {
     q: "Does the PW ambassador code work on all batches?",
-    a: "Yes. The code 6671SALE works on every batch listed on pw.live — JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation, and Skill courses. It is a universal code with no batch restriction.",
+    a: "Yes. The code 7542FDZM works on every batch listed on pw.live — JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation, and Skill courses. It is a universal code with no batch restriction.",
   },
   {
     q: "Is Priyanshu a real PW campus ambassador?",
@@ -33,7 +33,7 @@ const FAQ_DATA = [
   },
   {
     q: "What if the ambassador code is not working?",
-    a: "If 6671SALE is not applying at checkout, contact Priyanshu directly on WhatsApp. He responds personally and will confirm the latest working code or help you troubleshoot the issue.",
+    a: "If 7542FDZM is not applying at checkout, contact Priyanshu directly on WhatsApp. He responds personally and will confirm the latest working code or help you troubleshoot the issue.",
   },
 ];
 
@@ -68,7 +68,7 @@ export default function PWAmbassadorCodeContent() {
               PW Ambassador Code 2026 — Official Code by India&apos;s #1 Campus Ambassador
             </h1>
             <p className="hero-subtext">
-              Get the official PW campus ambassador code <strong>6671SALE</strong> by Priyanshu Shekhar — India&apos;s #1 ranked PW campus ambassador from IIT Patna. Save ₹150 to ₹500 on any Physics Wallah course.
+              Get the official PW campus ambassador code <strong>7542FDZM</strong> by Priyanshu Shekhar — India&apos;s #1 ranked PW campus ambassador from IIT Patna. Save ₹150 to ₹500 on any Physics Wallah course.
             </p>
           </div>
 
@@ -155,7 +155,7 @@ export default function PWAmbassadorCodeContent() {
           <div className="trust-grid">
             {[
               { title: "Rank #1 in India", desc: "Physics Wallah has officially ranked Priyanshu as the #1 campus ambassador in India — not self-claimed." },
-              { title: "Universal Code", desc: "6671SALE applies to every batch on pw.live. No batch restriction, no category limitation." },
+              { title: "Universal Code", desc: "7542FDZM applies to every batch on pw.live. No batch restriction, no category limitation." },
               { title: "IIT Patna Student", desc: "Priyanshu studies at IIT Patna. He knows exactly what PW courses are worth and guides from experience." },
               { title: "Personal WhatsApp Support", desc: "Message Priyanshu directly if the code doesn't work or you need help choosing a batch." },
               { title: "No Expiry Surprises", desc: "Unlike random promo codes that expire overnight, this ambassador code stays active year-round." },
@@ -178,7 +178,7 @@ export default function PWAmbassadorCodeContent() {
         <div className="container">
           <h2 id="discount-tiers" className="section-heading">PW Ambassador Code Discount Structure</h2>
           <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20 }}>
-            The discount from code 6671SALE scales with your order value. Here&apos;s exactly what you save:
+            The discount from code 7542FDZM scales with your order value. Here&apos;s exactly what you save:
           </p>
           <div style={{ display: "flex", flexDirection: "column", gap: 0 }} role="table" aria-label="PW ambassador code discount tiers">
             {[
@@ -266,7 +266,7 @@ export default function PWAmbassadorCodeContent() {
             Use the Ambassador Code Now
           </h2>
           <p style={{ fontSize: 15, marginBottom: 24, opacity: 0.85 }}>
-            Code <strong>6671SALE</strong> — valid on all PW batches through December 2026.
+            Code <strong>7542FDZM</strong> — valid on all PW batches through December 2026.
           </p>
           <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
             <a
