@@ -72,7 +72,7 @@ export default function AffiliateDisclosurePage() {
                 Physics Wallah Campus Ambassador Program
               </h2>
               <p style={{ marginBottom: 12 }}>
-                Priyanshu Shekhar, who operates CouponDaily, is officially enrolled in Physics Wallah&apos;s Campus Ambassador program and holds the #1 rank in India within that program. As part of this program, Priyanshu earns a commission from Physics Wallah when students use his coupon codes (such as 0031NFLH) to purchase PW courses.
+                Priyanshu Shekhar, who operates CouponDaily, is officially enrolled in Physics Wallah&apos;s Campus Ambassador program and holds the #1 rank in India within that program. As part of this program, Priyanshu earns a commission from Physics Wallah when students use his coupon codes (such as 6671DEAL) to purchase PW courses.
               </p>
               <p style={{ marginBottom: 12 }}>
                 This commission is paid by Physics Wallah and does not increase the price you pay. When you use a coupon code from this site, you pay the <em>discounted</em> price — not the original price. The commission is funded entirely by Physics Wallah as part of their ambassador program.
