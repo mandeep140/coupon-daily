@@ -36,7 +36,7 @@ const articleJsonLd = {
       headline: "PW Vidyapeeth Offline Center Fees &amp; Discount Guide (2026)",
       url: "https://www.coupondaily.in/blog/pw-vidyapeeth-offline-center-coupon-code-2026",
       datePublished: "2026-07-22",
-      dateModified: new Date().toISOString(),
+      dateModified: "2026-07-22T00:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

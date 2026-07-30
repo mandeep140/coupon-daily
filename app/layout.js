@@ -113,7 +113,6 @@ export const metadata = {
     },
   },
   alternates: {
-    canonical: "https://www.coupondaily.in",
     languages: {
       "en-IN": "https://www.coupondaily.in",
     },

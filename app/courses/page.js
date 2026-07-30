@@ -48,7 +48,8 @@ const jsonLd = {
       description: "Explore the best Physics Wallah courses for 2026 including Lakshya JEE, Arjuna NEET, UPSC, and Foundation batches. Apply verified discount codes to save money today.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       inLanguage: "en-IN",
-      dateModified: new Date().toISOString(),
+      datePublished: "2026-01-15",
+      dateModified: "2026-07-10T00:00:00.000Z",
     },
     {
       "@type": "BreadcrumbList",

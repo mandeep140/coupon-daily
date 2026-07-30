@@ -39,7 +39,7 @@ const articleJsonLd = {
       headline: "PWSAT 2026 – Complete Guide to PW Scholarship Test",
       url: "https://www.coupondaily.in/blog/pwsat-scholarship-test-2026-complete-guide",
       datePublished: "2026-07-25",
-      dateModified: new Date().toISOString(),
+      dateModified: "2026-07-25T00:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

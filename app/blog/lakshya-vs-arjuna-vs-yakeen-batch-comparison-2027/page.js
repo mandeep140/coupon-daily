@@ -39,7 +39,7 @@ const articleJsonLd = {
       headline: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
       url: "https://www.coupondaily.in/blog/lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027",
       datePublished: "2026-07-25",
-      dateModified: new Date().toISOString(),
+      dateModified: "2026-07-25T00:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

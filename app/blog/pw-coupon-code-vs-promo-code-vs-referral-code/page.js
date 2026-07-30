@@ -37,7 +37,7 @@ const articleJsonLd = {
       headline: "PW Coupon Code vs Promo Code vs Referral Code – What's the Difference?",
       url: "https://www.coupondaily.in/blog/pw-coupon-code-vs-promo-code-vs-referral-code",
       datePublished: "2026-07-25",
-      dateModified: new Date().toISOString(),
+      dateModified: "2026-07-25T00:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

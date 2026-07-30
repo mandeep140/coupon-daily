@@ -59,7 +59,8 @@ const jsonLd = {
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
-      dateModified: new Date().toISOString(),
+      datePublished: "2026-01-15",
+      dateModified: "2026-07-29T17:46:23.173Z",
     },
     {
       "@type": "BreadcrumbList",

@@ -39,7 +39,7 @@ const articleJsonLd = {
       headline: "How to Find and Identify Genuine PW Coupon Codes in 2026 – Complete Guide",
       url: "https://www.coupondaily.in/blog/how-to-find-genuine-pw-coupon-codes",
       datePublished: "2026-07-27",
-      dateModified: new Date().toISOString(),
+      dateModified: "2026-07-27T00:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

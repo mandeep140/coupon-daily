@@ -37,7 +37,7 @@ const articleJsonLd = {
       headline: "PW Batch Wise Coupon Codes &amp; Discount List (2026)",
       url: "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026",
       datePublished: "2026-07-22",
-      dateModified: new Date().toISOString(),
+      dateModified: "2026-07-22T00:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

@@ -35,7 +35,7 @@ const articleJsonLd = {
       headline: "How to Use a PW Coupon Code – Step-by-Step Guide (July 2026)",
       url: "https://www.coupondaily.in/blog/pw-coupon-code-kaise-use-kare-2026",
       datePublished: "2026-07-19",
-      dateModified: new Date().toISOString(),
+      dateModified: "2026-07-19T00:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

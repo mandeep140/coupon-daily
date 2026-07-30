@@ -37,7 +37,7 @@ const articleJsonLd = {
       headline: "PW Coupon Code Not Working? 7 Fixes That Actually Work (July 2026)",
       url: "https://www.coupondaily.in/blog/pw-coupon-code-not-working-fix",
       datePublished: "2026-07-25",
-      dateModified: new Date().toISOString(),
+      dateModified: "2026-07-25T00:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

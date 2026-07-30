@@ -36,7 +36,7 @@ const articleJsonLd = {
       headline: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
       url: "https://www.coupondaily.in/blog/physics-wallah-goat-sale-july-2026",
       datePublished: "2026-07-19",
-      dateModified: new Date().toISOString(),
+      dateModified: "2026-07-19T00:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

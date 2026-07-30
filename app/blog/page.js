@@ -173,7 +173,8 @@ const blogJsonLd = {
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
-      dateModified: new Date().toISOString(),
+      datePublished: "2026-07-19",
+      dateModified: "2026-07-27T00:00:00.000Z",
     },
     {
       "@type": "BreadcrumbList",
@@ -203,7 +204,7 @@ const blogJsonLd = {
         description: post.excerpt,
         url: `https://www.coupondaily.in${post.href}`,
         datePublished: post.date,
-        dateModified: new Date().toISOString(),
+        dateModified: post.date,
         author: { "@id": "https://www.coupondaily.in/#person" },
       })),
     },

@@ -151,7 +151,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2024-01-01",
-      dateModified: new Date().toISOString(),
+      dateModified: "2026-07-29T17:46:23.173Z",
     },
     {
       "@type": "BreadcrumbList",
