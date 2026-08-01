@@ -29,7 +29,7 @@
       "badgeColor": "gold",
       "isActive": true,
       "expiresAt": "2026-12-31",
-      "lastVerified": "2026-07-10",
+      "lastVerified": "2026-08-01",
       "successRate": 100,
       "category": "all"
     },
@@ -45,7 +45,7 @@
       "badgeColor": "blue",
       "isActive": true,
       "expiresAt": "2026-12-31",
-      "lastVerified": "2026-07-10",
+      "lastVerified": "2026-08-01",
       "successRate": 100,
       "category": "all"
     },
@@ -61,7 +61,7 @@
       "badgeColor": "blue",
       "isActive": true,
       "expiresAt": "2026-12-31",
-      "lastVerified": "2026-07-10",
+      "lastVerified": "2026-08-01",
       "successRate": 98,
       "category": "all"
     },
@@ -77,7 +77,7 @@
       "badgeColor": "green",
       "isActive": true,
       "expiresAt": "2026-12-31",
-      "lastVerified": "2026-07-10",
+      "lastVerified": "2026-08-01",
       "successRate": 97,
       "category": "all"
     },
@@ -93,7 +93,7 @@
       "badgeColor": "gold",
       "isActive": true,
       "expiresAt": "2026-12-31",
-      "lastVerified": "2026-07-10",
+      "lastVerified": "2026-08-01",
       "successRate": 96,
       "category": "all"
     },
@@ -111,7 +111,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 99,
       "category": "jee",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "neet200",
@@ -127,7 +127,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 99,
       "category": "neet",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "foundation100",
@@ -143,7 +143,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 100,
       "category": "foundation",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "skill250",
@@ -159,7 +159,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 96,
       "category": "skill",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "gate150",
@@ -175,7 +175,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 98,
       "category": "gate",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "upsc200",
@@ -191,7 +191,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 97,
       "category": "upsc",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "ssc150",
@@ -207,7 +207,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 97,
       "category": "ssc",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "mba150",
@@ -223,7 +223,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 96,
       "category": "mba",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "banking150",
@@ -239,7 +239,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 97,
       "category": "banking",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "ca200",
@@ -255,7 +255,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 96,
       "category": "ca",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "ugcnet150",
@@ -271,7 +271,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 97,
       "category": "ugcnet",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "clat150",
@@ -287,7 +287,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 96,
       "category": "clat",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "iitjam150",
@@ -303,7 +303,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 97,
       "category": "iitjam",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "railway150",
@@ -319,7 +319,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 96,
       "category": "railway",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     },
     {
       "id": "vidyapeeth-offline",
@@ -335,7 +335,7 @@
       "expiresAt": "2026-12-31",
       "successRate": 98,
       "category": "vidyapeeth",
-      "lastVerified": "2026-07-10"
+      "lastVerified": "2026-08-01"
     }
   ],
   "batches": [

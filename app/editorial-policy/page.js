@@ -17,7 +17,7 @@ export const metadata = {
   robots: { index: true, follow: true },
 };
 
-const lastUpdated = "July 10, 2026";
+const lastUpdated = "August 1, 2026";
 
 export default function EditorialPolicyPage() {
   return (

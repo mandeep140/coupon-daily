@@ -16,7 +16,7 @@ const BLOG_POSTS = [
     tag: "Guide",
     title: "How to Find and Identify Genuine PW Coupon Codes in 2026",
     excerpt: "Step-by-step guide to finding real, working Physics Wallah coupon codes and avoiding fake ones. Learn to verify sources and save safely.",
-    date: "July 27, 2026",
+    date: "August 1, 2026",
     readTime: "8 min read",
   },
   {
@@ -25,8 +25,17 @@ const BLOG_POSTS = [
     tag: "Strategy",
     title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Strategy",
     excerpt: "Complete PW sale calendar for 2026 with discount stacking strategy to combine sale prices with coupon code 7542FDZM for maximum savings.",
-    date: "July 27, 2026",
+    date: "August 1, 2026",
     readTime: "7 min read",
+  },
+  {
+    slug: "pw-independence-day-sale-august-2026",
+    href: "/blog/pw-independence-day-sale-august-2026",
+    tag: "Sale Alert",
+    title: "PW Independence Day Sale August 2026 – Discount Guide for All PW Batches",
+    excerpt: "Complete guide to PW Independence Day Sale 2026 — what discounts to expect, which batches are covered, and how to stack code 7542FDZM for maximum savings on JEE, NEET, UPSC, GATE, and SSC.",
+    date: "August 1, 2026",
+    readTime: "5 min read",
   },
   {
     slug: "pw-guru-purnima-sale-july-2026",
@@ -38,13 +47,13 @@ const BLOG_POSTS = [
     readTime: "5 min read",
   },
   {
-    slug: "pw-coupon-code-not-working-fix",
-    href: "/blog/pw-coupon-code-not-working-fix",
-    tag: "Troubleshooting",
-    title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (July 2026)",
-    excerpt: "7 real reasons your PW coupon code might fail at checkout — and step-by-step fixes for each one. Includes a verified working code.",
-    date: "July 25, 2026",
-    readTime: "5 min read",
+    slug: "5-ways-to-save-money-on-pw-courses",
+    href: "/blog/5-ways-to-save-money-on-pw-courses",
+    tag: "Tips",
+    title: "5 Proven Ways to Save Money on Physics Wallah Courses in 2026",
+    excerpt: "From scholarship tests to referral programs — real strategies that students are using right now to cut down their PW course fees by up to 90%.",
+    date: "August 1, 2026",
+    readTime: "4 min read",
   },
   {
     slug: "lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027",
@@ -52,7 +61,7 @@ const BLOG_POSTS = [
     tag: "Batch Guide",
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
     excerpt: "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 7542FDZM.",
-    date: "July 25, 2026",
+    date: "August 1, 2026",
     readTime: "6 min read",
   },
   {
@@ -116,8 +125,8 @@ const FAQ_DATA = [
     a: "The code 7542FDZM operates on a tiered discount structure where you save Rs. 150 to Rs. 500 on standard online batches (JEE, NEET, GATE, UPSC, SSC), and up to Rs. 5,000 on long-term premium programs.",
   },
   {
-    q: "Can I use this coupon code during ongoing sales like the Guru Purnima Sale?",
-    a: "Yes! Ambassador code 7542FDZM stacks on top of platform sale discounts. When a batch is already discounted during events like the Guru Purnima Sale, Vishwas Diwas, or seasonal new batch launches, entering 7542FDZM at checkout grants an additional ambassador discount on top of the sale price.",
+    q: "Can I use this coupon code during ongoing sales like the Independence Day Sale?",
+    a: "Yes. Ambassador code 7542FDZM stacks on top of platform sale discounts. When a batch is already discounted during events like the Independence Day Sale, Guru Purnima Sale, Vishwas Diwas, or seasonal new batch launches, entering 7542FDZM at checkout grants an additional ambassador discount on top of the sale price. The Independence Day Sale on August 15 is one of PW's biggest discount events of the year.",
   },
   {
     q: "Does this PW coupon code work for both JEE and NEET courses?",
@@ -237,7 +246,7 @@ export default function HomeContent() {
             marginBottom: 24,
           }}>
             <h2 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginBottom: 12 }}>
-              Quick Code Verification Summary (July 2026)
+              Quick Code Verification Summary (August 2026)
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 14, fontSize: 14 }}>
               <div><strong>Primary Ambassador Code:</strong> 7542FDZM</div>
@@ -376,61 +385,62 @@ export default function HomeContent() {
         </div>
       </section>
 
-      {/* Guru Purnima Sale Section */}
+      {/* Independence Day Sale Section */}
       <section className="section section-border" aria-labelledby="sale-alert-heading">
         <div className="container">
           <div className="sale-alert-section">
-            <div className="sale-alert-badge">GURU PURNIMA SALE — LIVE NOW</div>
+            <div className="sale-alert-badge">INDEPENDENCE DAY SALE — COMING AUGUST 15</div>
             <h2 id="sale-alert-heading" className="sale-alert-title">
-              PW Guru Purnima Sale July 2026 — Exclusive Discounts on UPSC &amp; GATE Batches
+              PW Independence Day Sale August 2026 — Discounts Across All Exam Categories
             </h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 18, lineHeight: 1.6 }}>
-              Guru Purnima (July 29, 2026) celebrates the tradition of learning from great teachers. Physics Wallah is honoring this occasion with special discounts on UPSC and GATE preparation batches. Enroll now and apply code <strong>7542FDZM</strong> at checkout for additional ambassador savings on top.
+              Physics Wallah runs one of its biggest sales of the year around Independence Day on August 15. Based on past patterns, discounts are expected across JEE, NEET, UPSC, GATE, SSC, and Banking categories. The PW Store Guru Purnima Sale also ran extended until August 3 with code GURU15 for 15% off on books. Apply code <strong>7542FDZM</strong> at checkout on top of any active sale price for additional ambassador savings.
             </p>
 
-            {/* UPSC Category */}
+            {/* JEE / NEET Category */}
+            <div className="sale-category">
+              <div className="sale-category-header">
+                <span className="sale-category-icon">JEE</span>
+                <div>
+                  <span className="sale-category-title">JEE and NEET 2027 Batches</span>
+                  <span className="sale-category-discount">Discount Expected</span>
+                </div>
+              </div>
+              <ul className="batch-tags-grid" role="list">
+                <li className="batch-tag">Arjuna JEE 2027</li>
+                <li className="batch-tag">Lakshya JEE 2027</li>
+                <li className="batch-tag">Prayas JEE 2027 (Droppers)</li>
+                <li className="batch-tag">Arjuna NEET 3.0 2027</li>
+                <li className="batch-tag">Lakshya NEET 2027</li>
+                <li className="batch-tag">Yakeen NEET 3.0 2027 (Droppers)</li>
+              </ul>
+            </div>
+
+            {/* UPSC / GATE Category */}
             <div className="sale-category">
               <div className="sale-category-header">
                 <span className="sale-category-icon">UPSC</span>
                 <div>
-                  <span className="sale-category-title">UPSC Guru Purnima Offer</span>
-                  <span className="sale-category-discount">₹500 OFF</span>
+                  <span className="sale-category-title">UPSC, GATE, SSC and Banking</span>
+                  <span className="sale-category-discount">Discount Expected</span>
                 </div>
               </div>
               <ul className="batch-tags-grid" role="list">
-                <li className="batch-tag">UPSC Prarambh 2029</li>
-                <li className="batch-tag">Sankalp 3.0 Hinglish 2028</li>
-                <li className="batch-tag">UPSC Prarambh 2029 – English</li>
-                <li className="batch-tag">UPSC Prarambh 2029 – हिन्दी</li>
-                <li className="batch-tag">Pinnacle 3.0 2028 (English)</li>
-                <li className="batch-tag">Prahar 4.0 Hinglish 2027</li>
-                <li className="batch-tag">Sankalp 3.0 Hindi 2028</li>
-              </ul>
-            </div>
-
-            {/* GATE Category */}
-            <div className="sale-category">
-              <div className="sale-category-header">
-                <span className="sale-category-icon">GATE</span>
-                <div>
-                  <span className="sale-category-title">GATE Guru Purnima Offer</span>
-                  <span className="sale-category-discount">₹400 OFF</span>
-                </div>
-              </div>
-              <ul className="batch-tags-grid" role="list">
-                <li className="batch-tag">Vijay GATE 2027 Rank Improvement B</li>
-                <li className="batch-tag">NIRMAAN GATE 2029</li>
-                <li className="batch-tag">Parakram 2.0 GATE 2027 Batch D (Hinglish)</li>
-                <li className="batch-tag">Shreshth 2.0 GATE 2028 Batch D (Hinglish)</li>
+                <li className="batch-tag">OnlyIAS Sankalp 3.0 2028</li>
+                <li className="batch-tag">Prahar 4.0 2027</li>
+                <li className="batch-tag">Parakram 2.0 GATE 2027</li>
+                <li className="batch-tag">Shreshth 2.0 GATE 2028</li>
+                <li className="batch-tag">SSC CGL Super Batch</li>
+                <li className="batch-tag">Banking Mahapack</li>
               </ul>
             </div>
 
             <div className="sale-alert-tip" style={{ marginTop: 16 }}>
-              Pro Tip: The ambassador coupon code <strong>7542FDZM</strong> stacks on top of Guru Purnima Sale prices. So even when a batch is already discounted during the sale, you can still apply the code at checkout for extra savings.
+              Pro Tip: The ambassador coupon code <strong>7542FDZM</strong> stacks on top of Independence Day Sale prices. When a batch is already discounted during the sale, you still get an additional ambassador discount on top by entering the code at checkout.
             </div>
             <div style={{ textAlign: "center", marginTop: 16 }}>
-              <Link href="/blog/pw-guru-purnima-sale-july-2026" style={{ fontSize: 14, fontWeight: 700, color: "var(--pw-yellow-hover)", textDecoration: "none" }}>
-                Read Full Guru Purnima Sale Breakdown →
+              <Link href="/blog/pw-independence-day-sale-august-2026" style={{ fontSize: 14, fontWeight: 700, color: "var(--pw-yellow-hover)", textDecoration: "none" }}>
+                Read Full Independence Day Sale Guide →
               </Link>
             </div>
           </div>
@@ -488,7 +498,7 @@ export default function HomeContent() {
               Both these batches are brand new and will have launch pricing. Apply ambassador code <strong>7542FDZM</strong> at checkout on pw.live or the PW app to get an additional ₹250 off on top of the launch price. This is the cheapest these batches will ever be.
             </div>
             <div style={{ textAlign: "center", marginTop: 16 }}>
-              <Link href="/blog/pw-guru-purnima-sale-july-2026" style={{ fontSize: 14, fontWeight: 700, color: "#2e7d32", textDecoration: "none" }}>
+              <Link href="/blog/pw-independence-day-sale-august-2026" style={{ fontSize: 14, fontWeight: 700, color: "#2e7d32", textDecoration: "none" }}>
                 Read Full Sale and Launch Details →
               </Link>
             </div>
@@ -515,7 +525,7 @@ export default function HomeContent() {
               <div className="tip-card-number">Tip 2</div>
               <div className="tip-card-title">Time Your Enrollment Around Seasonal Sales</div>
               <div className="tip-card-desc">
-                PW runs major discount events several times a year — the Guru Purnima Sale in July, Vishwas Diwas around Republic Day, and special pricing during batch launches. These platform-wide price drops are the most consistent way to save. Right now, the Guru Purnima Sale is live with ₹500 off on UPSC and ₹400 off on GATE batches, and new launches like IIT JAM Saakaar 4.0 and MBA Fastrack 2026 offer launch discounts of ₹250.
+                PW runs major discount events several times a year — the Guru Purnima Sale in late July, Vishwas Diwas around Republic Day, the Anniversary Sale in May, and special pricing during batch launches. Right now, the Independence Day Sale window is approaching on August 15 — one of PW's biggest sales of the year. The PW Store Guru Purnima Sale also ran extended until August 3 with 15% off on books. Enrolling during a sale and applying code 7542FDZM at checkout stacks both discounts for the lowest possible price.
               </div>
             </div>
             <div className="tip-card">
@@ -780,7 +790,7 @@ export default function HomeContent() {
               PW Coupon Code for NEET 2027 — Arjuna NEET &amp; Yakeen NEET
             </h3>
             <p style={{ marginBottom: 16 }}>
-              Students targeting NEET UG 2027 can apply the PW coupon code <strong>7542FDZM</strong> on all NEET preparation batches, including Arjuna NEET 3.0 2027 (for Class 11 students starting their journey), Lakshya NEET 2027 (for Class 12 students), and Yakeen NEET 3.0 2027 (for droppers and repeaters). The Yakeen NEET 3.0 2027 batch launched on July 26, 2026, and is enrolling now. For batches priced above Rs. 4,999, the code gives Rs. 500 off instantly. For the Infinity Pro plans, savings can go up to Rs. 5,000. The code works on both the PW app and pw.live website.
+              Students targeting NEET UG 2027 can apply the PW coupon code <strong>7542FDZM</strong> on all NEET preparation batches, including Arjuna NEET 3.0 2027 (for Class 11 students starting their journey), Lakshya NEET 2027 (for Class 12 students), and Yakeen NEET 3.0 2027 (for droppers and repeaters). Yakeen NEET 3.0 2027 — which launched in late July 2026 and is now actively running — is the dropper batch for students repeating NEET. The coupon code 7542FDZM works on all NEET batches across all plan tiers. Students enrolled in Real Test Series, chapter-wise test packages, or NEET crash courses can also apply the code.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
@@ -830,12 +840,12 @@ export default function HomeContent() {
           </p>
           <div className="tips-grid">
             {[
-              { name: "Arjuna NEET 3.0 2027", target: "Class 11 → NEET 2027", status: "Enrolling Now", started: "July 19, 2026" },
-              { name: "Yakeen NEET 3.0 2027", target: "Dropper → NEET 2027", status: "Enrolling Now", started: "July 26, 2026" },
-              { name: "Lakshya JEE 2027", target: "Class 12 → JEE 2027", status: "Enrolling Now", started: "June 2026" },
-              { name: "Arjuna JEE 2027", target: "Class 11 → JEE 2027", status: "Enrolling Now", started: "June 2026" },
-              { name: "Prayas JEE 2027", target: "Dropper → JEE 2027", status: "Enrolling Now", started: "July 2026" },
-              { name: "GATE Wallah 2027", target: "Engineering Graduates", status: "Enrolling Now", started: "July 2026" },
+              { name: "Arjuna NEET 3.0 2027", target: "Class 11 → NEET 2027", status: "Enrolling Now", started: "August 2026" },
+              { name: "Yakeen NEET 3.0 2027", target: "Dropper → NEET 2027", status: "Enrolling Now", started: "August 2026" },
+              { name: "Lakshya JEE 2027", target: "Class 12 → JEE 2027", status: "Enrolling Now", started: "August 2026" },
+              { name: "Arjuna JEE 2027", target: "Class 11 → JEE 2027", status: "Enrolling Now", started: "August 2026" },
+              { name: "Prayas JEE 2027", target: "Dropper → JEE 2027", status: "Enrolling Now", started: "August 2026" },
+              { name: "GATE Wallah 2027", target: "Engineering Graduates", status: "Enrolling Now", started: "August 2026" },
             ].map((batch, i) => (
               <div key={i} className="tip-card">
                 <div className="tip-card-number" style={{ color: "var(--success)" }}>✓ {batch.status}</div>
@@ -899,7 +909,7 @@ export default function HomeContent() {
                     { category: "MBA and CAT", batches: "MBA Fastrack 2026 (CAT + OMETs), CAT Comprehensive, GMAT, IPMAT", code: "7542FDZM", discount: "Rs. 200 to Rs. 500" },
                     { category: "Law (CLAT and AILET)", batches: "CLAT Zenith, CLAT Foundation, AILET batch, Law entrance programs", code: "7542FDZM", discount: "Rs. 150 to Rs. 500" },
                     { category: "UGC NET and CSIR NET", batches: "Mission JRF Pro, Shodh batch, Paper 1 and Paper 2 subject-wise programs", code: "7542FDZM", discount: "Rs. 200 to Rs. 500" },
-                    { category: "IIT JAM", batches: "IIT JAM Saakaar 4.0 (July 2026), Subject-wise for Physics, Chemistry, Maths, Biotechnology", code: "7542FDZM", discount: "Rs. 200 to Rs. 500" },
+                    { category: "IIT JAM", batches: "IIT JAM Saakaar 4.0 (August 2026), Subject-wise for Physics, Chemistry, Maths, Biotechnology", code: "7542FDZM", discount: "Rs. 200 to Rs. 500" },
                     { category: "CUET UG and CUET PG", batches: "CUET UG domain-specific batches, CUET PG programs, General Test preparation", code: "7542FDZM", discount: "Rs. 150 to Rs. 300" },
                     { category: "Foundation (Class 6 to 10)", batches: "Class 6 to 10 Foundation for CBSE, ICSE, State Boards, Olympiad, Early JEE/NEET prep", code: "7542FDZM", discount: "Rs. 150 to Rs. 300" },
                     { category: "PW Vidyapeeth (Offline)", batches: "Kota, Patna, Delhi, Lucknow, Jaipur offline classroom programs for JEE and NEET", code: "7542FDZM", discount: "Scholarship + Concessions" },
@@ -928,14 +938,14 @@ export default function HomeContent() {
               PW NEET Coupon Code – Arjuna, Lakshya, and Yakeen Batches
             </h3>
             <p style={{ marginBottom: 16 }}>
-              For NEET UG preparation, PW follows a similar batch structure. Arjuna NEET 3.0 2027 caters to Class 11 students starting early NEET preparation. Lakshya NEET 2027 serves Class 12 students with focused content. Yakeen NEET 3.0 2027 — which launched on July 26, 2026 — is the dropper batch for students repeating NEET. The coupon code 7542FDZM works on all NEET batches across all plan tiers. Students enrolled in Real Test Series, chapter-wise test packages, or NEET crash courses can also apply the code.
+              For NEET UG preparation, PW follows a similar batch structure. Arjuna NEET 3.0 2027 caters to Class 11 students starting early NEET preparation. Lakshya NEET 2027 serves Class 12 students with focused content. Yakeen NEET 3.0 2027 — which launched in late July 2026 and is now actively running — is the dropper batch for students repeating NEET. The coupon code 7542FDZM works on all NEET batches across all plan tiers. Students enrolled in Real Test Series, chapter-wise test packages, or NEET crash courses can also apply the code.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
               PW UPSC Coupon Code – OnlyIAS Sankalp, Prahar, and Pinnacle
             </h3>
             <p style={{ marginBottom: 16 }}>
-              PW OnlyIAS is the UPSC preparation division of Physics Wallah. It offers structured programs for UPSC CSE including Sankalp 3.0 for comprehensive prelims and mains preparation, Prahar 4.0 for focused mains answer writing and interview preparation, Pinnacle 3.0 for optional subject coaching, and UPSC Prarambh for beginners starting their IAS journey. The Guru Purnima Sale in July 2026 offers Rs. 500 off on UPSC batches — on top of which the ambassador code 7542FDZM provides additional savings at checkout.
+              PW OnlyIAS is the UPSC preparation division of Physics Wallah. It offers structured programs for UPSC CSE including Sankalp 3.0 for comprehensive prelims and mains preparation, Prahar 4.0 for focused mains answer writing and interview preparation, Pinnacle 3.0 for optional subject coaching, and UPSC Prarambh for beginners starting their IAS journey. The Guru Purnima Sale offered Rs. 500 off on UPSC batches last month — with the Independence Day Sale approaching on August 15, another discount window is expected soon. Apply the ambassador code 7542FDZM at checkout for immediate savings regardless of any active sale.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
@@ -949,7 +959,7 @@ export default function HomeContent() {
               PW GATE Coupon Code – Parakram, Shreshth, and Nirmaan
             </h3>
             <p style={{ marginBottom: 16 }}>
-              GATE Wallah provides comprehensive GATE preparation across multiple engineering branches including Computer Science, Mechanical Engineering, Electrical Engineering, Electronics and Communication, Civil Engineering, and Instrumentation. The primary batches are Parakram 2.0 GATE 2027, Shreshth 2.0 GATE 2028, and Nirmaan GATE 2029. The Guru Purnima Sale currently offers Rs. 400 off on GATE batches, and using 7542FDZM on top brings additional savings.
+              GATE Wallah provides comprehensive GATE preparation across multiple engineering branches including Computer Science, Mechanical Engineering, Electrical Engineering, Electronics and Communication, Civil Engineering, and Instrumentation. The primary batches are Parakram 2.0 GATE 2027, Shreshth 2.0 GATE 2028, and Nirmaan GATE 2029. The Guru Purnima Sale in July 2026 offered Rs. 400 off on GATE batches — the next major discount window expected is the Independence Day Sale around August 15. Using 7542FDZM at checkout provides additional savings regardless of whether a sale is active.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>

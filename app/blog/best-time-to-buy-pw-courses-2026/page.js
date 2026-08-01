@@ -236,22 +236,23 @@ export default function BestTimeToBuyPWCoursesPage() {
               <li><strong>Use the Refer and Earn feature.</strong> Share your referral link with friends. When they enroll, you earn cashback that can be applied to your next purchase.</li>
             </ol>
 
-            <h2>Currently Live Offers (July 2026)</h2>
+            <h2>Currently Live Offers (August 2026)</h2>
             <p>
-              As of the date of writing this article, the following offers are active on Physics Wallah:
+              As of August 1, 2026, the following offers are active or upcoming on Physics Wallah:
             </p>
             <ul>
-              <li><strong>Guru Purnima Sale:</strong> Rs. 500 off on UPSC batches (Prarambh 2029, Sankalp 3.0, Pinnacle 3.0, Prahar 4.0) and Rs. 400 off on GATE batches (Vijay GATE 2027, Nirmaan GATE 2029, Parakram 2.0, Shreshth 2.0).</li>
-              <li><strong>New Batch Launch Discounts:</strong> IIT JAM Saakaar 4.0 and MBA Fastrack 2026 both have Rs. 250 launch discounts.</li>
-              <li><strong>Ambassador Code 7542FDZM:</strong> Active on all batches, all categories, all plans. Apply at checkout for Rs. 150 to Rs. 500 additional savings on top of sale prices.</li>
+              <li><strong>Independence Day Sale (Upcoming — August 15):</strong> PW's Independence Day Sale is one of the biggest discount events of the year. Based on past years, expect discounts on JEE, NEET, UPSC, GATE, and SSC batches of Rs. 200 to Rs. 600 depending on category. Watch the PW app home screen from August 13 onwards for the sale to go live.</li>
+              <li><strong>Guru Purnima Sale (Concluded):</strong> The sale offered Rs. 500 off on UPSC batches and Rs. 400 off on GATE batches. The PW Store Guru Purnima Sale (code GURU15 for 15% off on books) also ran until August 3 and has now concluded.</li>
+              <li><strong>New Batch Launch Discounts:</strong> IIT JAM Saakaar 4.0 (classes started August 10) and MBA Fastrack 2026 both carry launch discounts of Rs. 250. Yakeen NEET 3.0 2027 is also live and enrolling.</li>
+              <li><strong>Ambassador Code 7542FDZM:</strong> Active year-round on all batches, all categories, all plans. Apply at checkout for Rs. 150 to Rs. 500 additional savings on top of any sale price.</li>
             </ul>
 
             <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>
               <Link href="/coupons" className="btn-primary">
                 View All Working Codes
               </Link>
-              <Link href="/blog/pw-guru-purnima-sale-july-2026" className="btn-secondary">
-                Guru Purnima Sale Details
+              <Link href="/blog/pw-independence-day-sale-august-2026" className="btn-secondary">
+                Independence Day Sale Guide
               </Link>
               <a
                 href="https://wa.me/message/MU75BTWC3XWUK1"
@@ -265,7 +266,7 @@ export default function BestTimeToBuyPWCoursesPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 27, 2026 — Written by Priyanshu Shekhar, India&apos;s #1 PW Campus Ambassador, IIT Patna
+                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, India&apos;s #1 PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

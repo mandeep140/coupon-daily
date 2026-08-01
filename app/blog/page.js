@@ -29,13 +29,23 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-independence-day-sale-august-2026",
+    href: "/blog/pw-independence-day-sale-august-2026",
+    tag: "Sale Alert",
+    title: "PW Independence Day Sale August 2026 – Complete Discount Guide",
+    excerpt:
+      "Full breakdown of the PW Independence Day Sale 2026 — expected discounts on JEE, NEET, UPSC, GATE, SSC batches, sale timing, and how to stack coupon code 7542FDZM for maximum savings.",
+    date: "August 1, 2026",
+    readTime: "5 min read",
+  },
+  {
     slug: "how-to-find-genuine-pw-coupon-codes",
     href: "/blog/how-to-find-genuine-pw-coupon-codes",
     tag: "Guide",
     title: "How to Find and Identify Genuine PW Coupon Codes in 2026 – Complete Guide",
     excerpt:
       "Step-by-step guide to finding real, working Physics Wallah coupon codes and avoiding fake ones. Learn to verify sources, spot scams, and save safely.",
-    date: "July 27, 2026",
+    date: "August 1, 2026",
     readTime: "8 min read",
   },
   {
@@ -45,7 +55,7 @@ const BLOG_POSTS = [
     title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Discount Strategy",
     excerpt:
       "Complete PW sale calendar for 2026 with timing, discount levels, and a stacking strategy to combine sale prices with coupon code 7542FDZM for maximum savings.",
-    date: "July 27, 2026",
+    date: "August 1, 2026",
     readTime: "7 min read",
   },
   {
@@ -62,10 +72,10 @@ const BLOG_POSTS = [
     slug: "pw-coupon-code-not-working-fix",
     href: "/blog/pw-coupon-code-not-working-fix",
     tag: "Troubleshooting",
-    title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (July 2026)",
+    title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (August 2026)",
     excerpt:
       "7 real reasons your PW coupon code might fail at checkout — and step-by-step fixes for each one. Includes a verified working code.",
-    date: "July 25, 2026",
+    date: "August 1, 2026",
     readTime: "5 min read",
   },
   {
@@ -75,7 +85,7 @@ const BLOG_POSTS = [
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
     excerpt:
       "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 7542FDZM.",
-    date: "July 25, 2026",
+    date: "August 1, 2026",
     readTime: "6 min read",
   },
   {
@@ -85,7 +95,7 @@ const BLOG_POSTS = [
     title: "PWSAT 2026 – Complete Guide to PW Scholarship Test (Eligibility, Dates & Savings)",
     excerpt:
       "Everything about the PWSAT — eligibility, registration, exam pattern, scholarship slabs up to 90%, and how to stack your scholarship with a coupon code.",
-    date: "July 25, 2026",
+    date: "August 1, 2026",
     readTime: "6 min read",
   },
   {
@@ -174,7 +184,7 @@ const blogJsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-07-19",
-      dateModified: "2026-07-27T00:00:00.000Z",
+      dateModified: "2026-08-01T13:00:00.000Z",
     },
     {
       "@type": "BreadcrumbList",
