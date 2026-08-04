@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
   description:
-    "Detailed comparison of Physics Wallah's Lakshya, Arjuna, and Yakeen batches for JEE and NEET 2027. Understand the differences in target audience, pace, pricing, and features — plus how to save with coupon code 9523XHAX.",
+    "Detailed comparison of Physics Wallah's Lakshya, Arjuna, and Yakeen batches for JEE and NEET 2027. Understand the differences in target audience, pace, pricing, and features — plus how to save with coupon code 7324RHBX.",
   openGraph: {
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose?",
     description:
@@ -153,8 +153,8 @@ export default function LakshyaVsArjunaVsYakeenPage() {
                   </tr>
                   <tr>
                     <td><strong>Coupon Code Works?</strong></td>
-                    <td>✓ Yes — 9523XHAX</td>
-                    <td>✓ Yes — 9523XHAX</td>
+                    <td>✓ Yes — 0031DIDI</td>
+                    <td>✓ Yes — 2402GZHZ</td>
                     <td>✓ Yes — 9523XHAX</td>
                   </tr>
                 </tbody>
@@ -209,7 +209,7 @@ export default function LakshyaVsArjunaVsYakeenPage() {
 
             <h2>How Much Can You Save on Each Batch?</h2>
             <p>
-              The discount from code <strong>9523XHAX</strong> is tiered based on the course price:
+              The discount from code <strong>7324RHBX</strong> is tiered based on the course price:
             </p>
             <ul>
               <li>Any order — at least <strong>Rs. 150 off</strong></li>
@@ -223,13 +223,13 @@ export default function LakshyaVsArjunaVsYakeenPage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">9523XHAX</div>
+              <div className="blog-coupon-box-code">0031DIDI</div>
               <div className="blog-coupon-box-label">
                 Works on Arjuna, Lakshya, Yakeen, Prayas, and all other PW batches
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="9523XHAX"
+                  couponCode="2402GZHZ"
                   id="blog-comparison-copy"
                   className="btn-primary"
                 />

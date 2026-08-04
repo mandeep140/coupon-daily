@@ -15,7 +15,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW Ambassador Code 2026 – Official Code by an Official PW Campus Ambassador",
     description:
-      "Get PW ambassador code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. ₹150–₹500 off on all Physics Wallah batches.",
+      "Get PW ambassador code 0031DIDI by Priyanshu – an Official PW Campus Ambassador from IIT Patna. ₹150–₹500 off on all Physics Wallah batches.",
     images: [
       {
         url: "/priyanshu.jpg",
@@ -29,7 +29,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "PW Ambassador Code 2026 – Official PW Campus Ambassador Code",
     description:
-      "Get PW ambassador code 9523XHAX by Priyanshu – an Official PW Campus Ambassador. ₹150–₹500 off on all PW batches.",
+      "Get PW ambassador code 7324RHBX by Priyanshu – an Official PW Campus Ambassador. ₹150–₹500 off on all PW batches.",
     images: ["/priyanshu.jpg"],
   },
 };
@@ -43,7 +43,7 @@ const jsonLd = {
       url: "https://www.coupondaily.in/pw-ambassador-code",
       name: "PW Ambassador Code 2026 – Official PW Campus Ambassador Code",
       description:
-        "Official PW campus ambassador code 9523XHAX by Priyanshu Shekhar, an Official PW Campus Ambassador from IIT Patna. Works on all Physics Wallah batches.",
+        "Official PW campus ambassador code 0031DIDI by Priyanshu Shekhar, an Official PW Campus Ambassador from IIT Patna. Works on all Physics Wallah batches.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -62,7 +62,7 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-ambassador-code#coupon",
-      name: "PW Ambassador Code 9523XHAX – Official Campus Ambassador Code",
+      name: "PW Ambassador Code 2402GZHZ – Official Campus Ambassador Code",
       description:
         "Official PW campus ambassador code by Priyanshu Shekhar, an Official PW Campus Ambassador. Gives ₹150 to ₹500 off on all Physics Wallah courses on pw.live.",
       discountCode: "9523XHAX",
@@ -92,7 +92,7 @@ const jsonLd = {
           name: "What is Priyanshu's PW ambassador code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Priyanshu's official PW ambassador code is 9523XHAX. He is an officially ranked PW campus ambassador, appointed directly by Physics Wallah.",
+            text: "Priyanshu's official PW ambassador code is 2402GZHZ. He is an officially ranked PW campus ambassador, appointed directly by Physics Wallah.",
           },
         },
         {
@@ -100,7 +100,7 @@ const jsonLd = {
           name: "Does the PW ambassador code work on all batches?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. The code 9523XHAX is a universal PW ambassador code that works on all batches on pw.live including JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation and Skill courses.",
+            text: "Yes. The code 7324RHBX is a universal PW ambassador code that works on all batches on pw.live including JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation and Skill courses.",
           },
         },
       ],

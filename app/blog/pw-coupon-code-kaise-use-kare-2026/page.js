@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "How to Use PW Coupon Code – Step-by-Step Guide (July 2026)",
   description:
-    "Learn exactly how to apply a Physics Wallah coupon code on pw.live and the PW app. Updated step-by-step guide covering the latest checkout flow, common mistakes, and verified code 9523XHAX. July 2026.",
+    "Learn exactly how to apply a Physics Wallah coupon code on pw.live and the PW app. Updated step-by-step guide covering the latest checkout flow, common mistakes, and verified code 2402GZHZ. July 2026.",
   openGraph: {
     title: "How to Use PW Coupon Code – Step-by-Step Guide (July 2026)",
     description:
@@ -112,13 +112,13 @@ export default function PWCouponCodeHowToUsePage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">9523XHAX</div>
+              <div className="blog-coupon-box-code">2402GZHZ</div>
               <div className="blog-coupon-box-label">
                 Copy and paste this at PW checkout for an instant discount
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="9523XHAX"
+                  couponCode="7324RHBX"
                   id="blog-post1-copy"
                   className="btn-primary"
                 />
@@ -149,7 +149,7 @@ export default function PWCouponCodeHowToUsePage() {
 
             <h3>Step 5 — Paste the Code and Hit Apply</h3>
             <p>
-              Copy <strong>9523XHAX</strong> from this page and paste it into the coupon box. Then tap or click <strong>Apply</strong>. If the code is accepted, you will see a confirmation — usually a green message or a tick mark — and the discounted amount will be reflected in the total.
+              Copy <strong>0031DIDI</strong> from this page and paste it into the coupon box. Then tap or click <strong>Apply</strong>. If the code is accepted, you will see a confirmation — usually a green message or a tick mark — and the discounted amount will be reflected in the total.
             </p>
 
             <h3>Step 6 — Verify the Price and Complete Payment</h3>
@@ -159,7 +159,7 @@ export default function PWCouponCodeHowToUsePage() {
 
             <h2>Mistakes That Students Commonly Make</h2>
             <ul>
-              <li><strong>Typing the code manually instead of copy-pasting:</strong> This introduces typos more often than you would think. Always copy-paste — the code is <strong>9523XHAX</strong> (zero-zero-three-one-SALE).</li>
+              <li><strong>Typing the code manually instead of copy-pasting:</strong> This introduces typos more often than you would think. Always copy-paste — the code is <strong>2402GZHZ</strong> (zero-zero-three-one-SALE).</li>
               <li><strong>Missing the coupon section on the checkout page:</strong> The apply-coupon field is not always front and center. Scroll down on the payment screen to find it.</li>
               <li><strong>Using expired or unverified codes from random websites:</strong> Many coupon aggregator sites list codes that stopped working months ago. Stick with a verified ambassador code like <strong>9523XHAX</strong> that is directly tied to PW&apos;s official program.</li>
               <li><strong>Applying a batch-specific code on the wrong batch:</strong> Some codes only work on specific courses. <strong>9523XHAX</strong> is a universal code — it works on every batch, which is why it is the safest option.</li>
@@ -168,7 +168,7 @@ export default function PWCouponCodeHowToUsePage() {
 
             <h2>How Much Discount Will You Get?</h2>
             <p>
-              The code <strong>9523XHAX</strong> operates on a tiered discount structure — the higher the course price, the bigger the discount:
+              The code <strong>7324RHBX</strong> operates on a tiered discount structure — the higher the course price, the bigger the discount:
             </p>
             <ul>
               <li>Any order — at least <strong>Rs. 150 off</strong></li>
@@ -180,7 +180,7 @@ export default function PWCouponCodeHowToUsePage() {
 
             <h2>Does the Code Work During Sales?</h2>
             <p>
-              Yes, and this is the part most students do not realise. Right now, PW is running its <strong>GOAT Sale (July 15–20, 2026)</strong> where batches are already discounted. On top of that discounted price, you can still apply <strong>9523XHAX</strong> for an additional reduction. So you end up stacking the sale discount with the ambassador code discount — effectively getting double savings.
+              Yes, and this is the part most students do not realise. Right now, PW is running its <strong>GOAT Sale (July 15–20, 2026)</strong> where batches are already discounted. On top of that discounted price, you can still apply <strong>0031DIDI</strong> for an additional reduction. So you end up stacking the sale discount with the ambassador code discount — effectively getting double savings.
             </p>
 
             <h2>Need Help?</h2>

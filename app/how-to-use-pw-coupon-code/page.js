@@ -6,7 +6,7 @@ const { ambassador } = data;
 export const metadata = {
   title: "How to Use PW Coupon Code on pw.live – Step by Step Guide | Priyanshu",
   description:
-    "Complete step-by-step guide on how to use PW coupon code 9523XHAX on pw.live. How to apply PW coupon code on app, troubleshoot errors, and save up to ₹5000. By Priyanshu – an Official PW Campus Ambassador.",
+    "Complete step-by-step guide on how to use PW coupon code 2402GZHZ on pw.live. How to apply PW coupon code on app, troubleshoot errors, and save up to ₹5000. By Priyanshu – an Official PW Campus Ambassador.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/how-to-use-pw-coupon-code" },
   openGraph: {
@@ -16,7 +16,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "How to Use PW Coupon Code – Step by Step Guide",
     description:
-      "Learn exactly how to apply PW coupon code 9523XHAX on pw.live and the PW app. Includes troubleshooting for common errors. By Priyanshu – an Official PW Campus Ambassador.",
+      "Learn exactly how to apply PW coupon code 7324RHBX on pw.live and the PW app. Includes troubleshooting for common errors. By Priyanshu – an Official PW Campus Ambassador.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – How to Use PW Coupon Code" }],
   },
 };
@@ -30,7 +30,7 @@ const jsonLd = {
       url: "https://www.coupondaily.in/how-to-use-pw-coupon-code",
       name: "How to Use PW Coupon Code on pw.live – Step by Step Guide",
       description:
-        "Step-by-step guide on how to apply PW coupon code 9523XHAX on pw.live and the Physics Wallah app to save up to ₹5000.",
+        "Step-by-step guide on how to apply PW coupon code 0031DIDI on pw.live and the Physics Wallah app to save up to ₹5000.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -50,7 +50,7 @@ const jsonLd = {
       "@type": "HowTo",
       "@id": "https://www.coupondaily.in/how-to-use-pw-coupon-code#howto",
       name: "How to Use PW Coupon Code on pw.live",
-      description: "Step-by-step instructions to apply the PW coupon code 9523XHAX at checkout on pw.live and save up to ₹5000.",
+      description: "Step-by-step instructions to apply the PW coupon code 2402GZHZ at checkout on pw.live and save up to ₹5000.",
       totalTime: "PT2M",
       step: [
         { "@type": "HowToStep", position: 1, name: "Get the Coupon Code", text: "Visit coupondaily.in/pw-coupon-code and copy the code 9523XHAX. You can click the Copy Code button — the code is saved to your clipboard automatically." },
@@ -69,17 +69,17 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "Where do I enter the PW coupon code?",
-          acceptedAnswer: { "@type": "Answer", text: "You enter the PW coupon code on the checkout page on pw.live. After selecting your batch and clicking Enrol, look for the Coupon Code or Promo Code field on the payment screen. Type or paste 9523XHAX and click Apply." },
+          acceptedAnswer: { "@type": "Answer", text: "You enter the PW coupon code on the checkout page on pw.live. After selecting your batch and clicking Enrol, look for the Coupon Code or Promo Code field on the payment screen. Type or paste 7324RHBX and click Apply." },
         },
         {
           "@type": "Question",
           name: "My PW coupon code is not working. What do I do?",
-          acceptedAnswer: { "@type": "Answer", text: "If the code 9523XHAX is not working, try these steps: (1) Make sure you are entering it on the correct page — it only applies at checkout, not on the course detail page. (2) Check if the code is entered correctly with no extra spaces. (3) If the issue persists, message Priyanshu on WhatsApp — he will help troubleshoot or provide the latest working code." },
+          acceptedAnswer: { "@type": "Answer", text: "If the code 0031DIDI is not working, try these steps: (1) Make sure you are entering it on the correct page — it only applies at checkout, not on the course detail page. (2) Check if the code is entered correctly with no extra spaces. (3) If the issue persists, message Priyanshu on WhatsApp — he will help troubleshoot or provide the latest working code." },
         },
         {
           "@type": "Question",
           name: "Can I use the PW coupon code on the app?",
-          acceptedAnswer: { "@type": "Answer", text: "Yes. The code 9523XHAX works on both pw.live (website) and the Physics Wallah mobile app. Look for the coupon code field during checkout in the app the same way as on the website." },
+          acceptedAnswer: { "@type": "Answer", text: "Yes. The code 2402GZHZ works on both pw.live (website) and the Physics Wallah mobile app. Look for the coupon code field during checkout in the app the same way as on the website." },
         },
         {
           "@type": "Question",
@@ -102,17 +102,17 @@ const jsonLd = {
 };
 
 const STEPS = [
-  { num: 1, title: "Get the Code", desc: "Visit coupondaily.in and copy 9523XHAX using the Copy Code button." },
+  { num: 1, title: "Get the Code", desc: "Visit coupondaily.in and copy 5233SHIK using the Copy Code button." },
   { num: 2, title: "Open pw.live", desc: "Go to pw.live in your browser or open the PW app. Log in to your account." },
   { num: 3, title: "Select Your Batch", desc: "Browse to your desired batch — JEE, NEET, GATE, UPSC, SSC or any other — and click Enrol." },
   { num: 4, title: "Go to Checkout", desc: "Review the order summary page. Confirm the batch name and price." },
   { num: 5, title: "Find the Coupon Field", desc: "Look for the Coupon Code or Have a Code? field on the checkout screen." },
-  { num: 6, title: "Enter & Apply", desc: "Paste 9523XHAX and click Apply. The discount applies instantly." },
+  { num: 6, title: "Enter & Apply", desc: "Paste 7324RHBX and click Apply. The discount applies instantly." },
   { num: 7, title: "Confirm & Pay", desc: "Verify the discounted price. Complete payment via UPI, card, or net banking." },
 ];
 
 const TROUBLESHOOT = [
-  { issue: "Code shows as invalid", fix: "Check for extra spaces. The code is 9523XHAX — 8 characters, uppercase. Try copying it directly from the copy button." },
+  { issue: "Code shows as invalid", fix: "Check for extra spaces. The code is 0031DIDI — 8 characters, uppercase. Try copying it directly from the copy button." },
   { issue: "Discount not showing", fix: "Make sure you clicked the Apply button after entering the code. The discount only shows after you tap Apply." },
   { issue: "Code not working on app", fix: "Update the PW app to the latest version. Older versions may not show the coupon field. Then retry at checkout." },
   { issue: "Field not visible at checkout", fix: "Scroll down on the checkout page — the coupon field is sometimes below the payment options. On the app, look for a small text link labelled Have a coupon?" },
@@ -150,7 +150,7 @@ export default function HowToUsePWCouponCodePage() {
               </div>
               <h1 className="hero-h1">How to Use PW Coupon Code on pw.live</h1>
               <p className="hero-subtext">
-                A complete step-by-step guide to applying PW coupon code <strong>9523XHAX</strong> on pw.live and the Physics Wallah app — by Priyanshu, India&apos;s Official PW Campus Ambassador from IIT Patna.
+                A complete step-by-step guide to applying PW coupon code <strong>2402GZHZ</strong> on pw.live and the Physics Wallah app — by Priyanshu, India&apos;s Official PW Campus Ambassador from IIT Patna.
               </p>
               <p style={{ fontSize: 13, color: "var(--text-muted)", marginTop: 8 }}>
                 Last updated: {new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" })} · Takes 2 minutes
@@ -224,7 +224,7 @@ export default function HowToUsePWCouponCodePage() {
                 "Open the PW app and tap on the batch you want to join.",
                 "Tap the Enrol or Buy Now button on the batch detail screen.",
                 "On the payment screen, scroll down to find the Have a coupon? link or the Coupon Code input.",
-                "Tap on it, type 9523XHAX, and tap Apply.",
+                "Tap on it, type 7324RHBX, and tap Apply.",
                 "The discount appears on the order summary. Tap Pay to complete your purchase.",
               ].map((tip, i) => (
                 <div key={i} style={{ display: "flex", gap: 12, alignItems: "flex-start" }}>
@@ -280,7 +280,7 @@ export default function HowToUsePWCouponCodePage() {
               {[
                 { q: "Where do I enter the PW coupon code?", a: "On the checkout page of pw.live — look for the Coupon Code or Have a Code? field after selecting your batch." },
                 { q: "Can I apply the coupon code after paying?", a: "No. The code must be applied before completing payment. Once paid, it cannot be applied retroactively." },
-                { q: "Does it work on the PW app?", a: "Yes. The same code 9523XHAX works on the Physics Wallah mobile app during checkout." },
+                { q: "Does it work on the PW app?", a: "Yes. The same code 7324RHBX works on the Physics Wallah mobile app during checkout." },
                 { q: "Is there a limit on how many times I can use it?", a: "Each account can typically use the code once per purchase. For multiple purchases, message Priyanshu on WhatsApp." },
                 { q: "How do I know the discount was applied?", a: "After clicking Apply, the order total on screen will decrease. If the price does not change, the code did not apply — check for typos or contact Priyanshu." },
               ].map((item, i, arr) => (
@@ -298,7 +298,7 @@ export default function HowToUsePWCouponCodePage() {
           <div className="container" style={{ textAlign: "center" }}>
             <h2 style={{ fontSize: 22, fontWeight: 700, marginBottom: 8 }}>Ready to Apply Your Coupon?</h2>
             <p style={{ fontSize: 15, opacity: 0.85, marginBottom: 24 }}>
-              Code <strong>9523XHAX</strong> — saves ₹150 to ₹5000 on all PW batches.
+              Code <strong>0031DIDI</strong> — saves ₹150 to ₹5000 on all PW batches.
             </p>
             <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
               <Link href="/pw-coupon-code" className="btn-primary" id="howto-final-coupon">

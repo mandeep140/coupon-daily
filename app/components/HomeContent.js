@@ -14,8 +14,6 @@ import BatchFinderWizard from "./BatchFinderWizard";
 
 const { coupons, batches, reviews, ambassador, couponHistory, editorialMeta } = data;
 
-const PRIMARY_CODE = "9523XHAX";
-const SECONDARY_CODE = "5233SHIK";
 
 const BLOG_POSTS = [
   {
@@ -32,7 +30,7 @@ const BLOG_POSTS = [
     href: "/blog/best-time-to-buy-pw-courses-2026",
     tag: "Strategy",
     title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Strategy",
-    excerpt: "Complete PW sale calendar for 2026 with discount stacking strategy to combine sale prices with coupon code 9523XHAX for maximum savings.",
+    excerpt: "Complete PW sale calendar for 2026 with discount stacking strategy to combine sale prices with coupon code 0031DIDI for maximum savings.",
     date: "August 1, 2026",
     readTime: "7 min read",
   },
@@ -41,7 +39,7 @@ const BLOG_POSTS = [
     href: "/blog/pw-independence-day-sale-august-2026",
     tag: "Sale Alert",
     title: "PW Independence Day Sale August 2026 – Discount Guide for All PW Batches",
-    excerpt: "Complete guide to PW Independence Day Sale 2026 — what discounts to expect, which batches are covered, and how to stack code 9523XHAX for maximum savings on JEE, NEET, UPSC, GATE, and SSC.",
+    excerpt: "Complete guide to PW Independence Day Sale 2026 — what discounts to expect, which batches are covered, and how to stack code 2402GZHZ for maximum savings on JEE, NEET, UPSC, GATE, and SSC.",
     date: "August 1, 2026",
     readTime: "5 min read",
   },
@@ -122,15 +120,15 @@ const BLOG_POSTS = [
 const FAQ_DATA = [
   {
     q: "How do I use a PW coupon code during checkout?",
-    a: "Two verified ambassador codes are available: 9523XHAX (primary) and 5233SHIK (secondary). Copy either code, open the PW app or visit pw.live, select your batch, click Buy Now, locate the Apply Coupon field on the payment screen, paste the code, and click Apply. The discount applies instantly. If one code shows an error, try the other — they work identically.",
+    a: "Two verified ambassador codes are available: 7324RHBX (primary) and 0031DIDI (secondary). Copy either code, open the PW app or visit pw.live, select your batch, click Buy Now, locate the Apply Coupon field on the payment screen, paste the code, and click Apply. The discount applies instantly. If one code shows an error, try the other — they work identically.",
   },
   {
     q: "Are these PW coupon codes 100% verified and active for 2026?",
-    a: "Yes. Both codes — 9523XHAX and 5233SHIK — are verified active as of August 4, 2026 by Priyanshu Shekhar, an official PW Campus Ambassador from IIT Patna. They are tested before being published here. If either code stops working, this page is updated within 24 hours.",
+    a: "Yes. These codes — 7324RHBX and 2402GZHZ — are verified active as of August 4, 2026 by Priyanshu Shekhar, an official PW Campus Ambassador from IIT Patna. They are tested before being published here. If either code stops working, this page is updated within 24 hours.",
   },
   {
     q: "How much discount do these PW coupon codes give?",
-    a: "Both codes operate on a tiered discount: ₹150 off on orders below ₹1,999 · ₹200 off on orders above ₹1,999 · ₹300 off on orders above ₹2,999 · ₹500 off on orders above ₹4,999. Premium long-term batches can save up to ₹5,000.",
+    a: "These codes operate on a tiered discount: ₹150 off on orders below ₹1,999 · ₹200 off on orders above ₹1,999 · ₹300 off on orders above ₹2,999 · ₹500 off on orders above ₹4,999. Premium long-term batches can save up to ₹5,000.",
   },
   {
     q: "Can these coupon codes be used during the Independence Day Sale?",
@@ -138,7 +136,7 @@ const FAQ_DATA = [
   },
   {
     q: "Do these codes work for both JEE and NEET?",
-    a: "Yes. Both 9523XHAX and 5233SHIK are universal codes covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.",
+    a: "Yes. Both 0031DIDI and 9523XHAX are universal codes covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.",
   },
   {
     q: "Why is my PW coupon code showing as invalid?",
@@ -155,7 +153,7 @@ const EXAM_CATEGORIES = [
     title: "JEE Main & Advanced",
     description: "Arjuna JEE, Lakshya JEE, Prayas JEE Droppers, and Infinity Plans.",
     discount: "Save up to Rs. 500",
-    code: "9523XHAX",
+    code: "2402GZHZ",
     link: "/pw-jee-coupon-code",
   },
   {
@@ -169,28 +167,28 @@ const EXAM_CATEGORIES = [
     title: "GATE & Engineering",
     description: "Parakram GATE 2027, Shreshtha GATE 2028, CS, IT, ME, EC, EE, and CE streams.",
     discount: "Save up to Rs. 1,000",
-    code: "9523XHAX",
+    code: "5233SHIK",
     link: "/pw-gate-coupon-code",
   },
   {
     title: "UPSC CSE & State PCS",
     description: "PW OnlyIAS Sankalp, Prahar, and Optional Foundation batches.",
     discount: "Save up to Rs. 1,000",
-    code: "9523XHAX",
+    code: "7324RHBX",
     link: "/pw-upsc-coupon-code",
   },
   {
     title: "SSC, Banking & Govt Exams",
     description: "SSC CGL Super Batch, Banking Mahapack, Railways, and Teaching exams.",
     discount: "Save up to Rs. 300",
-    code: "9523XHAX",
+    code: "0031DIDI",
     link: "/pw-ssc-coupon-code",
   },
   {
     title: "PW Vidyapeeth Offline",
     description: "Kota, Patna, Delhi, Lucknow, and Jaipur offline classroom programs.",
     discount: "Scholarship & Concessions",
-    code: "9523XHAX",
+    code: "2402GZHZ",
     link: "/pw-vidyapeeth-coupon-code",
   },
 ];
@@ -231,7 +229,7 @@ export default function HomeContent() {
               PW Coupon Code 2026 – Save Up to Rs. 5000 on Physics Wallah Courses
             </h1>
             <div className="hero-coupons-grid" aria-label="Latest PW coupon codes">
-              {coupons.slice(0, 4).map((coupon) => (
+              {coupons.map((coupon) => (
                 <HeroCouponCard key={coupon.id} coupon={coupon} />
               ))}
             </div>
@@ -260,24 +258,12 @@ export default function HomeContent() {
           </section>
 
           {/* Key Takeaways & Instant Verification Panel */}
-          <div style={{
-            background: "var(--pw-yellow-light)",
-            border: "2px solid var(--pw-yellow)",
-            borderRadius: 16,
-            padding: "20px 24px",
-            marginTop: 24,
-            marginBottom: 24,
-          }}>
-            <h2 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginBottom: 12 }}>
-              Quick Code Verification Summary (August 2026)
-            </h2>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 14, fontSize: 14 }}>
-              <div><strong>Primary Code:</strong> <code style={{ fontWeight: 800, fontFamily: "'Courier New', monospace", fontSize: 13 }}>{PRIMARY_CODE}</code></div>
-              <div><strong>Secondary Code:</strong> <code style={{ fontWeight: 800, fontFamily: "'Courier New', monospace", fontSize: 13 }}>{SECONDARY_CODE}</code></div>
-              <div><strong>Discount:</strong> ₹150–₹500 per batch (tiered)</div>
-              <div><strong>Status:</strong> <span style={{ color: "var(--success)", fontWeight: 700 }}>● Both Active</span> — Aug 4, 2026</div>
-              <div><strong>Works on:</strong> PW App + pw.live</div>
-              <div><strong>Next check:</strong> {editorialMeta.nextVerification}</div>
+          <div className="pw-coupon-verification-box" style={{ marginTop: 24 }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
+              <span style={{ fontWeight: 600, color: "var(--pw-blue)", fontSize: "15px" }}>Verified Active Codes</span>
+            </div>
+            <div style={{ display: "flex", flexDirection: "column", gap: "4px", color: "var(--text-secondary)", fontSize: "13px", lineHeight: 1.5 }}>
+              <div>All codes listed above are tested and working across all PW platforms.</div>
             </div>
           </div>
 
@@ -414,7 +400,7 @@ export default function HomeContent() {
             </div>
 
             <div className="sale-alert-tip" style={{ marginTop: 16 }}>
-              Pro Tip: The ambassador coupon code <strong>9523XHAX</strong> stacks on top of Independence Day Sale prices. When a batch is already discounted during the sale, you still get an additional ambassador discount on top by entering the code at checkout.
+              Pro Tip: The ambassador coupon code <strong>7324RHBX</strong> stacks on top of Independence Day Sale prices. When a batch is already discounted during the sale, you still get an additional ambassador discount on top by entering the code at checkout.
             </div>
             <div style={{ textAlign: "center", marginTop: 16 }}>
               <Link href="/blog/pw-independence-day-sale-august-2026" style={{ fontSize: 14, fontWeight: 700, color: "var(--pw-yellow-hover)", textDecoration: "none" }}>
@@ -452,7 +438,7 @@ export default function HomeContent() {
                   <strong>Validity:</strong> March 31, 2027<br />
                   <strong>Includes:</strong> Live + recorded classes, test series, DPPs, doubt engine, study materials, and PW Prerna mentorship support.
                 </div>
-                <div className="new-launch-card-code">Code: 9523XHAX — apply at checkout for extra savings</div>
+                <div className="new-launch-card-code">Code: 7324RHBX — apply at checkout for extra savings</div>
               </div>
 
               {/* MBA Card */}
@@ -468,12 +454,12 @@ export default function HomeContent() {
                   <strong>Includes:</strong> Live interactive classes, recorded lectures, mock test series, sectional practice, OMET-specific modules, doubt resolution, and mentorship.<br />
                   <strong>Best For:</strong> Students who want structured CAT + OMET preparation in an accelerated format.
                 </div>
-                <div className="new-launch-card-code">Code: 9523XHAX — apply at checkout for extra savings</div>
+                <div className="new-launch-card-code">Code: 0031DIDI — apply at checkout for extra savings</div>
               </div>
             </div>
 
             <div className="new-launch-tip">
-              Both these batches are brand new and will have launch pricing. Apply ambassador code <strong>9523XHAX</strong> at checkout on pw.live or the PW app to get an additional ₹250 off on top of the launch price. This is the cheapest these batches will ever be.
+              Both these batches are brand new and will have launch pricing. Apply ambassador code <strong>2402GZHZ</strong> at checkout on pw.live or the PW app to get an additional ₹250 off on top of the launch price. This is the cheapest these batches will ever be.
             </div>
             <div style={{ textAlign: "center", marginTop: 16 }}>
               <Link href="/blog/pw-independence-day-sale-august-2026" style={{ fontSize: 14, fontWeight: 700, color: "#2e7d32", textDecoration: "none" }}>
@@ -503,7 +489,7 @@ export default function HomeContent() {
               <div className="tip-card-number">Tip 2</div>
               <div className="tip-card-title">Time Your Enrollment Around Seasonal Sales</div>
               <div className="tip-card-desc">
-                PW runs major discount events several times a year — the Guru Purnima Sale in late July, Vishwas Diwas around Republic Day, the Anniversary Sale in May, and special pricing during batch launches. Right now, the Independence Day Sale window is approaching on August 15 — one of PW's biggest sales of the year. The PW Store Guru Purnima Sale also ran extended until August 3 with 15% off on books. Enrolling during a sale and applying code 9523XHAX at checkout stacks both discounts for the lowest possible price.
+                PW runs major discount events several times a year — the Guru Purnima Sale in late July, Vishwas Diwas around Republic Day, the Anniversary Sale in May, and special pricing during batch launches. Right now, the Independence Day Sale window is approaching on August 15 — one of PW's biggest sales of the year. The PW Store Guru Purnima Sale also ran extended until August 3 with 15% off on books. Enrolling during a sale and applying code 0031DIDI at checkout stacks both discounts for the lowest possible price.
               </div>
             </div>
             <div className="tip-card">
@@ -634,7 +620,7 @@ export default function HomeContent() {
         <div className="container">
           <h2 id="reviews-heading" className="section-heading">Verified Student Testimonials</h2>
           <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8 }}>
-            Feedback from students who activated Priyanshu&apos;s PW coupon code 9523XHAX
+            Feedback from students who activated Priyanshu&apos;s PW coupon code 7324RHBX
           </p>
           <div className="review-grid">
             {reviews.slice(0, 4).map((review) => (
@@ -653,7 +639,7 @@ export default function HomeContent() {
               Preparing for competitive examinations in India demands consistent effort and quality guidance. Physics Wallah (PW) has established itself as India&apos;s leading education platform by making quality online coaching affordable. However, by using an official PW coupon code during checkout, you can unlock additional fee reductions across almost every online batch and test series.
             </p>
             <p style={{ marginBottom: 16 }}>
-              All promo codes listed on CouponDaily are manually verified and updated daily. Instead of paying full standard course fees, applying the campus ambassador code <strong>9523XHAX</strong> during checkout ensures you secure the lowest possible enrollment price on pw.live and the Physics Wallah mobile app.
+              All promo codes listed on CouponDaily are manually verified and updated daily. Instead of paying full standard course fees, applying the campus ambassador code <strong>0031DIDI</strong> during checkout ensures you secure the lowest possible enrollment price on pw.live and the Physics Wallah mobile app.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
@@ -668,7 +654,7 @@ export default function HomeContent() {
               <li>Browse the batch catalog and select your desired program (such as Arjuna JEE 2027, Lakshya NEET 2027, Yakeen 3.0, or GATE Wallah).</li>
               <li>Click on the <strong>Buy Now</strong> or <strong>Enroll Now</strong> button to proceed to the payment summary screen.</li>
               <li>Locate the field labeled <strong>Apply Coupon</strong> or <strong>Have a Coupon Code?</strong> on the checkout page.</li>
-              <li>Copy the verified ambassador code <strong>9523XHAX</strong> from this site.</li>
+              <li>Copy the verified ambassador code <strong>2402GZHZ</strong> from this site.</li>
               <li>Paste <strong>9523XHAX</strong> into the text field and click <strong>Apply</strong>.</li>
               <li>Verify that the discount is deducted from your total fee before completing the payment via UPI, card, or net banking.</li>
             </ol>
@@ -677,21 +663,21 @@ export default function HomeContent() {
               Valid Offers for NEET, JEE Main, JEE Advanced, and UPSC Aspirants
             </h3>
             <p style={{ marginBottom: 16 }}>
-              Our verified code repository covers every major academic stream for the 2026-2027 session. Engineering aspirants preparing for JEE Main and Advanced through Arjuna JEE (Class 11), Lakshya JEE (Class 12), or Prayas JEE (Droppers) can slash their batch fees by entering <strong>9523XHAX</strong>. Medical aspirants targeting NEET UG through Arjuna NEET, Lakshya NEET, or Yakeen NEET 3.0 receive identical fee concessions. Furthermore, aspirants pursuing UPSC CSE through PW OnlyIAS Sankalp or Prahar batches can save up to Rs. 1,000 per enrollment.
+              Our verified code repository covers every major academic stream for the 2026-2027 session. Engineering aspirants preparing for JEE Main and Advanced through Arjuna JEE (Class 11), Lakshya JEE (Class 12), or Prayas JEE (Droppers) can slash their batch fees by entering <strong>2402GZHZ</strong>. Medical aspirants targeting NEET UG through Arjuna NEET, Lakshya NEET, or Yakeen NEET 3.0 receive identical fee concessions. Furthermore, aspirants pursuing UPSC CSE through PW OnlyIAS Sankalp or Prahar batches can save up to Rs. 1,000 per enrollment.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
               Discounts on GATE, CSIR NET, UGC NET, and IIT JAM
             </h3>
             <p style={{ marginBottom: 16 }}>
-              For engineering graduates and science scholars, PW offers technical preparation under GATE Wallah and CSIR NET divisions. Applying <strong>9523XHAX</strong> when purchasing GATE Parakram or Shreshtha programs unlocks savings between Rs. 500 and Rs. 1,000. Similar discounts apply to UGC NET, IIT JAM, and CUET PG courses.
+              For engineering graduates and science scholars, PW offers technical preparation under GATE Wallah and CSIR NET divisions. Applying <strong>7324RHBX</strong> when purchasing GATE Parakram or Shreshtha programs unlocks savings between Rs. 500 and Rs. 1,000. Similar discounts apply to UGC NET, IIT JAM, and CUET PG courses.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
               Offers for MBA, Law, CA, CS, and Professional Courses
             </h3>
             <p style={{ marginBottom: 16 }}>
-              Commerce and management students can utilize <strong>9523XHAX</strong> to access price reductions on MBA Fastrack (CAT + OMETs), CLAT law entrance programs, and CA/CS foundation and intermediate batches.
+              Commerce and management students can utilize <strong>0031DIDI</strong> to access price reductions on MBA Fastrack (CAT + OMETs), CLAT law entrance programs, and CA/CS foundation and intermediate batches.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
@@ -705,7 +691,7 @@ export default function HomeContent() {
               PW Coupon Code Discount Structure (2026 Session)
             </h3>
             <p style={{ marginBottom: 12 }}>
-              The ambassador code <strong>9523XHAX</strong> operates under a tiered discount framework. The table below details the savings breakdown by order tier:
+              The ambassador code <strong>2402GZHZ</strong> operates under a tiered discount framework. The table below details the savings breakdown by order tier:
             </p>
             <div style={{ overflowX: "auto", marginBottom: 16 }}>
               <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }} aria-label="PW coupon code discount tiers table">
@@ -803,7 +789,7 @@ export default function HomeContent() {
             PW Savings Calculator — See Your Exact Discount
           </h2>
           <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 16, marginTop: -8 }}>
-            Enter your course price below to see exactly how much you save. Discount tiers are calculated automatically — both verified codes give identical savings.
+            Enter your course price below to see exactly how much you save. Discount tiers are calculated automatically — These verified codes give identical savings.
           </p>
           <SavingsCalculator examName="" />
         </div>

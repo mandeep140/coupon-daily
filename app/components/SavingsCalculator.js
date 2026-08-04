@@ -126,7 +126,7 @@ export default function SavingsCalculator({ examName = "" }) {
               </div>
             </div>
             <div className="savings-calc-codes-note">
-              Both verified ambassador codes (9523XHAX and 5233SHIK) give the same discount — apply either one at checkout on pw.live or the PW app
+              These verified ambassador codes (0031DIDI and 2402GZHZ) give the same discount — apply either one at checkout on pw.live or the PW app
               {hasSale && " — sale and code discounts stack for maximum savings"}.
             </div>
           </div>

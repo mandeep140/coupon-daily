@@ -186,13 +186,13 @@ export default function PWSATScholarshipGuidePage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">9523XHAX</div>
+              <div className="blog-coupon-box-code">7324RHBX</div>
               <div className="blog-coupon-box-label">
                 Stack this on top of your PWSAT scholarship for additional savings
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="9523XHAX"
+                  couponCode="0031DIDI"
                   id="blog-pwsat-copy"
                   className="btn-primary"
                 />
@@ -214,7 +214,7 @@ export default function PWSATScholarshipGuidePage() {
               There is genuinely no reason not to. The test is free, takes one hour, and the worst case scenario is that you score below the scholarship threshold and walk away with nothing lost. The best case is that you get 50–90% off your course fees. Even a 30% scholarship on a Rs. 6,000 course saves you Rs. 1,800 — more than most coupon codes can offer alone.
             </p>
             <p>
-              My recommendation: take the PWSAT first to secure whatever scholarship you qualify for, then use coupon code <strong>9523XHAX</strong> at checkout for the additional ambassador discount. This combination gives you the absolute lowest price available on any PW course.
+              My recommendation: take the PWSAT first to secure whatever scholarship you qualify for, then use coupon code <strong>2402GZHZ</strong> at checkout for the additional ambassador discount. This combination gives you the absolute lowest price available on any PW course.
             </p>
 
             <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>

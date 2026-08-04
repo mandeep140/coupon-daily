@@ -20,7 +20,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "PW Promo Code 2026 – Save Upto ₹5000 on All PW Courses",
     description:
-      "Get PW promo code 9523XHAX by Priyanshu – an Official PW Campus Ambassador. Upto ₹5000 discount on all PW batches.",
+      "Get PW promo code 7324RHBX by Priyanshu – an Official PW Campus Ambassador. Upto ₹5000 discount on all PW batches.",
     images: ["/priyanshu.jpg"],
   },
 };
@@ -34,7 +34,7 @@ const jsonLd = {
       url: "https://www.coupondaily.in/pw-promo-code",
       name: "PW Promo Code 2026 – Save Upto ₹5000 on Physics Wallah Courses",
       description:
-        "PW promo code 9523XHAX by Priyanshu gives up to ₹5000 off on all Physics Wallah batches.",
+        "PW promo code 0031DIDI by Priyanshu gives up to ₹5000 off on all Physics Wallah batches.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -53,10 +53,10 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-promo-code#coupon",
-      name: "PW Promo Code 9523XHAX – Upto ₹5000 OFF on All PW Courses",
+      name: "PW Promo Code 2402GZHZ – Upto ₹5000 OFF on All PW Courses",
       description:
         "PW promo code 9523XHAX by Priyanshu Shekhar, an Official PW Campus Ambassador. Works on all Physics Wallah batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
-      discountCode: "9523XHAX",
+      discountCode: "5233SHIK",
       url: "https://www.coupondaily.in/pw-promo-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -68,17 +68,17 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the best PW promo code for 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "The best PW promo code for 2026 is 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all Physics Wallah courses." },
+          acceptedAnswer: { "@type": "Answer", text: "The best PW promo code for 2026 is 7324RHBX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all Physics Wallah courses." },
         },
         {
           "@type": "Question",
           name: "Is a PW promo code the same as a coupon code?",
-          acceptedAnswer: { "@type": "Answer", text: "Yes. The terms PW promo code, PW coupon code, and PW discount code all refer to the same thing — a code entered at checkout on pw.live to reduce your course price. Priyanshu's code 9523XHAX works regardless of which term you use." },
+          acceptedAnswer: { "@type": "Answer", text: "Yes. The terms PW promo code, PW coupon code, and PW discount code all refer to the same thing — a code entered at checkout on pw.live to reduce your course price. Priyanshu's code 0031DIDI works regardless of which term you use." },
         },
         {
           "@type": "Question",
           name: "Where do I enter the PW promo code?",
-          acceptedAnswer: { "@type": "Answer", text: "Go to pw.live or open the PW app, select your batch, proceed to checkout, and paste 9523XHAX in the 'Apply Coupon' or 'Have a Promo Code?' field. Click Apply to get the instant discount." },
+          acceptedAnswer: { "@type": "Answer", text: "Go to pw.live or open the PW app, select your batch, proceed to checkout, and paste 2402GZHZ in the 'Apply Coupon' or 'Have a Promo Code?' field. Click Apply to get the instant discount." },
         },
       ],
     },

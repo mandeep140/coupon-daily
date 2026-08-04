@@ -10,8 +10,7 @@ import BatchFinderWizard from "./BatchFinderWizard";
 
 const { ambassador, editorialMeta, couponHistory } = data;
 
-const PRIMARY_CODE = "9523XHAX";
-const SECONDARY_CODE = "5233SHIK";
+
 
 /**
  * Reusable exam-specific coupon page component.
@@ -51,9 +50,14 @@ export default function ExamCouponContent({
   comparisonHeaders = [],
   bestTimeNote = "",
   eligibilityNote = "",
+  codes = [],
 }) {
-  // Filter coupon history to show 2 active + past entries
   const examHistory = couponHistory.slice(0, 6);
+  
+  // Fallback to first two coupons if no codes provided
+  const displayCodes = codes.length > 0 
+    ? data.coupons.filter(c => codes.includes(c.code))
+    : data.coupons.slice(0, 2);
 
   return (
     <div style={{ paddingBottom: 80 }}>
@@ -101,38 +105,23 @@ export default function ExamCouponContent({
             <p className="hero-subtext">{subtitle}</p>
           </div>
 
-          <div className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 16px" }}>
-            <div className="pw-coupon-showcase-label">Primary Verified Ambassador Code</div>
-            <div className="pw-coupon-showcase-code">{PRIMARY_CODE}</div>
-            <div className="pw-coupon-showcase-discount">{discountText}</div>
-            <CopyCouponButton
-              couponCode={PRIMARY_CODE}
-              id={`${examName.toLowerCase()}-copy-primary`}
-              className="pw-coupon-copy-btn"
-              label={`Copy Code`}
-              successLabel="Copied! Apply on pw.live"
-            />
-            <div className="pw-coupon-showcase-note">
-              Last verified: August 4, 2026 · Works on all PW {examName} batches
+          {displayCodes.map((coupon) => (
+            <div key={coupon.id} className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 16px", borderColor: "var(--border)", background: "var(--bg-light)" }}>
+              <div className="pw-coupon-showcase-label">{coupon.badge} Code</div>
+              <div className="pw-coupon-showcase-code" style={{ fontSize: 26 }}>{coupon.code}</div>
+              <div className="pw-coupon-showcase-discount">{discountText}</div>
+              <CopyCouponButton
+                couponCode={coupon.code}
+                id={`${examName.toLowerCase()}-copy-${coupon.id}`}
+                className="pw-coupon-copy-btn"
+                label={`Copy Code`}
+                successLabel="Copied! Apply on pw.live"
+              />
+              <div className="pw-coupon-showcase-note">
+                Last verified: {coupon.lastVerified} · Works on all PW {examName} batches
+              </div>
             </div>
-          </div>
-
-          {/* Secondary code — equal prominence */}
-          <div className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 16px", borderColor: "var(--border)", background: "var(--bg-light)" }}>
-            <div className="pw-coupon-showcase-label">Secondary Verified Code</div>
-            <div className="pw-coupon-showcase-code" style={{ fontSize: 26 }}>{SECONDARY_CODE}</div>
-            <div className="pw-coupon-showcase-discount">{discountText}</div>
-            <CopyCouponButton
-              couponCode={SECONDARY_CODE}
-              id={`${examName.toLowerCase()}-copy-secondary`}
-              className="pw-coupon-copy-btn"
-              label={`Copy Code`}
-              successLabel="Copied! Apply on pw.live"
-            />
-            <div className="pw-coupon-showcase-note">
-              Last verified: August 4, 2026 · Same discount as primary code
-            </div>
-          </div>
+          ))}
 
           <div className="hero-cta-row">
             <a
@@ -294,7 +283,7 @@ export default function ExamCouponContent({
             ))}
           </div>
           <div className="pw-batches-note" style={{ marginTop: 16 }}>
-            <strong>Note:</strong> Both verified ambassador codes work on all PW {examName} batches on pw.live, including any new batches launched after this page was updated. If you are unsure whether a specific batch qualifies, message Priyanshu on WhatsApp.
+            <strong>Note:</strong> These verified ambassador codes work on all PW {examName} batches on pw.live, including any new batches launched after this page was updated. If you are unsure whether a specific batch qualifies, message Priyanshu on WhatsApp.
           </div>
         </div>
       </section>
@@ -336,7 +325,7 @@ export default function ExamCouponContent({
           </h2>
           <div className="pw-how-to-grid">
             {[
-              { step: 1, title: "Copy a Verified Code", desc: `Use the Copy button above to copy either ambassador code. Both 9523XHAX and 5233SHIK are currently active — pick either one.` },
+              { step: 1, title: "Copy a Verified Code", desc: `Use the Copy button above to copy either ambassador code. Both 9523XHAX and 7324RHBX are currently active — pick either one.` },
               { step: 2, title: "Open pw.live or PW App", desc: "Visit pw.live on any browser or open the PW app on Android or iOS. Log in with your mobile number." },
               { step: 3, title: `Select Your ${examName} Batch`, desc: `Browse the ${examName} section and choose the batch that matches your preparation stage and target exam year.` },
               { step: 4, title: "Apply at Checkout", desc: `Click Buy Now → look for the 'Apply Coupon' or 'Have a Promo Code?' field → paste the code → click Apply.` },

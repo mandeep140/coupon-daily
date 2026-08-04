@@ -8,7 +8,7 @@ export const metadata = {
   openGraph: {
     title: "PW Foundation Coupon Code 2026 – Discount for Class 6–10 Batches",
     description:
-      "Save ₹150–₹500 on PW Foundation batches for Class 6, 7, 8, 9, and 10. Use verified code 9523XHAX.",
+      "Save ₹150–₹500 on PW Foundation batches for Class 6, 7, 8, 9, and 10. Use verified code 2402GZHZ.",
     url: "https://www.coupondaily.in/blog/pw-foundation-coupon-code-class-6-to-10",
   },
   alternates: {
@@ -100,17 +100,17 @@ export default function PWFoundationCouponPage() {
           <article className="blog-article-body">
 
             <p>
-              Most people think PW is only for JEE and NEET students, but Physics Wallah has been running Foundation batches for school students in Class 6 through Class 10 for a while now. These batches cover CBSE, ICSE, and State Board syllabi with the same quality of teaching that PW is known for — live classes, recorded sessions, practice problems, and doubt support. And yes, the coupon code <strong>9523XHAX</strong> works on all Foundation batches.
+              Most people think PW is only for JEE and NEET students, but Physics Wallah has been running Foundation batches for school students in Class 6 through Class 10 for a while now. These batches cover CBSE, ICSE, and State Board syllabi with the same quality of teaching that PW is known for — live classes, recorded sessions, practice problems, and doubt support. And yes, the coupon code <strong>7324RHBX</strong> works on all Foundation batches.
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">9523XHAX</div>
+              <div className="blog-coupon-box-code">0031DIDI</div>
               <div className="blog-coupon-box-label">
                 Works on all PW Foundation batches — Class 6 through Class 10
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="9523XHAX"
+                  couponCode="2402GZHZ"
                   id="blog-foundation-copy"
                   className="btn-primary"
                 />
@@ -180,9 +180,9 @@ export default function PWFoundationCouponPage() {
               Since Foundation batch purchases are usually made by parents on behalf of their children, I want to address a few common questions I get from parents:
             </p>
             <ul>
-              <li><strong>&quot;Is this coupon code legitimate?&quot;</strong> — Yes. I am an officially appointed PW Campus Ambassador, ranked Official in India by Physics Wallah itself. The code 9523XHAX is directly issued through PW&apos;s official ambassador program. It is not a hack, a trick, or a third-party workaround.</li>
+              <li><strong>&quot;Is this coupon code legitimate?&quot;</strong> — Yes. I am an officially appointed PW Campus Ambassador, ranked Official in India by Physics Wallah itself. The code 7324RHBX is directly issued through PW&apos;s official ambassador program. It is not a hack, a trick, or a third-party workaround.</li>
               <li><strong>&quot;Will the course quality be the same with a discount?&quot;</strong> — Absolutely. The coupon code only reduces the price. The course content, live class access, recorded lectures, practice problems, and doubt support are all identical regardless of whether you used a code or paid full price.</li>
-              <li><strong>&quot;Can I use this for multiple children?&quot;</strong> — Yes. You can use the code 9523XHAX on separate purchases for different children. Each purchase gets its own discount. There is no limit on the number of times the code can be used across different accounts.</li>
+              <li><strong>&quot;Can I use this for multiple children?&quot;</strong> — Yes. You can use the code 0031DIDI on separate purchases for different children. Each purchase gets its own discount. There is no limit on the number of times the code can be used across different accounts.</li>
               <li><strong>&quot;What if my child needs help choosing the right batch?&quot;</strong> — Message me on WhatsApp. I help parents and students select the appropriate Foundation batch based on the child&apos;s class, board, and preparation goals. This guidance is free.</li>
             </ul>
 

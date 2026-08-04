@@ -54,9 +54,9 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-jee-coupon-code#coupon-primary",
-      name: "PW JEE Coupon Code 9523XHAX – Discount on Lakshya JEE & Arjuna JEE",
-      description: "Verified ambassador code 9523XHAX gives ₹150–₹500 off on all Physics Wallah JEE batches.",
-      discountCode: "9523XHAX",
+      name: "PW JEE Coupon Code 0031DIDI – Discount on Lakshya JEE & Arjuna JEE",
+      description: "Verified ambassador code 7324RHBX gives ₹150–₹500 off on all Physics Wallah JEE batches.",
+      discountCode: "0031DIDI",
       url: "https://www.coupondaily.in/pw-jee-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -64,8 +64,8 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-jee-coupon-code#coupon-secondary",
-      name: "PW JEE Secondary Coupon Code 5233SHIK – Verified Discount",
-      description: "Secondary verified code 5233SHIK gives ₹150–₹500 off on all Physics Wallah JEE batches.",
+      name: "PW JEE Secondary Coupon Code 2402GZHZ – Verified Discount",
+      description: "verified ambassador code 9523XHAX gives ₹150–₹500 off on all Physics Wallah JEE batches.",
       discountCode: "5233SHIK",
       url: "https://www.coupondaily.in/pw-jee-coupon-code",
       validThrough: "2026-12-31",
@@ -80,7 +80,7 @@ const jsonLd = {
           name: "What is the PW JEE coupon code for 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Two verified PW JEE coupon codes are active: 9523XHAX (primary ambassador code by Priyanshu from IIT Patna) and 5233SHIK (secondary verified code). Both give ₹150–₹500 off on Lakshya JEE, Arjuna JEE and all other JEE batches on pw.live. Verified August 2026.",
+            text: "Two verified PW JEE coupon codes are active: 2402GZHZ (verified ambassador code by Priyanshu from IIT Patna) and 7324RHBX (verified ambassador code). Both give ₹150–₹500 off on Lakshya JEE, Arjuna JEE and all other JEE batches on pw.live. Verified August 2026.",
           },
         },
         {
@@ -96,7 +96,7 @@ const jsonLd = {
           name: "Does the PW JEE coupon code work on dropper batches?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. Both codes work on Prayas JEE (dropper batch) as well as Lakshya JEE and Arjuna JEE. The dropper batch is typically priced in the ₹4,999+ range, qualifying for the maximum ₹500 ambassador code discount.",
+            text: "Yes. These codes work on Prayas JEE (dropper batch) as well as Lakshya JEE and Arjuna JEE. The dropper batch is typically priced in the ₹4,999+ range, qualifying for the maximum ₹500 ambassador code discount.",
           },
         },
       ],
@@ -123,7 +123,7 @@ const JEE_EDITORIAL_INSIGHTS = [
   {
     icon: "",
     heading: "Why Ambassador Codes Last Longer Than Random Promo Codes",
-    body: "Codes shared in random WhatsApp groups are usually single-use or have a hard expiry tied to a campaign. Campus ambassador codes are renewed periodically through PW's official ambassador program. The code 9523XHAX has been continuously active since 2026 — it was not a one-off sale code. The secondary code 5233SHIK follows the same structure. This is why we recommend these over random codes you find elsewhere.",
+    body: "Codes shared in random WhatsApp groups are usually single-use or have a hard expiry tied to a campaign. Campus ambassador codes are renewed periodically through PW's official ambassador program. The code 9523XHAX has been continuously active since 2026 — it was not a one-off sale code. The verified code 0031DIDI follows the same structure. This is why we recommend these over random codes you find elsewhere.",
   },
   {
     icon: "",
@@ -146,6 +146,7 @@ export default function PWJeeCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
+        codes={["9523XHAX","5233SHIK"]}
         examName="JEE"
         h1="PW JEE Coupon Code 2026 – Discount on Lakshya JEE & Arjuna JEE Batches"
         subtitle="Two verified PW JEE coupon codes are active right now — use either at checkout on pw.live to save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2027, Prayas JEE (dropper batch) and every other Physics Wallah JEE program."
@@ -178,7 +179,7 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
         faq={[
           {
             q: "What are the active PW JEE coupon codes for August 2026?",
-            a: "Two codes are verified active as of August 4, 2026: 9523XHAX (primary ambassador code by Priyanshu, IIT Patna) and 5233SHIK (secondary verified code). Both give ₹150–₹500 off on all JEE batches on pw.live. You can use either — they have the same discount structure.",
+            a: "Two codes are verified active as of August 4, 2026: 2402GZHZ (verified ambassador code by Priyanshu, IIT Patna) and 9523XHAX (verified ambassador code). Both give ₹150–₹500 off on all JEE batches on pw.live. You can use either — they have the same discount structure.",
           },
           {
             q: "Should I choose Lakshya JEE or Arjuna JEE?",
@@ -186,7 +187,7 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
           },
           {
             q: "Do these JEE coupon codes work on the dropper batch?",
-            a: "Yes. Both verified codes work on Prayas JEE (the dropper batch), Lakshya JEE, Arjuna JEE, and all other JEE programs on pw.live. The dropper batch is typically priced above ₹4,999, qualifying for the maximum ₹500 discount.",
+            a: "Yes. These verified codes work on Prayas JEE (the dropper batch), Lakshya JEE, Arjuna JEE, and all other JEE programs on pw.live. The dropper batch is typically priced above ₹4,999, qualifying for the maximum ₹500 discount.",
           },
           {
             q: "How much can I save on Lakshya JEE using the coupon code?",
@@ -194,11 +195,11 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
           },
           {
             q: "Can I use the PW JEE coupon code on the mobile app?",
-            a: "Yes. Both codes work on pw.live and the Physics Wallah app (Android and iOS). The checkout flow is identical — locate the 'Apply Coupon' field on the payment screen, paste the code, and click Apply.",
+            a: "Yes. These codes work on pw.live and the Physics Wallah app (Android and iOS). The checkout flow is identical — locate the 'Apply Coupon' field on the payment screen, paste the code, and click Apply.",
           },
           {
             q: "What is the PW JEE coupon code for IIT JAM?",
-            a: "The IIT JAM Saakaar 4.0 batch also accepts both verified codes (9523XHAX and 5233SHIK). The batch launched in July 2026 with live classes starting August 10. Depending on the plan you choose, the discount is ₹250–₹500.",
+            a: "The IIT JAM Saakaar 4.0 batch also accepts These verified codes (7324RHBX and 5233SHIK). The batch launched in July 2026 with live classes starting August 10. Depending on the plan you choose, the discount is ₹250–₹500.",
           },
         ]}
         relatedLinks={[

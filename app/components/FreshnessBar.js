@@ -83,7 +83,7 @@ export default function FreshnessBar({
           <span style={{ color: "var(--text-muted)" }}>
             <strong>Editorial Process:</strong> We prioritize user savings. This page is maintained independently.
           </span>
-          <a href="mailto:report@coupondaily.in" style={{ color: "var(--text-secondary)", textDecoration: "underline" }}>
+          <a href="https://wa.me/message/MU75BTWC3XWUK1" target="_blank" style={{ color: "var(--text-secondary)", textDecoration: "underline" }}>
             Report Incorrect Information
           </a>
         </div>

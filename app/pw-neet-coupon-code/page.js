@@ -54,8 +54,8 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-neet-coupon-code#coupon-primary",
-      name: "PW NEET Coupon Code 9523XHAX – Discount on All NEET Batches",
-      discountCode: "9523XHAX",
+      name: "PW NEET Coupon Code 7324RHBX – Discount on All NEET Batches",
+      discountCode: "0031DIDI",
       url: "https://www.coupondaily.in/pw-neet-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -64,7 +64,7 @@ const jsonLd = {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-neet-coupon-code#coupon-secondary",
       name: "PW NEET Secondary Coupon Code 5233SHIK",
-      discountCode: "5233SHIK",
+      discountCode: "7324RHBX",
       url: "https://www.coupondaily.in/pw-neet-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -78,7 +78,7 @@ const jsonLd = {
           name: "What PW NEET coupon codes are active for August 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Two PW NEET coupon codes are verified active as of August 4, 2026: 9523XHAX (primary ambassador code by Priyanshu, IIT Patna) and 5233SHIK (secondary verified code). Both give ₹150–₹500 off on Lakshya NEET, Arjuna NEET, Yakeen NEET and all NEET batches on pw.live.",
+            text: "Two PW NEET coupon codes are verified active as of August 4, 2026: 2402GZHZ (verified ambassador code by Priyanshu, IIT Patna) and 0031DIDI (verified ambassador code). Both give ₹150–₹500 off on Lakshya NEET, Arjuna NEET, Yakeen NEET and all NEET batches on pw.live.",
           },
         },
         {
@@ -136,6 +136,7 @@ export default function PWNeetCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
+        codes={["9523XHAX","5233SHIK"]}
         examName="NEET"
         h1="PW NEET Coupon Code 2026 – Discount on Lakshya NEET, Arjuna NEET & Yakeen Batches"
         subtitle="Two verified PW NEET coupon codes are active for August 2026 — use either at checkout on pw.live or the PW app and save ₹150 to ₹500 on Lakshya NEET 2027, Arjuna NEET 3.0, Yakeen NEET 3.0 (dropper), and every other Physics Wallah NEET batch."
@@ -144,10 +145,10 @@ export default function PWNeetCouponCodePage() {
         discountText="₹150–₹500 OFF on All PW NEET Batches"
         introText={`Physics Wallah's NEET preparation has grown into one of the largest medical entrance coaching programs in India. The platform covers all three NEET subjects — Physics, Chemistry, and Biology — with NCERT-aligned live lectures, full-length mock tests calibrated to the NMC pattern, and chapter-wise Daily Practice Papers.
 
-Both verified ambassador codes are active on the full range of NEET batches: Arjuna NEET 3.0 for Class 11 students, Lakshya NEET for Class 12, and Yakeen NEET 3.0 for students taking a drop year. The NEET Real Test Series and chapter-wise test packages also qualify.
+These verified ambassador codes are active on the full range of NEET batches: Arjuna NEET 3.0 for Class 11 students, Lakshya NEET for Class 12, and Yakeen NEET 3.0 for students taking a drop year. The NEET Real Test Series and chapter-wise test packages also qualify.
 
 Since most full NEET batches are priced above ₹4,999, applying either code at checkout saves you ₹500 immediately. Combined with an active sale window like the upcoming Independence Day Sale (expected around August 15), total savings can go higher.`}
-        eligibilityNote="Both codes apply to paid NEET batches on pw.live and the PW app. They do not apply to free content, PW Khazana lectures, or individual chapters priced below ₹100. NEET aspirants using wallet credits should apply the code first, then add wallet balance — applying in the reverse order can cause the code field to disappear."
+        eligibilityNote="These codes apply to paid NEET batches on pw.live and the PW app. They do not apply to free content, PW Khazana lectures, or individual chapters priced below ₹100. NEET aspirants using wallet credits should apply the code first, then add wallet balance — applying in the reverse order can cause the code field to disappear."
         editorialInsights={NEET_EDITORIAL_INSIGHTS}
         comparisonTitle="PW NEET Batch Comparison — Who Should Enroll & Expected Savings"
         comparisonHeaders={NEET_COMPARISON_HEADERS}
@@ -168,11 +169,11 @@ For students on a strict budget: the best approach is to use the ambassador code
         faq={[
           {
             q: "What PW NEET coupon codes are verified active for August 2026?",
-            a: "Two codes are verified active as of August 4, 2026: 9523XHAX (primary ambassador code by Priyanshu from IIT Patna) and 5233SHIK (secondary verified code). Both give ₹150–₹500 off on all NEET batches on pw.live. You can use either one — they work identically.",
+            a: "Two codes are verified active as of August 4, 2026: 9523XHAX (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹150–₹500 off on all NEET batches on pw.live. You can use either one — they work identically.",
           },
           {
             q: "Can I use the PW NEET coupon code on Yakeen NEET 3.0 2027?",
-            a: "Yes. Both verified codes work on Yakeen NEET 3.0 2027 (the dropper batch launched July 2026). This batch is actively enrolling and is priced above ₹4,999, so applying either code gives you ₹500 off instantly at checkout.",
+            a: "Yes. These verified codes work on Yakeen NEET 3.0 2027 (the dropper batch launched July 2026). This batch is actively enrolling and is priced above ₹4,999, so applying either code gives you ₹500 off instantly at checkout.",
           },
           {
             q: "Should I choose Lakshya NEET or Arjuna NEET 3.0?",
@@ -184,7 +185,7 @@ For students on a strict budget: the best approach is to use the ambassador code
           },
           {
             q: "Does the NEET coupon code work for Arjuna NEET foundation batch?",
-            a: "Yes. All foundation and NEET preparatory batches on pw.live accept both verified codes. Foundation batches are typically priced below ₹2,999, so the discount is ₹150–₹200, not the full ₹500.",
+            a: "Yes. All foundation and NEET preparatory batches on pw.live accept These verified codes. Foundation batches are typically priced below ₹2,999, so the discount is ₹150–₹200, not the full ₹500.",
           },
         ]}
         relatedLinks={[

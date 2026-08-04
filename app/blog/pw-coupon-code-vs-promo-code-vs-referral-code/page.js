@@ -115,7 +115,7 @@ export default function PWCodeComparisonPage() {
               <li><strong>Works on:</strong> All batches and courses — universal</li>
               <li><strong>Discount range:</strong> Rs. 150 to Rs. 5,000 depending on course price</li>
               <li><strong>Reliability:</strong> Very high — ambassador codes are maintained and monitored by PW</li>
-              <li><strong>Example:</strong> <strong>9523XHAX</strong> (Priyanshu&apos;s code — India&apos;s Official PW Ambassador)</li>
+              <li><strong>Example:</strong> <strong>7324RHBX</strong> (Priyanshu&apos;s code — India&apos;s Official PW Ambassador)</li>
             </ul>
 
             <h3>2. PW Promo Code (Promotional Code)</h3>
@@ -229,13 +229,13 @@ export default function PWCodeComparisonPage() {
             </ul>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">9523XHAX</div>
+              <div className="blog-coupon-box-code">0031DIDI</div>
               <div className="blog-coupon-box-label">
                 Best all-round PW discount code — works on all batches, all year
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="9523XHAX"
+                  couponCode="2402GZHZ"
                   id="blog-codecomparison-copy"
                   className="btn-primary"
                 />
