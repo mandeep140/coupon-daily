@@ -10,6 +10,7 @@ import FreshnessBar from "./FreshnessBar";
 import CouponHistoryWidget from "./CouponHistoryWidget";
 import EditorialInsightsBox from "./EditorialInsightsBox";
 import SavingsCalculator from "./SavingsCalculator";
+import BatchFinderWizard from "./BatchFinderWizard";
 
 const { coupons, batches, reviews, ambassador, couponHistory, editorialMeta } = data;
 
@@ -824,6 +825,21 @@ export default function HomeContent() {
             Enter your course price below to see exactly how much you save. Discount tiers are calculated automatically — both verified codes give identical savings.
           </p>
           <SavingsCalculator examName="" />
+        </div>
+      </section>
+
+      {/* Batch Finder Wizard (Complete) */}
+      <section className="section section-border" aria-labelledby="batch-finder-heading">
+        <div className="container">
+          <h2 id="batch-finder-heading" className="section-heading">
+            PW Batch Finder & Eligibility Checker
+          </h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 16, marginTop: -8 }}>
+            Select your target exam to find the exact batch you need and verify its eligibility for the ambassador discount.
+          </p>
+          <div style={{ maxWidth: "600px" }}>
+             <BatchFinderWizard isMini={false} />
+          </div>
         </div>
       </section>
 

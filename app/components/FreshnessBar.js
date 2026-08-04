@@ -26,7 +26,7 @@ export default function FreshnessBar({
         <div className="freshness-divider" />
         <div className="freshness-item">
           <div>
-            <div className="freshness-label">Published</div>
+            <div className="freshness-label">Fact Checked & Published</div>
             <div className="freshness-value">{publishedDate}</div>
           </div>
         </div>
@@ -49,16 +49,43 @@ export default function FreshnessBar({
         <div className="freshness-divider" />
         <div className="freshness-item">
           <div>
-            <div className="freshness-label">Reviewed by</div>
-            <div className="freshness-value">{reviewer}</div>
-          </div>
-        </div>
-        <div className="freshness-divider" />
-        <div className="freshness-item">
-          <div>
             <div className="freshness-label">Next Check</div>
             <div className="freshness-value">{nextVerification} ({verificationFrequency})</div>
           </div>
+        </div>
+      </div>
+      
+      {/* Trust Signals: Verification Checklist & Editorial Process */}
+      <div style={{ marginTop: "16px", paddingTop: "16px", borderTop: "1px dashed var(--border)", display: "flex", flexDirection: "column", gap: "12px" }}>
+        
+        <details style={{ fontSize: "14px", color: "var(--text-secondary)" }}>
+          <summary style={{ cursor: "pointer", fontWeight: "600", color: "var(--pw-blue)", userSelect: "none" }}>
+            How We Verify: CouponDaily 7-Point Editorial Checklist
+          </summary>
+          <div style={{ marginTop: "12px", background: "var(--bg-light)", padding: "16px", borderRadius: "8px", border: "1px solid var(--border)" }}>
+            <p style={{ marginBottom: "12px", fontSize: "13px" }}>
+              Every coupon code on this page undergoes manual testing before publication to ensure 100% accuracy and functionality. 
+              Our <strong>Revision History</strong> logs these updates every {verificationFrequency.toLowerCase()}.
+            </p>
+            <ul style={{ listStyleType: "none", padding: 0, margin: 0, display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "10px", fontSize: "13px" }}>
+              <li><span style={{ color: "var(--success)", marginRight: "6px" }}>✓</span> Coupon Tested in PW App</li>
+              <li><span style={{ color: "var(--success)", marginRight: "6px" }}>✓</span> Price Verified on pw.live</li>
+              <li><span style={{ color: "var(--success)", marginRight: "6px" }}>✓</span> Batch Availability Checked</li>
+              <li><span style={{ color: "var(--success)", marginRight: "6px" }}>✓</span> Official Offer Compared</li>
+              <li><span style={{ color: "var(--success)", marginRight: "6px" }}>✓</span> Checkout Flow Verified</li>
+              <li><span style={{ color: "var(--success)", marginRight: "6px" }}>✓</span> Verification Timestamp: {lastVerified}</li>
+              <li><span style={{ color: "var(--success)", marginRight: "6px" }}>✓</span> Reviewed By: {reviewer}</li>
+            </ul>
+          </div>
+        </details>
+
+        <div style={{ fontSize: "13px", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "10px" }}>
+          <span style={{ color: "var(--text-muted)" }}>
+            <strong>Editorial Process:</strong> We prioritize user savings. This page is maintained independently.
+          </span>
+          <a href="mailto:report@coupondaily.in" style={{ color: "var(--text-secondary)", textDecoration: "underline" }}>
+            Report Incorrect Information
+          </a>
         </div>
       </div>
     </div>

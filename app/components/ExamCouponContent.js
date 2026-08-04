@@ -6,6 +6,7 @@ import FreshnessBar from "./FreshnessBar";
 import CouponHistoryWidget from "./CouponHistoryWidget";
 import EditorialInsightsBox from "./EditorialInsightsBox";
 import SavingsCalculator from "./SavingsCalculator";
+import BatchFinderWizard from "./BatchFinderWizard";
 
 const { ambassador, editorialMeta, couponHistory } = data;
 
@@ -219,6 +220,21 @@ export default function ExamCouponContent({
             Enter the price of the {examName} batch you want to join and see exactly how much you save with the verified ambassador code.
           </p>
           <SavingsCalculator examName={examName} />
+        </div>
+      </section>
+
+      {/* Batch Finder Wizard (Mini) */}
+      <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-batch-finder`}>
+        <div className="container">
+          <h2 id={`${examName.toLowerCase()}-batch-finder`} className="section-heading">
+            Which {examName} Batch Should You Buy?
+          </h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 16, marginTop: -8 }}>
+            Select your current class to see the recommended {examName} batch and the exact coupon discount applied.
+          </p>
+          <div style={{ maxWidth: "500px" }}>
+            <BatchFinderWizard isMini={true} preselectedExam={examName} />
+          </div>
         </div>
       </section>
 
