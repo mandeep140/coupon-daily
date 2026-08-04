@@ -5,20 +5,6 @@ export const metadata = {
   title: "PW Foundation Coupon Code 2026 – Discount for Class 6, 7, 8, 9 & 10 Batches",
   description:
     "Get PW Foundation coupon code 9523XHAX for Class 6–10 batches. Save ₹150–₹500 on Physics Wallah school Foundation courses for CBSE, ICSE, and State Board students. Verified by Priyanshu, an Official PW Campus Ambassador.",
-  keywords: [
-    "PW Foundation coupon code",
-    "PW class 9 coupon code",
-    "PW class 10 coupon code",
-    "PW class 8 coupon code",
-    "PW class 7 coupon code",
-    "PW class 6 coupon code",
-    "Physics Wallah Foundation coupon",
-    "PW school coupon code",
-    "PW CBSE coupon code",
-    "Physics Wallah school batch discount",
-    "PW Foundation batch 2026",
-    "PW coupon code for school students",
-  ],
   openGraph: {
     title: "PW Foundation Coupon Code 2026 – Discount for Class 6–10 Batches",
     description:

@@ -4,13 +4,6 @@ export const metadata = {
   title: "PW Vidyapeeth Coupon Code 2026 – Physics Wallah Offline Center Discount | Priyanshu",
   description:
     "Get PW Vidyapeeth coupon code 9523XHAX by Priyanshu – an Official PW Campus Ambassador. Save maximum on Physics Wallah offline center admissions. 100% verified.",
-  keywords: [
-    "PW Vidyapeeth coupon code",
-    "pw vidyapeeth coupon code 2026",
-    "Physics Wallah offline coupon code",
-    "vidyapeeth coupon code pw",
-    "pw offline center discount",
-  ],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-vidyapeeth-coupon-code" },
   openGraph: {

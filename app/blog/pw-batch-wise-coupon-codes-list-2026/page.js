@@ -5,18 +5,6 @@ export const metadata = {
   title: "PW Batch Wise Coupon Codes & Discount List (2026)",
   description:
     "Complete batch-wise Physics Wallah coupon code list for 2026. Get verified discount codes for Arjuna JEE, Lakshya NEET, Yakeen 3.0, GATE Wallah, PW OnlyIAS UPSC, and School Foundation batches.",
-  keywords: [
-    "PW batch coupon code",
-    "PW JEE batch coupon code",
-    "PW NEET batch discount code",
-    "PW Yakeen 3.0 coupon code",
-    "Arjuna JEE coupon code",
-    "Lakshya NEET promo code",
-    "GATE Wallah coupon code",
-    "PW UPSC batch coupon code",
-    "Physics Wallah discount code 2026",
-    "9523XHAX coupon code",
-  ],
   openGraph: {
     title: "PW Batch Wise Coupon Codes & Discount List (2026)",
     description:

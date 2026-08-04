@@ -5,16 +5,6 @@ export const metadata = {
   title: "How to Use PW Coupon Code – Step-by-Step Guide (July 2026)",
   description:
     "Learn exactly how to apply a Physics Wallah coupon code on pw.live and the PW app. Updated step-by-step guide covering the latest checkout flow, common mistakes, and verified code 9523XHAX. July 2026.",
-  keywords: [
-    "PW coupon code how to use",
-    "how to apply PW coupon code",
-    "Physics Wallah coupon code apply",
-    "PW coupon code step by step",
-    "pw.live coupon code",
-    "PW app coupon code",
-    "9523XHAX coupon code",
-    "PW coupon code 2026",
-  ],
   openGraph: {
     title: "How to Use PW Coupon Code – Step-by-Step Guide (July 2026)",
     description:

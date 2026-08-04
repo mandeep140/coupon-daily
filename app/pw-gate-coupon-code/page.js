@@ -4,7 +4,6 @@ export const metadata = {
   title: "PW GATE Coupon Code 2026 – GATE Wallah Discount (All Branches) | Priyanshu",
   description:
     "Two verified PW GATE coupon codes active for August 2026. Save ₹150–₹500 on GATE Wallah batches for CS, ECE, ME, EE, CE and all engineering branches. Verified by Priyanshu, IIT Patna.",
-  keywords: ["PW GATE coupon code", "GATE Wallah coupon code", "gate wallah discount code", "pw gate batch coupon", "GATE coupon code physics wallah", "gate wallah promo code", "GATE CS coupon", "GATE ME discount"],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-gate-coupon-code" },
   openGraph: {

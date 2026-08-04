@@ -4,16 +4,6 @@ export const metadata = {
   title: "PW NEET Coupon Code 2026 – Lakshya NEET & Arjuna NEET Discount | Priyanshu",
   description:
     "Two verified PW NEET coupon codes by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150–₹500 on Lakshya NEET 2026, Arjuna NEET 2027, Yakeen NEET droppers. Updated August 2026.",
-  keywords: [
-    "PW NEET coupon code",
-    "pw neet coupon code 2026",
-    "Lakshya NEET coupon code",
-    "Arjuna NEET coupon code",
-    "Yakeen NEET coupon code",
-    "physics wallah NEET coupon",
-    "NEET coupon code pw",
-    "pw neet batch discount",
-  ],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-neet-coupon-code" },
   openGraph: {

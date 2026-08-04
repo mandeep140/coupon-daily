@@ -4,7 +4,6 @@ export const metadata = {
   title: "PW UPSC Coupon Code 2026 – PW OnlyIAS Discount | Priyanshu",
   description:
     "Two verified PW UPSC coupon codes active August 2026. Save ₹150–₹500 on PW OnlyIAS batches — Sankalp 3.0, Prahar 4.0, Pinnacle 3.0 for UPSC Prelims & Mains. Verified by Priyanshu, IIT Patna.",
-  keywords: ["PW UPSC coupon code", "PW OnlyIAS coupon code", "OnlyIAS discount code", "pw upsc batch coupon", "physics wallah UPSC coupon", "PW OnlyIAS promo code", "Sankalp UPSC discount", "Prahar UPSC coupon"],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-upsc-coupon-code" },
   openGraph: {

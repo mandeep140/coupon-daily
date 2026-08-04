@@ -5,18 +5,6 @@ export const metadata = {
   title: "5 Proven Ways to Save Money on Physics Wallah Courses in 2026",
   description:
     "Discover 5 real strategies that students use to save up to 90% on PW courses — from PWSAT scholarships and campus ambassador codes to seasonal sales, referral cashback, and free resources. Updated July 2026.",
-  keywords: [
-    "save money on PW courses",
-    "Physics Wallah discount tips",
-    "PW scholarship test PWSAT",
-    "PW coupon code tips",
-    "Physics Wallah savings",
-    "PW course discount 2026",
-    "PW referral program",
-    "Physics Wallah free batches",
-    "PW coupon code",
-    "physics wallah coupon code",
-  ],
   openGraph: {
     title: "5 Proven Ways to Save Money on Physics Wallah Courses in 2026",
     description:

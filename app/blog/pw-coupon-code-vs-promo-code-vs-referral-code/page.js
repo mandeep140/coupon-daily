@@ -5,18 +5,6 @@ export const metadata = {
   title: "PW Coupon Code vs Promo Code vs Referral Code – What's the Difference?",
   description:
     "Confused between PW coupon code, promo code, and referral code? Learn exactly how each one works, which saves you the most money, and whether they can be stacked. Clear, jargon-free guide by Priyanshu Shekhar.",
-  keywords: [
-    "PW coupon code vs promo code",
-    "PW referral code",
-    "PW promo code",
-    "difference between PW coupon and promo code",
-    "PW referral code vs coupon code",
-    "Physics Wallah promo code",
-    "Physics Wallah referral code",
-    "PW refer and earn",
-    "PW coupon code types",
-    "which PW code gives most discount",
-  ],
   openGraph: {
     title: "PW Coupon Code vs Promo Code vs Referral Code – What's the Difference?",
     description:

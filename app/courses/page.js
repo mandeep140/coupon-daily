@@ -7,17 +7,6 @@ export const metadata = {
   title: "Verified Physics Wallah Courses & Batches 2026: Save up to ₹5000",
   description:
     "Explore the best Physics Wallah (PW) courses for 2026 including Lakshya JEE, Arjuna NEET, UPSC, and Foundation batches. Apply verified discount codes to save money today.",
-  keywords: [
-    "PW courses 2026",
-    "Physics Wallah JEE batch",
-    "Lakshya JEE 2026",
-    "Arjuna NEET 2026",
-    "PW Foundation batch",
-    "Physics Wallah UPSC",
-    "best PW batch",
-    "PW course discount",
-    "verified PW codes"
-  ],
   alternates: {
     canonical: "https://www.coupondaily.in/courses",
   },

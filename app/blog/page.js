@@ -5,17 +5,6 @@ export const metadata = {
   title: "Blog – PW Coupon Code Tips, Guides & Latest Offers",
   description:
     "Read the latest guides on how to use PW coupon codes, batch-wise discount lists, PW Vidyapeeth fee breakdowns, and proven tips to save money on Physics Wallah courses. Written by Priyanshu Shekhar, an Official PW Campus Ambassador from IIT Patna.",
-  keywords: [
-    "PW coupon code blog",
-    "Physics Wallah coupon tips",
-    "PW discount guide",
-    "PW batch wise coupon code",
-    "PW Vidyapeeth offline center coupon code",
-    "PW Guru Purnima Sale 2026",
-    "how to use PW coupon code",
-    "Physics Wallah savings tips",
-    "PW course discount blog",
-  ],
   openGraph: {
     title: "Blog – PW Coupon Code Tips, Guides & Latest Offers",
     description:

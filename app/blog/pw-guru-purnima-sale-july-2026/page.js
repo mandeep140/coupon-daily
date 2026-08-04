@@ -5,20 +5,6 @@ export const metadata = {
   title: "PW Guru Purnima Sale July 2026 – UPSC & GATE Batch Discounts + New Launches",
   description:
     "Complete guide to the Physics Wallah Guru Purnima Sale July 2026 — Rs. 500 off on 7 UPSC batches, Rs. 400 off on 4 GATE batches, plus new IIT JAM Saakaar 4.0 and MBA Fastrack 2026 launches with Rs. 250 off. Stack coupon code 9523XHAX for extra savings.",
-  keywords: [
-    "PW Guru Purnima Sale 2026",
-    "Physics Wallah Guru Purnima Sale",
-    "PW UPSC discount July 2026",
-    "PW GATE discount July 2026",
-    "PW IIT JAM Saakaar 4.0",
-    "MBA Fastrack 2026 PW",
-    "PW coupon code Guru Purnima",
-    "Physics Wallah sale July 2026",
-    "PW OnlyIAS discount",
-    "GATE Wallah discount",
-    "PW Prarambh 2029",
-    "PW Sankalp 3.0 2028",
-  ],
   openGraph: {
     title: "PW Guru Purnima Sale July 2026 – UPSC & GATE Discounts + New Launches",
     description:

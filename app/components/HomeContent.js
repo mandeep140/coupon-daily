@@ -235,11 +235,11 @@ export default function HomeContent() {
                 <HeroCouponCard key={coupon.id} coupon={coupon} />
               ))}
             </div>
-            <p className="hero-subtext">
+            <p className="hero-subtext" style={{ marginTop: "32px" }}>
               Looking for the latest, verified PW Coupon Code for 2026 to save on your online coaching fees? You are in the right place. We provide authentic, daily-tested Physics Wallah promo codes issued directly through PW&apos;s official Campus Ambassador program.
             </p>
             <p className="hero-subtext" style={{ marginTop: "12px" }}>
-              Whether you are preparing for competitive examinations such as JEE Main, JEE Advanced, NEET UG, UPSC CSE, GATE, SSC CGL, Banking, CUET, or CAT, applying the verified code <strong>9523XHAX</strong> unlocks instant fee reductions across pw.live and the PW mobile application.
+              Whether you are preparing for competitive examinations such as JEE Main, JEE Advanced, NEET UG, UPSC CSE, GATE, SSC CGL, Banking, CUET, or CAT, applying the official ambassador code unlocks instant fee reductions across pw.live and the PW mobile application.
             </p>
           </div>
 
@@ -247,7 +247,7 @@ export default function HomeContent() {
           <section style={{ padding: "16px 0 0" }} aria-label="Content verification details">
             <div className="container">
               <FreshnessBar
-                publishedDate="January 2024"
+                publishedDate="January 2026"
                 lastUpdated="August 4, 2026"
                 lastVerified="August 4, 2026"
                 author={editorialMeta.author}
@@ -294,25 +294,6 @@ export default function HomeContent() {
             >
               WhatsApp Ambassador for Help
             </a>
-          </div>
-
-          <div className="hero-stats-row">
-            <div className="stat-pill">
-              <span className="stat-pill-value">50,000+</span>
-              <span className="stat-pill-label">Students Helped</span>
-            </div>
-            <div className="stat-pill">
-              <span className="stat-pill-value">Rs. 2.5 Cr+</span>
-              <span className="stat-pill-label">Total Student Savings</span>
-            </div>
-            <div className="stat-pill">
-              <span className="stat-pill-value">Official</span>
-              <span className="stat-pill-label">PW Campus Ambassador</span>
-            </div>
-            <div className="stat-pill">
-              <span className="stat-pill-value">100%</span>
-              <span className="stat-pill-label">Verified Working Codes</span>
-            </div>
           </div>
         </div>
       </section>
@@ -784,7 +765,7 @@ export default function HomeContent() {
           <p style={{ fontSize: 15, color: "var(--text-secondary)", marginBottom: 24, marginTop: -8 }}>
             Looking for a discount on a specific exam preparation batch? Select your category below for verified codes, specific batch comparisons, and saving strategies.
           </p>
-          
+
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gap: "20px" }}>
             {[
               { title: "JEE (Main & Advanced)", desc: "Discounts on Lakshya JEE, Arjuna JEE, and Prayas batches.", href: "/pw-jee-coupon-code", badge: "Live" },
@@ -807,9 +788,9 @@ export default function HomeContent() {
               </div>
             ))}
           </div>
-          
+
           <div style={{ textAlign: "center", marginTop: "32px" }}>
-             <Link href="/coupons" className="btn-primary" style={{ display: "inline-block" }}>View All Active Coupons</Link>
+            <Link href="/coupons" className="btn-primary" style={{ display: "inline-block" }}>View All Active Coupons</Link>
           </div>
         </div>
       </section>
@@ -838,7 +819,7 @@ export default function HomeContent() {
             Select your target exam to find the exact batch you need and verify its eligibility for the ambassador discount.
           </p>
           <div style={{ maxWidth: "600px" }}>
-             <BatchFinderWizard isMini={false} />
+            <BatchFinderWizard isMini={false} />
           </div>
         </div>
       </section>

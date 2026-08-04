@@ -7,18 +7,6 @@ export const metadata = {
   title: "How to Use PW Coupon Code on pw.live – Step by Step Guide | Priyanshu",
   description:
     "Complete step-by-step guide on how to use PW coupon code 9523XHAX on pw.live. How to apply PW coupon code on app, troubleshoot errors, and save up to ₹5000. By Priyanshu – an Official PW Campus Ambassador.",
-  keywords: [
-    "how to use PW coupon code",
-    "how to apply PW coupon code",
-    "how to use coupon code on pw.live",
-    "pw coupon code not working",
-    "how to enter coupon code in pw app",
-    "how to redeem PW coupon code",
-    "pw coupon code application steps",
-    "where to enter PW coupon code",
-    "pw coupon code guide",
-    "apply pw promo code",
-  ],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/how-to-use-pw-coupon-code" },
   openGraph: {

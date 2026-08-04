@@ -4,21 +4,6 @@ export const metadata = {
   title: "PW Promo Code 2026 – Save Upto ₹5000 on Physics Wallah Courses | Priyanshu",
   description:
     "Get PW promo code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Skill and more. 100% verified promo code.",
-  keywords: [
-    "PW promo code",
-    "Physics Wallah promo code",
-    "pw promo code 2026",
-    "PW promotional code",
-    "Physics Wallah promotional code",
-    "pw promo code for JEE",
-    "pw promo code for NEET",
-    "pw app promo code",
-    "pw.live promo code",
-    "best pw promo code",
-    "working pw promo code",
-    "pw course promo code",
-    "physics wallah discount promo",
-  ],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-promo-code" },
   openGraph: {

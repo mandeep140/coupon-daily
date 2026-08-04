@@ -5,20 +5,6 @@ export const metadata = {
   title: "PWSAT 2026 – Complete Guide to PW Scholarship Test (Eligibility, Dates & Savings)",
   description:
     "Everything about the PWSAT (Physics Wallah Scholarship Admission Test) 2026 — eligibility, registration, exam pattern, scholarship slabs, and how to stack your scholarship with coupon code 9523XHAX for maximum savings.",
-  keywords: [
-    "PWSAT 2026",
-    "PW scholarship test",
-    "PWSAT eligibility",
-    "PWSAT registration",
-    "Physics Wallah scholarship",
-    "PWSAT scholarship percentage",
-    "PWSAT exam pattern",
-    "PWSAT free registration",
-    "PW Vidyapeeth scholarship",
-    "PWSAT coupon code",
-    "CTSE Physics Wallah",
-    "PW scholarship admission test",
-  ],
   openGraph: {
     title: "PWSAT 2026 – Complete Guide to PW Scholarship Test",
     description:

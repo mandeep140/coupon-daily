@@ -5,18 +5,6 @@ export const metadata = {
   title: "PW Independence Day Sale August 2026 – Complete Discount Guide for All Batches",
   description:
     "Full breakdown of the PW Independence Day Sale August 2026 — expected discounts on JEE, NEET, UPSC, GATE, SSC batches, which categories are usually covered, and how to stack coupon code 9523XHAX for maximum savings.",
-  keywords: [
-    "PW Independence Day Sale 2026",
-    "Physics Wallah August sale 2026",
-    "PW sale August 15 2026",
-    "PW coupon code Independence Day",
-    "Physics Wallah discount August 2026",
-    "PW JEE discount August",
-    "PW NEET discount August",
-    "PW sale coupon code 9523XHAX",
-    "Independence Day physics wallah offer",
-    "PW batch discount August 2026",
-  ],
   openGraph: {
     title: "PW Independence Day Sale August 2026 – Complete Discount Guide",
     description:

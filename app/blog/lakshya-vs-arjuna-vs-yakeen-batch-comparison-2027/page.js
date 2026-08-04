@@ -5,20 +5,6 @@ export const metadata = {
   title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
   description:
     "Detailed comparison of Physics Wallah's Lakshya, Arjuna, and Yakeen batches for JEE and NEET 2027. Understand the differences in target audience, pace, pricing, and features — plus how to save with coupon code 9523XHAX.",
-  keywords: [
-    "Lakshya vs Arjuna",
-    "Arjuna vs Lakshya",
-    "Yakeen batch PW",
-    "Lakshya vs Arjuna vs Yakeen",
-    "PW batch comparison",
-    "which PW batch is best",
-    "Lakshya JEE vs Arjuna JEE",
-    "Lakshya NEET vs Arjuna NEET",
-    "PW Yakeen NEET",
-    "PW batch for droppers",
-    "best PW batch 2027",
-    "PW coupon code",
-  ],
   openGraph: {
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose?",
     description:

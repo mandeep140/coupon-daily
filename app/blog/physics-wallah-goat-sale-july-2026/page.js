@@ -5,17 +5,6 @@ export const metadata = {
   title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
   description:
     "Full breakdown of the PW GOAT Sale July 2026 — sale dates, discounted JEE and NEET batches, Infinity plans, CBSE and ICSE offers, and how to stack coupon code 9523XHAX for maximum savings. Updated July 19, 2026.",
-  keywords: [
-    "PW GOAT Sale July 2026",
-    "Physics Wallah GOAT Sale",
-    "PW sale July 2026",
-    "Physics Wallah discount July",
-    "PW JEE NEET sale 2026",
-    "PW batch discount July",
-    "GOAT Sale PW coupon code",
-    "PW coupon code GOAT Sale",
-    "Physics Wallah coupon code 2026",
-  ],
   openGraph: {
     title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
     description:

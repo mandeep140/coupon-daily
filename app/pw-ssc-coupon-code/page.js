@@ -4,7 +4,6 @@ export const metadata = {
   title: "PW SSC Coupon Code 2026 – SSC Wallah Discount (CGL, CHSL, CPO) | Priyanshu",
   description:
     "Two verified PW SSC coupon codes active August 2026. Save ₹150–₹300 on SSC Wallah batches — SSC CGL, CHSL, CPO, MTS, GD and more. Verified by Priyanshu, IIT Patna. Updated August 4, 2026.",
-  keywords: ["PW SSC coupon code", "SSC Wallah coupon code", "ssc wallah discount code", "pw ssc batch coupon", "physics wallah SSC coupon", "SSC Wallah promo code", "SSC CGL coupon", "SSC CHSL discount"],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-ssc-coupon-code" },
   openGraph: {

@@ -4,18 +4,6 @@ export const metadata = {
   title: "PW Ambassador Code 2026 – Official PW Campus Ambassador Code | Priyanshu",
   description:
     "Get the official PW ambassador code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹500 on all Physics Wallah courses. 100% verified, works on all batches.",
-  keywords: [
-    "PW ambassador code",
-    "PW campus ambassador code",
-    "Physics Wallah ambassador code",
-    "PW ambassador coupon code",
-    "pw campus ambassador coupon",
-    "Priyanshu ambassador code",
-    "PW ambassador discount code",
-    "official PW ambassador code",
-    "PW campus ambassador discount",
-    "PW referral code",
-  ],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: {
     canonical: "https://www.coupondaily.in/pw-ambassador-code",

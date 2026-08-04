@@ -4,16 +4,6 @@ export const metadata = {
   title: "PW JEE Coupon Code 2026 – Lakshya JEE & Arjuna JEE Discount | Priyanshu",
   description:
     "Use verified PW JEE coupon codes by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2027 and all Physics Wallah JEE batches. Updated August 2026.",
-  keywords: [
-    "PW JEE coupon code",
-    "pw jee coupon code 2026",
-    "Lakshya JEE coupon code",
-    "Arjuna JEE coupon code",
-    "physics wallah JEE coupon",
-    "JEE coupon code pw",
-    "pw jee batch discount",
-    "Lakshya JEE discount code",
-  ],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-jee-coupon-code" },
   openGraph: {
@@ -133,7 +123,7 @@ const JEE_EDITORIAL_INSIGHTS = [
   {
     icon: "",
     heading: "Why Ambassador Codes Last Longer Than Random Promo Codes",
-    body: "Codes shared in random WhatsApp groups are usually single-use or have a hard expiry tied to a campaign. Campus ambassador codes are renewed periodically through PW's official ambassador program. The code 9523XHAX has been continuously active since 2024 — it was not a one-off sale code. The secondary code 5233SHIK follows the same structure. This is why we recommend these over random codes you find elsewhere.",
+    body: "Codes shared in random WhatsApp groups are usually single-use or have a hard expiry tied to a campaign. Campus ambassador codes are renewed periodically through PW's official ambassador program. The code 9523XHAX has been continuously active since 2026 — it was not a one-off sale code. The secondary code 5233SHIK follows the same structure. This is why we recommend these over random codes you find elsewhere.",
   },
   {
     icon: "",

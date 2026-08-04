@@ -155,12 +155,7 @@ export default function ExamCouponContent({
             </a>
           </div>
 
-          <div className="hero-stats-row">
-            <div className="stat-pill"><span className="stat-pill-value">Official</span><span className="stat-pill-label">PW Campus Ambassador</span></div>
-            <div className="stat-pill"><span className="stat-pill-value">50,000+</span><span className="stat-pill-label">Students Helped</span></div>
-            <div className="stat-pill"><span className="stat-pill-value">Rs. 2.5 Cr+</span><span className="stat-pill-label">Total Savings</span></div>
-            <div className="stat-pill"><span className="stat-pill-value">100%</span><span className="stat-pill-label">Verified</span></div>
-          </div>
+
         </div>
       </section>
 

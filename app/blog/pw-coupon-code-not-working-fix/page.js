@@ -5,18 +5,6 @@ export const metadata = {
   title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (August 2026)",
   description:
     "PW coupon code not working? Here are 7 real reasons why your Physics Wallah coupon code might fail — and how to fix each one. Includes verified working code 9523XHAX by Priyanshu. Updated August 2026.",
-  keywords: [
-    "PW coupon code not working",
-    "PW coupon code error",
-    "why is my PW coupon code not applying",
-    "Physics Wallah coupon code not working",
-    "PW coupon code invalid",
-    "pw coupon code problem",
-    "PW discount code not working",
-    "PW promo code not applying",
-    "coupon code not working pw.live",
-    "9523XHAX not working",
-  ],
   openGraph: {
     title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (July 2026)",
     description:

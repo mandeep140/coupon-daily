@@ -7,23 +7,6 @@ export const metadata = {
   title: "PW Coupon Codes 2026 – All Verified & Working | Priyanshu",
   description:
     "All active PW (Physics Wallah) coupon codes by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified, updated daily.",
-  keywords: [
-    "PW coupon codes 2026",
-    "Physics Wallah coupon codes",
-    "all PW coupon codes",
-    "PW discount codes list",
-    "JEE coupon code",
-    "NEET coupon code",
-    "GATE coupon code",
-    "UPSC coupon code",
-    "SSC coupon code",
-    "PW batch discount",
-    "working PW coupon code",
-    "verified PW coupon",
-    "Priyanshu coupon code",
-    "PW ambassador coupon code",
-    "latest PW coupon code",
-  ],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: {
     canonical: "https://www.coupondaily.in/coupons",

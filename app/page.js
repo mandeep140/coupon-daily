@@ -7,18 +7,6 @@ export const metadata = {
   title: "PW Coupon Code 2026 – Verified Physics Wallah Codes | Save Up to ₹5000",
   description:
     "Get 100% verified Physics Wallah coupon code for 2026. Use code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna – and save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC batches. Updated daily.",
-  keywords: [
-    "Physics Wallah coupon code",
-    "PW coupon code 2026",
-    "PW promo code",
-    "PW discount code",
-    "Lakshya JEE coupon",
-    "Arjuna NEET discount",
-    "Physics Wallah offers",
-    "pw coupon code",
-    "physics wallah coupon code",
-    "9523XHAX coupon code",
-  ],
   openGraph: {
     title: "PW Coupon Code 2026 – Verified Physics Wallah Codes | Save Up to ₹5000",
     description:
@@ -59,9 +47,9 @@ const jsonLd = {
       },
       image: "https://www.coupondaily.in/og-image.png",
       description:
-        "India's most trusted PW coupon code website, run by Priyanshu Shekhar – an Official PW Campus Ambassador from IIT Patna. Helping 50,000+ students save on Physics Wallah courses.",
+        "Verified PW coupon code educational guide, maintained by Priyanshu Shekhar – an Official PW Campus Ambassador from IIT Patna. Assisting students with Physics Wallah course selections.",
       founder: { "@id": "https://www.coupondaily.in/#person" },
-      foundingDate: "2024",
+      foundingDate: "2026",
       sameAs: [
         "https://youtube.com/@priyanshushekharpw",
         "https://www.instagram.com/priyanshuiitp",
@@ -79,9 +67,9 @@ const jsonLd = {
       name: "Priyanshu Shekhar",
       givenName: "Priyanshu",
       familyName: "Shekhar",
-      jobTitle: "PW Campus Ambassador – an Official Ranked",
+      jobTitle: "Official PW Campus Ambassador",
       description:
-        "Priyanshu Shekhar is an officially ranked PW Campus Ambassador, officially appointed by Physics Wallah. He is a student at IIT Patna and has helped over 50,000 students across India save on Physics Wallah courses using verified coupon codes.",
+        "Priyanshu Shekhar is an Official PW Campus Ambassador, appointed by Physics Wallah. He is a student at IIT Patna and helps students across India save on Physics Wallah courses using verified coupon codes.",
       url: "https://www.coupondaily.in/about",
       image: {
         "@type": "ImageObject",
@@ -123,7 +111,7 @@ const jsonLd = {
         "IIT Entrance Exam",
         "Physics Wallah Batches",
       ],
-      award: "Official PW Campus Ambassador India – officially ranked by Physics Wallah",
+      award: "Official PW Campus Ambassador India",
       honorificSuffix: "IIT Patna",
       nationality: "Indian",
     },
@@ -137,7 +125,7 @@ const jsonLd = {
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
-      copyrightYear: 2024,
+      copyrightYear: 2026,
       copyrightHolder: { "@id": "https://www.coupondaily.in/#organization" },
     },
     {
@@ -150,7 +138,7 @@ const jsonLd = {
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
-      datePublished: "2024-01-01",
+      datePublished: "2026-01-01",
       dateModified: "2026-08-04T07:00:00.000Z",
     },
     {
@@ -170,27 +158,29 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/#couponlist",
       name: "PW Coupon Codes 2026 by Priyanshu – Verified & Working",
       description:
-        "Complete list of active PW coupon codes for JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches – updated daily by an Official PW Campus Ambassador",
+        "Active PW coupon codes for JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches – updated by an Official PW Campus Ambassador",
       url: "https://www.coupondaily.in/coupons",
-      numberOfItems: coupons.length,
-      itemListElement: coupons.map((coupon, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: {
-          "@type": "Offer",
-          name: `PW Coupon Code ${coupon.code} – ${coupon.discount}`,
-          description: `Physics Wallah coupon code ${coupon.code} gives ${coupon.discount} ${coupon.description}`,
-          url: "https://www.coupondaily.in/coupons",
-          priceSpecification: {
-            "@type": "PriceSpecification",
-            price: 0,
-            priceCurrency: "INR",
-            description: coupon.discount,
-          },
-          seller: { "@id": "https://www.coupondaily.in/#organization" },
-          validThrough: coupon.expiresAt,
-        },
-      })),
+      numberOfItems: 1,
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          item: {
+            "@type": "Offer",
+            name: "Primary Ambassador Code 9523XHAX",
+            description: "Verified ambassador code 9523XHAX gives up to ₹5000 off on PW batches.",
+            url: "https://www.coupondaily.in",
+            priceSpecification: {
+              "@type": "PriceSpecification",
+              price: 0,
+              priceCurrency: "INR",
+              description: "Up to ₹5000 discount",
+            },
+            seller: { "@id": "https://www.coupondaily.in/#organization" },
+            validThrough: "2026-12-31",
+          }
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -209,7 +199,7 @@ const jsonLd = {
           name: "Are Priyanshu's PW coupon codes genuine?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. Priyanshu Shekhar is an Official official PW campus ambassador, ranked Official among all PW campus ambassadors by Physics Wallah itself. All coupon codes on this website are 100% verified, working, and directly sourced from Physics Wallah's official ambassador program. Every code is tested before publishing. If any code stops working, it is updated immediately.",
+            text: "Yes. Priyanshu Shekhar is an Official PW campus ambassador. All coupon codes on this website are 100% verified, working, and directly sourced from Physics Wallah's official ambassador program. Every code is tested before publishing. If any code stops working, it is updated immediately.",
           },
         },
         {

@@ -1,15 +1,11 @@
 {
   "ambassador": {
     "name": "Priyanshu Shekhar",
-    "title": "India's #1 PW Campus Ambassador | Student, IIT Patna",
-    "rank": "#1 in India",
-    "tagline": "India's Most Trusted PW Campus Ambassador",
-    "bio": "Hey, I'm Priyanshu Shekhar — Official PW Campus Ambassador and India's #1 Top Performer in selling PW courses. I'm currently a student at IIT Patna and my mission is to help every student get quality education at the most affordable prices using exclusive PW coupon codes.",
-    "stats": {
-      "studentsHelped": "50,000+",
-      "totalSavings": "₹2.5 Cr+",
-      "rank": "#1 PW Campus Ambassador"
-    },
+    "title": "Official PW Campus Ambassador | Student, IIT Patna",
+    "rank": "Verified Partner",
+    "tagline": "Verified PW Educational Savings Guide",
+    "bio": "Hey, I'm Priyanshu Shekhar — Official PW Campus Ambassador and student at IIT Patna. My mission is to help every student get quality education at the most affordable prices by providing verified PW coupon codes and honest batch recommendations.",
+    "stats": {},
     "social": {
       "youtube": "https://youtube.com/@priyanshushekharpw",
       "whatsapp": "https://wa.me/message/MU75BTWC3XWUK1",
@@ -18,9 +14,9 @@
   },
   "editorialMeta": {
     "author": "Priyanshu Shekhar",
-    "authorTitle": "PW Campus Ambassador #1, IIT Patna",
+    "authorTitle": "Official PW Campus Ambassador, IIT Patna",
     "reviewer": "CouponDaily Editorial Team",
-    "publishedDate": "2024-01-01",
+    "publishedDate": "2026-01-01",
     "lastUpdated": "2026-08-04",
     "lastVerified": "2026-08-04",
     "nextVerification": "2026-08-11",
@@ -193,7 +189,7 @@
     },
     {
       "id": "pw-tier-200",
-      "code": "9523XHAX",
+      "code": "5233SHIK",
       "discount": "₹200 OFF",
       "discountValue": 200,
       "discountType": "flat",
@@ -481,10 +477,34 @@
     }
   ],
   "discountTiers": [
-    { "minOrder": 0, "maxOrder": 1999, "discount": 150, "label": "₹150 OFF", "applicable": "Short courses, Foundation, Test Series" },
-    { "minOrder": 1999, "maxOrder": 2999, "discount": 200, "label": "₹200 OFF", "applicable": "SSC, Banking, Foundation Class 9–10" },
-    { "minOrder": 2999, "maxOrder": 4999, "discount": 300, "label": "₹300 OFF", "applicable": "Yakeen NEET, Arjuna JEE, mid-range batches" },
-    { "minOrder": 4999, "maxOrder": 99999, "discount": 500, "label": "₹500 OFF", "applicable": "GATE Parakram, UPSC, Infinity Plans, premium batches" }
+    {
+      "minOrder": 0,
+      "maxOrder": 1999,
+      "discount": 150,
+      "label": "₹150 OFF",
+      "applicable": "Short courses, Foundation, Test Series"
+    },
+    {
+      "minOrder": 1999,
+      "maxOrder": 2999,
+      "discount": 200,
+      "label": "₹200 OFF",
+      "applicable": "SSC, Banking, Foundation Class 9–10"
+    },
+    {
+      "minOrder": 2999,
+      "maxOrder": 4999,
+      "discount": 300,
+      "label": "₹300 OFF",
+      "applicable": "Yakeen NEET, Arjuna JEE, mid-range batches"
+    },
+    {
+      "minOrder": 4999,
+      "maxOrder": 99999,
+      "discount": 500,
+      "label": "₹500 OFF",
+      "applicable": "GATE Parakram, UPSC, Infinity Plans, premium batches"
+    }
   ],
   "batches": [
     {

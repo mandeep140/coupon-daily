@@ -5,17 +5,6 @@ export const metadata = {
   title: "PW Vidyapeeth Offline Center Fees & Discount Guide (2026)",
   description:
     "Complete guide to Physics Wallah Vidyapeeth offline center fee structures, PWSAT/NSAT scholarship discounts, and enrollment concessions across Kota, Patna, Delhi, Lucknow, Jaipur, and Kolkata.",
-  keywords: [
-    "PW Vidyapeeth coupon code",
-    "Physics Wallah offline center discount",
-    "PW Vidyapeeth fee structure 2026",
-    "PW Vidyapeeth scholarship test",
-    "PWSAT offline coaching scholarship",
-    "PW Kota center fee discount",
-    "PW Patna Vidyapeeth coupon code",
-    "PW Delhi offline center fee",
-    "Physics Wallah offline batch discount",
-  ],
   openGraph: {
     title: "PW Vidyapeeth Offline Center Fees & Discount Guide (2026)",
     description:

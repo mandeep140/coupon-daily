@@ -7,17 +7,6 @@ export const metadata = {
   title: "Free Study Resources – JEE, NEET, GATE Notes, PYQs & Exam Updates | CouponDaily",
   description:
     "Access free study resources by Priyanshu, an Official PW Campus Ambassador from IIT Patna – chapter-wise notes, previous year question papers, study planners, exam updates, and topper interviews for JEE, NEET, GATE & UPSC.",
-  keywords: [
-    "JEE study notes",
-    "NEET PYQ papers",
-    "GATE study material",
-    "free JEE resources",
-    "free NEET resources",
-    "study planner JEE",
-    "PW study material",
-    "topper interviews JEE",
-    "exam updates 2026",
-  ],
   alternates: {
     canonical: "https://www.coupondaily.in/resources",
   },
@@ -49,7 +38,7 @@ const jsonLd = {
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
-      datePublished: "2024-01-01",
+      datePublished: "2026-01-01",
       dateModified: "2026-07-10T00:00:00.000Z",
     },
     {

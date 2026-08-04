@@ -240,12 +240,8 @@ function CouponHero() {
 
           <div className="pw-blog-stats">
             <div className="pw-blog-stat">
-              <span className="pw-blog-stat-value">50,000+</span>
-              <span className="pw-blog-stat-label">Students Helped</span>
-            </div>
-            <div className="pw-blog-stat">
-              <span className="pw-blog-stat-value">Rs. 2.5 Cr+</span>
-              <span className="pw-blog-stat-label">Total Savings</span>
+              <span className="pw-blog-stat-value">Daily</span>
+              <span className="pw-blog-stat-label">Coupon Verification</span>
             </div>
             <div className="pw-blog-stat">
               <span className="pw-blog-stat-value">Official</span>

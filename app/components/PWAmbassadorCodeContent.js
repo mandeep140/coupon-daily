@@ -108,25 +108,6 @@ export default function PWAmbassadorCodeContent() {
               WhatsApp Priyanshu
             </a>
           </div>
-
-          <div className="hero-stats-row">
-            <div className="stat-pill">
-              <span className="stat-pill-value">#1</span>
-              <span className="stat-pill-label">PW Ambassador India</span>
-            </div>
-            <div className="stat-pill">
-              <span className="stat-pill-value">50,000+</span>
-              <span className="stat-pill-label">Students Helped</span>
-            </div>
-            <div className="stat-pill">
-              <span className="stat-pill-value">₹2.5 Cr+</span>
-              <span className="stat-pill-label">Total Savings</span>
-            </div>
-            <div className="stat-pill">
-              <span className="stat-pill-value">100%</span>
-              <span className="stat-pill-label">Verified</span>
-            </div>
-          </div>
         </div>
       </section>
 

@@ -8,15 +8,6 @@ export const metadata = {
   title: "About Priyanshu Shekhar – an Official PW Campus Ambassador | IIT Patna",
   description:
     "Meet Priyanshu Shekhar, an Official PW Campus Ambassador and proud student of IIT Patna. Helping 50,000+ students save on PW courses with verified coupon codes. Read his story, achievements, and mission.",
-  keywords: [
-    "Priyanshu Shekhar PW Ambassador",
-    "PW campus ambassador IIT Patna",
-    "Official PW ambassador",
-    "Priyanshu Physics Wallah",
-    "Priyanshu IIT Patna",
-    "PW campus ambassador story",
-    "Priyanshu Shekhar coupon code",
-  ],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: {
     canonical: "https://www.coupondaily.in/about",
@@ -50,7 +41,7 @@ const jsonLd = {
       mainEntity: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
-      datePublished: "2024-01-01",
+      datePublished: "2026-01-01",
       dateModified: "2026-07-10T00:00:00.000Z",
     },
     {

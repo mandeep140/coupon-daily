@@ -5,22 +5,6 @@ export const metadata = {
   title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Discount Strategy",
   description:
     "When is the best time to buy Physics Wallah courses at the cheapest price? Complete PW sale calendar for 2026 covering GOAT Sale, Vishwas Diwas, Guru Purnima, batch launches, and seasonal offers. Learn how to combine sale prices with coupon code 9523XHAX for maximum savings.",
-  keywords: [
-    "best time to buy PW courses",
-    "PW sale calendar 2026",
-    "Physics Wallah sale dates",
-    "when to buy PW batch cheapest price",
-    "PW GOAT Sale dates",
-    "PW Vishwas Diwas sale",
-    "PW Guru Purnima sale",
-    "cheapest PW course price",
-    "PW batch launch discount",
-    "best PW deal 2026",
-    "PW course cheapest time",
-    "Physics Wallah seasonal sale",
-    "PW coupon code sale combo",
-    "PW anniversary sale 2026",
-  ],
   openGraph: {
     title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Discount Strategy",
     description:
