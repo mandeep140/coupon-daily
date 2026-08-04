@@ -13,11 +13,11 @@ const FAQ_DATA = [
   },
   {
     q: "What is Priyanshu's PW ambassador code?",
-    a: "Priyanshu's official PW ambassador code is 9523XHAX. It is the code issued directly by Physics Wallah to him as India's #1 ranked campus ambassador. This code gives you ₹150 to ₹500 off on any PW batch on pw.live.",
+    a: "Priyanshu's official PW ambassador code is 9523XHAX. It is the code issued directly by Physics Wallah to him as an officially ranked campus ambassador. This code gives you ₹150 to ₹500 off on any PW batch on pw.live.",
   },
   {
     q: "How is an ambassador code different from a regular promo code?",
-    a: "A regular promo code is a generic marketing code that can be shared by anyone and often expires within days. A PW ambassador code is tied to an official campus ambassador — a specific student appointed by Physics Wallah. Priyanshu's code 9523XHAX is backed by his #1 ranking in PW's ambassador program, which means it stays active, applies to all batches, and you can contact him directly if anything goes wrong.",
+    a: "A regular promo code is a generic marketing code that can be shared by anyone and often expires within days. A PW ambassador code is tied to an official campus ambassador — a specific student appointed by Physics Wallah. Priyanshu's code 9523XHAX is backed by his Official ranking in PW's ambassador program, which means it stays active, applies to all batches, and you can contact him directly if anything goes wrong.",
   },
   {
     q: "Does the PW ambassador code work on all batches?",
@@ -25,7 +25,7 @@ const FAQ_DATA = [
   },
   {
     q: "Is Priyanshu a real PW campus ambassador?",
-    a: "Yes. Priyanshu Shekhar is officially appointed by Physics Wallah as a campus ambassador and is ranked #1 among all campus ambassadors in India. He is currently a student at IIT Patna. His credentials are verifiable through his PW profile and social media.",
+    a: "Yes. Priyanshu Shekhar is officially appointed by Physics Wallah as a campus ambassador and is ranked Official among all campus ambassadors in India. He is currently a student at IIT Patna. His credentials are verifiable through his PW profile and social media.",
   },
   {
     q: "How much discount does the PW ambassador code give?",
@@ -60,15 +60,15 @@ export default function PWAmbassadorCodeContent() {
           <div className="hero-top">
             <div className="hero-badge-strip">
               <span className="hero-badge">✓ Official PW Ambassador Code</span>
-              <span className="hero-badge">✓ Rank #1 in India</span>
+              <span className="hero-badge">✓ Rank Official in India</span>
               <span className="hero-badge">✓ IIT Patna</span>
               <span className="hero-badge">✓ Works on All Batches</span>
             </div>
             <h1 className="hero-h1">
-              PW Ambassador Code 2026 — Official Code by India&apos;s #1 Campus Ambassador
+              PW Ambassador Code 2026 — Official Code by India&apos;s Official Campus Ambassador
             </h1>
             <p className="hero-subtext">
-              Get the official PW campus ambassador code <strong>9523XHAX</strong> by Priyanshu Shekhar — India&apos;s #1 ranked PW campus ambassador from IIT Patna. Save ₹150 to ₹500 on any Physics Wallah course.
+              Get the official PW campus ambassador code <strong>9523XHAX</strong> by Priyanshu Shekhar — India&apos;s officially ranked PW campus ambassador from IIT Patna. Save ₹150 to ₹500 on any Physics Wallah course.
             </p>
           </div>
 
@@ -154,7 +154,7 @@ export default function PWAmbassadorCodeContent() {
           <h2 id="why-priyanshu" className="section-heading">Why Priyanshu&apos;s Ambassador Code?</h2>
           <div className="trust-grid">
             {[
-              { title: "Rank #1 in India", desc: "Physics Wallah has officially ranked Priyanshu as the #1 campus ambassador in India — not self-claimed." },
+              { title: "Rank Official in India", desc: "Physics Wallah has officially ranked Priyanshu as the Official campus ambassador in India — not self-claimed." },
               { title: "Universal Code", desc: "9523XHAX applies to every batch on pw.live. No batch restriction, no category limitation." },
               { title: "IIT Patna Student", desc: "Priyanshu studies at IIT Patna. He knows exactly what PW courses are worth and guides from experience." },
               { title: "Personal WhatsApp Support", desc: "Message Priyanshu directly if the code doesn't work or you need help choosing a batch." },

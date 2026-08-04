@@ -4,7 +4,7 @@ import BlogCard from "../components/BlogCard";
 export const metadata = {
   title: "Blog – PW Coupon Code Tips, Guides & Latest Offers",
   description:
-    "Read the latest guides on how to use PW coupon codes, batch-wise discount lists, PW Vidyapeeth fee breakdowns, and proven tips to save money on Physics Wallah courses. Written by Priyanshu Shekhar, India's #1 PW Campus Ambassador from IIT Patna.",
+    "Read the latest guides on how to use PW coupon codes, batch-wise discount lists, PW Vidyapeeth fee breakdowns, and proven tips to save money on Physics Wallah courses. Written by Priyanshu Shekhar, an Official PW Campus Ambassador from IIT Patna.",
   keywords: [
     "PW coupon code blog",
     "Physics Wallah coupon tips",
@@ -19,7 +19,7 @@ export const metadata = {
   openGraph: {
     title: "Blog – PW Coupon Code Tips, Guides & Latest Offers",
     description:
-      "Fresh guides and tips on saving money with Physics Wallah coupon codes. Updated by Priyanshu Shekhar, India's #1 PW Campus Ambassador from IIT Patna.",
+      "Fresh guides and tips on saving money with Physics Wallah coupon codes. Updated by Priyanshu Shekhar, an Official PW Campus Ambassador from IIT Patna.",
     url: "https://www.coupondaily.in/blog",
   },
   alternates: {
@@ -179,7 +179,7 @@ const blogJsonLd = {
       url: "https://www.coupondaily.in/blog",
       name: "Blog – PW Coupon Code Tips, Guides & Latest Offers",
       description:
-        "Latest guides, sale alerts, and money-saving tips for Physics Wallah students. Authored by Priyanshu Shekhar – India's #1 PW Campus Ambassador from IIT Patna.",
+        "Latest guides, sale alerts, and money-saving tips for Physics Wallah students. Authored by Priyanshu Shekhar – an Official PW Campus Ambassador from IIT Patna.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -199,7 +199,7 @@ const blogJsonLd = {
       "@id": "https://www.coupondaily.in/blog#blog",
       name: "CouponDaily Blog – PW Coupon Code Tips & Guides",
       description:
-        "Latest guides, sale alerts, and money-saving tips for Physics Wallah students. Authored by Priyanshu Shekhar – India's #1 PW Campus Ambassador from IIT Patna.",
+        "Latest guides, sale alerts, and money-saving tips for Physics Wallah students. Authored by Priyanshu Shekhar – an Official PW Campus Ambassador from IIT Patna.",
       url: "https://www.coupondaily.in/blog",
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: {
@@ -247,7 +247,7 @@ export default function BlogPage() {
             </h1>
             <p className="blog-listing-sub">
               Fresh, regularly updated articles on how to save money on Physics
-              Wallah courses. Authored by Priyanshu Shekhar, India&apos;s #1 PW Campus
+              Wallah courses. Authored by Priyanshu Shekhar, India&apos;s Official PW Campus
               Ambassador from IIT Patna.
             </p>
           </div>

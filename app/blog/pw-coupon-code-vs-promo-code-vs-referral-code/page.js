@@ -42,7 +42,7 @@ const articleJsonLd = {
         "@type": "Person",
         name: "Priyanshu Shekhar",
         url: "https://www.coupondaily.in/about",
-        jobTitle: "India's #1 PW Campus Ambassador",
+        jobTitle: "an Official PW Campus Ambassador",
         affiliation: {
           "@type": "Organization",
           name: "Physics Wallah",
@@ -127,7 +127,7 @@ export default function PWCodeComparisonPage() {
               <li><strong>Works on:</strong> All batches and courses — universal</li>
               <li><strong>Discount range:</strong> Rs. 150 to Rs. 5,000 depending on course price</li>
               <li><strong>Reliability:</strong> Very high — ambassador codes are maintained and monitored by PW</li>
-              <li><strong>Example:</strong> <strong>9523XHAX</strong> (Priyanshu&apos;s code — India&apos;s #1 PW ambassador)</li>
+              <li><strong>Example:</strong> <strong>9523XHAX</strong> (Priyanshu&apos;s code — India&apos;s Official PW Ambassador)</li>
             </ul>
 
             <h3>2. PW Promo Code (Promotional Code)</h3>
@@ -275,7 +275,7 @@ export default function PWCodeComparisonPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, India&apos;s #1 PW Campus Ambassador, IIT Patna
+                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

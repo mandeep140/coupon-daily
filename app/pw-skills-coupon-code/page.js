@@ -2,7 +2,7 @@ import ExamCouponContent from "../components/ExamCouponContent";
 
 export const metadata = {
   title: "PW Skills Coupon Code 2026 – PW Skills Discount | Priyanshu",
-  description: "Get PW Skills coupon code 9523XHAX by Priyanshu – India's #1 PW campus ambassador. Save ₹250–₹1000 on PW Skills coding, data science & finance courses. 100% verified.",
+  description: "Get PW Skills coupon code 9523XHAX by Priyanshu – an Official PW Campus Ambassador. Save ₹250–₹1000 on PW Skills coding, data science & finance courses. 100% verified.",
   keywords: ["PW Skills coupon code", "PW Skills discount code", "pwskills promo code", "pw skills coding coupon", "physics wallah skills coupon", "pw skills data science coupon"],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-skills-coupon-code" },
@@ -52,7 +52,7 @@ export default function PWSkillsCouponCodePage() {
       <ExamCouponContent
         examName="Skills"
         h1="PW Skills Coupon Code 2026 – Discount on Coding, Data Science & Finance Courses"
-        subtitle="Use PW Skills coupon code 9523XHAX by Priyanshu – India's #1 PW campus ambassador – and save ₹250 to ₹1000 on all PW Skills courses including Full Stack Development, Data Science, Finance and more."
+        subtitle="Use PW Skills coupon code 9523XHAX by Priyanshu – an Official PW Campus Ambassador – and save ₹250 to ₹1000 on all PW Skills courses including Full Stack Development, Data Science, Finance and more."
         heroBadge="Skills Special"
         pwUrl="https://pwskills.com"
         discountText="₹250–₹1000 OFF on All PW Skills Courses"

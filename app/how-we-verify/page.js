@@ -3,7 +3,7 @@ import Link from "next/link";
 export const metadata = {
   title: "How We Verify PW Coupon Codes – Our Process | CouponDaily",
   description:
-    "Learn how CouponDaily verifies every Physics Wallah coupon code before publishing. 5-step verification process by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna.",
+    "Learn how CouponDaily verifies every Physics Wallah coupon code before publishing. 5-step verification process by Priyanshu – an Official PW Campus Ambassador from IIT Patna.",
   alternates: {
     canonical: "https://www.coupondaily.in/how-we-verify",
   },
@@ -115,35 +115,35 @@ const VERIFICATION_STEPS = [
   {
     step: "Step 1",
     title: "Source Verification",
-    icon: "🔐",
+    icon: "",
     desc: "The coupon code is confirmed to originate from Priyanshu's official PW Campus Ambassador account. We do not collect codes from social media posts, forums, or other websites. The source is always the official ambassador program.",
     detail: "This eliminates the most common problem with coupon websites — publishing expired, fake, or third-party codes that have never actually worked.",
   },
   {
     step: "Step 2",
     title: "Live Testing on pw.live",
-    icon: "✅",
+    icon: "",
     desc: "The code is entered at actual checkout on pw.live for at least one active batch. We verify that the discount is applied immediately and that the discount amount matches what is stated on the website.",
     detail: "We take note of the exact discount shown (₹150, ₹200, ₹300, ₹500, etc.) and confirm it matches our published discount structure.",
   },
   {
     step: "Step 3",
     title: "Cross-Category Testing",
-    icon: "📋",
+    icon: "",
     desc: "For universal codes like 9523XHAX, we test the code across multiple categories — at minimum JEE, NEET, and one other category (GATE or UPSC) — to confirm it is not restricted to a single batch or exam type.",
     detail: "Category-specific codes (e.g. a code that only works for GATE) are clearly labeled as such on the website.",
   },
   {
     step: "Step 4",
     title: "Expiry Verification",
-    icon: "📅",
+    icon: "",
     desc: "The code's validity period is confirmed through Priyanshu's ambassador account. The expiry date displayed on the coupon card reflects the actual expiry date as communicated by Physics Wallah.",
     detail: "If a code is set to expire, we monitor it and remove or update it before the expiry date.",
   },
   {
     step: "Step 5",
     title: "Last Verified Date Update",
-    icon: "🗓️",
+    icon: "",
     desc: "After a code passes all four previous steps, the 'Last Verified' date on its coupon card is updated. This date is visible on every coupon and tells you exactly when the code was last confirmed working.",
     detail: "A recent Last Verified date is the strongest signal that a code is currently active.",
   },

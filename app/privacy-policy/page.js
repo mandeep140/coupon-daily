@@ -46,7 +46,7 @@ export default function PrivacyPolicyPage() {
                 Overview
               </h2>
               <p>
-                CouponDaily (accessible at coupondaily.in) is operated by Priyanshu Shekhar, India&apos;s #1 PW Campus Ambassador. This Privacy Policy explains how we handle information when you visit our website. We are committed to protecting your privacy.
+                CouponDaily (accessible at coupondaily.in) is operated by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador. This Privacy Policy explains how we handle information when you visit our website. We are committed to protecting your privacy.
               </p>
             </section>
 

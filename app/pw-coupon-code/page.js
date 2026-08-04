@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata = {
   title: "PW Coupon Code 2026 – Upto ₹5000 Discount on All Courses | Priyanshu",
   description:
-    "Get PW coupon code 9523XHAX by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Upto ₹5000 discount on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified universal coupon code.",
+    "Get PW coupon code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Upto ₹5000 discount on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified universal coupon code.",
   keywords: [
     "pw coupon code",
     "pw coupon code 2026",
@@ -38,13 +38,13 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW Coupon Code 2026 – Upto ₹5000 Discount on All PW Courses",
     description:
-      "Use PW coupon code 9523XHAX by Priyanshu – India's #1 PW campus ambassador – and get upto ₹5000 off on all Physics Wallah batches. JEE, NEET, GATE, UPSC, SSC, Foundation & Skill courses.",
+      "Use PW coupon code 9523XHAX by Priyanshu – an Official PW Campus Ambassador – and get upto ₹5000 off on all Physics Wallah batches. JEE, NEET, GATE, UPSC, SSC, Foundation & Skill courses.",
     images: [
       {
         url: "/priyanshu.jpg",
         width: 800,
         height: 800,
-        alt: "Priyanshu Shekhar – India's #1 PW Campus Ambassador, IIT Patna",
+        alt: "Priyanshu Shekhar – an Official PW Campus Ambassador, IIT Patna",
       },
     ],
   },
@@ -52,7 +52,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "PW Coupon Code 2026 – Upto ₹5000 Off on All PW Courses",
     description:
-      "Get PW coupon code 9523XHAX by Priyanshu – India's #1 PW campus ambassador. Upto ₹5000 discount on all PW batches.",
+      "Get PW coupon code 9523XHAX by Priyanshu – an Official PW Campus Ambassador. Upto ₹5000 discount on all PW batches.",
     images: ["/priyanshu.jpg"],
   },
 };
@@ -66,7 +66,7 @@ const jsonLd = {
       url: "https://www.coupondaily.in/pw-coupon-code",
       name: "PW Coupon Code 2026 – Upto ₹5000 Discount on All Physics Wallah Courses",
       description:
-        "Complete guide to PW coupon codes by Priyanshu – India's #1 PW campus ambassador. Use code 9523XHAX for up to ₹5000 off on all PW batches.",
+        "Complete guide to PW coupon codes by Priyanshu – an Official PW Campus Ambassador. Use code 9523XHAX for up to ₹5000 off on all PW batches.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -96,7 +96,7 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/pw-coupon-code#coupon",
       name: "PW Coupon Code 9523XHAX – Upto ₹5000 OFF on All PW Courses",
       description:
-        "Universal PW coupon code 9523XHAX by Priyanshu Shekhar, India's #1 PW campus ambassador. Get up to ₹5000 discount on all Physics Wallah online batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
+        "Universal PW coupon code 9523XHAX by Priyanshu Shekhar, an Official PW Campus Ambassador. Get up to ₹5000 discount on all Physics Wallah online batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
       discountCode: "9523XHAX",
       url: "https://www.coupondaily.in/pw-coupon-code",
       validThrough: "2026-12-31",

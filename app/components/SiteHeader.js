@@ -42,7 +42,7 @@ export default function SiteHeader() {
             >
               <Image
                 src="/priyanshu.jpg"
-                alt="Priyanshu Shekhar – India's #1 PW Campus Ambassador"
+                alt="Priyanshu Shekhar – an Official PW Campus Ambassador"
                 width={32}
                 height={32}
                 priority

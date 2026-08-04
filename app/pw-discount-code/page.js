@@ -3,7 +3,7 @@ import PWCouponCodeContent from "../components/PWCouponCodeContent";
 export const metadata = {
   title: "PW Discount Code 2026 – Save Upto ₹5000 on Physics Wallah Courses | Priyanshu",
   description:
-    "Get PW discount code 9523XHAX by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Skill and more.",
+    "Get PW discount code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Skill and more.",
   keywords: [
     "PW discount code",
     "Physics Wallah discount code",
@@ -25,7 +25,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW Discount Code 2026 – Save Upto ₹5000 on Physics Wallah Courses",
     description:
-      "Use PW discount code 9523XHAX by Priyanshu and save up to ₹5000 on all PW courses. India's #1 PW campus ambassador from IIT Patna.",
+      "Use PW discount code 9523XHAX by Priyanshu and save up to ₹5000 on all PW courses. an Official PW Campus Ambassador from IIT Patna.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW Discount Code" }],
   },
 };
@@ -71,7 +71,7 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the best PW discount code for 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "The best PW discount code for 2026 is 9523XHAX by Priyanshu – India's #1 PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all Physics Wallah courses." },
+          acceptedAnswer: { "@type": "Answer", text: "The best PW discount code for 2026 is 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all Physics Wallah courses." },
         },
         {
           "@type": "Question",

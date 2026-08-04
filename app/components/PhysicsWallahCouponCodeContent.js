@@ -9,7 +9,7 @@ const COUPON_CODE = "9523XHAX";
 const FAQS = [
   {
     q: "What is the Physics Wallah coupon code for 2026?",
-    a: "The Physics Wallah coupon code for 2026 is 9523XHAX, shared by Priyanshu Shekhar — India's #1 ranked PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live.",
+    a: "The Physics Wallah coupon code for 2026 is 9523XHAX, shared by Priyanshu Shekhar — an officially ranked PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live.",
   },
   {
     q: "Does the Physics Wallah coupon code work on all courses?",
@@ -33,7 +33,7 @@ const FAQS = [
   },
   {
     q: "Is Priyanshu an official Physics Wallah ambassador?",
-    a: "Yes. Priyanshu Shekhar is an officially appointed Physics Wallah campus ambassador and India's #1 ranked ambassador. His code 9523XHAX is part of PW's official campus ambassador program.",
+    a: "Yes. Priyanshu Shekhar is an officially appointed Physics Wallah campus ambassador and an officially ranked ambassador. His code 9523XHAX is part of PW's official campus ambassador program.",
   },
 ];
 
@@ -60,7 +60,7 @@ export default function PhysicsWallahCouponCodeContent() {
           <div className="hero-top">
             <div className="hero-badge-strip">
               <span className="hero-badge">✓ Official Physics Wallah Code</span>
-              <span className="hero-badge">✓ Rank #1 Ambassador</span>
+              <span className="hero-badge">✓ Rank Official Ambassador</span>
               <span className="hero-badge">✓ All Courses</span>
               <span className="hero-badge">✓ 100% Verified</span>
             </div>
@@ -68,23 +68,39 @@ export default function PhysicsWallahCouponCodeContent() {
               Physics Wallah Coupon Code 2026 — Get Upto ₹5000 Off on All PW Courses
             </h1>
             <p className="hero-subtext">
-              The most trusted Physics Wallah coupon code is <strong>9523XHAX</strong> — shared by Priyanshu Shekhar, India&apos;s #1 PW campus ambassador from IIT Patna. Valid for JEE, NEET, GATE, UPSC, SSC, Foundation, Skill and every other batch on pw.live. Updated: {new Date().toLocaleDateString("en-IN", { month: "long", year: "numeric" })}.
+              The most trusted Physics Wallah coupon code is <strong>9523XHAX</strong> — shared by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador from IIT Patna. Valid for JEE, NEET, GATE, UPSC, SSC, Foundation, Skill and every other batch on pw.live. Updated: {new Date().toLocaleDateString("en-IN", { month: "long", year: "numeric" })}.
             </p>
           </div>
 
-          <div className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 24px" }}>
-            <div className="pw-coupon-showcase-label">Physics Wallah Coupon Code 2026</div>
+          <div className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 16px" }}>
+            <div className="pw-coupon-showcase-label">Primary Verified Ambassador Code</div>
             <div className="pw-coupon-showcase-code">{COUPON_CODE}</div>
             <div className="pw-coupon-showcase-discount">Upto ₹5000 OFF — All Physics Wallah Courses</div>
             <CopyCouponButton
               couponCode={COUPON_CODE}
-              id="pw-copy-btn"
+              id="pw-copy-btn-primary"
               className="pw-coupon-copy-btn"
-              label="Copy Physics Wallah Coupon Code"
+              label="Copy Code"
               successLabel="Copied! Apply on pw.live"
             />
             <div className="pw-coupon-showcase-note">
-              Works on JEE, NEET, GATE, UPSC, SSC, Foundation, Skill & more
+              Last verified: August 4, 2026
+            </div>
+          </div>
+
+          <div className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 24px", borderColor: "var(--border)", background: "var(--bg-light)" }}>
+            <div className="pw-coupon-showcase-label">Secondary Verified Code</div>
+            <div className="pw-coupon-showcase-code" style={{ fontSize: 26 }}>5233SHIK</div>
+            <div className="pw-coupon-showcase-discount">Upto ₹5000 OFF — All Physics Wallah Courses</div>
+            <CopyCouponButton
+              couponCode="5233SHIK"
+              id="pw-copy-btn-secondary"
+              className="pw-coupon-copy-btn"
+              label="Copy Code"
+              successLabel="Copied! Apply on pw.live"
+            />
+            <div className="pw-coupon-showcase-note">
+              Last verified: August 4, 2026 · Same discount as primary code
             </div>
           </div>
 
@@ -98,7 +114,8 @@ export default function PhysicsWallahCouponCodeContent() {
           </div>
 
           <div className="hero-stats-row">
-            <div className="stat-pill"><span className="stat-pill-value">#1</span><span className="stat-pill-label">PW Ambassador India</span></div>
+          <div className="hero-stats-row">
+            <div className="stat-pill"><span className="stat-pill-value">Official</span><span className="stat-pill-label">PW Ambassador</span></div>
             <div className="stat-pill"><span className="stat-pill-value">50,000+</span><span className="stat-pill-label">Students Helped</span></div>
             <div className="stat-pill"><span className="stat-pill-value">₹2.5 Cr+</span><span className="stat-pill-label">Total Savings</span></div>
             <div className="stat-pill"><span className="stat-pill-value">100%</span><span className="stat-pill-label">Verified</span></div>
@@ -118,7 +135,7 @@ export default function PhysicsWallahCouponCodeContent() {
               While PW courses are already affordable compared to offline coaching, using a Physics Wallah coupon code reduces the price further — by ₹150 to ₹5000 depending on the course. The code 9523XHAX from Priyanshu is the most widely used and verified PW coupon code in 2026.
             </p>
             <p>
-              Priyanshu Shekhar — a student at IIT Patna — is India&apos;s #1 officially ranked PW campus ambassador. He has helped over 50,000 students enrol in PW courses with this coupon, saving a combined ₹2.5 crore in course fees.
+              Priyanshu Shekhar — a student at IIT Patna — is an officially ranked PW campus ambassador. He has helped over 50,000 students enrol in PW courses with this coupon, saving a combined ₹2.5 crore in course fees.
             </p>
           </div>
         </div>

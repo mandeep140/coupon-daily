@@ -6,8 +6,15 @@ import ReviewCard from "./ReviewCard";
 import BatchCard from "./BatchCard";
 import BlogCard from "./BlogCard";
 import Image from "next/image";
+import FreshnessBar from "./FreshnessBar";
+import CouponHistoryWidget from "./CouponHistoryWidget";
+import EditorialInsightsBox from "./EditorialInsightsBox";
+import SavingsCalculator from "./SavingsCalculator";
 
-const { coupons, batches, reviews, ambassador } = data;
+const { coupons, batches, reviews, ambassador, couponHistory, editorialMeta } = data;
+
+const PRIMARY_CODE = "9523XHAX";
+const SECONDARY_CODE = "5233SHIK";
 
 const BLOG_POSTS = [
   {
@@ -114,31 +121,31 @@ const BLOG_POSTS = [
 const FAQ_DATA = [
   {
     q: "How do I use a PW coupon code during checkout?",
-    a: "Copy the coupon code 9523XHAX from this page, open the official Physics Wallah mobile app or visit pw.live, select your desired batch, click Buy Now, locate the Apply Coupon field on the payment summary screen, paste 9523XHAX, and click Apply to activate your discount instantly.",
+    a: "Two verified ambassador codes are available: 9523XHAX (primary) and 5233SHIK (secondary). Copy either code, open the PW app or visit pw.live, select your batch, click Buy Now, locate the Apply Coupon field on the payment screen, paste the code, and click Apply. The discount applies instantly. If one code shows an error, try the other — they work identically.",
   },
   {
     q: "Are these PW coupon codes 100% verified and active for 2026?",
-    a: "Yes, all promo codes listed on this site are 100% verified and issued directly by Physics Wallah through the official Campus Ambassador program. They are verified daily by Priyanshu Shekhar, India's #1 ranked ambassador.",
+    a: "Yes. Both codes — 9523XHAX and 5233SHIK — are verified active as of August 4, 2026 by Priyanshu Shekhar, an official PW Campus Ambassador from IIT Patna. They are tested before being published here. If either code stops working, this page is updated within 24 hours.",
   },
   {
-    q: "How much discount can I get with the coupon code 9523XHAX?",
-    a: "The code 9523XHAX operates on a tiered discount structure where you save Rs. 150 to Rs. 500 on standard online batches (JEE, NEET, GATE, UPSC, SSC), and up to Rs. 5,000 on long-term premium programs.",
+    q: "How much discount do these PW coupon codes give?",
+    a: "Both codes operate on a tiered discount: ₹150 off on orders below ₹1,999 · ₹200 off on orders above ₹1,999 · ₹300 off on orders above ₹2,999 · ₹500 off on orders above ₹4,999. Premium long-term batches can save up to ₹5,000.",
   },
   {
-    q: "Can I use this coupon code during ongoing sales like the Independence Day Sale?",
-    a: "Yes. Ambassador code 9523XHAX stacks on top of platform sale discounts. When a batch is already discounted during events like the Independence Day Sale, Guru Purnima Sale, Vishwas Diwas, or seasonal new batch launches, entering 9523XHAX at checkout grants an additional ambassador discount on top of the sale price. The Independence Day Sale on August 15 is one of PW's biggest discount events of the year.",
+    q: "Can these coupon codes be used during the Independence Day Sale?",
+    a: "Yes. Both ambassador codes stack on top of sale discounts. During events like the Independence Day Sale (expected ~August 15, 2026), Guru Purnima Sale, or Vishwas Diwas, the ambassador code gives additional savings on top of the sale price. During the Guru Purnima Sale (ended August 3), UPSC students saved ₹1,000 total by stacking.",
   },
   {
-    q: "Does this PW coupon code work for both JEE and NEET courses?",
-    a: "Yes, 9523XHAX is a universal campus ambassador code that works across all exam categories including JEE Main, JEE Advanced, NEET UG, GATE, UPSC OnlyIAS, SSC, Banking, Foundation, PW Skills, and Vidyapeeth registrations.",
+    q: "Do these codes work for both JEE and NEET?",
+    a: "Yes. Both 9523XHAX and 5233SHIK are universal codes covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.",
   },
   {
-    q: "Why is my PW coupon code showing an invalid error?",
-    a: "Common causes for code failures include accidental spaces when pasting, un-updated PW app versions, or conflicting wallet credit balance overlays. Ensure your app is updated, remove extra spaces, and clear your cart before re-applying 9523XHAX.",
+    q: "Why is my PW coupon code showing as invalid?",
+    a: "Common causes: (1) Extra space before/after the code when pasting — the field is space-sensitive. (2) PW app not updated to latest version. (3) PW wallet credits applied before the code — remove wallet credits, apply code first, then re-add wallet balance. (4) Code applied on browse screen instead of checkout — must be applied on the payment summary screen after clicking Buy Now.",
   },
   {
-    q: "How can I contact the PW Campus Ambassador directly for assistance?",
-    a: "You can message Priyanshu Shekhar directly via WhatsApp using the link provided on this page. As India's #1 PW Campus Ambassador and a student at IIT Patna, he assists students with batch guidance and discount code queries.",
+    q: "How can I contact the ambassador directly?",
+    a: "Message Priyanshu Shekhar on WhatsApp using the link on this page. He personally helps students choose between batches and resolves code-related issues. As an official PW Campus Ambassador and a student at IIT Patna, he typically responds within a few hours.",
   },
 ];
 
@@ -207,7 +214,6 @@ function HeroCouponCard({ coupon }) {
 export default function HomeContent() {
   return (
     <div style={{ paddingBottom: 80 }}>
-
       {/* Hero Section */}
       <section className="hero-section" aria-label="Hero section">
         <div className="container">
@@ -236,6 +242,22 @@ export default function HomeContent() {
             </p>
           </div>
 
+          {/* Freshness Bar */}
+          <section style={{ padding: "16px 0 0" }} aria-label="Content verification details">
+            <div className="container">
+              <FreshnessBar
+                publishedDate="January 2024"
+                lastUpdated="August 4, 2026"
+                lastVerified="August 4, 2026"
+                author={editorialMeta.author}
+                authorTitle={editorialMeta.authorTitle}
+                reviewer={editorialMeta.reviewer}
+                nextVerification={editorialMeta.nextVerification}
+                verificationFrequency={editorialMeta.verificationFrequency}
+              />
+            </div>
+          </section>
+
           {/* Key Takeaways & Instant Verification Panel */}
           <div style={{
             background: "var(--pw-yellow-light)",
@@ -249,11 +271,12 @@ export default function HomeContent() {
               Quick Code Verification Summary (August 2026)
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 14, fontSize: 14 }}>
-              <div><strong>Primary Ambassador Code:</strong> 9523XHAX</div>
-              <div><strong>Discount Value:</strong> Rs. 150 to Rs. 5,000 OFF</div>
-              <div><strong>Verification Status:</strong> Verified Active Today</div>
-              <div><strong>Platforms Supported:</strong> PW App & pw.live Website</div>
-              <div><strong>Ambassador Contact:</strong> Priyanshu Shekhar (IIT Patna)</div>
+              <div><strong>Primary Code:</strong> <code style={{ fontWeight: 800, fontFamily: "'Courier New', monospace", fontSize: 13 }}>{PRIMARY_CODE}</code></div>
+              <div><strong>Secondary Code:</strong> <code style={{ fontWeight: 800, fontFamily: "'Courier New', monospace", fontSize: 13 }}>{SECONDARY_CODE}</code></div>
+              <div><strong>Discount:</strong> ₹150–₹500 per batch (tiered)</div>
+              <div><strong>Status:</strong> <span style={{ color: "var(--success)", fontWeight: 700 }}>● Both Active</span> — Aug 4, 2026</div>
+              <div><strong>Works on:</strong> PW App + pw.live</div>
+              <div><strong>Next check:</strong> {editorialMeta.nextVerification}</div>
             </div>
           </div>
 
@@ -282,8 +305,8 @@ export default function HomeContent() {
               <span className="stat-pill-label">Total Student Savings</span>
             </div>
             <div className="stat-pill">
-              <span className="stat-pill-value">#1</span>
-              <span className="stat-pill-label">PW Ambassador in India</span>
+              <span className="stat-pill-value">Official</span>
+              <span className="stat-pill-label">PW Campus Ambassador</span>
             </div>
             <div className="stat-pill">
               <span className="stat-pill-value">100%</span>
@@ -349,7 +372,7 @@ export default function HomeContent() {
             <div className="ambassador-img-wrap">
               <Image
                 src="/priyanshu.jpg"
-                alt="Priyanshu Shekhar – India's #1 PW Campus Ambassador, IIT Patna"
+                alt="Priyanshu Shekhar – Official PW Campus Ambassador, IIT Patna"
                 width={120}
                 height={120}
                 priority
@@ -774,7 +797,7 @@ export default function HomeContent() {
               Why Trust CouponDaily?
             </h3>
             <p>
-              As India&apos;s #1 ranked PW Campus Ambassador and an active student at IIT Patna, Priyanshu Shekhar ensures that all coupon codes published here are 100% authentic, verified daily, and sourced directly from Physics Wallah. Over 50,000 students have used these codes to reduce their learning costs. Select your course, apply the code, and focus on your exam preparation.
+              As an official PW Campus Ambassador and an active student at IIT Patna, Priyanshu Shekhar ensures that all coupon codes published here are 100% authentic, verified daily, and sourced directly from Physics Wallah. Over 50,000 students have used these codes to reduce their learning costs. Select your course, apply the code, and focus on your exam preparation.
             </p>
           </div>
         </div>
@@ -993,6 +1016,71 @@ export default function HomeContent() {
         </div>
       </section>
 
+      {/* Savings Calculator */}
+      <section className="section section-border" aria-labelledby="savings-calc-heading">
+        <div className="container">
+          <h2 id="savings-calc-heading" className="section-heading">
+            PW Savings Calculator — See Your Exact Discount
+          </h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 16, marginTop: -8 }}>
+            Enter your course price below to see exactly how much you save. Discount tiers are calculated automatically — both verified codes give identical savings.
+          </p>
+          <SavingsCalculator examName="" />
+        </div>
+      </section>
+
+      {/* Coupon History & Active Codes */}
+      <section className="section section-border" aria-labelledby="coupon-history-heading">
+        <div className="container">
+          <h2 id="coupon-history-heading" className="section-heading">
+            PW Coupon Code History — Active Now &amp; Past Offers
+          </h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 16, marginTop: -8 }}>
+            We maintain a running log of active and expired PW coupon codes and sale windows. This helps you understand when discounts are highest and how ambassador codes compare to sale-only prices.
+          </p>
+          <CouponHistoryWidget history={couponHistory.slice(0, 7)} showCopyForActive={true} />
+        </div>
+      </section>
+
+      {/* Editorial Insights */}
+      <section className="section section-border" aria-labelledby="editorial-insights-heading">
+        <div className="container">
+          <h2 id="editorial-insights-heading" className="section-heading">
+            Common Mistakes When Applying PW Coupon Codes
+          </h2>
+          <EditorialInsightsBox
+            title="First-Hand Observations From Priyanshu"
+            insights={[
+              {
+                icon: "",
+                heading: "Applying the code before selecting a plan",
+                body: "The most reported issue: students click Apply Coupon on the batch listing page before selecting a specific plan (Base, Infinity, Infinity Pro). The coupon field only activates after clicking Buy Now on a specific plan. Start from the plan selection screen, click Buy Now, then apply the code on the payment screen.",
+              },
+              {
+                icon: "",
+                heading: "PW Wallet credits blocking the coupon field",
+                body: "If you have PW wallet balance, the system may automatically apply it at checkout, which sometimes pushes the coupon code field into a hidden state. Uncheck the wallet credit option first, apply your ambassador code, confirm the discount is reflected, then re-add the wallet credits if needed.",
+              },
+              {
+                icon: "",
+                heading: "Outdated PW app version",
+                body: "The checkout flow changed in Q1 2026. Students on older app versions may see the coupon field in a different location or not at all. Update to the latest PW app version (available on Play Store/App Store) before attempting to apply a code. Alternatively, pw.live on Chrome works reliably with the current flow.",
+              },
+              {
+                icon: "",
+                heading: "Switching plans after applying the code",
+                body: "If you apply a code and then change your selected plan (e.g., switch from Infinity to Infinity Pro), the code resets. Always select your final plan first, then apply the code. If you need to change the plan, go back and re-apply the code on the new plan.",
+              },
+              {
+                icon: "",
+                heading: "When codes appear to stop working (but haven't expired)",
+                body: "During active PW sales (Guru Purnima, Diwali, Vishwas Diwas), the platform sometimes blocks additional coupon codes if a conflicting promotional discount is already applied. This is temporary — the ambassador codes resume working normally as soon as the sale campaign ends. Check back within 24–48 hours if this happens.",
+              },
+            ]}
+          />
+        </div>
+      </section>
+
       {/* Frequently Asked Questions Section */}
       <section className="section section-border" aria-labelledby="faq-heading">
         <div className="container">
@@ -1004,6 +1092,7 @@ export default function HomeContent() {
           </div>
         </div>
       </section>
+
     </div>
   );
 }

@@ -6,7 +6,7 @@ const { freeResources, ambassador } = data;
 export const metadata = {
   title: "Free Study Resources – JEE, NEET, GATE Notes, PYQs & Exam Updates | CouponDaily",
   description:
-    "Access free study resources by Priyanshu, India's #1 PW Campus Ambassador from IIT Patna – chapter-wise notes, previous year question papers, study planners, exam updates, and topper interviews for JEE, NEET, GATE & UPSC.",
+    "Access free study resources by Priyanshu, an Official PW Campus Ambassador from IIT Patna – chapter-wise notes, previous year question papers, study planners, exam updates, and topper interviews for JEE, NEET, GATE & UPSC.",
   keywords: [
     "JEE study notes",
     "NEET PYQ papers",
@@ -28,11 +28,11 @@ export const metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Free Study Resources by Priyanshu – India's #1 PW Campus Ambassador",
+        alt: "Free Study Resources by Priyanshu – an Official PW Campus Ambassador",
       },
     ],
     description:
-      "Free study resources by Priyanshu, India's #1 PW Campus Ambassador from IIT Patna – notes, PYQs, exam updates & more.",
+      "Free study resources by Priyanshu, an Official PW Campus Ambassador from IIT Patna – notes, PYQs, exam updates & more.",
     url: "https://www.coupondaily.in/resources",
   },
 };
@@ -45,7 +45,7 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/resources#webpage",
       url: "https://www.coupondaily.in/resources",
       name: "Free Study Resources – JEE, NEET, GATE Notes & PYQs",
-      description: "Free study resources by Priyanshu, India's #1 PW Campus Ambassador from IIT Patna.",
+      description: "Free study resources by Priyanshu, an Official PW Campus Ambassador from IIT Patna.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",

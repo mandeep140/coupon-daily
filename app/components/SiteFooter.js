@@ -64,7 +64,7 @@ export default function SiteFooter() {
             </div>
           </Link>
           <div style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 2 }}>
-            India&apos;s #1 PW Campus Ambassador
+            India&apos;s Official PW Campus Ambassador
           </div>
           <div style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 2 }}>
             Student of IIT Patna
@@ -166,7 +166,7 @@ export default function SiteFooter() {
             © {currentYear} CouponDaily / PW with Priyanshu. All rights reserved.
           </p>
           <p style={{ fontSize: 12, color: "var(--text-muted)" }}>
-            India&apos;s #1 PW Campus Ambassador from IIT Patna.
+            India&apos;s Official PW Campus Ambassador from IIT Patna.
           </p>
         </div>
 

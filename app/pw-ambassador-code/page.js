@@ -3,7 +3,7 @@ import PWAmbassadorCodeContent from "../components/PWAmbassadorCodeContent";
 export const metadata = {
   title: "PW Ambassador Code 2026 – Official PW Campus Ambassador Code | Priyanshu",
   description:
-    "Get the official PW ambassador code 9523XHAX by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Save ₹150 to ₹500 on all Physics Wallah courses. 100% verified, works on all batches.",
+    "Get the official PW ambassador code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹500 on all Physics Wallah courses. 100% verified, works on all batches.",
   keywords: [
     "PW ambassador code",
     "PW campus ambassador code",
@@ -25,15 +25,15 @@ export const metadata = {
     locale: "en_IN",
     url: "https://www.coupondaily.in/pw-ambassador-code",
     siteName: "CouponDaily – PW Coupon Code 2026",
-    title: "PW Ambassador Code 2026 – Official Code by India's #1 PW Campus Ambassador",
+    title: "PW Ambassador Code 2026 – Official Code by an Official PW Campus Ambassador",
     description:
-      "Get PW ambassador code 9523XHAX by Priyanshu – India's #1 PW campus ambassador from IIT Patna. ₹150–₹500 off on all Physics Wallah batches.",
+      "Get PW ambassador code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. ₹150–₹500 off on all Physics Wallah batches.",
     images: [
       {
         url: "/priyanshu.jpg",
         width: 800,
         height: 800,
-        alt: "Priyanshu Shekhar – India's #1 PW Campus Ambassador",
+        alt: "Priyanshu Shekhar – an Official PW Campus Ambassador",
       },
     ],
   },
@@ -41,7 +41,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "PW Ambassador Code 2026 – Official PW Campus Ambassador Code",
     description:
-      "Get PW ambassador code 9523XHAX by Priyanshu – India's #1 PW campus ambassador. ₹150–₹500 off on all PW batches.",
+      "Get PW ambassador code 9523XHAX by Priyanshu – an Official PW Campus Ambassador. ₹150–₹500 off on all PW batches.",
     images: ["/priyanshu.jpg"],
   },
 };
@@ -55,7 +55,7 @@ const jsonLd = {
       url: "https://www.coupondaily.in/pw-ambassador-code",
       name: "PW Ambassador Code 2026 – Official PW Campus Ambassador Code",
       description:
-        "Official PW campus ambassador code 9523XHAX by Priyanshu Shekhar, India's #1 PW campus ambassador from IIT Patna. Works on all Physics Wallah batches.",
+        "Official PW campus ambassador code 9523XHAX by Priyanshu Shekhar, an Official PW Campus Ambassador from IIT Patna. Works on all Physics Wallah batches.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -76,7 +76,7 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/pw-ambassador-code#coupon",
       name: "PW Ambassador Code 9523XHAX – Official Campus Ambassador Code",
       description:
-        "Official PW campus ambassador code by Priyanshu Shekhar, India's #1 PW campus ambassador. Gives ₹150 to ₹500 off on all Physics Wallah courses on pw.live.",
+        "Official PW campus ambassador code by Priyanshu Shekhar, an Official PW Campus Ambassador. Gives ₹150 to ₹500 off on all Physics Wallah courses on pw.live.",
       discountCode: "9523XHAX",
       url: "https://www.coupondaily.in/pw-ambassador-code",
       validThrough: "2026-12-31",
@@ -104,7 +104,7 @@ const jsonLd = {
           name: "What is Priyanshu's PW ambassador code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Priyanshu's official PW ambassador code is 9523XHAX. He is India's #1 ranked PW campus ambassador, appointed directly by Physics Wallah.",
+            text: "Priyanshu's official PW ambassador code is 9523XHAX. He is an officially ranked PW campus ambassador, appointed directly by Physics Wallah.",
           },
         },
         {

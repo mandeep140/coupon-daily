@@ -44,7 +44,7 @@ const articleJsonLd = {
         "@type": "Person",
         name: "Priyanshu Shekhar",
         url: "https://www.coupondaily.in/about",
-        jobTitle: "India's #1 PW Campus Ambassador",
+        jobTitle: "an Official PW Campus Ambassador",
         affiliation: {
           "@type": "Organization",
           name: "Physics Wallah",
@@ -281,7 +281,7 @@ export default function LakshyaVsArjunaVsYakeenPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, India&apos;s #1 PW Campus Ambassador, IIT Patna
+                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

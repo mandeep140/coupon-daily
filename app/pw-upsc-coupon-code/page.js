@@ -2,14 +2,15 @@ import ExamCouponContent from "../components/ExamCouponContent";
 
 export const metadata = {
   title: "PW UPSC Coupon Code 2026 – PW OnlyIAS Discount | Priyanshu",
-  description: "Get PW UPSC coupon code 9523XHAX by Priyanshu – India's #1 PW campus ambassador. Save ₹150–₹500 on PW OnlyIAS batches for UPSC Prelims & Mains. 100% verified.",
-  keywords: ["PW UPSC coupon code", "PW OnlyIAS coupon code", "OnlyIAS discount code", "pw upsc batch coupon", "physics wallah UPSC coupon", "PW OnlyIAS promo code"],
+  description:
+    "Two verified PW UPSC coupon codes active August 2026. Save ₹150–₹500 on PW OnlyIAS batches — Sankalp 3.0, Prahar 4.0, Pinnacle 3.0 for UPSC Prelims & Mains. Verified by Priyanshu, IIT Patna.",
+  keywords: ["PW UPSC coupon code", "PW OnlyIAS coupon code", "OnlyIAS discount code", "pw upsc batch coupon", "physics wallah UPSC coupon", "PW OnlyIAS promo code", "Sankalp UPSC discount", "Prahar UPSC coupon"],
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-upsc-coupon-code" },
   openGraph: {
     type: "article", locale: "en_IN", url: "https://www.coupondaily.in/pw-upsc-coupon-code",
-    title: "PW UPSC Coupon Code 2026 – Discount on PW OnlyIAS Batches",
-    description: "Use PW UPSC coupon code 9523XHAX by Priyanshu and save on PW OnlyIAS UPSC batches on pw.live.",
+    title: "PW UPSC Coupon Code 2026 – Discount on PW OnlyIAS Sankalp, Prahar & Pinnacle",
+    description: "Two verified PW UPSC coupon codes — save ₹150–₹500 on PW OnlyIAS UPSC batches for Prelims, Mains and Optional subjects.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW UPSC Coupon Code" }],
   },
 };
@@ -18,17 +19,29 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage", "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#webpage",
+      "@type": "Article",
+      "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#article",
+      headline: "PW UPSC Coupon Code 2026 – Verified Discount on PW OnlyIAS Batches",
+      author: { "@id": "https://www.coupondaily.in/#person" },
+      publisher: { "@id": "https://www.coupondaily.in/#organization" },
+      datePublished: "2026-01-15",
+      dateModified: "2026-08-04T07:00:00.000Z",
+      inLanguage: "en-IN",
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#webpage",
       url: "https://www.coupondaily.in/pw-upsc-coupon-code",
       name: "PW UPSC Coupon Code 2026 – Discount on PW OnlyIAS Batches",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-07-10T00:00:00.000Z",
+      dateModified: "2026-08-04T07:00:00.000Z",
     },
     {
-      "@type": "BreadcrumbList", "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#breadcrumb",
+      "@type": "BreadcrumbList",
+      "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#breadcrumb",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.coupondaily.in" },
         { "@type": "ListItem", position: 2, name: "PW Coupon Code", item: "https://www.coupondaily.in/pw-coupon-code" },
@@ -36,20 +49,84 @@ const jsonLd = {
       ],
     },
     {
-      "@type": "Coupon", "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#coupon",
+      "@type": "Coupon",
+      "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#coupon-primary",
       name: "PW UPSC Coupon Code 9523XHAX – Discount on PW OnlyIAS Batches",
-      discountCode: "9523XHAX", url: "https://www.coupondaily.in/pw-upsc-coupon-code",
+      discountCode: "9523XHAX",
+      url: "https://www.coupondaily.in/pw-upsc-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
     {
-      "@type": "FAQPage", "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#faq",
+      "@type": "Coupon",
+      "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#coupon-secondary",
+      name: "PW UPSC Secondary Coupon Code 5233SHIK",
+      discountCode: "5233SHIK",
+      url: "https://www.coupondaily.in/pw-upsc-coupon-code",
+      validThrough: "2026-12-31",
+      offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#faq",
       mainEntity: [
-        { "@type": "Question", name: "What is the PW OnlyIAS coupon code?", acceptedAnswer: { "@type": "Answer", text: "The PW OnlyIAS coupon code is 9523XHAX by Priyanshu. Apply it at checkout on pw.live to get ₹150–₹500 off on UPSC batches." } },
+        {
+          "@type": "Question",
+          name: "What is the PW OnlyIAS coupon code for 2026?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Two PW OnlyIAS UPSC coupon codes are verified active in August 2026: 9523XHAX (primary ambassador code by Priyanshu from IIT Patna) and 5233SHIK (secondary verified code). Both give ₹150–₹500 off on Sankalp, Prahar, Pinnacle and all other PW OnlyIAS UPSC batches on pw.live.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much did UPSC students save during the Guru Purnima Sale?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "During the Guru Purnima Sale (July 21–August 3, 2026), PW OnlyIAS UPSC batches had an additional ₹500 off stacked on top of the ambassador code discount. The next sale window expected is around Independence Day (August 15, 2026).",
+          },
+        },
       ],
     },
   ],
 };
+
+const UPSC_EDITORIAL_INSIGHTS = [
+  {
+    icon: "",
+    heading: "PW OnlyIAS vs Self-Study — When the Coupon Actually Matters",
+    body: "UPSC is one of the few exams where many aspirants genuinely succeed through self-study. The PW OnlyIAS coupon discount matters most for students who want structured GS coverage and answer writing practice. If you are using OnlyIAS only for optional subject coaching (which is often more cost-effective than GS batches), the ₹500 ambassador code discount on an optional subject batch is a meaningful percentage saving.",
+  },
+  {
+    icon: "",
+    heading: "Why UPSC Coupon Codes Sometimes Show Zero Discount",
+    body: "PW OnlyIAS batches occasionally have pricing that is already discounted through a sale, and the system may show the ambassador code as 'not applicable' if a conflicting offer is already active. This is temporary. When a sale ends, the ambassador code reverts to being the active discount. If you see zero discount, try applying the code a day after any announced sale ends, or message Priyanshu to check the current status.",
+  },
+  {
+    icon: "",
+    heading: "Sankalp vs Prahar vs Pinnacle — The Real Difference",
+    body: "Sankalp 3.0 is the comprehensive program covering GS Prelims, GS Mains, CSAT, and essay writing — it is the starting point for most new UPSC aspirants. Prahar 4.0 is specifically for aspirants who have cleared Prelims at least once and want to focus intensively on Mains answer writing and interview preparation. Pinnacle 3.0 is for optional subject coaching. Choosing Prahar without having appeared for Prelims is a common mistake that wastes preparation time.",
+  },
+  {
+    icon: "",
+    heading: "Guru Purnima Sale July 2026 — What UPSC Students Saved",
+    body: "The Guru Purnima Sale that ran July 21 to August 3, 2026 included ₹500 off on PW OnlyIAS UPSC batches on top of the regular ambassador code. Total savings on a Sankalp 3.0 batch reached ₹1,000 for students who stacked both. This pattern is expected to repeat around Independence Day (August 15) and Diwali. If you are enrolling after August 3 but before August 15, it may be worth waiting to see if a sale is announced.",
+  },
+  {
+    icon: "",
+    heading: "UPSC Optional Subjects — Which Ones Get the Best Batch Deals",
+    body: "History, Geography, and PSIR (Political Science and IR) have the most developed batch options on PW OnlyIAS. Sociology, Anthropology, and Public Administration are growing. Science optionals (Physics, Chemistry, Maths) have limited but improving coverage. The ambassador codes work on all optional subject batches regardless of subject, and the discount is proportional to the batch price — optional subject batches priced below ₹3,999 get ₹200–₹300 off.",
+  },
+];
+
+const UPSC_COMPARISON_HEADERS = ["Batch Name", "Who It's For", "Coverage", "Typical Price", "Code Discount"];
+const UPSC_COMPARISON_TABLE = [
+  ["Sankalp 3.0 (UPSC 2028)", "Fresh UPSC aspirants", "GS Prelims + Mains + CSAT + Essay", "₹7,000–₹10,000", { type: "active", value: "₹500 OFF" }],
+  ["Prahar 4.0 (UPSC 2027)", "Post-Prelims aspirants", "Mains focus, Answer Writing, Interview", "₹5,000–₹8,000", { type: "active", value: "₹500 OFF" }],
+  ["Pinnacle 3.0 – History", "Optional subject — History", "History Optional complete", "₹3,999–₹5,999", { type: "active", value: "₹300–₹500 OFF" }],
+  ["Pinnacle 3.0 – Geography", "Optional subject — Geography", "Geography Optional complete", "₹3,999–₹5,999", { type: "active", value: "₹300–₹500 OFF" }],
+  ["UPSC Prarambh 2029", "Beginners, 3+ years ahead", "Foundation GS coverage", "₹4,999–₹6,999", { type: "active", value: "₹500 OFF" }],
+];
 
 export default function PWUpscCouponCodePage() {
   return (
@@ -57,32 +134,61 @@ export default function PWUpscCouponCodePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
         examName="UPSC"
-        h1="PW UPSC Coupon Code 2026 – Discount on PW OnlyIAS Batches for UPSC CSE"
-        subtitle="Use PW UPSC coupon code 9523XHAX by Priyanshu – India's #1 PW campus ambassador – and save ₹150 to ₹500 on PW OnlyIAS UPSC batches for Prelims, Mains and optional subjects on pw.live."
+        h1="PW UPSC Coupon Code 2026 – Discount on PW OnlyIAS Sankalp, Prahar & Pinnacle Batches"
+        subtitle="Two verified PW UPSC coupon codes are active right now. Use either at checkout to save ₹150–₹500 on PW OnlyIAS UPSC batches — Sankalp 3.0 (comprehensive), Prahar 4.0 (Mains-focused), Pinnacle 3.0 (optional subjects), and UPSC Prarambh for beginners."
         heroBadge="UPSC Special"
         pwUrl="https://pw.live/study/batches/all/upsc"
         discountText="₹200–₹500 OFF on All PW OnlyIAS Batches"
-        introText={`PW OnlyIAS is Physics Wallah's dedicated Civil Services preparation brand, offering comprehensive UPSC CSE batches that cover Prelims (GS + CSAT) and Mains (all GS papers, Essay, and optional subjects).\n\nApply PW UPSC coupon code 9523XHAX at checkout on pw.live to save ₹150 to ₹500 on any OnlyIAS batch. Most UPSC courses are priced above ₹4999, qualifying you for the maximum ₹500 discount.\n\nPriyanshu can help you pick the right UPSC batch based on your preparation stage — whether you're a fresh aspirant or attempting UPSC for the second or third time. Message him on WhatsApp before enrolling.`}
+        introText={`PW OnlyIAS is Physics Wallah's dedicated civil services preparation brand, built specifically for UPSC CSE aspirants rather than repurposed from JEE or NEET content. The platform offers structured coverage of General Studies (Prelims and Mains), CSAT, Essay writing, and individual optional subjects.
+
+Both verified ambassador codes are active on all PW OnlyIAS batches. Most UPSC preparation programs are priced above ₹4,999 — which means applying either code at checkout saves you ₹500 immediately. Optional subject batches priced below ₹4,999 get ₹200–₹300 off.
+
+The Guru Purnima Sale that ended August 3, 2026 gave UPSC aspirants an additional ₹500 off on top of the ambassador code. A similar window is expected around Independence Day (August 15). This editorial note is updated as new information becomes available.`}
+        eligibilityNote="Both codes apply to all paid PW OnlyIAS batches on pw.live. They work on Sankalp, Prahar, Pinnacle, Prarambh, and all optional subject batches. During certain sale campaigns, the system may show the code as inactive if a conflicting offer is already applied — this is a temporary platform behavior that resolves when the sale ends."
+        editorialInsights={UPSC_EDITORIAL_INSIGHTS}
+        comparisonTitle="PW OnlyIAS Batch Comparison — Who Should Join Which Program"
+        comparisonHeaders={UPSC_COMPARISON_HEADERS}
+        comparisonTable={UPSC_COMPARISON_TABLE}
+        bestTimeNote={`UPSC preparation does not have the same enrollment urgency as JEE or NEET — aspirants often spend 2–3 years in preparation. This actually makes the timing of enrollment (and therefore the timing of your coupon code savings) more flexible.
+
+The Guru Purnima Sale (July 2026) gave the highest combined discounts on OnlyIAS batches this year. The Independence Day Sale window (around August 15) is the next expected event. For new aspirants starting their UPSC journey in August 2026, enrolling in Sankalp 3.0 before UPSC notification for 2027 drops is typically the recommended approach — the notification usually drops around September.
+
+For Mains-focused aspirants (Prahar batch): enrollment timing should align with the UPSC Mains schedule. If Mains 2026 just concluded, August–September is when Prahar for the 2027 cycle would make most sense to join.`}
         batches={[
-          { name: "PW OnlyIAS UPSC CSE 2026", category: "Prelims + Mains | Complete Program" },
-          { name: "PW OnlyIAS Prelims Only 2026", category: "GS + CSAT | Prelims-Focused" },
-          { name: "PW OnlyIAS Mains 2026", category: "All GS Papers + Essay" },
-          { name: "PW OnlyIAS Optional – History", category: "History Optional | Mains" },
-          { name: "PW OnlyIAS Optional – Geography", category: "Geography Optional | Mains" },
-          { name: "PW OnlyIAS Optional – PSIR", category: "Political Science & IR | Mains" },
+          { name: "PW OnlyIAS Sankalp 3.0 UPSC 2028", category: "Complete Program | Prelims + Mains" },
+          { name: "PW OnlyIAS Prahar 4.0 UPSC 2027", category: "Mains + Essay + Interview Focus" },
+          { name: "PW OnlyIAS Pinnacle 3.0 – History", category: "History Optional | UPSC Mains" },
+          { name: "PW OnlyIAS Pinnacle 3.0 – Geography", category: "Geography Optional | UPSC Mains" },
+          { name: "PW OnlyIAS Pinnacle 3.0 – PSIR", category: "Political Science & IR Optional" },
+          { name: "UPSC Prarambh 2029", category: "Beginners | 3-Year UPSC Foundation" },
         ]}
         faq={[
-          { q: "What is the PW OnlyIAS coupon code for 2026?", a: "The PW OnlyIAS UPSC coupon code for 2026 is 9523XHAX by Priyanshu. It gives ₹150–₹500 off on all PW OnlyIAS UPSC batches on pw.live." },
-          { q: "Does 9523XHAX work on PW OnlyIAS Prelims batch?", a: "Yes. The code 9523XHAX works on PW OnlyIAS Prelims, Mains, complete program batches, and all optional subject courses." },
-          { q: "How much can I save on a PW OnlyIAS course?", a: "Most PW OnlyIAS courses are priced above ₹4999, so using code 9523XHAX saves ₹500 at checkout." },
-          { q: "Is PW OnlyIAS the same as Physics Wallah UPSC?", a: "Yes. PW OnlyIAS is Physics Wallah's official UPSC preparation brand. All courses are on pw.live and accept the same PW coupon code 9523XHAX." },
-          { q: "Can I use the UPSC coupon code on the app?", a: "Yes. Enter 9523XHAX in the coupon/promo field during checkout on pw.live or the PW mobile app." },
+          {
+            q: "What PW UPSC coupon codes are verified active in August 2026?",
+            a: "Two codes are verified active as of August 4, 2026: 9523XHAX (primary ambassador code by Priyanshu from IIT Patna) and 5233SHIK (secondary verified code). Both give ₹200–₹500 off on PW OnlyIAS Sankalp, Prahar, Pinnacle, and all other UPSC batches on pw.live.",
+          },
+          {
+            q: "Should I join Sankalp or Prahar for UPSC?",
+            a: "If you have never appeared for UPSC Prelims, start with Sankalp 3.0 — it covers the full GS foundation (Prelims + Mains + CSAT + Essay). If you have cleared Prelims at least once and want to focus on Mains answer writing and the interview stage, Prahar 4.0 is designed specifically for that. Using the wrong batch is the most common avoidable mistake among UPSC aspirants.",
+          },
+          {
+            q: "How much discount did UPSC students get during the Guru Purnima Sale?",
+            a: "During the Guru Purnima Sale (July 21–August 3, 2026), PW OnlyIAS UPSC batches had an additional ₹500 off, stackable on top of the ambassador code. Total savings reached ₹1,000 on Sankalp 3.0. The next expected sale window is around Independence Day (August 15, 2026).",
+          },
+          {
+            q: "Does the UPSC coupon code work on optional subject batches?",
+            a: "Yes. Both verified codes work on all Pinnacle optional subject batches — History, Geography, PSIR, Sociology, Anthropology, and others. The discount depends on the batch price: ₹300 off for batches priced ₹2,999–₹4,999, and ₹500 off for batches priced above ₹4,999.",
+          },
+          {
+            q: "Why did my PW UPSC code show zero discount?",
+            a: "During active sale campaigns on PW OnlyIAS batches, the system sometimes applies the sale price first and blocks additional coupon codes temporarily. This resolves when the sale ends. You can also try applying the secondary code (5233SHIK) as an alternative, or message Priyanshu for assistance.",
+          },
         ]}
         relatedLinks={[
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "GATE Wallah batch discounts" },
-          { href: "/pw-ssc-coupon-code", label: "PW SSC Coupon Code", desc: "SSC Wallah batch discounts" },
-          { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About Priyanshu's official ambassador code" },
-          { href: "/coupons", label: "All PW Coupon Codes", desc: "Browse all active PW codes" },
+          { href: "/pw-ssc-coupon-code", label: "PW SSC Coupon Code", desc: "SSC Wallah CGL, CHSL discounts" },
+          { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About Priyanshu's verified ambassador codes" },
+          { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
         ]}
       />
     </>

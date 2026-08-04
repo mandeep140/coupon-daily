@@ -44,7 +44,7 @@ const articleJsonLd = {
         "@type": "Person",
         name: "Priyanshu Shekhar",
         url: "https://www.coupondaily.in/about",
-        jobTitle: "India's #1 PW Campus Ambassador",
+        jobTitle: "an Official PW Campus Ambassador",
         affiliation: {
           "@type": "Organization",
           name: "Physics Wallah",
@@ -117,7 +117,7 @@ export default function HowToFindGenuinePWCouponCodesPage() {
               If you search &quot;PW coupon code&quot; on Google right now, you will find dozens of websites listing 10, 20, or even 50 coupon codes for Physics Wallah. Most of those codes do not work. Some never worked in the first place. A few of those websites are outright scams designed to collect your personal information or redirect you to unrelated products.
             </p>
             <p>
-              As India&apos;s #1 ranked PW Campus Ambassador and a student at IIT Patna, I deal with this problem daily. Students message me on WhatsApp saying they tried five or six codes from different websites and none of them applied at checkout. The reality is that finding a genuine, working PW coupon code requires knowing where to look and how to verify what you find. This guide breaks down the entire process.
+              As India&apos;s officially ranked PW Campus Ambassador and a student at IIT Patna, I deal with this problem daily. Students message me on WhatsApp saying they tried five or six codes from different websites and none of them applied at checkout. The reality is that finding a genuine, working PW coupon code requires knowing where to look and how to verify what you find. This guide breaks down the entire process.
             </p>
 
             <div className="blog-coupon-box">
@@ -281,7 +281,7 @@ export default function HowToFindGenuinePWCouponCodesPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, India&apos;s #1 PW Campus Ambassador, IIT Patna
+                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

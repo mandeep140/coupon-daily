@@ -6,7 +6,7 @@ const { coupons } = data;
 export const metadata = {
   title: "PW Coupon Codes 2026 – All Verified & Working | Priyanshu",
   description:
-    "All active PW (Physics Wallah) coupon codes by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified, updated daily.",
+    "All active PW (Physics Wallah) coupon codes by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified, updated daily.",
   keywords: [
     "PW coupon codes 2026",
     "Physics Wallah coupon codes",
@@ -37,11 +37,11 @@ export const metadata = {
         url: "/priyanshu.jpg",
         width: 800,
         height: 800,
-        alt: "Priyanshu – India's #1 PW Campus Ambassador, IIT Patna",
+        alt: "Priyanshu – an Official PW Campus Ambassador, IIT Patna",
       },
     ],
     description:
-      "All active Physics Wallah coupon codes by Priyanshu. Save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified by India's #1 PW Ambassador.",
+      "All active Physics Wallah coupon codes by Priyanshu. Save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified by an Official PW Ambassador.",
     url: "https://www.coupondaily.in/coupons",
   },
 };
@@ -85,7 +85,7 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/coupons#couponlist",
       name: "PW Coupon Codes by Priyanshu – All Active Codes 2026",
       description:
-        "Complete list of active PW coupon codes for JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches – updated daily by India's #1 PW Ambassador",
+        "Complete list of active PW coupon codes for JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches – updated daily by an Official PW Ambassador",
       url: "https://www.coupondaily.in/coupons",
       numberOfItems: coupons.length,
       itemListElement: coupons.map((coupon, index) => ({

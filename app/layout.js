@@ -16,10 +16,10 @@ export const metadata = {
   metadataBase: new URL("https://www.coupondaily.in"),
   title: {
     default: "PW Coupon Code 2026 – Physics Wallah Coupon | Priyanshu PW",
-    template: "%s | Priyanshu PW – India's #1 PW Campus Ambassador",
+    template: "%s | Priyanshu PW – an Official PW Campus Ambassador",
   },
   description:
-    "PW Coupon Code 2026: Get Physics Wallah coupon codes upto ₹5000 OFF on all PW online batches – JEE, NEET, GATE, UPSC, SSC, Foundation & Skill. 100% verified codes by Priyanshu, India's #1 PW Campus Ambassador from IIT Patna. Updated daily!",
+    "PW Coupon Code 2026: Get Physics Wallah coupon codes upto ₹5000 OFF on all PW online batches – JEE, NEET, GATE, UPSC, SSC, Foundation & Skill. 100% verified codes by Priyanshu, an Official PW Campus Ambassador from IIT Patna. Updated daily!",
   keywords: [
     "pw coupon code",
     "pw coupon code 2026 batch",
@@ -84,7 +84,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW Coupon Code 2026 – Physics Wallah Coupon | Priyanshu PW",
     description:
-      "PW Coupon Code 2026: Get Physics Wallah coupon codes upto ₹5000 OFF on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. Verified by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna.",
+      "PW Coupon Code 2026: Get Physics Wallah coupon codes upto ₹5000 OFF on JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. Verified by Priyanshu – an Official PW Campus Ambassador from IIT Patna.",
     images: [
       {
         url: "/og-image.png",
@@ -98,7 +98,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "PW Coupon Code 2026 – Physics Wallah Coupon",
     description:
-      "Get Physics Wallah coupon codes upto ₹5000 OFF. Verified by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna. Updated daily!",
+      "Get Physics Wallah coupon codes upto ₹5000 OFF. Verified by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Updated daily!",
     images: ["/og-image.png"],
   },
   robots: {

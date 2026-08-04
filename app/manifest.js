@@ -3,7 +3,7 @@ export default function manifest() {
     name: "CouponDaily – PW Coupon Code 2026",
     short_name: "CouponDaily",
     description:
-      "Get verified PW coupon codes by Priyanshu – India's #1 PW Campus Ambassador from IIT Patna. Save up to ₹5000 on all Physics Wallah courses.",
+      "Get verified PW coupon codes by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save up to ₹5000 on all Physics Wallah courses.",
     start_url: "/",
     display: "standalone",
     background_color: "#FFFFFF",

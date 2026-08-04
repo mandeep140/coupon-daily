@@ -53,7 +53,7 @@ const articleJsonLd = {
         "@type": "Person",
         name: "Priyanshu Shekhar",
         url: "https://www.coupondaily.in/about",
-        jobTitle: "India's #1 PW Campus Ambassador",
+        jobTitle: "an Official PW Campus Ambassador",
         affiliation: {
           "@type": "Organization",
           name: "Physics Wallah",
@@ -267,7 +267,7 @@ export default function IndependenceDaySaleBlogPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, India&apos;s #1 PW Campus Ambassador, IIT Patna. This page will be updated with confirmed sale details as soon as PW announces the Independence Day Sale 2026.
+                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador, IIT Patna. This page will be updated with confirmed sale details as soon as PW announces the Independence Day Sale 2026.
               </p>
             </div>
           </article>

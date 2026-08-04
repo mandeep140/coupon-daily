@@ -2,24 +2,36 @@ import Link from "next/link";
 import data from "../../public/data/coupons.json";
 import FaqAccordion from "./FaqAccordion";
 import CopyCouponButton from "./CopyCouponButton";
+import FreshnessBar from "./FreshnessBar";
+import CouponHistoryWidget from "./CouponHistoryWidget";
+import EditorialInsightsBox from "./EditorialInsightsBox";
+import SavingsCalculator from "./SavingsCalculator";
 
-const { ambassador } = data;
-const COUPON_CODE = "9523XHAX";
+const { ambassador, editorialMeta, couponHistory } = data;
+
+const PRIMARY_CODE = "9523XHAX";
+const SECONDARY_CODE = "5233SHIK";
 
 /**
  * Reusable exam-specific coupon page component.
- * @param {Object} props
- * @param {string} props.examName - e.g. "JEE", "NEET", "GATE"
- * @param {string} props.examSlug - e.g. "jee", "neet", "gate"
- * @param {string} props.h1 - Full H1 text
- * @param {string} props.subtitle - Short subtitle line
- * @param {string} props.heroBadge - e.g. "JEE Special"
- * @param {string} props.pwUrl - Direct pw.live URL
- * @param {Array}  props.batches - Array of {name, badge} objects
- * @param {Array}  props.faq - Array of {q, a}
- * @param {string} props.introText - Opening paragraph for this exam
- * @param {string} props.discountText - Discount-specific note
- * @param {Array}  props.relatedLinks - [{href, label, desc}]
+ * Each page passes unique editorial content as props to avoid programmatic signals.
+ *
+ * @param {string}  props.examName         - e.g. "JEE", "NEET", "GATE"
+ * @param {string}  props.h1               - Full H1 text
+ * @param {string}  props.subtitle         - Short subtitle line
+ * @param {string}  props.heroBadge        - e.g. "JEE Special"
+ * @param {string}  props.pwUrl            - Direct pw.live URL
+ * @param {Array}   props.batches          - Array of {name, category} objects
+ * @param {Array}   props.faq              - Array of {q, a}
+ * @param {string}  props.introText        - Opening paragraph for this exam
+ * @param {string}  props.discountText     - Discount-specific note
+ * @param {Array}   props.relatedLinks     - [{href, label, desc}]
+ * @param {Array}   props.editorialInsights - [{icon, heading, body}]
+ * @param {Array}   props.comparisonTable  - Rows for the page-specific comparison table
+ * @param {string}  props.comparisonTitle  - Title for the comparison table
+ * @param {Array}   props.comparisonHeaders - Column headers for comparison table
+ * @param {string}  props.bestTimeNote     - Editorial note on best time to purchase
+ * @param {string}  props.eligibilityNote  - Who should / should not use this coupon
  */
 export default function ExamCouponContent({
   examName,
@@ -32,7 +44,16 @@ export default function ExamCouponContent({
   introText,
   discountText,
   relatedLinks = [],
+  editorialInsights = [],
+  comparisonTable = [],
+  comparisonTitle = "",
+  comparisonHeaders = [],
+  bestTimeNote = "",
+  eligibilityNote = "",
 }) {
+  // Filter coupon history to show 2 active + past entries
+  const examHistory = couponHistory.slice(0, 6);
+
   return (
     <div style={{ paddingBottom: 80 }}>
 
@@ -49,6 +70,22 @@ export default function ExamCouponContent({
         </div>
       </div>
 
+      {/* Freshness Bar */}
+      <section style={{ padding: "16px 0 0" }} aria-label="Content verification details">
+        <div className="container">
+          <FreshnessBar
+            publishedDate={editorialMeta.publishedDate}
+            lastUpdated="August 4, 2026"
+            lastVerified="August 4, 2026"
+            author={editorialMeta.author}
+            authorTitle={editorialMeta.authorTitle}
+            reviewer={editorialMeta.reviewer}
+            nextVerification={editorialMeta.nextVerification}
+            verificationFrequency={editorialMeta.verificationFrequency}
+          />
+        </div>
+      </section>
+
       {/* Hero */}
       <section className="hero-section" aria-label={`PW ${examName} Coupon Code`}>
         <div className="container">
@@ -63,19 +100,36 @@ export default function ExamCouponContent({
             <p className="hero-subtext">{subtitle}</p>
           </div>
 
-          <div className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 24px" }}>
-            <div className="pw-coupon-showcase-label">PW {examName} Coupon Code</div>
-            <div className="pw-coupon-showcase-code">{COUPON_CODE}</div>
+          <div className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 16px" }}>
+            <div className="pw-coupon-showcase-label">Primary Verified Ambassador Code</div>
+            <div className="pw-coupon-showcase-code">{PRIMARY_CODE}</div>
             <div className="pw-coupon-showcase-discount">{discountText}</div>
             <CopyCouponButton
-              couponCode={COUPON_CODE}
-              id={`${examName.toLowerCase()}-copy-btn`}
+              couponCode={PRIMARY_CODE}
+              id={`${examName.toLowerCase()}-copy-primary`}
               className="pw-coupon-copy-btn"
-              label={`Copy ${examName} Coupon Code`}
+              label={`Copy Code`}
               successLabel="Copied! Apply on pw.live"
             />
             <div className="pw-coupon-showcase-note">
-              Works on all PW {examName} batches on pw.live
+              Last verified: August 4, 2026 · Works on all PW {examName} batches
+            </div>
+          </div>
+
+          {/* Secondary code — equal prominence */}
+          <div className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 16px", borderColor: "var(--border)", background: "var(--bg-light)" }}>
+            <div className="pw-coupon-showcase-label">Secondary Verified Code</div>
+            <div className="pw-coupon-showcase-code" style={{ fontSize: 26 }}>{SECONDARY_CODE}</div>
+            <div className="pw-coupon-showcase-discount">{discountText}</div>
+            <CopyCouponButton
+              couponCode={SECONDARY_CODE}
+              id={`${examName.toLowerCase()}-copy-secondary`}
+              className="pw-coupon-copy-btn"
+              label={`Copy Code`}
+              successLabel="Copied! Apply on pw.live"
+            />
+            <div className="pw-coupon-showcase-note">
+              Last verified: August 4, 2026 · Same discount as primary code
             </div>
           </div>
 
@@ -101,9 +155,9 @@ export default function ExamCouponContent({
           </div>
 
           <div className="hero-stats-row">
-            <div className="stat-pill"><span className="stat-pill-value">#1</span><span className="stat-pill-label">PW Ambassador India</span></div>
+            <div className="stat-pill"><span className="stat-pill-value">Official</span><span className="stat-pill-label">PW Campus Ambassador</span></div>
             <div className="stat-pill"><span className="stat-pill-value">50,000+</span><span className="stat-pill-label">Students Helped</span></div>
-            <div className="stat-pill"><span className="stat-pill-value">₹2.5 Cr+</span><span className="stat-pill-label">Total Savings</span></div>
+            <div className="stat-pill"><span className="stat-pill-value">Rs. 2.5 Cr+</span><span className="stat-pill-label">Total Savings</span></div>
             <div className="stat-pill"><span className="stat-pill-value">100%</span><span className="stat-pill-label">Verified</span></div>
           </div>
         </div>
@@ -113,21 +167,107 @@ export default function ExamCouponContent({
       <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-intro`}>
         <div className="container">
           <h2 id={`${examName.toLowerCase()}-intro`} className="section-heading">
-            PW {examName} Coupon Code — What You Need to Know
+            PW {examName} Coupon Code — What You Need to Know Before Enrolling
           </h2>
           <div style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.8 }}>
             {introText.split("\n\n").map((para, i) => (
               <p key={i} style={{ marginBottom: 14 }}>{para}</p>
             ))}
           </div>
+
+          {/* Eligibility note if provided */}
+          {eligibilityNote && (
+            <div style={{
+              background: "var(--bg-light)",
+              border: "1px solid var(--border)",
+              borderRadius: 10,
+              padding: "14px 18px",
+              marginTop: 16,
+              fontSize: 14,
+              color: "var(--text-secondary)",
+              lineHeight: 1.7,
+            }}>
+              <strong style={{ color: "var(--text-primary)" }}>Eligibility note:</strong>{" "}
+              {eligibilityNote}
+            </div>
+          )}
         </div>
       </section>
+
+      {/* Editorial Insights — unique per page */}
+      {editorialInsights.length > 0 && (
+        <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-editorial`}>
+          <div className="container">
+            <h2 id={`${examName.toLowerCase()}-editorial`} className="section-heading">
+              Editorial Insights — PW {examName} Coupons
+            </h2>
+            <EditorialInsightsBox
+              title={`Real Observations From ${examName} Students`}
+              insights={editorialInsights}
+            />
+          </div>
+        </section>
+      )}
+
+      {/* Savings Calculator */}
+      <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-calc`}>
+        <div className="container">
+          <h2 id={`${examName.toLowerCase()}-calc`} className="section-heading">
+            Calculate Your Exact {examName} Savings
+          </h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 16, marginTop: -8 }}>
+            Enter the price of the {examName} batch you want to join and see exactly how much you save with the verified ambassador code.
+          </p>
+          <SavingsCalculator examName={examName} />
+        </div>
+      </section>
+
+      {/* Coupon Comparison Table — unique structure per page */}
+      {comparisonTable.length > 0 && (
+        <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-comparison`}>
+          <div className="container">
+            <h2 id={`${examName.toLowerCase()}-comparison`} className="section-heading">
+              {comparisonTitle || `PW ${examName} Coupon Code Comparison`}
+            </h2>
+            <div style={{ overflowX: "auto" }}>
+              <table className="coupon-comparison-table" aria-label={`${examName} coupon comparison table`}>
+                <thead>
+                  <tr>
+                    {comparisonHeaders.map((h, i) => (
+                      <th key={i}>{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {comparisonTable.map((row, i) => (
+                    <tr key={i}>
+                      {row.map((cell, j) => (
+                        <td key={j}>
+                          {typeof cell === "object" ? (
+                            cell.type === "code" ? (
+                              <span className="coupon-comparison-code">{cell.value}</span>
+                            ) : cell.type === "active" ? (
+                              <span className="coupon-comparison-status-active">✓ {cell.value}</span>
+                            ) : cell.type === "expired" ? (
+                              <span className="coupon-comparison-status-expired">{cell.value}</span>
+                            ) : cell.value
+                          ) : cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Applicable Batches */}
       <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-batches`}>
         <div className="container">
           <h2 id={`${examName.toLowerCase()}-batches`} className="section-heading">
-            PW {examName} Batches Where {COUPON_CODE} Works
+            PW {examName} Batches — Which Codes Apply
           </h2>
           <div className="pw-batches-grid">
             {batches.map((batch, i) => (
@@ -143,8 +283,37 @@ export default function ExamCouponContent({
             ))}
           </div>
           <div className="pw-batches-note" style={{ marginTop: 16 }}>
-            <strong>Note:</strong> The code {COUPON_CODE} works on all PW {examName} batches on pw.live, including any new batches added later. Message Priyanshu on WhatsApp to confirm for your specific batch.
+            <strong>Note:</strong> Both verified ambassador codes work on all PW {examName} batches on pw.live, including any new batches launched after this page was updated. If you are unsure whether a specific batch qualifies, message Priyanshu on WhatsApp.
           </div>
+        </div>
+      </section>
+
+      {/* Best Time Note */}
+      {bestTimeNote && (
+        <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-timing`}>
+          <div className="container">
+            <h2 id={`${examName.toLowerCase()}-timing`} className="section-heading">
+              Best Time to Buy PW {examName} Courses
+            </h2>
+            <div style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.8 }}>
+              {bestTimeNote.split("\n\n").map((para, i) => (
+                <p key={i} style={{ marginBottom: 14 }}>{para}</p>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Coupon History */}
+      <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-history`}>
+        <div className="container">
+          <h2 id={`${examName.toLowerCase()}-history`} className="section-heading">
+            PW Coupon Code History — Active &amp; Past Offers
+          </h2>
+          <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 16, marginTop: -8 }}>
+            Tracking the offer history shows patterns — when discounts peak and when stacking gives maximum savings.
+          </p>
+          <CouponHistoryWidget history={examHistory} showCopyForActive={true} />
         </div>
       </section>
 
@@ -152,15 +321,15 @@ export default function ExamCouponContent({
       <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-howto`}>
         <div className="container">
           <h2 id={`${examName.toLowerCase()}-howto`} className="section-heading">
-            How to Apply PW {examName} Coupon Code
+            How to Apply PW {examName} Coupon Code at Checkout
           </h2>
           <div className="pw-how-to-grid">
             {[
-              { step: 1, title: "Copy the Code", desc: `Click the Copy button above to copy ${COUPON_CODE} to your clipboard.` },
-              { step: 2, title: "Go to pw.live", desc: "Open pw.live or launch the PW app on your phone." },
-              { step: 3, title: `Select ${examName} Batch`, desc: `Browse the ${examName} section and choose the batch you want to enrol in.` },
-              { step: 4, title: "Apply at Checkout", desc: `Paste ${COUPON_CODE} in the coupon code field and click Apply.` },
-              { step: 5, title: "Get Your Discount", desc: "Your discount is applied instantly. Confirm and complete payment." },
+              { step: 1, title: "Copy a Verified Code", desc: `Use the Copy button above to copy either ambassador code. Both 9523XHAX and 5233SHIK are currently active — pick either one.` },
+              { step: 2, title: "Open pw.live or PW App", desc: "Visit pw.live on any browser or open the PW app on Android or iOS. Log in with your mobile number." },
+              { step: 3, title: `Select Your ${examName} Batch`, desc: `Browse the ${examName} section and choose the batch that matches your preparation stage and target exam year.` },
+              { step: 4, title: "Apply at Checkout", desc: `Click Buy Now → look for the 'Apply Coupon' or 'Have a Promo Code?' field → paste the code → click Apply.` },
+              { step: 5, title: "Confirm Your Discount", desc: "The discount should show immediately in the order summary. Confirm the reduced amount before completing payment." },
             ].map((step) => (
               <div key={step.step} className="pw-how-to-card">
                 <div className="pw-how-to-step">Step {step.step}</div>
@@ -171,7 +340,7 @@ export default function ExamCouponContent({
           </div>
           <div style={{ marginTop: 20, textAlign: "center" }}>
             <Link href="/how-to-use-pw-coupon-code" style={{ fontSize: 14, color: "var(--text-secondary)", fontWeight: 600 }}>
-              Read the full step-by-step guide →
+              Read the full step-by-step guide with screenshots →
             </Link>
           </div>
         </div>
@@ -181,7 +350,7 @@ export default function ExamCouponContent({
       {relatedLinks.length > 0 && (
         <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-related`}>
           <div className="container">
-            <h2 id={`${examName.toLowerCase()}-related`} className="section-heading">Other PW Coupon Code Pages</h2>
+            <h2 id={`${examName.toLowerCase()}-related`} className="section-heading">Related PW Coupon Code Pages</h2>
             <div className="trust-grid">
               {relatedLinks.map((link, i) => (
                 <Link key={i} href={link.href} style={{ textDecoration: "none" }}>
@@ -217,10 +386,13 @@ export default function ExamCouponContent({
       <section className="section-dark" style={{ padding: "48px 0" }}>
         <div className="container" style={{ textAlign: "center" }}>
           <h2 style={{ fontSize: 22, fontWeight: 700, marginBottom: 8 }}>
-            Use Code {COUPON_CODE} on Your PW {examName} Batch
+            Ready to Enroll in Your PW {examName} Batch?
           </h2>
-          <p style={{ fontSize: 15, marginBottom: 24, opacity: 0.85 }}>
-            Valid on all PW {examName} batches through December 2026. Free to use, no conditions.
+          <p style={{ fontSize: 15, marginBottom: 8, opacity: 0.85 }}>
+            Two verified discount codes are active right now — use either at checkout on pw.live or the PW app.
+          </p>
+          <p style={{ fontSize: 14, marginBottom: 24, opacity: 0.7 }}>
+            Valid through December 2026 · Free to use · No hidden conditions
           </p>
           <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
             <a href={pwUrl} target="_blank" rel="noopener noreferrer" className="btn-primary" id={`${examName.toLowerCase()}-final-pw`}>

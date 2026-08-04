@@ -3,7 +3,7 @@ import PhysicsWallahCouponCodeContent from "../components/PhysicsWallahCouponCod
 export const metadata = {
   title: "Physics Wallah Coupon Code 2026 – Upto ₹5000 Off on All PW Courses | Priyanshu",
   description:
-    "Get Physics Wallah coupon code 9523XHAX by Priyanshu – India's #1 PW campus ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches. 100% verified, updated monthly.",
+    "Get Physics Wallah coupon code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches. 100% verified, updated monthly.",
   keywords: [
     "Physics Wallah coupon code",
     "Physics Wallah coupon code 2026",
@@ -48,7 +48,7 @@ const jsonLd = {
       url: "https://www.coupondaily.in/physics-wallah-coupon-code",
       name: "Physics Wallah Coupon Code 2026 – Upto ₹5000 Off on All PW Courses",
       description:
-        "Complete guide to Physics Wallah coupon codes by Priyanshu – India's #1 PW campus ambassador. Code 9523XHAX gives up to ₹5000 off on all PW batches.",
+        "Complete guide to Physics Wallah coupon codes by Priyanshu – an Official PW Campus Ambassador. Code 9523XHAX gives up to ₹5000 off on all PW batches.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -79,7 +79,7 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the Physics Wallah coupon code for 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "The Physics Wallah coupon code for 2026 is 9523XHAX by Priyanshu, India's #1 PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live." },
+          acceptedAnswer: { "@type": "Answer", text: "The Physics Wallah coupon code for 2026 is 9523XHAX by Priyanshu, an Official PW Campus Ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live." },
         },
         {
           "@type": "Question",

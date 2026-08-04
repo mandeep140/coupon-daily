@@ -5,13 +5,13 @@ import data from "../../public/data/coupons.json";
 const { ambassador } = data;
 
 export const metadata = {
-  title: "About Priyanshu Shekhar – India's #1 PW Campus Ambassador | IIT Patna",
+  title: "About Priyanshu Shekhar – an Official PW Campus Ambassador | IIT Patna",
   description:
-    "Meet Priyanshu Shekhar, India's #1 PW Campus Ambassador and proud student of IIT Patna. Helping 50,000+ students save on PW courses with verified coupon codes. Read his story, achievements, and mission.",
+    "Meet Priyanshu Shekhar, an Official PW Campus Ambassador and proud student of IIT Patna. Helping 50,000+ students save on PW courses with verified coupon codes. Read his story, achievements, and mission.",
   keywords: [
     "Priyanshu Shekhar PW Ambassador",
     "PW campus ambassador IIT Patna",
-    "India number 1 PW ambassador",
+    "Official PW ambassador",
     "Priyanshu Physics Wallah",
     "Priyanshu IIT Patna",
     "PW campus ambassador story",
@@ -23,16 +23,16 @@ export const metadata = {
   },
   openGraph: {
     type: "profile",
-    title: "About Priyanshu Shekhar – India's #1 PW Campus Ambassador | IIT Patna",
+    title: "About Priyanshu Shekhar – an Official PW Campus Ambassador | IIT Patna",
     description:
-      "Meet Priyanshu Shekhar, India's #1 PW Campus Ambassador & IIT Patna student. Helped 50,000+ students save ₹2.5 Cr+ on PW courses. Read his story and mission.",
+      "Meet Priyanshu Shekhar, an Official PW Campus Ambassador & IIT Patna student. Helped 50,000+ students save ₹2.5 Cr+ on PW courses. Read his story and mission.",
     url: "https://www.coupondaily.in/about",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Priyanshu Shekhar – India's #1 PW Campus Ambassador, IIT Patna",
+        alt: "Priyanshu Shekhar – an Official PW Campus Ambassador, IIT Patna",
       },
     ],
   },
@@ -45,8 +45,8 @@ const jsonLd = {
       "@type": "ProfilePage",
       "@id": "https://www.coupondaily.in/about#profilepage",
       url: "https://www.coupondaily.in/about",
-      name: "About Priyanshu Shekhar – India's #1 PW Campus Ambassador, IIT Patna",
-      description: "Official profile of Priyanshu Shekhar, India's #1 PW Campus Ambassador from IIT Patna. Helping 50,000+ students save on Physics Wallah courses.",
+      name: "About Priyanshu Shekhar – an Official PW Campus Ambassador, IIT Patna",
+      description: "Official profile of Priyanshu Shekhar, an Official PW Campus Ambassador from IIT Patna. Helping 50,000+ students save on Physics Wallah courses.",
       mainEntity: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
@@ -59,7 +59,7 @@ const jsonLd = {
       name: "Priyanshu Shekhar",
       givenName: "Priyanshu",
       familyName: "Shekhar",
-      jobTitle: "PW Campus Ambassador – India's #1 Ranked",
+      jobTitle: "PW Campus Ambassador – an Official Ranked",
       description: ambassador.bio,
       url: "https://www.coupondaily.in/about",
       image: {
@@ -100,7 +100,7 @@ const jsonLd = {
         "IIT Patna",
         "Physics Wallah Batches",
       ],
-      award: "#1 PW Campus Ambassador in India – officially ranked by Physics Wallah",
+      award: "Official PW Campus Ambassador in India – officially ranked by Physics Wallah",
       nationality: "Indian",
     },
     {
@@ -127,7 +127,7 @@ const jsonLd = {
 const galleryPhotos = [
   { src: "/photos/1.png", alt: "Priyanshu Shekhar at PW Campus Ambassador Event" },
   { src: "/photos/2.png", alt: "Priyanshu with PW students at IIT Patna" },
-  { src: "/photos/3.png", alt: "Priyanshu Shekhar – #1 PW Campus Ambassador India" },
+  { src: "/photos/3.png", alt: "Priyanshu Shekhar – Official PW Campus Ambassador India" },
   { src: "/photos/4.png", alt: "Priyanshu at Physics Wallah student interaction" },
   { src: "/photos/5.png", alt: "Priyanshu Shekhar guiding students on PW courses" },
   { src: "/photos/6.png", alt: "Priyanshu at PW Ambassador recognition ceremony" },
@@ -154,7 +154,7 @@ export default function AboutPage() {
 
         <section style={{ padding: "32px 0 0" }}>
           <div className="container">
-            <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 24 }}>About Priyanshu Shekhar – India&apos;s #1 PW Campus Ambassador</h1>
+            <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 24 }}>About Priyanshu Shekhar – India&apos;s Official PW Campus Ambassador</h1>
 
             <div className="about-profile-card">
               <div className="about-avatar-wrap">
@@ -226,7 +226,7 @@ export default function AboutPage() {
             <h2 style={{ fontSize: 20, fontWeight: 700, marginBottom: 16 }}>Achievements &amp; Recognition</h2>
             <div style={{ display: "flex", flexDirection: "column", marginBottom: 0 }}>
               {[
-                "#1 Rank in PW Campus Ambassador Program",
+                "Official Rank in PW Campus Ambassador Program",
                 "Student of IIT Patna",
                 "Helped 50,000+ students across India",
                 "₹2.5 Cr+ total savings for students",

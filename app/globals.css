@@ -2653,3 +2653,654 @@ h6 {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ================================================================
+   FRESHNESS BAR
+   ================================================================ */
+.freshness-bar {
+  background: var(--bg-light);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 20px;
+  margin-bottom: 24px;
+  overflow-x: auto;
+}
+
+.freshness-bar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  align-items: flex-start;
+}
+
+.freshness-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 140px;
+}
+
+.freshness-icon {
+  font-size: 16px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.freshness-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.freshness-value {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.freshness-divider {
+  width: 1px;
+  height: 36px;
+  background: var(--border);
+  flex-shrink: 0;
+  align-self: center;
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .freshness-divider {
+    display: block;
+  }
+}
+
+.freshness-verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--success);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 20px;
+  margin-right: 4px;
+}
+
+.freshness-verified-badge::before {
+  content: "●";
+  font-size: 7px;
+  animation: pulse-dot 1.5s infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+/* ================================================================
+   COUPON HISTORY WIDGET
+   ================================================================ */
+.coupon-history-widget {
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.coupon-history-section {
+  padding: 18px 20px;
+}
+
+.coupon-history-section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 14px;
+}
+
+.coupon-history-active-title { color: var(--success); }
+.coupon-history-expired-title { color: var(--text-secondary); }
+
+.coupon-history-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.coupon-history-dot-active {
+  background: var(--success);
+  animation: pulse-dot 1.5s infinite;
+}
+
+.coupon-history-dot-expired { background: var(--text-muted); }
+
+.coupon-history-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.coupon-history-row-active {
+  background: var(--success-light);
+  border: 1px solid #bbf7d0;
+}
+
+.coupon-history-row-left { flex: 1; }
+
+.coupon-history-period {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.coupon-history-code-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+}
+
+.coupon-history-code {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 15px;
+  font-weight: 800;
+  background: #fff;
+  border: 1px solid #bbf7d0;
+  padding: 2px 10px;
+  border-radius: 6px;
+  color: var(--text-primary);
+  letter-spacing: 0.05em;
+}
+
+.coupon-history-discount {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--success);
+}
+
+.coupon-history-notes {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.coupon-history-copy-btn {
+  flex-shrink: 0;
+  font-size: 12px !important;
+  padding: 6px 14px !important;
+  min-height: unset !important;
+}
+
+/* Timeline for expired */
+.coupon-history-timeline {
+  position: relative;
+  padding-left: 20px;
+}
+
+.coupon-history-timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border);
+}
+
+.coupon-history-timeline-row {
+  position: relative;
+  display: flex;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.coupon-history-timeline-marker {
+  position: absolute;
+  left: -17px;
+  top: 4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--border-dark);
+  border: 2px solid var(--bg-white);
+  flex-shrink: 0;
+}
+
+.coupon-history-timeline-content { flex: 1; }
+
+.coupon-history-timeline-period {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.coupon-history-timeline-detail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 2px;
+}
+
+.coupon-history-expired-code {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.coupon-history-expired-discount {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.coupon-history-expired-badge {
+  font-size: 10px;
+  font-weight: 700;
+  background: var(--bg-light);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  padding: 1px 7px;
+  border-radius: 20px;
+}
+
+.coupon-history-timeline-notes {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.coupon-history-footer {
+  background: var(--pw-yellow-light);
+  border-top: 1px solid var(--border);
+  padding: 12px 20px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* ================================================================
+   EDITORIAL INSIGHTS BOX
+   ================================================================ */
+.editorial-box {
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--pw-yellow);
+  border-radius: 0 12px 12px 0;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.editorial-box-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: var(--pw-yellow-light);
+  border-bottom: 1px solid #fde68a;
+}
+
+.editorial-box-icon { font-size: 18px; }
+
+.editorial-box-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.editorial-box-body {
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.editorial-insight-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.editorial-insight-icon {
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.editorial-insight-content { flex: 1; }
+
+.editorial-insight-heading {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+}
+
+.editorial-insight-body {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* ================================================================
+   SAVINGS CALCULATOR
+   ================================================================ */
+.savings-calc {
+  background: var(--bg-white);
+  border: 2px solid var(--pw-yellow);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.savings-calc-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 20px;
+  background: var(--pw-yellow-light);
+  border-bottom: 1px solid #fde68a;
+}
+
+.savings-calc-icon { font-size: 24px; flex-shrink: 0; }
+
+.savings-calc-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.savings-calc-subtitle {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.savings-calc-body {
+  padding: 20px;
+}
+
+.savings-calc-field { display: flex; flex-direction: column; }
+
+.savings-calc-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.savings-calc-input-wrap {
+  display: flex;
+  align-items: center;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+
+.savings-calc-input-wrap:focus-within {
+  border-color: var(--pw-yellow);
+}
+
+.savings-calc-prefix {
+  padding: 10px 12px;
+  background: var(--bg-light);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text-secondary);
+  border-right: 1px solid var(--border);
+}
+
+.savings-calc-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  background: transparent;
+  width: 100%;
+}
+
+.savings-calc-toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.savings-calc-checkbox {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--pw-yellow);
+  cursor: pointer;
+}
+
+.savings-calc-sale-wrap { margin-top: 10px; }
+
+.savings-calc-range {
+  width: 100%;
+  margin-top: 6px;
+  accent-color: var(--pw-yellow);
+}
+
+.savings-calc-range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.savings-calc-result {
+  margin-top: 20px;
+  background: var(--bg-light);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.savings-calc-result-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.savings-calc-result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+  gap: 8px;
+}
+
+.savings-calc-result-row:last-child { border-bottom: none; }
+
+.savings-calc-result-final {
+  background: #fff;
+  font-weight: 700;
+}
+
+.savings-calc-result-total {
+  background: var(--success-light);
+}
+
+.savings-calc-original { color: var(--text-secondary); }
+.savings-calc-saving { color: var(--success); font-weight: 700; }
+
+.savings-calc-final-price {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.savings-calc-total-saving {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--success);
+}
+
+.savings-calc-tier-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  background: var(--pw-yellow-light);
+  color: var(--text-secondary);
+  padding: 1px 7px;
+  border-radius: 20px;
+  margin-left: 8px;
+  border: 1px solid var(--pw-yellow);
+}
+
+.savings-calc-codes-note {
+  padding: 10px 16px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  background: #fff;
+  border-top: 1px solid var(--border);
+}
+
+.savings-calc-placeholder {
+  margin-top: 16px;
+  padding: 16px;
+  background: var(--bg-light);
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  font-size: 13px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.savings-calc-footer {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--bg-light);
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* ================================================================
+   COUPON COMPARISON TABLE (for exam pages)
+   ================================================================ */
+.coupon-comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.coupon-comparison-table th {
+  padding: 10px 14px;
+  text-align: left;
+  font-weight: 700;
+  color: var(--text-primary);
+  background: var(--pw-yellow-light);
+  border-bottom: 2px solid var(--pw-yellow);
+}
+
+.coupon-comparison-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+  vertical-align: top;
+}
+
+.coupon-comparison-table tr:last-child td { border-bottom: none; }
+
+.coupon-comparison-table tr:nth-child(even) td {
+  background: var(--bg-light);
+}
+
+.coupon-comparison-code {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 800;
+  color: var(--text-primary);
+  font-size: 13px;
+  letter-spacing: 0.05em;
+}
+
+.coupon-comparison-status-active {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--success-light);
+  color: var(--success);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  border: 1px solid #bbf7d0;
+}
+
+.coupon-comparison-status-expired {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--bg-light);
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+}
+
+/* ================================================================
+   EXAM PAGE — Eligibility Matrix Table
+   ================================================================ */
+.eligibility-matrix {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.eligibility-matrix th {
+  padding: 9px 12px;
+  text-align: left;
+  font-weight: 700;
+  color: var(--text-primary);
+  background: var(--bg-light);
+  border-bottom: 2px solid var(--border);
+}
+
+.eligibility-matrix td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.eligibility-matrix tr:last-child td { border-bottom: none; }
+
+.eligibility-check { color: var(--success); font-weight: 700; }
+.eligibility-cross { color: #dc2626; font-weight: 700; }
+.eligibility-partial { color: #d97706; font-weight: 700; }

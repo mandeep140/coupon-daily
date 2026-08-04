@@ -4,11 +4,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const NAV_ITEMS = [
-  { href: "/", label: "Home", icon: "⌂" },
-  { href: "/pw-coupon-code", label: "Coupon", icon: "%" },
-  { href: "/coupons", label: "Coupons", icon: "✂" },
-  { href: "/blog", label: "Blog", icon: "✎" },
-  { href: "/about", label: "About", icon: "●" },
+  { href: "/", label: "Home" },
+  { href: "/pw-coupon-code", label: "Coupon" },
+  { href: "/coupons", label: "Coupons" },
+  { href: "/blog", label: "Blog" },
+  { href: "/about", label: "About" },
 ];
 
 export default function MobileNav() {
@@ -31,7 +31,6 @@ export default function MobileNav() {
               aria-current={isActive ? "page" : undefined}
               style={{ textDecoration: "none" }}
             >
-              <span className="mobile-nav-icon">{item.icon}</span>
               {item.label}
               <span className="mobile-nav-dot" />
             </Link>

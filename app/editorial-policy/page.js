@@ -10,7 +10,7 @@ export const metadata = {
   openGraph: {
     title: "Editorial Policy – How We Verify PW Coupon Codes | CouponDaily",
     description:
-      "How CouponDaily verifies every PW coupon code. Editorial standards, verification process, and update policy from India's #1 PW Campus Ambassador.",
+      "How CouponDaily verifies every PW coupon code. Editorial standards, verification process, and update policy from an Official PW Campus Ambassador.",
     url: "https://www.coupondaily.in/editorial-policy",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "CouponDaily Editorial Policy" }],
   },
@@ -44,7 +44,7 @@ export default function EditorialPolicyPage() {
               Last updated: {lastUpdated}
             </p>
             <p style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.7 }}>
-              CouponDaily is operated by Priyanshu Shekhar, India&apos;s #1 PW Campus Ambassador from IIT Patna.
+              CouponDaily is operated by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador from IIT Patna.
               Every coupon code, batch recommendation, and piece of content on this website is produced
               according to the standards described below.
             </p>
@@ -58,7 +58,7 @@ export default function EditorialPolicyPage() {
                 Who We Are
               </h2>
               <p style={{ marginBottom: 12 }}>
-                CouponDaily is run by <strong>Priyanshu Shekhar</strong>, a student at IIT Patna and the #1 ranked PW Campus Ambassador in India, as officially recognized by Physics Wallah. Priyanshu participates directly in the PW Campus Ambassador program, which means he receives coupon codes and information directly from Physics Wallah — not from third-party sources.
+                CouponDaily is run by <strong>Priyanshu Shekhar</strong>, a student at IIT Patna and the officially ranked PW Campus Ambassador in India, as officially recognized by Physics Wallah. Priyanshu participates directly in the PW Campus Ambassador program, which means he receives coupon codes and information directly from Physics Wallah — not from third-party sources.
               </p>
               <p>
                 This direct relationship with PW gives CouponDaily a level of accuracy that random coupon aggregator websites cannot match. Every code published here comes from the same program that Priyanshu is officially part of.

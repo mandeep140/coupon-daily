@@ -6,7 +6,7 @@ const { ambassador } = data;
 export const metadata = {
   title: "How to Use PW Coupon Code on pw.live – Step by Step Guide | Priyanshu",
   description:
-    "Complete step-by-step guide on how to use PW coupon code 9523XHAX on pw.live. How to apply PW coupon code on app, troubleshoot errors, and save up to ₹5000. By Priyanshu – India's #1 PW campus ambassador.",
+    "Complete step-by-step guide on how to use PW coupon code 9523XHAX on pw.live. How to apply PW coupon code on app, troubleshoot errors, and save up to ₹5000. By Priyanshu – an Official PW Campus Ambassador.",
   keywords: [
     "how to use PW coupon code",
     "how to apply PW coupon code",
@@ -28,7 +28,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "How to Use PW Coupon Code – Step by Step Guide",
     description:
-      "Learn exactly how to apply PW coupon code 9523XHAX on pw.live and the PW app. Includes troubleshooting for common errors. By Priyanshu – India's #1 PW campus ambassador.",
+      "Learn exactly how to apply PW coupon code 9523XHAX on pw.live and the PW app. Includes troubleshooting for common errors. By Priyanshu – an Official PW Campus Ambassador.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – How to Use PW Coupon Code" }],
   },
 };
@@ -162,7 +162,7 @@ export default function HowToUsePWCouponCodePage() {
               </div>
               <h1 className="hero-h1">How to Use PW Coupon Code on pw.live</h1>
               <p className="hero-subtext">
-                A complete step-by-step guide to applying PW coupon code <strong>9523XHAX</strong> on pw.live and the Physics Wallah app — by Priyanshu, India&apos;s #1 PW campus ambassador from IIT Patna.
+                A complete step-by-step guide to applying PW coupon code <strong>9523XHAX</strong> on pw.live and the Physics Wallah app — by Priyanshu, India&apos;s Official PW Campus Ambassador from IIT Patna.
               </p>
               <p style={{ fontSize: 13, color: "var(--text-muted)", marginTop: 8 }}>
                 Last updated: {new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" })} · Takes 2 minutes

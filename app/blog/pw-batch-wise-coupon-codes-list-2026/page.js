@@ -42,7 +42,7 @@ const articleJsonLd = {
         "@type": "Person",
         name: "Priyanshu Shekhar",
         url: "https://www.coupondaily.in/about",
-        jobTitle: "India's #1 PW Campus Ambassador",
+        jobTitle: "an Official PW Campus Ambassador",
         affiliation: {
           "@type": "Organization",
           name: "Physics Wallah",

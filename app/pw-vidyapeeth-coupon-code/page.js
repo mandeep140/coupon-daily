@@ -3,7 +3,7 @@ import ExamCouponContent from "../components/ExamCouponContent";
 export const metadata = {
   title: "PW Vidyapeeth Coupon Code 2026 – Physics Wallah Offline Center Discount | Priyanshu",
   description:
-    "Get PW Vidyapeeth coupon code 9523XHAX by Priyanshu – India's #1 PW campus ambassador. Save maximum on Physics Wallah offline center admissions. 100% verified.",
+    "Get PW Vidyapeeth coupon code 9523XHAX by Priyanshu – an Official PW Campus Ambassador. Save maximum on Physics Wallah offline center admissions. 100% verified.",
   keywords: [
     "PW Vidyapeeth coupon code",
     "pw vidyapeeth coupon code 2026",
@@ -63,7 +63,7 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the PW Vidyapeeth coupon code for 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "The PW Vidyapeeth coupon code for 2026 is 9523XHAX by Priyanshu, India's #1 PW campus ambassador. It gives you a great discount on Physics Wallah offline center admissions." },
+          acceptedAnswer: { "@type": "Answer", text: "The PW Vidyapeeth coupon code for 2026 is 9523XHAX by Priyanshu, an Official PW Campus Ambassador. It gives you a great discount on Physics Wallah offline center admissions." },
         },
         {
           "@type": "Question",
@@ -79,7 +79,7 @@ const VIDYAPEETH_PAGE_DATA = {
   examName: "Vidyapeeth",
   h1: "PW Vidyapeeth Coupon Code 2026 – Discount on Physics Wallah Offline Centers",
   subtitle:
-    "Use PW Vidyapeeth coupon code 9523XHAX by Priyanshu – India's #1 PW campus ambassador from IIT Patna – and save maximum on Physics Wallah Vidyapeeth (offline) and Vidyapeeth Pathshala (hybrid) center admissions.",
+    "Use PW Vidyapeeth coupon code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna – and save maximum on Physics Wallah Vidyapeeth (offline) and Vidyapeeth Pathshala (hybrid) center admissions.",
   heroBadge: "Offline Centers",
   pwUrl: "https://pw.live/vidyapeeth-centers",
   discountText: "Maximum Discount on PW Vidyapeeth Admissions",

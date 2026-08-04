@@ -181,24 +181,40 @@ function CouponHero() {
             on All PW Courses
           </h1>
 
-          <div className="pw-coupon-showcase">
-            <div className="pw-coupon-showcase-label">Your PW Coupon Code</div>
+          <div className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 16px" }}>
+            <div className="pw-coupon-showcase-label">Primary Verified Ambassador Code</div>
             <div className="pw-coupon-showcase-code">{COUPON_CODE}</div>
-            <div className="pw-coupon-showcase-discount">Upto Rs. 5000 OFF on All PW Courses</div>
+            <div className="pw-coupon-showcase-discount">Upto Rs. 5000 OFF</div>
             <CopyCouponButton
               couponCode={COUPON_CODE}
-              id="hero-copy-coupon-btn"
+              id="hero-copy-coupon-btn-primary"
               className="pw-coupon-copy-btn"
-              label="Copy Coupon Code"
+              label="Copy Code"
               successLabel="Copied! Apply on pw.live"
             />
             <div className="pw-coupon-showcase-note">
-              Works on all PW batches including JEE, NEET, GATE, UPSC, SSC and more
+              Last verified: August 4, 2026
+            </div>
+          </div>
+
+          <div className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 24px", borderColor: "var(--border)", background: "var(--bg-light)" }}>
+            <div className="pw-coupon-showcase-label">Secondary Verified Code</div>
+            <div className="pw-coupon-showcase-code" style={{ fontSize: 26 }}>5233SHIK</div>
+            <div className="pw-coupon-showcase-discount">Upto Rs. 5000 OFF</div>
+            <CopyCouponButton
+              couponCode="5233SHIK"
+              id="hero-copy-coupon-btn-secondary"
+              className="pw-coupon-copy-btn"
+              label="Copy Code"
+              successLabel="Copied! Apply on pw.live"
+            />
+            <div className="pw-coupon-showcase-note">
+              Last verified: August 4, 2026 · Same discount as primary code
             </div>
           </div>
 
           <p className="pw-blog-subtext">
-            Use coupon code <strong>9523XHAX</strong> by Priyanshu, India&apos;s number one PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. One code. All courses.
+            Use verified coupon codes by Priyanshu, an official PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. Both codes are universally active on all courses.
           </p>
 
           <div className="pw-blog-cta-row">
@@ -232,8 +248,8 @@ function CouponHero() {
               <span className="pw-blog-stat-label">Total Savings</span>
             </div>
             <div className="pw-blog-stat">
-              <span className="pw-blog-stat-value">#1</span>
-              <span className="pw-blog-stat-label">PW Ambassador India</span>
+              <span className="pw-blog-stat-value">Official</span>
+              <span className="pw-blog-stat-label">PW Ambassador</span>
             </div>
             <div className="pw-blog-stat">
               <span className="pw-blog-stat-value">Rs. 5000</span>
@@ -290,7 +306,7 @@ export default function PWCouponCodeContent() {
           <ul style={{ listStyleType: "disc", paddingLeft: "24px", marginBottom: "20px" }}>
             <li style={{ marginBottom: "8px" }}><strong>Universal Application:</strong> This single PW discount code works across all categories, including Vidyapeeth, Pathshala, and purely online batches on the PW App.</li>
             <li style={{ marginBottom: "8px" }}><strong>Maximum Savings:</strong> Get up to ₹5000 off instantly. The discount scales with the price of the batch, ensuring you get the best possible deal.</li>
-            <li style={{ marginBottom: "8px" }}><strong>100% Genuine:</strong> Distributed by Priyanshu, India's #1 PW Campus Ambassador from IIT Patna.</li>
+            <li style={{ marginBottom: "8px" }}><strong>100% Genuine:</strong> Distributed by Priyanshu, an Official PW Campus Ambassador from IIT Patna.</li>
           </ul>
 
           <h3 style={{ fontSize: "22px", fontWeight: "600", color: "#1e293b", marginTop: "30px", marginBottom: "16px" }}>
@@ -412,7 +428,7 @@ export default function PWCouponCodeContent() {
                   Priyanshu Shekhar is India&apos;s top-ranked campus ambassador for Physics Wallah. He was appointed directly by PW and has helped over 50,000 students across India save money on PW courses using his verified coupon codes. Being a student at IIT Patna, he understands what students need and helps them make the right decisions about course selection and enrollment.
                 </p>
                 <div className="pw-ambassador-blog-stats">
-                  <div className="pw-amb-stat"><span>#1</span><small>PW Ambassador in India</small></div>
+                  <div className="pw-amb-stat"><span>Official</span><small>PW Ambassador</small></div>
                   <div className="pw-amb-stat"><span>50K+</span><small>Students Helped</small></div>
                   <div className="pw-amb-stat"><span>Rs. 2.5Cr+</span><small>Total Savings</small></div>
                 </div>

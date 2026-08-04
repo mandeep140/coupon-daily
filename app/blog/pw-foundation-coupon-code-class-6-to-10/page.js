@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "PW Foundation Coupon Code 2026 – Discount for Class 6, 7, 8, 9 & 10 Batches",
   description:
-    "Get PW Foundation coupon code 9523XHAX for Class 6–10 batches. Save ₹150–₹500 on Physics Wallah school Foundation courses for CBSE, ICSE, and State Board students. Verified by Priyanshu, India's #1 PW Campus Ambassador.",
+    "Get PW Foundation coupon code 9523XHAX for Class 6–10 batches. Save ₹150–₹500 on Physics Wallah school Foundation courses for CBSE, ICSE, and State Board students. Verified by Priyanshu, an Official PW Campus Ambassador.",
   keywords: [
     "PW Foundation coupon code",
     "PW class 9 coupon code",
@@ -44,7 +44,7 @@ const articleJsonLd = {
         "@type": "Person",
         name: "Priyanshu Shekhar",
         url: "https://www.coupondaily.in/about",
-        jobTitle: "India's #1 PW Campus Ambassador",
+        jobTitle: "an Official PW Campus Ambassador",
         affiliation: {
           "@type": "Organization",
           name: "Physics Wallah",
@@ -194,7 +194,7 @@ export default function PWFoundationCouponPage() {
               Since Foundation batch purchases are usually made by parents on behalf of their children, I want to address a few common questions I get from parents:
             </p>
             <ul>
-              <li><strong>&quot;Is this coupon code legitimate?&quot;</strong> — Yes. I am an officially appointed PW Campus Ambassador, ranked #1 in India by Physics Wallah itself. The code 9523XHAX is directly issued through PW&apos;s official ambassador program. It is not a hack, a trick, or a third-party workaround.</li>
+              <li><strong>&quot;Is this coupon code legitimate?&quot;</strong> — Yes. I am an officially appointed PW Campus Ambassador, ranked Official in India by Physics Wallah itself. The code 9523XHAX is directly issued through PW&apos;s official ambassador program. It is not a hack, a trick, or a third-party workaround.</li>
               <li><strong>&quot;Will the course quality be the same with a discount?&quot;</strong> — Absolutely. The coupon code only reduces the price. The course content, live class access, recorded lectures, practice problems, and doubt support are all identical regardless of whether you used a code or paid full price.</li>
               <li><strong>&quot;Can I use this for multiple children?&quot;</strong> — Yes. You can use the code 9523XHAX on separate purchases for different children. Each purchase gets its own discount. There is no limit on the number of times the code can be used across different accounts.</li>
               <li><strong>&quot;What if my child needs help choosing the right batch?&quot;</strong> — Message me on WhatsApp. I help parents and students select the appropriate Foundation batch based on the child&apos;s class, board, and preparation goals. This guidance is free.</li>
@@ -224,7 +224,7 @@ export default function PWFoundationCouponPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, India&apos;s #1 PW Campus Ambassador, IIT Patna
+                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>
