@@ -50,8 +50,8 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-ssc-coupon-code#coupon-primary",
-      name: "PW SSC Coupon Code 9523XHAX – Discount on SSC Wallah Batches",
-      discountCode: "9523XHAX",
+      name: "PW SSC Coupon Code 1662SALE – Discount on SSC Wallah Batches",
+      discountCode: "1662SALE",
       url: "https://www.coupondaily.in/pw-ssc-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -128,7 +128,7 @@ export default function PWSscCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["9523XHAX","5233SHIK"]}
+        codes={["1662SALE", "5233SHIK"]}
         examName="SSC"
         h1="PW SSC Coupon Code 2026 – Discount on SSC Wallah CGL, CHSL, CPO & More"
         subtitle="Two verified PW SSC coupon codes are active for August 2026. Apply either at checkout on pw.live to save ₹150–₹300 on SSC Wallah batches for CGL, CHSL, CPO, MTS, GD Constable and SSC Super Batch programs."
@@ -177,7 +177,7 @@ The SSC CGL Super Batch is particularly well-timed to enroll in August because i
           },
           {
             q: "Is the coupon code the same for SSC GD and SSC CGL?",
-            a: "Yes. These verified codes (2402GZHZ and 9523XHAX) work on all SSC exam batches without restriction. The same code works for CGL, CHSL, CPO, MTS, GD, and JE — you do not need exam-specific codes.",
+            a: "Yes. These verified codes (2402GZHZ and 1662SALE) work on all SSC exam batches without restriction. The same code works for CGL, CHSL, CPO, MTS, GD, and JE — you do not need exam-specific codes.",
           },
         ]}
         relatedLinks={[

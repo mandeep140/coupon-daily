@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata = {
   title: "PW Coupon Code 2026 – Upto ₹5000 Discount on All Courses | Priyanshu",
   description:
-    "Get PW coupon code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Upto ₹5000 discount on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified universal coupon code.",
+    "Get PW coupon code 1662SALE by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Upto ₹5000 discount on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches. 100% verified universal coupon code.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: {
     canonical: "https://www.coupondaily.in/pw-coupon-code",
@@ -74,7 +74,7 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/pw-coupon-code#coupon",
       name: "PW Coupon Code 2402GZHZ – Upto ₹5000 OFF on All PW Courses",
       description:
-        "Universal PW coupon code 9523XHAX by Priyanshu Shekhar, an Official PW Campus Ambassador. Get up to ₹5000 discount on all Physics Wallah online batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
+        "Universal PW coupon code 1662SALE by Priyanshu Shekhar, an Official PW Campus Ambassador. Get up to ₹5000 discount on all Physics Wallah online batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
       discountCode: "0031DIDI",
       url: "https://www.coupondaily.in/pw-coupon-code",
       validThrough: "2026-12-31",
@@ -134,7 +134,7 @@ const jsonLd = {
           name: "What is the PW coupon code for 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The PW coupon code for 2026 is 9523XHAX by Priyanshu, who is India's number one PW campus ambassador. It gives upto ₹5000 off on all PW courses and batches on pw.live.",
+            text: "The PW coupon code for 2026 is 1662SALE by Priyanshu, who is India's number one PW campus ambassador. It gives upto ₹5000 off on all PW courses and batches on pw.live.",
           },
         },
         {
@@ -182,7 +182,7 @@ const jsonLd = {
           name: "What if my PW coupon code is not working?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "If the code 9523XHAX is not applying, message Priyanshu directly on WhatsApp. He will help you troubleshoot and confirm the latest working code for your specific batch.",
+            text: "If the code 1662SALE is not applying, message Priyanshu directly on WhatsApp. He will help you troubleshoot and confirm the latest working code for your specific batch.",
           },
         },
         {
@@ -190,7 +190,7 @@ const jsonLd = {
           name: "Can I get a PW coupon code for JEE and NEET both?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. The code 9523XHAX works on both JEE batches (Lakshya JEE, Arjuna JEE) and NEET batches (Lakshya NEET, Arjuna NEET). The same universal code applies to all exam categories.",
+            text: "Yes. The code 1662SALE works on both JEE batches (Lakshya JEE, Arjuna JEE) and NEET batches (Lakshya NEET, Arjuna NEET). The same universal code applies to all exam categories.",
           },
         },
       ],

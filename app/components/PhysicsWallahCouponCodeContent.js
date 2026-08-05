@@ -9,7 +9,7 @@ const COUPON_CODE = "2402GZHZ";
 const FAQS = [
   {
     q: "What is the Physics Wallah coupon code for 2026?",
-    a: "The Physics Wallah coupon code for 2026 is 9523XHAX, shared by Priyanshu Shekhar — an officially ranked PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live.",
+    a: "The Physics Wallah coupon code for 2026 is 1662SALE, shared by Priyanshu Shekhar — an officially ranked PW campus ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live.",
   },
   {
     q: "Does the Physics Wallah coupon code work on all courses?",
@@ -33,7 +33,7 @@ const FAQS = [
   },
   {
     q: "Is Priyanshu an official Physics Wallah ambassador?",
-    a: "Yes. Priyanshu Shekhar is an officially appointed Physics Wallah campus ambassador and an officially ranked ambassador. His code 9523XHAX is part of PW's official campus ambassador program.",
+    a: "Yes. Priyanshu Shekhar is an officially appointed Physics Wallah campus ambassador and an officially ranked ambassador. His code 1662SALE is part of PW's official campus ambassador program.",
   },
 ];
 
@@ -68,7 +68,7 @@ export default function PhysicsWallahCouponCodeContent() {
               Physics Wallah Coupon Code 2026 — Get Upto ₹5000 Off on All PW Courses
             </h1>
             <p className="hero-subtext">
-              The most trusted Physics Wallah coupon code is <strong>9523XHAX</strong> — shared by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador from IIT Patna. Valid for JEE, NEET, GATE, UPSC, SSC, Foundation, Skill and every other batch on pw.live. Updated: {new Date().toLocaleDateString("en-IN", { month: "long", year: "numeric" })}.
+              The most trusted Physics Wallah coupon code is <strong>1662SALE</strong> — shared by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador from IIT Patna. Valid for JEE, NEET, GATE, UPSC, SSC, Foundation, Skill and every other batch on pw.live. Updated: {new Date().toLocaleDateString("en-IN", { month: "long", year: "numeric" })}.
             </p>
           </div>
 

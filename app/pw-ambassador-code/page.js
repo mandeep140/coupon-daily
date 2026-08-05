@@ -3,7 +3,7 @@ import PWAmbassadorCodeContent from "../components/PWAmbassadorCodeContent";
 export const metadata = {
   title: "PW Ambassador Code 2026 – Official PW Campus Ambassador Code | Priyanshu",
   description:
-    "Get the official PW ambassador code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹500 on all Physics Wallah courses. 100% verified, works on all batches.",
+    "Get the official PW ambassador code 1662SALE by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹500 on all Physics Wallah courses. 100% verified, works on all batches.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: {
     canonical: "https://www.coupondaily.in/pw-ambassador-code",
@@ -65,7 +65,7 @@ const jsonLd = {
       name: "PW Ambassador Code 2402GZHZ – Official Campus Ambassador Code",
       description:
         "Official PW campus ambassador code by Priyanshu Shekhar, an Official PW Campus Ambassador. Gives ₹150 to ₹500 off on all Physics Wallah courses on pw.live.",
-      discountCode: "9523XHAX",
+      discountCode: "1662SALE",
       url: "https://www.coupondaily.in/pw-ambassador-code",
       validThrough: "2026-12-31",
       offeredBy: {

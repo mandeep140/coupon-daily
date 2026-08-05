@@ -25,7 +25,7 @@
   },
   "couponCodes": {
     "primary": {
-      "code": "9523XHAX",
+      "code": "1662SALE",
       "label": "Primary Ambassador Code",
       "source": "Official PW Campus Ambassador Program",
       "issuedBy": "Priyanshu Shekhar",
@@ -60,7 +60,7 @@
   "couponHistory": [
     {
       "period": "August 2026",
-      "code": "9523XHAX",
+      "code": "1662SALE",
       "discount": "₹150–₹500 OFF",
       "status": "Active",
       "notes": "Active across all PW batches. Independence Day Sale expected August 15 — stacking eligible."
@@ -81,42 +81,42 @@
     },
     {
       "period": "July 2026 (GATE)",
-      "code": "9523XHAX",
+      "code": "1662SALE",
       "discount": "₹400 OFF on GATE batches",
       "status": "Expired (sale-stacked)",
       "notes": "During Guru Purnima Sale, stacking ambassador code gave ₹400 additional off on GATE Parakram batches."
     },
     {
       "period": "July 2026 (UPSC)",
-      "code": "9523XHAX",
+      "code": "1662SALE",
       "discount": "₹500 OFF on UPSC batches",
       "status": "Expired (sale-stacked)",
       "notes": "UPSC OnlyIAS batches saw ₹500 off during Guru Purnima Sale when stacked with ambassador code."
     },
     {
       "period": "May 2026 (Vishwas Diwas Anniversary Sale)",
-      "code": "9523XHAX",
+      "code": "1662SALE",
       "discount": "₹300–₹1000 OFF",
       "status": "Expired (sale-stacked)",
       "notes": "PW's biggest annual event. Ambassador code stacked on top of anniversary sale prices."
     },
     {
       "period": "January 2026 (Republic Day / Vishwas Diwas)",
-      "code": "9523XHAX",
+      "code": "1662SALE",
       "discount": "₹200–₹800 OFF",
       "status": "Expired (sale-stacked)",
       "notes": "Republic Day Sale offered significant discounts on JEE and NEET 2027 batches."
     },
     {
       "period": "October–November 2025 (Diwali)",
-      "code": "9523XHAX",
+      "code": "1662SALE",
       "discount": "₹200–₹500 OFF",
       "status": "Expired",
       "notes": "Seasonal Diwali offers ran for ~7 days with highest discounts on long-term plans."
     },
     {
       "period": "August 2025 (Independence Day)",
-      "code": "9523XHAX",
+      "code": "1662SALE",
       "discount": "₹150–₹500 OFF",
       "status": "Expired",
       "notes": "Independence Day 2025 sale stacked with ambassador code. This pattern repeats annually."
@@ -141,7 +141,7 @@
   "coupons": [
     {
       "id": "pw-coupon-0",
-      "code": "9523XHAX",
+      "code": "1662SALE",
       "discount": "Upto ₹500 OFF",
       "discountValue": 500,
       "discountType": "tiered",
@@ -258,7 +258,7 @@
       "category": "jee",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -277,7 +277,7 @@
       "category": "jee",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -296,7 +296,7 @@
       "category": "neet",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -315,7 +315,7 @@
       "category": "neet",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -334,7 +334,7 @@
       "category": "foundation",
       "originalPrice": 2500,
       "discountedPrice": 2300,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Board + Competitive Prep",
         "Live + Recorded Lectures",
@@ -353,7 +353,7 @@
       "category": "gate",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Complete GATE Preparation",
         "Live + Recorded Lectures",
@@ -372,7 +372,7 @@
       "category": "upsc",
       "originalPrice": 8000,
       "discountedPrice": 7500,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Complete UPSC Preparation",
         "Live + Recorded Lectures",
@@ -391,7 +391,7 @@
       "category": "ssc",
       "originalPrice": 3000,
       "discountedPrice": 2700,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Complete SSC Preparation",
         "Live + Recorded Lectures",
@@ -410,7 +410,7 @@
       "category": "banking",
       "originalPrice": 3000,
       "discountedPrice": 2700,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Complete Banking Exam Prep",
         "Live + Recorded Lectures",
@@ -429,7 +429,7 @@
       "category": "mba",
       "originalPrice": 4000,
       "discountedPrice": 3700,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Complete MBA Entrance Prep",
         "Live + Recorded Lectures",
@@ -448,7 +448,7 @@
       "category": "ca",
       "originalPrice": 5000,
       "discountedPrice": 4700,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Complete CA Foundation Prep",
         "Live + Recorded Lectures",
@@ -467,7 +467,7 @@
       "category": "skill",
       "originalPrice": 8000,
       "discountedPrice": 7000,
-      "couponCode": "9523XHAX",
+      "couponCode": "1662SALE",
       "features": [
         "Industry-Ready Curriculum",
         "Live + Recorded Lectures",

@@ -4,7 +4,7 @@ import FaqAccordion from "./FaqAccordion";
 import CopyCouponButton from "./CopyCouponButton";
 
 const { ambassador } = data;
-const COUPON_CODE = "9523XHAX";
+const COUPON_CODE = "1662SALE";
 
 const FAQ_DATA = [
   {
@@ -33,7 +33,7 @@ const FAQ_DATA = [
   },
   {
     q: "What if the ambassador code is not working?",
-    a: "If 9523XHAX is not applying at checkout, contact Priyanshu directly on WhatsApp. He responds personally and will confirm the latest working code or help you troubleshoot the issue.",
+    a: "If 1662SALE is not applying at checkout, contact Priyanshu directly on WhatsApp. He responds personally and will confirm the latest working code or help you troubleshoot the issue.",
   },
 ];
 

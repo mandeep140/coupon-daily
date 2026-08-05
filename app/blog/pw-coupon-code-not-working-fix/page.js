@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (August 2026)",
   description:
-    "PW coupon code not working? Here are 7 real reasons why your Physics Wallah coupon code might fail — and how to fix each one. Includes verified working code 9523XHAX by Priyanshu. Updated August 2026.",
+    "PW coupon code not working? Here are 7 real reasons why your Physics Wallah coupon code might fail — and how to fix each one. Includes verified working code 1662SALE by Priyanshu. Updated August 2026.",
   openGraph: {
     title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (July 2026)",
     description:
@@ -127,7 +127,7 @@ export default function PWCouponCodeNotWorkingPage() {
 
             <h2>2. You Typed the Code Instead of Copy-Pasting</h2>
             <p>
-              This sounds trivial, but it causes more failures than you would expect. Coupon codes are case-sensitive and any small mistake — a zero instead of the letter O, a lowercase letter instead of uppercase — will cause the code to be rejected. The code <strong>9523XHAX</strong> has both numbers and letters, so manual typing errors are very common.
+              This sounds trivial, but it causes more failures than you would expect. Coupon codes are case-sensitive and any small mistake — a zero instead of the letter O, a lowercase letter instead of uppercase — will cause the code to be rejected. The code <strong>1662SALE</strong> has both numbers and letters, so manual typing errors are very common.
             </p>
             <p>
               <strong>Fix:</strong> Always copy the code using the Copy button on this page and paste it directly into the coupon field at checkout. Do not type it manually.

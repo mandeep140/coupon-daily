@@ -6,11 +6,11 @@ const { coupons } = data;
 export const metadata = {
   title: "PW Coupon Code 2026 – Verified Physics Wallah Codes | Save Up to ₹5000",
   description:
-    "Get 100% verified Physics Wallah coupon code for 2026. Use code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna – and save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC batches. Updated daily.",
+    "Get 100% verified Physics Wallah coupon code for 2026. Use code 1662SALE by Priyanshu – an Official PW Campus Ambassador from IIT Patna – and save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC batches. Updated daily.",
   openGraph: {
     title: "PW Coupon Code 2026 – Verified Physics Wallah Codes | Save Up to ₹5000",
     description:
-      "Get 100% verified Physics Wallah coupon codes for JEE, NEET, GATE, UPSC, SSC batches. Use code 9523XHAX by Priyanshu – an Official PW Campus Ambassador from IIT Patna.",
+      "Get 100% verified Physics Wallah coupon codes for JEE, NEET, GATE, UPSC, SSC batches. Use code 1662SALE by Priyanshu – an Official PW Campus Ambassador from IIT Patna.",
     url: "https://www.coupondaily.in",
     siteName: "CouponDaily",
     images: [
@@ -207,7 +207,7 @@ const jsonLd = {
           name: "How much discount can I get with PW coupon code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "You can save ₹150 to ₹5000 on PW batches using Priyanshu's exclusive coupon code 9523XHAX. The discount scales with the course price: ₹150 off on orders below ₹1999, ₹200 off on orders above ₹1999, ₹300 off on orders above ₹2999, and ₹500 off on orders above ₹4999. Premium batches can get higher savings up to ₹5000.",
+            text: "You can save ₹150 to ₹5000 on PW batches using Priyanshu's exclusive coupon code 1662SALE. The discount scales with the course price: ₹150 off on orders below ₹1999, ₹200 off on orders above ₹1999, ₹300 off on orders above ₹2999, and ₹500 off on orders above ₹4999. Premium batches can get higher savings up to ₹5000.",
           },
         },
         {

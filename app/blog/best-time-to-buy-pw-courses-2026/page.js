@@ -160,10 +160,10 @@ export default function BestTimeToBuyPWCoursesPage() {
 
             <h2>The Discount Stacking Strategy</h2>
             <p>
-              Here is the key insight that most students miss: you do not have to choose between a sale discount and a coupon code. The campus ambassador code <strong>9523XHAX</strong> stacks on top of sale prices. This means during any of the sale events listed above, you can first benefit from the platform-wide sale discount and then apply the ambassador code at checkout for an additional Rs. 150 to Rs. 500 off.
+              Here is the key insight that most students miss: you do not have to choose between a sale discount and a coupon code. The campus ambassador code <strong>1662SALE</strong> stacks on top of sale prices. This means during any of the sale events listed above, you can first benefit from the platform-wide sale discount and then apply the ambassador code at checkout for an additional Rs. 150 to Rs. 500 off.
             </p>
             <p>
-              For example, during the Guru Purnima Sale in July 2026, UPSC batches are discounted by Rs. 500. If you apply 9523XHAX at checkout on top of the sale price, you get an additional ambassador discount. Your total savings become the sale discount plus the ambassador code discount — effectively paying the lowest price the batch has ever been available at.
+              For example, during the Guru Purnima Sale in July 2026, UPSC batches are discounted by Rs. 500. If you apply 1662SALE at checkout on top of the sale price, you get an additional ambassador discount. Your total savings become the sale discount plus the ambassador code discount — effectively paying the lowest price the batch has ever been available at.
             </p>
 
             <h2>When Is the Absolute Best Time to Buy?</h2>

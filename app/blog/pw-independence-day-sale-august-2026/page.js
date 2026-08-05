@@ -115,7 +115,7 @@ export default function IndependenceDaySaleBlogPage() {
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="9523XHAX"
+                  couponCode="1662SALE"
                   id="blog-independence-day-sale-copy"
                   className="btn-primary"
                 />
@@ -233,7 +233,7 @@ export default function IndependenceDaySaleBlogPage() {
 
             <h2>My Recommendation</h2>
             <p>
-              If you have been holding off on enrolling in a JEE, NEET, GATE, or UPSC batch because you were waiting for a good price, the Independence Day Sale window (around August 13 to 17) is a genuine opportunity. The combination of the sale discount plus code <strong>9523XHAX</strong> at checkout typically gives the deepest price of the year outside of the Anniversary Sale in May.
+              If you have been holding off on enrolling in a JEE, NEET, GATE, or UPSC batch because you were waiting for a good price, the Independence Day Sale window (around August 13 to 17) is a genuine opportunity. The combination of the sale discount plus code <strong>1662SALE</strong> at checkout typically gives the deepest price of the year outside of the Anniversary Sale in May.
             </p>
             <p>
               If you need help deciding between batches — Arjuna vs Lakshya, Parakram vs Shreshth for GATE, or which UPSC batch fits your current preparation stage — send me a message on WhatsApp before the sale opens. That way you already know which batch you want when the prices drop, and you do not miss the window while figuring out your options.

@@ -163,7 +163,7 @@ export default function GoatSaleBlogPage() {
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="9523XHAX"
+                  couponCode="1662SALE"
                   id="blog-goat-sale-copy"
                   className="btn-primary"
                 />

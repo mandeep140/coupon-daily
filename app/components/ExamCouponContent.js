@@ -53,9 +53,9 @@ export default function ExamCouponContent({
   codes = [],
 }) {
   const examHistory = couponHistory.slice(0, 6);
-  
+
   // Fallback to first two coupons if no codes provided
-  const displayCodes = codes.length > 0 
+  const displayCodes = codes.length > 0
     ? data.coupons.filter(c => codes.includes(c.code))
     : data.coupons.slice(0, 2);
 
@@ -325,7 +325,7 @@ export default function ExamCouponContent({
           </h2>
           <div className="pw-how-to-grid">
             {[
-              { step: 1, title: "Copy a Verified Code", desc: `Use the Copy button above to copy either ambassador code. Both 9523XHAX and 7324RHBX are currently active — pick either one.` },
+              { step: 1, title: "Copy a Verified Code", desc: `Use the Copy button above to copy either ambassador code. Both 1662SALE and 7324RHBX are currently active — pick either one.` },
               { step: 2, title: "Open pw.live or PW App", desc: "Visit pw.live on any browser or open the PW app on Android or iOS. Log in with your mobile number." },
               { step: 3, title: `Select Your ${examName} Batch`, desc: `Browse the ${examName} section and choose the batch that matches your preparation stage and target exam year.` },
               { step: 4, title: "Apply at Checkout", desc: `Click Buy Now → look for the 'Apply Coupon' or 'Have a Promo Code?' field → paste the code → click Apply.` },

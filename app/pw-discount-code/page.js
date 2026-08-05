@@ -47,7 +47,7 @@ const jsonLd = {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-discount-code#coupon",
       name: "PW Discount Code 2402GZHZ – Upto ₹5000 OFF on All PW Courses",
-      discountCode: "9523XHAX",
+      discountCode: "1662SALE",
       url: "https://www.coupondaily.in/pw-discount-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },

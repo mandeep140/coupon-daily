@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "PW Guru Purnima Sale July 2026 – UPSC & GATE Batch Discounts + New Launches",
   description:
-    "Complete guide to the Physics Wallah Guru Purnima Sale July 2026 — Rs. 500 off on 7 UPSC batches, Rs. 400 off on 4 GATE batches, plus new IIT JAM Saakaar 4.0 and MBA Fastrack 2026 launches with Rs. 250 off. Stack coupon code 9523XHAX for extra savings.",
+    "Complete guide to the Physics Wallah Guru Purnima Sale July 2026 — Rs. 500 off on 7 UPSC batches, Rs. 400 off on 4 GATE batches, plus new IIT JAM Saakaar 4.0 and MBA Fastrack 2026 launches with Rs. 250 off. Stack coupon code 1662SALE for extra savings.",
   openGraph: {
     title: "PW Guru Purnima Sale July 2026 – UPSC & GATE Discounts + New Launches",
     description:
@@ -167,7 +167,7 @@ export default function GuruPurnimaSaleBlogPage() {
             <ol>
               <li>Go to pw.live or the PW app and select your UPSC, GATE, IIT JAM, or MBA batch — the sale price should already be visible</li>
               <li>Proceed to checkout and look for the Apply Coupon section</li>
-              <li>Paste <strong>9523XHAX</strong> in the coupon box and hit Apply</li>
+              <li>Paste <strong>1662SALE</strong> in the coupon box and hit Apply</li>
               <li>An additional Rs. 150 to Rs. 500 will be taken off the already-discounted price</li>
               <li>Verify the final amount and complete the payment</li>
             </ol>

@@ -69,7 +69,7 @@ const BATCH_DATA = [
   {
     category: "JEE Batches",
     batches: [
-      { name: "Arjuna JEE 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: "9523XHAX", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Arjuna JEE 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: "1662SALE", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
       { name: "Lakshya JEE 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: "5233SHIK", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
       { name: "Prayas JEE 2027 (Droppers)", standardFee: "Rs. 5,200", coupon: "7324RHBX", finalFee: "Rs. 4,700", savings: "Rs. 500 OFF" },
     ],
@@ -79,7 +79,7 @@ const BATCH_DATA = [
     batches: [
       { name: "Arjuna NEET 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: "0031DIDI", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
       { name: "Lakshya NEET 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: "2402GZHZ", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Yakeen NEET 3.0 2027 (Droppers)", standardFee: "Rs. 4,600", coupon: "9523XHAX", finalFee: "Rs. 4,100", savings: "Rs. 500 OFF" },
+      { name: "Yakeen NEET 3.0 2027 (Droppers)", standardFee: "Rs. 4,600", coupon: "1662SALE", finalFee: "Rs. 4,100", savings: "Rs. 500 OFF" },
     ],
   },
   {
@@ -99,7 +99,7 @@ const BATCH_DATA = [
   {
     category: "SSC, Banking & Government Exams",
     batches: [
-      { name: "SSC CGL Super Batch 2026", standardFee: "Rs. 2,499", coupon: "9523XHAX", finalFee: "Rs. 2,299", savings: "Rs. 200 OFF" },
+      { name: "SSC CGL Super Batch 2026", standardFee: "Rs. 2,499", coupon: "1662SALE", finalFee: "Rs. 2,299", savings: "Rs. 200 OFF" },
       { name: "Bank Foundation Mahapack 2026", standardFee: "Rs. 3,199", coupon: "0031DIDI", finalFee: "Rs. 2,899", savings: "Rs. 300 OFF" },
     ],
   },
@@ -216,7 +216,7 @@ export default function PWBatchWiseCouponCodesPage() {
               <li>Navigate to your desired batch (for instance, Arjuna JEE 2027 or Yakeen NEET 3.0).</li>
               <li>Click <strong>Buy Now</strong> to reach the payment summary screen.</li>
               <li>Locate the <strong>Apply Coupon</strong> box on the right sidebar (on desktop) or bottom drawer (on mobile).</li>
-              <li>Enter <strong>9523XHAX</strong> into the text field and click <strong>Apply</strong>.</li>
+              <li>Enter <strong>1662SALE</strong> into the text field and click <strong>Apply</strong>.</li>
               <li>Confirm that the total payable fee updates before completing the payment via UPI, debit/credit card, or net banking.</li>
             </ol>
 

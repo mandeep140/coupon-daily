@@ -23,7 +23,7 @@ const BLOG_POSTS = [
     tag: "Sale Alert",
     title: "PW Independence Day Sale August 2026 – Complete Discount Guide",
     excerpt:
-      "Full breakdown of the PW Independence Day Sale 2026 — expected discounts on JEE, NEET, UPSC, GATE, SSC batches, sale timing, and how to stack coupon code 9523XHAX for maximum savings.",
+      "Full breakdown of the PW Independence Day Sale 2026 — expected discounts on JEE, NEET, UPSC, GATE, SSC batches, sale timing, and how to stack coupon code 1662SALE for maximum savings.",
     date: "August 1, 2026",
     readTime: "5 min read",
   },

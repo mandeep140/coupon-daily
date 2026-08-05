@@ -155,7 +155,7 @@ export default function LakshyaVsArjunaVsYakeenPage() {
                     <td><strong>Coupon Code Works?</strong></td>
                     <td>✓ Yes — 0031DIDI</td>
                     <td>✓ Yes — 2402GZHZ</td>
-                    <td>✓ Yes — 9523XHAX</td>
+                    <td>✓ Yes — 1662SALE</td>
                   </tr>
                 </tbody>
               </table>
@@ -204,7 +204,7 @@ export default function LakshyaVsArjunaVsYakeenPage() {
               <li><strong>Infinity Pro:</strong> Everything in Infinity + personal mentorship, one-on-one sessions, offline test series access, and advanced analytics.</li>
             </ul>
             <p>
-              The coupon code <strong>9523XHAX</strong> works across all plan tiers. So whether you are enrolling in Arjuna Base or Lakshya Infinity Pro, the discount applies at checkout.
+              The coupon code <strong>1662SALE</strong> works across all plan tiers. So whether you are enrolling in Arjuna Base or Lakshya Infinity Pro, the discount applies at checkout.
             </p>
 
             <h2>How Much Can You Save on Each Batch?</h2>

@@ -66,7 +66,7 @@ const BLOG_POSTS = [
     href: "/blog/lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027",
     tag: "Batch Guide",
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
-    excerpt: "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 9523XHAX.",
+    excerpt: "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 1662SALE.",
     date: "August 1, 2026",
     readTime: "6 min read",
   },
@@ -136,7 +136,7 @@ const FAQ_DATA = [
   },
   {
     q: "Do these codes work for both JEE and NEET?",
-    a: "Yes. Both 0031DIDI and 9523XHAX are universal codes covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.",
+    a: "Yes. Both 0031DIDI and 1662SALE are universal codes covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.",
   },
   {
     q: "Why is my PW coupon code showing as invalid?",
@@ -160,7 +160,7 @@ const EXAM_CATEGORIES = [
     title: "NEET UG Medical",
     description: "Arjuna NEET, Lakshya NEET, Yakeen NEET 3.0 Droppers, and Real Test Series.",
     discount: "Save up to Rs. 500",
-    code: "9523XHAX",
+    code: "1662SALE",
     link: "/pw-neet-coupon-code",
   },
   {
@@ -358,7 +358,7 @@ export default function HomeContent() {
               PW Independence Day Sale August 2026 — Discounts Across All Exam Categories
             </h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 18, lineHeight: 1.6 }}>
-              Physics Wallah runs one of its biggest sales of the year around Independence Day on August 15. Based on past patterns, discounts are expected across JEE, NEET, UPSC, GATE, SSC, and Banking categories. The PW Store Guru Purnima Sale also ran extended until August 3 with code GURU15 for 15% off on books. Apply code <strong>9523XHAX</strong> at checkout on top of any active sale price for additional ambassador savings.
+              Physics Wallah runs one of its biggest sales of the year around Independence Day on August 15. Based on past patterns, discounts are expected across JEE, NEET, UPSC, GATE, SSC, and Banking categories. The PW Store Guru Purnima Sale also ran extended until August 3 with code GURU15 for 15% off on books. Apply code <strong>1662SALE</strong> at checkout on top of any active sale price for additional ambassador savings.
             </p>
 
             {/* JEE / NEET Category */}
@@ -482,7 +482,7 @@ export default function HomeContent() {
               <div className="tip-card-number">Tip 1</div>
               <div className="tip-card-title">Apply a Campus Ambassador Code at Checkout</div>
               <div className="tip-card-desc">
-                Ambassador codes like <strong>9523XHAX</strong> are issued directly by Physics Wallah through its official campus ambassador program. They tend to stay active much longer than random promo codes you find on the internet, and they work across every batch on pw.live and the PW app. Just paste the code at checkout to get your discount applied instantly.
+                Ambassador codes like <strong>1662SALE</strong> are issued directly by Physics Wallah through its official campus ambassador program. They tend to stay active much longer than random promo codes you find on the internet, and they work across every batch on pw.live and the PW app. Just paste the code at checkout to get your discount applied instantly.
               </div>
             </div>
             <div className="tip-card">
@@ -655,7 +655,7 @@ export default function HomeContent() {
               <li>Click on the <strong>Buy Now</strong> or <strong>Enroll Now</strong> button to proceed to the payment summary screen.</li>
               <li>Locate the field labeled <strong>Apply Coupon</strong> or <strong>Have a Coupon Code?</strong> on the checkout page.</li>
               <li>Copy the verified ambassador code <strong>2402GZHZ</strong> from this site.</li>
-              <li>Paste <strong>9523XHAX</strong> into the text field and click <strong>Apply</strong>.</li>
+              <li>Paste <strong>1662SALE</strong> into the text field and click <strong>Apply</strong>.</li>
               <li>Verify that the discount is deducted from your total fee before completing the payment via UPI, card, or net banking.</li>
             </ol>
 
@@ -727,9 +727,9 @@ export default function HomeContent() {
               If you encounter an "Invalid Coupon Code" error or notice that no discount is subtracted during checkout on the PW App or website, follow these troubleshooting steps:
             </p>
             <ul style={{ paddingLeft: 20, marginBottom: 16, display: "flex", flexDirection: "column", gap: "8px" }}>
-              <li><strong>Check Character Formatting:</strong> Ensure there are no leading or trailing spaces. Copying <strong>9523XHAX</strong> directly from this site eliminates typos.</li>
+              <li><strong>Check Character Formatting:</strong> Ensure there are no leading or trailing spaces. Copying <strong>1662SALE</strong> directly from this site eliminates typos.</li>
               <li><strong>Verify Batch Compatibility:</strong> Certain promotional micro-batches priced below Rs. 100 do not support additional promo codes.</li>
-              <li><strong>Resolve Wallet Credit Overlays:</strong> If you are applying PW wallet cashback credits simultaneously, uncheck the wallet balance box, apply <strong>9523XHAX</strong> first, and then re-select wallet balance usage.</li>
+              <li><strong>Resolve Wallet Credit Overlays:</strong> If you are applying PW wallet cashback credits simultaneously, uncheck the wallet balance box, apply <strong>1662SALE</strong> first, and then re-select wallet balance usage.</li>
               <li><strong>Update PW App Version:</strong> Outdated app versions occasionally fail to connect to PW&apos;s discount verification server. Update your application via Google Play Store or App Store.</li>
               <li><strong>Direct Ambassador Support:</strong> If an error persists, reach out directly via WhatsApp using the link on this page for manual assistance.</li>
             </ul>

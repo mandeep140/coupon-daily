@@ -136,7 +136,7 @@ export default function PWNeetCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["9523XHAX","5233SHIK"]}
+        codes={["1662SALE", "5233SHIK"]}
         examName="NEET"
         h1="PW NEET Coupon Code 2026 – Discount on Lakshya NEET, Arjuna NEET & Yakeen Batches"
         subtitle="Two verified PW NEET coupon codes are active for August 2026 — use either at checkout on pw.live or the PW app and save ₹150 to ₹500 on Lakshya NEET 2027, Arjuna NEET 3.0, Yakeen NEET 3.0 (dropper), and every other Physics Wallah NEET batch."
@@ -169,7 +169,7 @@ For students on a strict budget: the best approach is to use the ambassador code
         faq={[
           {
             q: "What PW NEET coupon codes are verified active for August 2026?",
-            a: "Two codes are verified active as of August 4, 2026: 9523XHAX (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹150–₹500 off on all NEET batches on pw.live. You can use either one — they work identically.",
+            a: "Two codes are verified active as of August 4, 2026: 1662SALE (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹150–₹500 off on all NEET batches on pw.live. You can use either one — they work identically.",
           },
           {
             q: "Can I use the PW NEET coupon code on Yakeen NEET 3.0 2027?",

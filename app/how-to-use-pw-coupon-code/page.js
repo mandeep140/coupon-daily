@@ -53,12 +53,12 @@ const jsonLd = {
       description: "Step-by-step instructions to apply the PW coupon code 2402GZHZ at checkout on pw.live and save up to ₹5000.",
       totalTime: "PT2M",
       step: [
-        { "@type": "HowToStep", position: 1, name: "Get the Coupon Code", text: "Visit coupondaily.in/pw-coupon-code and copy the code 9523XHAX. You can click the Copy Code button — the code is saved to your clipboard automatically." },
+        { "@type": "HowToStep", position: 1, name: "Get the Coupon Code", text: "Visit coupondaily.in/pw-coupon-code and copy the code 1662SALE. You can click the Copy Code button — the code is saved to your clipboard automatically." },
         { "@type": "HowToStep", position: 2, name: "Open pw.live", text: "Go to pw.live in your browser or open the Physics Wallah app on your phone. Make sure you are logged in to your PW account before proceeding." },
         { "@type": "HowToStep", position: 3, name: "Select Your Batch", text: "Browse the course listing and click on the batch you want to enrol in — JEE, NEET, GATE, UPSC, SSC, or any other. Click the Enrol / Buy Now button." },
         { "@type": "HowToStep", position: 4, name: "Go to Checkout", text: "You will be taken to the order summary or checkout page. Review the batch name and price before proceeding." },
         { "@type": "HowToStep", position: 5, name: "Find the Coupon Code Field", text: "On the checkout page, look for a field labelled Coupon Code, Promo Code, or Have a Code? Tap or click on it to open the input box." },
-        { "@type": "HowToStep", position: 6, name: "Enter the Code and Apply", text: "Paste or type 9523XHAX into the coupon code field and click Apply or Redeem. The discount will be applied to your order total immediately." },
+        { "@type": "HowToStep", position: 6, name: "Enter the Code and Apply", text: "Paste or type 1662SALE into the coupon code field and click Apply or Redeem. The discount will be applied to your order total immediately." },
         { "@type": "HowToStep", position: 7, name: "Confirm and Pay", text: "Verify the reduced price shown on screen. If the discount has been applied, proceed to complete the payment using UPI, card, or net banking." },
       ],
     },
@@ -89,7 +89,7 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "Does the PW coupon code work on all PW batches?",
-          acceptedAnswer: { "@type": "Answer", text: "Yes. The code 9523XHAX works on all batches on pw.live — JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA, UGC NET, IIT JAM, CLAT, Railway, Foundation, and Skill courses." },
+          acceptedAnswer: { "@type": "Answer", text: "Yes. The code 1662SALE works on all batches on pw.live — JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA, UGC NET, IIT JAM, CLAT, Railway, Foundation, and Skill courses." },
         },
         {
           "@type": "Question",
@@ -204,7 +204,7 @@ export default function HowToUsePWCouponCodePage() {
             {/* Quick coupon code reminder */}
             <div style={{ background: "var(--pw-yellow-light)", border: "1px solid var(--pw-yellow)", borderRadius: 12, padding: 20, marginTop: 24, textAlign: "center" }}>
               <div style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 4 }}>Your PW Coupon Code</div>
-              <div style={{ fontSize: 28, fontWeight: 800, letterSpacing: 3, color: "var(--pw-black)", marginBottom: 8 }}>9523XHAX</div>
+              <div style={{ fontSize: 28, fontWeight: 800, letterSpacing: 3, color: "var(--pw-black)", marginBottom: 8 }}>1662SALE</div>
               <Link href="/pw-coupon-code" className="btn-primary" style={{ fontSize: 14 }}>
                 Get Code + Copy
               </Link>

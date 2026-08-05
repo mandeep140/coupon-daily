@@ -190,7 +190,7 @@ export default function FiveWaysToSaveBlogPage() {
               Here is a rough sense of how much each strategy can save you:
             </p>
             <ul>
-              <li>Ambassador code (9523XHAX): <strong>Rs. 150 to Rs. 5,000 off</strong></li>
+              <li>Ambassador code (1662SALE): <strong>Rs. 150 to Rs. 5,000 off</strong></li>
               <li>Seasonal sale (GOAT, Vishwas Diwas): <strong>20 to 40 percent off</strong></li>
               <li>PWSAT scholarship: <strong>50 to 100 percent fee waiver</strong></li>
               <li>Referral cashback: <strong>Rs. 100 to Rs. 500 per referral</strong></li>

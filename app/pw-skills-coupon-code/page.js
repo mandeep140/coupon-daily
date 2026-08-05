@@ -37,7 +37,7 @@ const jsonLd = {
     {
       "@type": "Coupon", "@id": "https://www.coupondaily.in/pw-skills-coupon-code#coupon",
       name: "PW Skills Coupon Code 2402GZHZ – Discount on Coding & Data Science",
-      discountCode: "9523XHAX", url: "https://www.coupondaily.in/pw-skills-coupon-code",
+      discountCode: "1662SALE", url: "https://www.coupondaily.in/pw-skills-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
@@ -49,7 +49,7 @@ export default function PWSkillsCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["9523XHAX","7324RHBX"]}
+        codes={["1662SALE", "7324RHBX"]}
         examName="Skills"
         h1="PW Skills Coupon Code 2026 – Discount on Coding, Data Science & Finance Courses"
         subtitle="Use PW Skills coupon code 0031DIDI by Priyanshu – an Official PW Campus Ambassador – and save ₹250 to ₹1000 on all PW Skills courses including Full Stack Development, Data Science, Finance and more."
@@ -67,7 +67,7 @@ export default function PWSkillsCouponCodePage() {
         ]}
         faq={[
           { q: "What is the PW Skills coupon code for 2026?", a: "The PW Skills coupon code for 2026 is 0031DIDI by Priyanshu. It gives ₹250–₹1000 off on all PW Skills courses on pwskills.com." },
-          { q: "Does 2402GZHZ work on pwskills.com?", a: "Yes. The code 9523XHAX works on all courses on pwskills.com including Full Stack, Data Science, Finance, and all other PW Skills programs." },
+          { q: "Does 2402GZHZ work on pwskills.com?", a: "Yes. The code 1662SALE works on all courses on pwskills.com including Full Stack, Data Science, Finance, and all other PW Skills programs." },
           { q: "Is PW Skills the same as Physics Wallah?", a: "PW Skills (pwskills.com) is Physics Wallah's professional skills and career platform — separate from pw.live which focuses on school/competitive exams. The same ambassador code 2402GZHZ works on both platforms." },
           { q: "How much discount does the PW Skills coupon give?", a: "PW Skills courses are typically priced ₹5000 and above, so code 7324RHBX saves ₹500 to ₹1000 on most courses — a meaningful reduction." },
         ]}
