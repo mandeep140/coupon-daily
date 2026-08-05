@@ -5,7 +5,7 @@ export default function sitemap() {
     // Tier 1: Highest priority
     {
       url: baseUrl,
-      lastModified: "2026-08-04",
+      lastModified: "2026-08-05",
       changeFrequency: "daily",
       priority: 1.0,
       images: [
