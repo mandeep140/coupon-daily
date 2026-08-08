@@ -5,7 +5,7 @@ export default function sitemap() {
     // Tier 1: Highest priority
     {
       url: baseUrl,
-      lastModified: "2026-08-05",
+      lastModified: "2026-08-08",
       changeFrequency: "daily",
       priority: 1.0,
       images: [
@@ -77,6 +77,12 @@ export default function sitemap() {
     },
     // Tier 3: Physics Wallah brand pages
     {
+      url: `${baseUrl}/pw-store-coupon-code`,
+      lastModified: "2026-08-08",
+      changeFrequency: "weekly",
+      priority: 0.82,
+    },
+    {
       url: `${baseUrl}/physics-wallah-coupon-code`,
       lastModified: "2026-08-04",
       changeFrequency: "weekly",
@@ -145,7 +151,7 @@ export default function sitemap() {
     // Tier 6: Blog pages
     {
       url: `${baseUrl}/blog`,
-      lastModified: "2026-08-04",
+      lastModified: "2026-08-08",
       changeFrequency: "weekly",
       priority: 0.80,
     },
@@ -230,6 +236,12 @@ export default function sitemap() {
     {
       url: `${baseUrl}/blog/pw-independence-day-sale-august-2026`,
       lastModified: "2026-08-04",
+      changeFrequency: "monthly",
+      priority: 0.78,
+    },
+    {
+      url: `${baseUrl}/blog/pw-store-coupon-code-2026`,
+      lastModified: "2026-08-08",
       changeFrequency: "monthly",
       priority: 0.78,
     },

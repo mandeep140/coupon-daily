@@ -10,6 +10,7 @@ export default function SiteFooter() {
     { href: "/physics-wallah-coupon-code", label: "Physics Wallah Coupon" },
     { href: "/coupons", label: "All Coupons" },
     { href: "/how-to-use-pw-coupon-code", label: "How to Use PW Coupon" },
+    { href: "/pw-store-coupon-code", label: "PW Store Coupon" },
   ];
 
   const examLinks = [

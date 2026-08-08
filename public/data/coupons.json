@@ -46,15 +46,15 @@
       "restrictions": "Same as primary code"
     },
     "store": {
-      "code": "GURU15",
-      "label": "PW Store Discount Code",
-      "source": "Guru Purnima Sale 2026",
-      "validThrough": "2026-08-03",
-      "lastVerified": "2026-08-01",
-      "status": "Expired",
-      "discount": "15% OFF",
-      "applicableTo": "PW Store books and printed materials only",
-      "note": "This code has expired. Watch for the next store sale during Independence Day and Diwali."
+      "code": "RBC200",
+      "label": "PW Store Coupon Code",
+      "source": "Official PW Campus Ambassador Program",
+      "validThrough": "2026-12-31",
+      "lastVerified": "2026-08-08",
+      "status": "Active",
+      "discount": "₹200 OFF",
+      "applicableTo": "PW Store books, printed modules, study kits, and stationery at store.pw.live",
+      "note": "Use code RBC200 at store.pw.live checkout to get ₹200 off on eligible orders."
     }
   },
   "couponHistory": [

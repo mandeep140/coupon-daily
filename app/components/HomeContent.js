@@ -115,6 +115,15 @@ const BLOG_POSTS = [
     date: "July 19, 2026",
     readTime: "4 min read",
   },
+  {
+    slug: "pw-store-coupon-code-2026",
+    href: "/blog/pw-store-coupon-code-2026",
+    tag: "Store Guide",
+    title: "PW Store Coupon Code 2026 – Save on Books, Study Kits & Stationery",
+    excerpt: "Complete guide to saving at the PW Store — active codes like EMD200, which products they work on, step-by-step checkout instructions, and the best sale windows to order physical books and kits.",
+    date: "August 8, 2026",
+    readTime: "7 min read",
+  },
 ];
 
 const FAQ_DATA = [
@@ -233,6 +242,29 @@ export default function HomeContent() {
                 <HeroCouponCard key={coupon.id} coupon={coupon} />
               ))}
             </div>
+
+            <div style={{ marginTop: 24 }}>
+              <div style={{ display: "inline-block", fontSize: 12, fontWeight: 700, color: "var(--pw-blue)", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: 8, padding: "4px 8px", background: "rgba(90, 75, 218, 0.1)", borderRadius: 4 }}>
+                For PW Store (Books & Kits)
+              </div>
+              <div className="hero-coupon-card">
+                <div className="hero-coupon-left">
+                  <div className="hero-coupon-code">RBC200</div>
+                  <div className="hero-coupon-discount">₹200 OFF</div>
+                  <div className="hero-coupon-desc">Use at store.pw.live on physical books, DPP modules & stationery</div>
+                </div>
+                <CopyCouponButton
+                  couponCode="RBC200"
+                  id="hero-store-copy-rbc200"
+                  className="hero-coupon-btn"
+                />
+              </div>
+              <div style={{ marginTop: 8, paddingTop: 8, borderTop: "1px solid var(--border)" }}>
+                <span style={{ fontWeight: 600, color: "var(--text-primary)" }}>PW Store (store.pw.live):</span>{" "}
+                Use code <strong style={{ color: "var(--pw-blue)" }}>RBC200</strong> to get ₹200 off on books, study kits & stationery.{" "}
+                <Link href="/pw-store-coupon-code" style={{ color: "var(--pw-blue)", fontWeight: 600 }}>View PW Store Coupon →</Link>
+              </div>
+            </div>
             <p className="hero-subtext" style={{ marginTop: "32px" }}>
               Looking for the latest, verified PW Coupon Code for 2026 to save on your online coaching fees? You are in the right place. We provide authentic, daily-tested Physics Wallah promo codes issued directly through PW&apos;s official Campus Ambassador program.
             </p>
@@ -246,8 +278,8 @@ export default function HomeContent() {
             <div className="container">
               <FreshnessBar
                 publishedDate="January 2026"
-                lastUpdated="August 4, 2026"
-                lastVerified="August 4, 2026"
+                lastUpdated="August 8, 2026"
+                lastVerified="August 8, 2026"
                 author={editorialMeta.author}
                 authorTitle={editorialMeta.authorTitle}
                 reviewer={editorialMeta.reviewer}
@@ -589,6 +621,59 @@ export default function HomeContent() {
             {batches.slice(0, 4).map((batch) => (
               <BatchCard key={batch.id} batch={batch} />
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PW Store Section */}
+      <section className="section section-border" aria-labelledby="pw-store-heading">
+        <div className="container">
+          <h2 id="pw-store-heading" className="section-heading">
+            PW Store Coupon Code RBC200 – Save on Books, Study Kits &amp; Stationery
+          </h2>
+          <p style={{ fontSize: 15, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8, lineHeight: 1.7 }}>
+            Beyond online batches, Physics Wallah runs an official store at{" "}
+            <strong>store.pw.live</strong> for physical study materials — printed DPP modules,
+            welcome kits, NCERT-aligned books, stationery, desk accessories, and branded
+            merchandise. Use coupon code <strong>RBC200</strong> at checkout to get ₹200 off
+            on eligible orders.
+          </p>
+
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))", gap: 16, marginBottom: 24 }}>
+            {[
+              { title: "Books & DPP Modules", desc: "Printed JEE, NEET, UPSC, SSC, and CBSE books authored by PW faculty.", link: "/pw-jee-coupon-code" },
+              { title: "Welcome Kits", desc: "BASE Kit, Combo Batch Kit, UDAAN Kit — dispatched on batch enrolment or ordered directly.", link: "/pw-neet-coupon-code" },
+              { title: "Stationery & Gear", desc: "Gel pens, highlighters, notebooks, study lamps, desk organizers, and anti-blue light glasses.", link: "/pw-gate-coupon-code" },
+              { title: "Branded Merchandise", desc: "PW T-shirts, pride caps, backpacks, and insulated water bottles.", link: "/pw-upsc-coupon-code" },
+            ].map((item, i) => (
+              <div key={i} style={{ border: "1px solid var(--border)", borderRadius: 12, padding: 16, background: "var(--bg-white)", display: "flex", flexDirection: "column" }}>
+                <div style={{ fontSize: 14, fontWeight: 700, color: "var(--text-primary)", marginBottom: 6 }}>{item.title}</div>
+                <div style={{ fontSize: 13, color: "var(--text-secondary)", lineHeight: 1.5, flexGrow: 1 }}>{item.desc}</div>
+                <Link href={item.link} style={{ marginTop: 10, fontSize: 12, fontWeight: 600, color: "var(--pw-blue)", textDecoration: "none" }}>Online batch coupon →</Link>
+              </div>
+            ))}
+          </div>
+
+          <div className="hero-coupon-card" style={{ marginBottom: 20 }}>
+            <div className="hero-coupon-left">
+              <div className="hero-coupon-code">RBC200</div>
+              <div className="hero-coupon-discount">₹200 OFF</div>
+              <div className="hero-coupon-desc">PW Store coupon — use at store.pw.live on books, kits &amp; stationery</div>
+            </div>
+            <CopyCouponButton
+              couponCode="RBC200"
+              id="home-store-copy-rbc200"
+              className="hero-coupon-btn"
+            />
+          </div>
+
+          <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+            <Link href="/pw-store-coupon-code" id="home-store-page-link" className="btn-primary" style={{ display: "inline-block" }}>
+              View All PW Store Details →
+            </Link>
+            <Link href="/blog/pw-store-coupon-code-2026" className="btn-secondary" style={{ display: "inline-block" }}>
+              Read the Full Store Guide
+            </Link>
           </div>
         </div>
       </section>

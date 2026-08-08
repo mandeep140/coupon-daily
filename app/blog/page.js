@@ -18,6 +18,16 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-store-coupon-code-2026",
+    href: "/blog/pw-store-coupon-code-2026",
+    tag: "Store Guide",
+    title: "PW Store Coupon Code 2026 – Save on Books, Study Kits & Stationery",
+    excerpt:
+      "Complete guide to saving at the PW Store — active codes like EMD200, which products they work on, step-by-step checkout instructions, and the best sale windows to order physical books and welcome kits.",
+    date: "August 8, 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "pw-independence-day-sale-august-2026",
     href: "/blog/pw-independence-day-sale-august-2026",
     tag: "Sale Alert",
