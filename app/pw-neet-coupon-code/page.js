@@ -28,7 +28,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
-      dateModified: "2026-08-04T07:00:00.000Z",
+      dateModified: "2026-08-08T07:00:00.000Z",
       inLanguage: "en-IN",
     },
     {
@@ -40,7 +40,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-08-04T07:00:00.000Z",
+      dateModified: "2026-08-08T07:00:00.000Z",
     },
     {
       "@type": "BreadcrumbList",
@@ -78,7 +78,7 @@ const jsonLd = {
           name: "What PW NEET coupon codes are active for August 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Two PW NEET coupon codes are verified active as of August 4, 2026: 2402GZHZ (verified ambassador code by Priyanshu, IIT Patna) and 0031DIDI (verified ambassador code). Both give ₹150–₹500 off on Lakshya NEET, Arjuna NEET, Yakeen NEET and all NEET batches on pw.live.",
+            text: "Two PW NEET coupon codes are verified active as of August 8, 2026: 2402GZHZ (verified ambassador code by Priyanshu, IIT Patna) and 0031DIDI (verified ambassador code). Both give ₹150–₹500 off on Lakshya NEET, Arjuna NEET, Yakeen NEET and all NEET batches on pw.live.",
           },
         },
         {
@@ -169,7 +169,7 @@ For students on a strict budget: the best approach is to use the ambassador code
         faq={[
           {
             q: "What PW NEET coupon codes are verified active for August 2026?",
-            a: "Two codes are verified active as of August 4, 2026: 1662SALE (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹150–₹500 off on all NEET batches on pw.live. You can use either one — they work identically.",
+            a: "Two codes are verified active as of August 8, 2026: 1662SALE (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹150–₹500 off on all NEET batches on pw.live. You can use either one — they work identically.",
           },
           {
             q: "Can I use the PW NEET coupon code on Yakeen NEET 3.0 2027?",
@@ -191,8 +191,10 @@ For students on a strict budget: the best approach is to use the ambassador code
         relatedLinks={[
           { href: "/pw-jee-coupon-code", label: "PW JEE Coupon Code", desc: "Discount on Lakshya JEE & Arjuna JEE" },
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS UPSC batch discounts" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed NEET books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About Priyanshu's verified ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
+          { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },
         ]}
       />
     </>

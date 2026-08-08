@@ -3,7 +3,7 @@ import ExamCouponContent from "../components/ExamCouponContent";
 export const metadata = {
   title: "PW SSC Coupon Code 2026 – SSC Wallah Discount (CGL, CHSL, CPO) | Priyanshu",
   description:
-    "Two verified PW SSC coupon codes active August 2026. Save ₹150–₹300 on SSC Wallah batches — SSC CGL, CHSL, CPO, MTS, GD and more. Verified by Priyanshu, IIT Patna. Updated August 4, 2026.",
+    "Two verified PW SSC coupon codes active August 2026. Save ₹150–₹300 on SSC Wallah batches — SSC CGL, CHSL, CPO, MTS, GD and more. Verified by Priyanshu, IIT Patna. Updated August 8, 2026.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-ssc-coupon-code" },
   openGraph: {
@@ -24,7 +24,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
-      dateModified: "2026-08-04T07:00:00.000Z",
+      dateModified: "2026-08-08T07:00:00.000Z",
       inLanguage: "en-IN",
     },
     {
@@ -36,7 +36,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-08-04T07:00:00.000Z",
+      dateModified: "2026-08-08T07:00:00.000Z",
     },
     {
       "@type": "BreadcrumbList",
@@ -161,7 +161,7 @@ The SSC CGL Super Batch is particularly well-timed to enroll in August because i
         faq={[
           {
             q: "What PW SSC coupon codes are verified active for August 2026?",
-            a: "Two codes are verified active as of August 4, 2026: 0031DIDI (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹150–₹300 off on all SSC Wallah batches — CGL, CHSL, CPO, MTS, GD and combined Super Batches.",
+            a: "Two codes are verified active as of August 8, 2026: 0031DIDI (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹150–₹300 off on all SSC Wallah batches — CGL, CHSL, CPO, MTS, GD and combined Super Batches.",
           },
           {
             q: "Can I use one code for both SSC CGL and CHSL preparation?",
@@ -183,8 +183,10 @@ The SSC CGL Super Batch is particularly well-timed to enroll in August because i
         relatedLinks={[
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS UPSC batch discounts" },
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "GATE Wallah batch discounts" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed SSC books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About Priyanshu's verified ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
+          { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },
         ]}
       />
     </>

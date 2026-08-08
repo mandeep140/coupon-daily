@@ -24,7 +24,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
-      dateModified: "2026-08-04T07:00:00.000Z",
+      dateModified: "2026-08-08T07:00:00.000Z",
       inLanguage: "en-IN",
     },
     {
@@ -36,7 +36,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-08-04T07:00:00.000Z",
+      dateModified: "2026-08-08T07:00:00.000Z",
     },
     {
       "@type": "BreadcrumbList",
@@ -165,7 +165,7 @@ For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The D
         faq={[
           {
             q: "What are the verified PW GATE coupon codes for August 2026?",
-            a: "Two verified codes are active as of August 4, 2026: 1662SALE (verified ambassador code by Priyanshu from IIT Patna) and 0031DIDI (verified ambassador code). Both give ₹150–₹500 off on all GATE Wallah batches for any engineering branch. Use either code — they have identical discount structures.",
+            a: "Two verified codes are active as of August 8, 2026: 1662SALE (verified ambassador code by Priyanshu from IIT Patna) and 0031DIDI (verified ambassador code). Both give ₹150–₹500 off on all GATE Wallah batches for any engineering branch. Use either code — they have identical discount structures.",
           },
           {
             q: "Which GATE Wallah batch is right for me — Parakram, Shreshtha, or Nirmaan?",
@@ -187,8 +187,10 @@ For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The D
         relatedLinks={[
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS UPSC batch discounts" },
           { href: "/pw-jee-coupon-code", label: "PW JEE Coupon Code", desc: "Discount on Lakshya JEE & Arjuna JEE" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed GATE books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About the official ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
+          { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },
         ]}
       />
     </>

@@ -133,7 +133,7 @@ const FAQ_DATA = [
   },
   {
     q: "Are these PW coupon codes 100% verified and active for 2026?",
-    a: "Yes. These codes — 7324RHBX and 2402GZHZ — are verified active as of August 4, 2026 by Priyanshu Shekhar, an official PW Campus Ambassador from IIT Patna. They are tested before being published here. If either code stops working, this page is updated within 24 hours.",
+    a: "Yes. These codes — 7324RHBX and 2402GZHZ — are verified active as of August 8, 2026 by Priyanshu Shekhar, an official PW Campus Ambassador from IIT Patna. They are tested before being published here. If either code stops working, this page is updated within 24 hours.",
   },
   {
     q: "How much discount do these PW coupon codes give?",
@@ -385,12 +385,12 @@ export default function HomeContent() {
       <section className="section section-border" aria-labelledby="sale-alert-heading">
         <div className="container">
           <div className="sale-alert-section">
-            <div className="sale-alert-badge">INDEPENDENCE DAY SALE — COMING AUGUST 15</div>
+            <div className="sale-alert-badge">INDEPENDENCE DAY SALE — AUGUST 2026</div>
             <h2 id="sale-alert-heading" className="sale-alert-title">
               PW Independence Day Sale August 2026 — Discounts Across All Exam Categories
             </h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 18, lineHeight: 1.6 }}>
-              Physics Wallah runs one of its biggest sales of the year around Independence Day on August 15. Based on past patterns, discounts are expected across JEE, NEET, UPSC, GATE, SSC, and Banking categories. The PW Store Guru Purnima Sale also ran extended until August 3 with code GURU15 for 15% off on books. Apply code <strong>1662SALE</strong> at checkout on top of any active sale price for additional ambassador savings.
+              Physics Wallah is gearing up for its Independence Day Sale this August. Early announcements for GATE and ESE aspirants begin on <strong>August 9, 2026</strong>, with wider discounts across JEE, NEET, UPSC, and SSC expected to follow through mid-August. You can stack these sale prices with the ambassador code <strong>1662SALE</strong> at checkout on pw.live for additional guaranteed savings.
             </p>
 
             {/* JEE / NEET Category */}
@@ -404,11 +404,11 @@ export default function HomeContent() {
               </div>
               <ul className="batch-tags-grid" role="list">
                 <li className="batch-tag">Arjuna JEE 2027</li>
-                <li className="batch-tag">Lakshya JEE 2027</li>
+                <li className="batch-tag">Lakshya JEE 3.0 2027 (New)</li>
                 <li className="batch-tag">Prayas JEE 2027 (Droppers)</li>
                 <li className="batch-tag">Arjuna NEET 3.0 2027</li>
                 <li className="batch-tag">Lakshya NEET 2027</li>
-                <li className="batch-tag">Yakeen NEET 3.0 2027 (Droppers)</li>
+                <li className="batch-tag">Yakeen NEET 3.0 2027 (New)</li>
               </ul>
             </div>
 
@@ -422,11 +422,11 @@ export default function HomeContent() {
                 </div>
               </div>
               <ul className="batch-tags-grid" role="list">
-                <li className="batch-tag">OnlyIAS Sankalp 3.0 2028</li>
-                <li className="batch-tag">Prahar 4.0 2027</li>
-                <li className="batch-tag">Parakram 2.0 GATE 2027</li>
+                <li className="batch-tag">OnlyIAS SRIJAN Mains 2026</li>
+                <li className="batch-tag">Uday Foundation Batch</li>
+                <li className="batch-tag">Parakram 2.0 GATE 2027 (Aug 9 Promo)</li>
                 <li className="batch-tag">Shreshth 2.0 GATE 2028</li>
-                <li className="batch-tag">SSC CGL Super Batch</li>
+                <li className="batch-tag">SSC CGL Surya Batch</li>
                 <li className="batch-tag">Banking Mahapack</li>
               </ul>
             </div>
@@ -528,7 +528,7 @@ export default function HomeContent() {
               <div className="tip-card-number">Tip 3</div>
               <div className="tip-card-title">Take the PWSAT or CTSE Scholarship Test</div>
               <div className="tip-card-desc">
-                This is probably the single most effective way to reduce your fees. Physics Wallah conducts scholarship exams — PWSAT and CTSE — at regular intervals throughout the year. Based on your score, you can receive anywhere from 50% to 100% off on your course fees. Registration is free and happens through the PW app.
+                This is the single most effective way to reduce fees for Vidyapeeth offline centers and premium online batches. Physics Wallah conducts the PWSAT (Physics Wallah Scholarship Admission Test) regularly for Classes 7-12 and droppers. Based on your score, you can receive up to a <strong>90% scholarship</strong> on your course fees. Registration is free via the PW app.
               </div>
             </div>
             <div className="tip-card">

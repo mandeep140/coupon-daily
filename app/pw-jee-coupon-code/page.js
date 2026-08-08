@@ -28,7 +28,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
-      dateModified: "2026-08-04T07:00:00.000Z",
+      dateModified: "2026-08-08T07:00:00.000Z",
       inLanguage: "en-IN",
     },
     {
@@ -40,7 +40,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-08-04T07:00:00.000Z",
+      dateModified: "2026-08-08T07:00:00.000Z",
     },
     {
       "@type": "BreadcrumbList",
@@ -179,7 +179,7 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
         faq={[
           {
             q: "What are the active PW JEE coupon codes for August 2026?",
-            a: "Two codes are verified active as of August 4, 2026: 2402GZHZ (verified ambassador code by Priyanshu, IIT Patna) and 1662SALE (verified ambassador code). Both give ₹150–₹500 off on all JEE batches on pw.live. You can use either — they have the same discount structure.",
+            a: "Two codes are verified active as of August 8, 2026: 2402GZHZ (verified ambassador code by Priyanshu, IIT Patna) and 1662SALE (verified ambassador code). Both give ₹150–₹500 off on all JEE batches on pw.live. You can use either — they have the same discount structure.",
           },
           {
             q: "Should I choose Lakshya JEE or Arjuna JEE?",
@@ -205,8 +205,10 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
         relatedLinks={[
           { href: "/pw-neet-coupon-code", label: "PW NEET Coupon Code", desc: "Discount on Arjuna & Lakshya NEET batches" },
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "Discount on GATE Wallah batches" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed JEE books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About Priyanshu's official ambassador code" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
+          { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },
         ]}
       />
     </>

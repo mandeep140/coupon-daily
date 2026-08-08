@@ -55,6 +55,8 @@ const DEFAULT_URLS = [
   `${BASE_URL}/blog/how-to-find-genuine-pw-coupon-codes`,
   `${BASE_URL}/blog/best-time-to-buy-pw-courses-2026`,
   `${BASE_URL}/blog/pw-independence-day-sale-august-2026`,
+  `${BASE_URL}/blog/pw-store-coupon-code-2026`,
+  `${BASE_URL}/pw-store-coupon-code`
 ];
 
 export async function POST(request) {

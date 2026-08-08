@@ -80,8 +80,8 @@ export default function ExamCouponContent({
         <div className="container">
           <FreshnessBar
             publishedDate={editorialMeta.publishedDate}
-            lastUpdated="August 4, 2026"
-            lastVerified="August 4, 2026"
+            lastUpdated="August 8, 2026"
+            lastVerified="August 8, 2026"
             author={editorialMeta.author}
             authorTitle={editorialMeta.authorTitle}
             reviewer={editorialMeta.reviewer}
@@ -367,6 +367,39 @@ export default function ExamCouponContent({
           </div>
         </section>
       )}
+
+      {/* PW Store Cross-Promotion */}
+      <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-store-promo`}>
+        <div className="container">
+          <h2 id={`${examName.toLowerCase()}-store-promo`} className="section-heading">
+            Need Printed {examName} Books & Study Materials?
+          </h2>
+          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+            <p style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.7, marginTop: -8 }}>
+              Physics Wallah also runs an official store at <strong>store.pw.live</strong> where you can order printed DPP modules, chapter-wise books, welcome kits, stationery, and study accessories — all aligned with the {examName} syllabus taught in your online batch. If you prefer working through physical material alongside your digital classes, the PW Store is the only place to get official PW-printed content.
+            </p>
+            <div style={{ display: "flex", alignItems: "center", gap: 16, padding: "14px 18px", border: "1px solid var(--border)", borderRadius: 10, background: "var(--bg-white)", flexWrap: "wrap" }}>
+              <div style={{ flexGrow: 1 }}>
+                <div style={{ fontSize: 12, fontWeight: 600, color: "var(--text-muted)", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: 4 }}>PW Store Coupon Code</div>
+                <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+                  <span style={{ fontFamily: "monospace", fontWeight: 700, fontSize: 18, color: "var(--pw-blue)" }}>RBC200</span>
+                  <span style={{ fontSize: 13, color: "var(--success)", fontWeight: 600 }}>₹200 OFF</span>
+                </div>
+                <div style={{ fontSize: 12, color: "var(--text-muted)", marginTop: 2 }}>Use at store.pw.live on books, kits & stationery</div>
+              </div>
+              <CopyCouponButton couponCode="RBC200" id={`${examName.toLowerCase()}-store-rbc200`} className="hero-coupon-btn" />
+            </div>
+            <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+              <Link href="/pw-store-coupon-code" style={{ fontSize: 14, fontWeight: 600, color: "var(--pw-blue)", textDecoration: "none" }}>
+                View PW Store Coupon Code Page →
+              </Link>
+              <Link href="/blog/pw-store-coupon-code-2026" style={{ fontSize: 14, fontWeight: 600, color: "var(--text-secondary)", textDecoration: "none" }}>
+                Read the Complete Store Guide →
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* FAQ */}
       <section className="section section-border" aria-labelledby={`${examName.toLowerCase()}-faq`}>

@@ -74,8 +74,10 @@ export default function PWSkillsCouponCodePage() {
         relatedLinks={[
           { href: "/pw-jee-coupon-code", label: "PW JEE Coupon Code", desc: "JEE batch discounts" },
           { href: "/pw-neet-coupon-code", label: "PW NEET Coupon Code", desc: "NEET batch discounts" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed books & study kits at store.pw.live" },
           { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About Priyanshu's official code" },
           { href: "/coupons", label: "All PW Coupon Codes", desc: "Browse all active codes" },
+          { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },
         ]}
       />
     </>

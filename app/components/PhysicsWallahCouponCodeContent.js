@@ -84,7 +84,7 @@ export default function PhysicsWallahCouponCodeContent() {
               successLabel="Copied! Apply on pw.live"
             />
             <div className="pw-coupon-showcase-note">
-              Last verified: August 4, 2026
+              Last verified: August 8, 2026
             </div>
           </div>
 
@@ -100,7 +100,7 @@ export default function PhysicsWallahCouponCodeContent() {
               successLabel="Copied! Apply on pw.live"
             />
             <div className="pw-coupon-showcase-note">
-              Last verified: August 4, 2026 · Same discount as verified code
+              Last verified: August 8, 2026 · Same discount as verified code
             </div>
           </div>
 

@@ -24,7 +24,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
-      dateModified: "2026-08-04T07:00:00.000Z",
+      dateModified: "2026-08-08T07:00:00.000Z",
       inLanguage: "en-IN",
     },
     {
@@ -36,7 +36,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-08-04T07:00:00.000Z",
+      dateModified: "2026-08-08T07:00:00.000Z",
     },
     {
       "@type": "BreadcrumbList",
@@ -165,7 +165,7 @@ For Mains-focused aspirants (Prahar batch): enrollment timing should align with 
         faq={[
           {
             q: "What PW UPSC coupon codes are verified active in August 2026?",
-            a: "Two codes are verified active as of August 4, 2026: 2402GZHZ (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹200–₹500 off on PW OnlyIAS Sankalp, Prahar, Pinnacle, and all other UPSC batches on pw.live.",
+            a: "Two codes are verified active as of August 8, 2026: 2402GZHZ (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹200–₹500 off on PW OnlyIAS Sankalp, Prahar, Pinnacle, and all other UPSC batches on pw.live.",
           },
           {
             q: "Should I join Sankalp or Prahar for UPSC?",
@@ -187,8 +187,10 @@ For Mains-focused aspirants (Prahar batch): enrollment timing should align with 
         relatedLinks={[
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "GATE Wallah batch discounts" },
           { href: "/pw-ssc-coupon-code", label: "PW SSC Coupon Code", desc: "SSC Wallah CGL, CHSL discounts" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed UPSC books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About Priyanshu's verified ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
+          { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },
         ]}
       />
     </>

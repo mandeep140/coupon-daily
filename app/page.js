@@ -139,7 +139,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-01",
-      dateModified: "2026-08-04T07:00:00.000Z",
+      dateModified: "2026-08-08T07:00:00.000Z",
     },
     {
       "@type": "BreadcrumbList",
@@ -231,7 +231,7 @@ const jsonLd = {
           name: "Do the PW coupon codes work on all batches?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. These verified codes — 0031DIDI (primary) and 2402GZHZ (secondary) — are universal PW coupon codes that work on every batch and course on pw.live and the PW app. This includes JEE (Lakshya JEE, Arjuna JEE), NEET (Lakshya NEET, Arjuna NEET, Yakeen NEET), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, MBA Wallah, CA Wallah, UGC NET/CSIR NET, IIT JAM, CLAT, Railway Wallah, Foundation (Class 6–10), and all PW Skills courses. These codes verified active as of August 4, 2026.",
+            text: "Yes. These verified codes — 0031DIDI (primary) and 2402GZHZ (secondary) — are universal PW coupon codes that work on every batch and course on pw.live and the PW app. This includes JEE (Lakshya JEE, Arjuna JEE), NEET (Lakshya NEET, Arjuna NEET, Yakeen NEET), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, MBA Wallah, CA Wallah, UGC NET/CSIR NET, IIT JAM, CLAT, Railway Wallah, Foundation (Class 6–10), and all PW Skills courses. These codes verified active as of August 8, 2026.",
           },
         },
         {

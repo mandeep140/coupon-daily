@@ -4,8 +4,8 @@
  */
 export default function FreshnessBar({
   publishedDate = "January 2026",
-  lastUpdated = "August 4, 2026",
-  lastVerified = "August 4, 2026",
+  lastUpdated = "August 8, 2026",
+  lastVerified = "August 8, 2026",
   author = "Priyanshu Shekhar",
   authorTitle = "Official PW Campus Ambassador, IIT Patna",
   reviewer = "CouponDaily Editorial Team",
