@@ -77,7 +77,6 @@ export default function RootLayout({ children }) {
       <head>
         <meta name="google-site-verification" content="hNBkaQckF8aTXyFe45mLUIPi8Kpe4caz3og19JcGLxo" />
         <meta name="theme-color" content="#F8C400" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
 
         <Script
           async
