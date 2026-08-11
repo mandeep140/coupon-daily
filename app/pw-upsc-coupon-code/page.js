@@ -50,7 +50,7 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#coupon-primary",
-      name: "PW UPSC Coupon Code 1662SALE – Discount on PW OnlyIAS Batches",
+      name: "PW UPSC Coupon Code 8809ZAHZ – Discount on PW OnlyIAS Batches",
       discountCode: "7324RHBX",
       url: "https://www.coupondaily.in/pw-upsc-coupon-code",
       validThrough: "2026-12-31",
@@ -132,7 +132,7 @@ export default function PWUpscCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["1662SALE", "5233SHIK"]}
+        codes={["8809ZAHZ", "5233SHIK"]}
         examName="UPSC"
         h1="PW UPSC Coupon Code 2026 – Discount on PW OnlyIAS Sankalp, Prahar & Pinnacle Batches"
         subtitle="Two verified PW UPSC coupon codes are active right now. Use either at checkout to save ₹150–₹500 on PW OnlyIAS UPSC batches — Sankalp 3.0 (comprehensive), Prahar 4.0 (Mains-focused), Pinnacle 3.0 (optional subjects), and UPSC Prarambh for beginners."
@@ -181,13 +181,13 @@ For Mains-focused aspirants (Prahar batch): enrollment timing should align with 
           },
           {
             q: "Why did my PW UPSC code show zero discount?",
-            a: "During active sale campaigns on PW OnlyIAS batches, the system sometimes applies the sale price first and blocks additional coupon codes temporarily. This resolves when the sale ends. You can also try applying the verified code (1662SALE) as an alternative, or message Priyanshu for assistance.",
+            a: "During active sale campaigns on PW OnlyIAS batches, the system sometimes applies the sale price first and blocks additional coupon codes temporarily. This resolves when the sale ends. You can also try applying the verified code (8809ZAHZ) as an alternative, or message Priyanshu for assistance.",
           },
         ]}
         relatedLinks={[
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "GATE Wallah batch discounts" },
           { href: "/pw-ssc-coupon-code", label: "PW SSC Coupon Code", desc: "SSC Wallah CGL, CHSL discounts" },
-          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed UPSC books, DPP modules & study kits at store.pw.live" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code 8809ZAHZ", desc: "₹200 off on printed UPSC books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About Priyanshu's verified ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
           { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },

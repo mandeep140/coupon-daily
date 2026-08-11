@@ -3,7 +3,7 @@ import PWCouponCodeContent from "../components/PWCouponCodeContent";
 export const metadata = {
   title: "PW Promo Code 2026 – Save Upto ₹5000 on Physics Wallah Courses | Priyanshu",
   description:
-    "Get PW promo code 1662SALE by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Skill and more. 100% verified promo code.",
+    "Get PW promo code 8809ZAHZ by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Skill and more. 100% verified promo code.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-promo-code" },
   openGraph: {
@@ -13,7 +13,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW Promo Code 2026 – Save Upto ₹5000 on Physics Wallah Courses",
     description:
-      "Use PW promo code 1662SALE by Priyanshu and save up to ₹5000 on all PW courses. an Official PW Campus Ambassador from IIT Patna.",
+      "Use PW promo code 8809ZAHZ by Priyanshu and save up to ₹5000 on all PW courses. an Official PW Campus Ambassador from IIT Patna.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW Promo Code" }],
   },
   twitter: {
@@ -55,7 +55,7 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/pw-promo-code#coupon",
       name: "PW Promo Code 2402GZHZ – Upto ₹5000 OFF on All PW Courses",
       description:
-        "PW promo code 1662SALE by Priyanshu Shekhar, an Official PW Campus Ambassador. Works on all Physics Wallah batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
+        "PW promo code 8809ZAHZ by Priyanshu Shekhar, an Official PW Campus Ambassador. Works on all Physics Wallah batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
       discountCode: "5233SHIK",
       url: "https://www.coupondaily.in/pw-promo-code",
       validThrough: "2026-12-31",

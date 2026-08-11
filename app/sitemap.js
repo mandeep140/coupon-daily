@@ -5,7 +5,7 @@ export default function sitemap() {
     // Tier 1: Highest priority
     {
       url: baseUrl,
-      lastModified: "2026-08-08",
+      lastModified: "2026-08-11",
       changeFrequency: "daily",
       priority: 1.0,
       images: [
@@ -15,14 +15,14 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/pw-coupon-code`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-08-11",
       changeFrequency: "daily",
       priority: 0.95,
       images: [`${baseUrl}/og-image.png`],
     },
     {
       url: `${baseUrl}/coupons`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-08-11",
       changeFrequency: "daily",
       priority: 0.90,
     },
@@ -78,7 +78,7 @@ export default function sitemap() {
     // Tier 3: Physics Wallah brand pages
     {
       url: `${baseUrl}/pw-store-coupon-code`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-08-11",
       changeFrequency: "weekly",
       priority: 0.82,
     },
@@ -241,7 +241,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/blog/pw-store-coupon-code-2026`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-08-11",
       changeFrequency: "monthly",
       priority: 0.78,
     },

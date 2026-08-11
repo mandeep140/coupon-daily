@@ -66,7 +66,7 @@ const BLOG_POSTS = [
     href: "/blog/lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027",
     tag: "Batch Guide",
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
-    excerpt: "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 1662SALE.",
+    excerpt: "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 8809ZAHZ.",
     date: "August 1, 2026",
     readTime: "6 min read",
   },
@@ -145,7 +145,7 @@ const FAQ_DATA = [
   },
   {
     q: "Do these codes work for both JEE and NEET?",
-    a: "Yes. Both 0031DIDI and 1662SALE are universal codes covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.",
+    a: "Yes. Both 0031DIDI and 8809ZAHZ are universal codes covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.",
   },
   {
     q: "Why is my PW coupon code showing as invalid?",
@@ -169,7 +169,7 @@ const EXAM_CATEGORIES = [
     title: "NEET UG Medical",
     description: "Arjuna NEET, Lakshya NEET, Yakeen NEET 3.0 Droppers, and Real Test Series.",
     discount: "Save up to Rs. 500",
-    code: "1662SALE",
+    code: "8809ZAHZ",
     link: "/pw-neet-coupon-code",
   },
   {
@@ -249,19 +249,19 @@ export default function HomeContent() {
               </div>
               <div className="hero-coupon-card">
                 <div className="hero-coupon-left">
-                  <div className="hero-coupon-code">RBC200</div>
+                  <div className="hero-coupon-code">8809ZAHZ</div>
                   <div className="hero-coupon-discount">₹200 OFF</div>
                   <div className="hero-coupon-desc">Use at store.pw.live on physical books, DPP modules & stationery</div>
                 </div>
                 <CopyCouponButton
-                  couponCode="RBC200"
-                  id="hero-store-copy-rbc200"
+                  couponCode="8809ZAHZ"
+                  id="hero-store-copy-8809ZAHZ"
                   className="hero-coupon-btn"
                 />
               </div>
               <div style={{ marginTop: 8, paddingTop: 8, borderTop: "1px solid var(--border)" }}>
                 <span style={{ fontWeight: 600, color: "var(--text-primary)" }}>PW Store (store.pw.live):</span>{" "}
-                Use code <strong style={{ color: "var(--pw-blue)" }}>RBC200</strong> to get ₹200 off on books, study kits & stationery.{" "}
+                Use code <strong style={{ color: "var(--pw-blue)" }}>8809ZAHZ</strong> to get ₹200 off on books, study kits & stationery.{" "}
                 <Link href="/pw-store-coupon-code" style={{ color: "var(--pw-blue)", fontWeight: 600 }}>View PW Store Coupon →</Link>
               </div>
             </div>
@@ -390,7 +390,7 @@ export default function HomeContent() {
               PW Independence Day Sale August 2026 — Discounts Across All Exam Categories
             </h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 18, lineHeight: 1.6 }}>
-              Physics Wallah is gearing up for its Independence Day Sale this August. Early announcements for GATE and ESE aspirants begin on <strong>August 9, 2026</strong>, with wider discounts across JEE, NEET, UPSC, and SSC expected to follow through mid-August. You can stack these sale prices with the ambassador code <strong>1662SALE</strong> at checkout on pw.live for additional guaranteed savings.
+              Physics Wallah is gearing up for its Independence Day Sale this August. Early announcements for GATE and ESE aspirants begin on <strong>August 9, 2026</strong>, with wider discounts across JEE, NEET, UPSC, and SSC expected to follow through mid-August. You can stack these sale prices with the ambassador code <strong>8809ZAHZ</strong> at checkout on pw.live for additional guaranteed savings.
             </p>
 
             {/* JEE / NEET Category */}
@@ -514,7 +514,7 @@ export default function HomeContent() {
               <div className="tip-card-number">Tip 1</div>
               <div className="tip-card-title">Apply a Campus Ambassador Code at Checkout</div>
               <div className="tip-card-desc">
-                Ambassador codes like <strong>1662SALE</strong> are issued directly by Physics Wallah through its official campus ambassador program. They tend to stay active much longer than random promo codes you find on the internet, and they work across every batch on pw.live and the PW app. Just paste the code at checkout to get your discount applied instantly.
+                Ambassador codes like <strong>8809ZAHZ</strong> are issued directly by Physics Wallah through its official campus ambassador program. They tend to stay active much longer than random promo codes you find on the internet, and they work across every batch on pw.live and the PW app. Just paste the code at checkout to get your discount applied instantly.
               </div>
             </div>
             <div className="tip-card">
@@ -629,13 +629,13 @@ export default function HomeContent() {
       <section className="section section-border" aria-labelledby="pw-store-heading">
         <div className="container">
           <h2 id="pw-store-heading" className="section-heading">
-            PW Store Coupon Code RBC200 – Save on Books, Study Kits &amp; Stationery
+            PW Store Coupon Code 8809ZAHZ – Save on Books, Study Kits &amp; Stationery
           </h2>
           <p style={{ fontSize: 15, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8, lineHeight: 1.7 }}>
             Beyond online batches, Physics Wallah runs an official store at{" "}
             <strong>store.pw.live</strong> for physical study materials — printed DPP modules,
             welcome kits, NCERT-aligned books, stationery, desk accessories, and branded
-            merchandise. Use coupon code <strong>RBC200</strong> at checkout to get ₹200 off
+            merchandise. Use coupon code <strong>8809ZAHZ</strong> at checkout to get ₹200 off
             on eligible orders.
           </p>
 
@@ -656,13 +656,13 @@ export default function HomeContent() {
 
           <div className="hero-coupon-card" style={{ marginBottom: 20 }}>
             <div className="hero-coupon-left">
-              <div className="hero-coupon-code">RBC200</div>
+              <div className="hero-coupon-code">8809ZAHZ</div>
               <div className="hero-coupon-discount">₹200 OFF</div>
               <div className="hero-coupon-desc">PW Store coupon — use at store.pw.live on books, kits &amp; stationery</div>
             </div>
             <CopyCouponButton
-              couponCode="RBC200"
-              id="home-store-copy-rbc200"
+              couponCode="8809ZAHZ"
+              id="home-store-copy-8809ZAHZ"
               className="hero-coupon-btn"
             />
           </div>
@@ -740,7 +740,7 @@ export default function HomeContent() {
               <li>Click on the <strong>Buy Now</strong> or <strong>Enroll Now</strong> button to proceed to the payment summary screen.</li>
               <li>Locate the field labeled <strong>Apply Coupon</strong> or <strong>Have a Coupon Code?</strong> on the checkout page.</li>
               <li>Copy the verified ambassador code <strong>2402GZHZ</strong> from this site.</li>
-              <li>Paste <strong>1662SALE</strong> into the text field and click <strong>Apply</strong>.</li>
+              <li>Paste <strong>8809ZAHZ</strong> into the text field and click <strong>Apply</strong>.</li>
               <li>Verify that the discount is deducted from your total fee before completing the payment via UPI, card, or net banking.</li>
             </ol>
 
@@ -812,9 +812,9 @@ export default function HomeContent() {
               If you encounter an "Invalid Coupon Code" error or notice that no discount is subtracted during checkout on the PW App or website, follow these troubleshooting steps:
             </p>
             <ul style={{ paddingLeft: 20, marginBottom: 16, display: "flex", flexDirection: "column", gap: "8px" }}>
-              <li><strong>Check Character Formatting:</strong> Ensure there are no leading or trailing spaces. Copying <strong>1662SALE</strong> directly from this site eliminates typos.</li>
+              <li><strong>Check Character Formatting:</strong> Ensure there are no leading or trailing spaces. Copying <strong>8809ZAHZ</strong> directly from this site eliminates typos.</li>
               <li><strong>Verify Batch Compatibility:</strong> Certain promotional micro-batches priced below Rs. 100 do not support additional promo codes.</li>
-              <li><strong>Resolve Wallet Credit Overlays:</strong> If you are applying PW wallet cashback credits simultaneously, uncheck the wallet balance box, apply <strong>1662SALE</strong> first, and then re-select wallet balance usage.</li>
+              <li><strong>Resolve Wallet Credit Overlays:</strong> If you are applying PW wallet cashback credits simultaneously, uncheck the wallet balance box, apply <strong>8809ZAHZ</strong> first, and then re-select wallet balance usage.</li>
               <li><strong>Update PW App Version:</strong> Outdated app versions occasionally fail to connect to PW&apos;s discount verification server. Update your application via Google Play Store or App Store.</li>
               <li><strong>Direct Ambassador Support:</strong> If an error persists, reach out directly via WhatsApp using the link on this page for manual assistance.</li>
             </ul>

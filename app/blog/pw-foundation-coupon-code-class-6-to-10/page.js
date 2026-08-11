@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "PW Foundation Coupon Code 2026 – Discount for Class 6, 7, 8, 9 & 10 Batches",
   description:
-    "Get PW Foundation coupon code 1662SALE for Class 6–10 batches. Save ₹150–₹500 on Physics Wallah school Foundation courses for CBSE, ICSE, and State Board students. Verified by Priyanshu, an Official PW Campus Ambassador.",
+    "Get PW Foundation coupon code 8809ZAHZ for Class 6–10 batches. Save ₹150–₹500 on Physics Wallah school Foundation courses for CBSE, ICSE, and State Board students. Verified by Priyanshu, an Official PW Campus Ambassador.",
   openGraph: {
     title: "PW Foundation Coupon Code 2026 – Discount for Class 6–10 Batches",
     description:
@@ -154,11 +154,11 @@ export default function PWFoundationCouponPage() {
               <li>Go to <strong>pw.live</strong> or open the PW app.</li>
               <li>Navigate to the Foundation section and select the batch for your child&apos;s class.</li>
               <li>Click <strong>Buy Now</strong> or <strong>Enroll Now</strong> to go to checkout.</li>
-              <li>In the coupon code field, paste <strong>1662SALE</strong> and click Apply.</li>
+              <li>In the coupon code field, paste <strong>8809ZAHZ</strong> and click Apply.</li>
               <li>The discount is applied instantly. Complete the payment at the reduced price.</li>
             </ol>
             <p>
-              The code <strong>1662SALE</strong> is universal — it works on Foundation batches, JEE batches, NEET batches, and everything else on pw.live. There is no separate code for school students.
+              The code <strong>8809ZAHZ</strong> is universal — it works on Foundation batches, JEE batches, NEET batches, and everything else on pw.live. There is no separate code for school students.
             </p>
 
             <h2>How Much Can You Save?</h2>

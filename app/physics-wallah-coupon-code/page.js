@@ -3,7 +3,7 @@ import PhysicsWallahCouponCodeContent from "../components/PhysicsWallahCouponCod
 export const metadata = {
   title: "Physics Wallah Coupon Code 2026 – Upto ₹5000 Off on All PW Courses | Priyanshu",
   description:
-    "Get Physics Wallah coupon code 1662SALE by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches. 100% verified, updated monthly.",
+    "Get Physics Wallah coupon code 8809ZAHZ by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches. 100% verified, updated monthly.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/physics-wallah-coupon-code" },
   openGraph: {
@@ -63,7 +63,7 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the Physics Wallah coupon code for 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "The Physics Wallah coupon code for 2026 is 1662SALE by Priyanshu, an Official PW Campus Ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live." },
+          acceptedAnswer: { "@type": "Answer", text: "The Physics Wallah coupon code for 2026 is 8809ZAHZ by Priyanshu, an Official PW Campus Ambassador from IIT Patna. It gives ₹150 to ₹5000 off on all courses on pw.live." },
         },
         {
           "@type": "Question",

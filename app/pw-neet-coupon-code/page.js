@@ -136,7 +136,7 @@ export default function PWNeetCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["1662SALE", "5233SHIK"]}
+        codes={["8809ZAHZ", "5233SHIK"]}
         examName="NEET"
         h1="PW NEET Coupon Code 2026 – Discount on Lakshya NEET, Arjuna NEET & Yakeen Batches"
         subtitle="Two verified PW NEET coupon codes are active for August 2026 — use either at checkout on pw.live or the PW app and save ₹150 to ₹500 on Lakshya NEET 2027, Arjuna NEET 3.0, Yakeen NEET 3.0 (dropper), and every other Physics Wallah NEET batch."
@@ -169,7 +169,7 @@ For students on a strict budget: the best approach is to use the ambassador code
         faq={[
           {
             q: "What PW NEET coupon codes are verified active for August 2026?",
-            a: "Two codes are verified active as of August 8, 2026: 1662SALE (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹150–₹500 off on all NEET batches on pw.live. You can use either one — they work identically.",
+            a: "Two codes are verified active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹150–₹500 off on all NEET batches on pw.live. You can use either one — they work identically.",
           },
           {
             q: "Can I use the PW NEET coupon code on Yakeen NEET 3.0 2027?",
@@ -191,7 +191,7 @@ For students on a strict budget: the best approach is to use the ambassador code
         relatedLinks={[
           { href: "/pw-jee-coupon-code", label: "PW JEE Coupon Code", desc: "Discount on Lakshya JEE & Arjuna JEE" },
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS UPSC batch discounts" },
-          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed NEET books, DPP modules & study kits at store.pw.live" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code 8809ZAHZ", desc: "₹200 off on printed NEET books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About Priyanshu's verified ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
           { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },

@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "PWSAT 2026 – Complete Guide to PW Scholarship Test (Eligibility, Dates & Savings)",
   description:
-    "Everything about the PWSAT (Physics Wallah Scholarship Admission Test) 2026 — eligibility, registration, exam pattern, scholarship slabs, and how to stack your scholarship with coupon code 1662SALE for maximum savings.",
+    "Everything about the PWSAT (Physics Wallah Scholarship Admission Test) 2026 — eligibility, registration, exam pattern, scholarship slabs, and how to stack your scholarship with coupon code 8809ZAHZ for maximum savings.",
   openGraph: {
     title: "PWSAT 2026 – Complete Guide to PW Scholarship Test",
     description:
@@ -179,7 +179,7 @@ export default function PWSATScholarshipGuidePage() {
             <ul>
               <li>Original batch price: <strong>Rs. 6,000</strong></li>
               <li>PWSAT scholarship (75% off): reduces price to <strong>Rs. 1,500</strong></li>
-              <li>Coupon code 1662SALE (Rs. 150 off on orders below Rs. 1,999): final price <strong>Rs. 1,350</strong></li>
+              <li>Coupon code 8809ZAHZ (Rs. 150 off on orders below Rs. 1,999): final price <strong>Rs. 1,350</strong></li>
             </ul>
             <p>
               That is a Rs. 6,000 batch for Rs. 1,350. If you combine this with enrollment during a sale event (GOAT Sale, Vishwas Diwas), the savings can be even higher. I have seen students get premium batches for under Rs. 1,000 using this triple-stack approach: scholarship + sale + ambassador code.

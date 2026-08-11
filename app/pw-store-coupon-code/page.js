@@ -3,13 +3,13 @@ import CopyCouponButton from "../components/CopyCouponButton";
 import FaqAccordion from "../components/FaqAccordion";
 
 export const metadata = {
-  title: "PW Store Coupon Code RBC200 – Save ₹200 on Books, Study Kits & Stationery (2026)",
+  title: "PW Store Coupon Code 8809ZAHZ – Save ₹200 on Books, Study Kits & Stationery (2026)",
   description:
-    "Use PW Store coupon code RBC200 to get ₹200 off on books, printed DPP modules, welcome kits, and stationery at store.pw.live. Verified August 2026 by Priyanshu Shekhar, Official PW Campus Ambassador from IIT Patna.",
+    "Use PW Store coupon code 8809ZAHZ to get ₹200 off on books, printed DPP modules, welcome kits, and stationery at store.pw.live. Verified August 2026 by Priyanshu Shekhar, Official PW Campus Ambassador from IIT Patna.",
   openGraph: {
-    title: "PW Store Coupon Code RBC200 – Save ₹200 on Books, Study Kits & Stationery (2026)",
+    title: "PW Store Coupon Code 8809ZAHZ – Save ₹200 on Books, Study Kits & Stationery (2026)",
     description:
-      "Use PW Store coupon code RBC200 to save ₹200 on books, DPP modules, welcome kits, and stationery at store.pw.live. Verified by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna.",
+      "Use PW Store coupon code 8809ZAHZ to save ₹200 on books, DPP modules, welcome kits, and stationery at store.pw.live. Verified by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna.",
     url: "https://www.coupondaily.in/pw-store-coupon-code",
     siteName: "CouponDaily",
     images: [
@@ -17,7 +17,7 @@ export const metadata = {
         url: "https://www.coupondaily.in/og-image.png",
         width: 1200,
         height: 630,
-        alt: "PW Store Coupon Code RBC200 – Save on Physics Wallah Books & Kits",
+        alt: "PW Store Coupon Code 8809ZAHZ – Save on Physics Wallah Books & Kits",
       },
     ],
     locale: "en_IN",
@@ -35,9 +35,9 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": "https://www.coupondaily.in/pw-store-coupon-code#webpage",
       url: "https://www.coupondaily.in/pw-store-coupon-code",
-      name: "PW Store Coupon Code RBC200 – Save on Books, Study Kits & Stationery (2026)",
+      name: "PW Store Coupon Code 8809ZAHZ – Save on Books, Study Kits & Stationery (2026)",
       description:
-        "Use PW Store coupon code RBC200 to get ₹200 off on books, printed DPP modules, welcome kits, and stationery at store.pw.live. Verified August 2026.",
+        "Use PW Store coupon code 8809ZAHZ to get ₹200 off on books, printed DPP modules, welcome kits, and stationery at store.pw.live. Verified August 2026.",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -65,8 +65,8 @@ const jsonLd = {
     {
       "@type": "Offer",
       "@id": "https://www.coupondaily.in/pw-store-coupon-code#offer",
-      name: "PW Store Coupon Code RBC200",
-      description: "Use code RBC200 at store.pw.live to get ₹200 off on books, study kits, and stationery.",
+      name: "PW Store Coupon Code 8809ZAHZ",
+      description: "Use code 8809ZAHZ at store.pw.live to get ₹200 off on books, study kits, and stationery.",
       url: "https://www.coupondaily.in/pw-store-coupon-code",
       seller: { "@id": "https://www.coupondaily.in/#organization" },
       validThrough: "2026-12-31",
@@ -86,15 +86,15 @@ const jsonLd = {
           name: "What is the PW Store coupon code for 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The verified PW Store coupon code for 2026 is RBC200. Use it at checkout on store.pw.live to get ₹200 off on eligible orders including books, printed DPP modules, welcome kits, and stationery. This code is verified active as of August 8, 2026.",
+            text: "The verified PW Store coupon code for 2026 is 8809ZAHZ. Use it at checkout on store.pw.live to get ₹200 off on eligible orders including books, printed DPP modules, welcome kits, and stationery. This code is verified active as of August 8, 2026.",
           },
         },
         {
           "@type": "Question",
-          name: "How do I use coupon code RBC200 on the PW Store?",
+          name: "How do I use coupon code 8809ZAHZ on the PW Store?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Go to store.pw.live and add your items to the cart. Proceed to checkout, find the Apply Coupon field on the order summary screen, enter RBC200 (without any spaces), and click Apply. The ₹200 discount will be reflected in your total before payment.",
+            text: "Go to store.pw.live and add your items to the cart. Proceed to checkout, find the Apply Coupon field on the order summary screen, enter 8809ZAHZ (without any spaces), and click Apply. The ₹200 discount will be reflected in your total before payment.",
           },
         },
         {
@@ -107,18 +107,18 @@ const jsonLd = {
         },
         {
           "@type": "Question",
-          name: "Does RBC200 work on all PW Store products?",
+          name: "Does 8809ZAHZ work on all PW Store products?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "RBC200 works on books, printed study modules, welcome kits, and stationery at store.pw.live. Check that your cart meets any minimum order value shown at checkout. If the code shows an error on a specific item, it may be excluded from the promotion.",
+            text: "8809ZAHZ works on books, printed study modules, welcome kits, and stationery at store.pw.live. Check that your cart meets any minimum order value shown at checkout. If the code shows an error on a specific item, it may be excluded from the promotion.",
           },
         },
         {
           "@type": "Question",
-          name: "Can I use RBC200 along with online batch coupon codes?",
+          name: "Can I use 8809ZAHZ along with online batch coupon codes?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "RBC200 is specifically for the PW Store (store.pw.live). For online courses on pw.live, use the ambassador codes available on the home page. Both can be used independently on their respective platforms in the same day.",
+            text: "8809ZAHZ is specifically for the PW Store (store.pw.live). For online courses on pw.live, use the ambassador codes available on the home page. Both can be used independently on their respective platforms in the same day.",
           },
         },
         {
@@ -137,23 +137,23 @@ const jsonLd = {
 const FAQ_DATA = [
   {
     q: "What is the PW Store coupon code for 2026?",
-    a: "The verified PW Store coupon code for 2026 is RBC200. Use it at store.pw.live to get ₹200 off on eligible orders including books, printed DPP modules, welcome kits, and stationery. Verified active as of August 8, 2026.",
+    a: "The verified PW Store coupon code for 2026 is 8809ZAHZ. Use it at store.pw.live to get ₹200 off on eligible orders including books, printed DPP modules, welcome kits, and stationery. Verified active as of August 8, 2026.",
   },
   {
-    q: "How do I use coupon code RBC200 on the PW Store?",
-    a: "Go to store.pw.live, add items to your cart, proceed to checkout, enter RBC200 in the Apply Coupon field (without extra spaces), and click Apply. The ₹200 discount reflects immediately in your order total.",
+    q: "How do I use coupon code 8809ZAHZ on the PW Store?",
+    a: "Go to store.pw.live, add items to your cart, proceed to checkout, enter 8809ZAHZ in the Apply Coupon field (without extra spaces), and click Apply. The ₹200 discount reflects immediately in your order total.",
   },
   {
     q: "What is the PW Store and what does it sell?",
     a: "The PW Store (store.pw.live) is Physics Wallah's official e-commerce platform for physical study materials and merchandise — books, printed DPP modules, welcome kits, stationery, study accessories, and branded merchandise.",
   },
   {
-    q: "Does RBC200 work on all PW Store products?",
-    a: "RBC200 works on books, printed study modules, welcome kits, and stationery at store.pw.live. Verify your cart meets any minimum order value shown at checkout. If a specific item shows an error, it may be excluded from the promotion.",
+    q: "Does 8809ZAHZ work on all PW Store products?",
+    a: "8809ZAHZ works on books, printed study modules, welcome kits, and stationery at store.pw.live. Verify your cart meets any minimum order value shown at checkout. If a specific item shows an error, it may be excluded from the promotion.",
   },
   {
-    q: "Can I use RBC200 along with online batch coupon codes?",
-    a: "RBC200 is specifically for the PW Store (store.pw.live). For online courses on pw.live, use the ambassador codes listed on our home page. Both can be used independently on their respective platforms.",
+    q: "Can I use 8809ZAHZ along with online batch coupon codes?",
+    a: "8809ZAHZ is specifically for the PW Store (store.pw.live). For online courses on pw.live, use the ambassador codes listed on our home page. Both can be used independently on their respective platforms.",
   },
   {
     q: "What are the most popular products on the PW Store in 2026?",
@@ -252,7 +252,7 @@ export default function PWStoreCouponCodePage() {
         </div>
 
         {/* Hero */}
-        <section className="hero-section" aria-label="PW Store Coupon Code RBC200 2026">
+        <section className="hero-section" aria-label="PW Store Coupon Code 8809ZAHZ 2026">
           <div className="container">
             <div className="hero-top">
               <div className="hero-badge-strip">
@@ -263,22 +263,22 @@ export default function PWStoreCouponCodePage() {
               </div>
 
               <h1 className="hero-h1">
-                PW Store Coupon Code RBC200 – Save ₹200 on Books, Study Kits & Stationery (2026)
+                PW Store Coupon Code 8809ZAHZ – Save ₹200 on Books, Study Kits & Stationery (2026)
               </h1>
 
               {/* Single Coupon Card */}
               <div style={{ marginTop: 28 }}>
                 <div className="hero-coupon-card">
                   <div className="hero-coupon-left">
-                    <div className="hero-coupon-code">RBC200</div>
+                    <div className="hero-coupon-code">8809ZAHZ</div>
                     <div className="hero-coupon-discount">₹200 OFF</div>
                     <div className="hero-coupon-desc">
                       PW Store coupon — use at store.pw.live on books, kits & stationery
                     </div>
                   </div>
                   <CopyCouponButton
-                    couponCode="RBC200"
-                    id="store-hero-copy-rbc200"
+                    couponCode="8809ZAHZ"
+                    id="store-hero-copy-8809ZAHZ"
                     className="hero-coupon-btn"
                   />
                 </div>
@@ -287,7 +287,7 @@ export default function PWStoreCouponCodePage() {
               <p className="hero-subtext" style={{ marginTop: 16 }}>
                 The PW Store at <strong>store.pw.live</strong> is Physics Wallah&apos;s official
                 platform for physical study materials — printed JEE and NEET modules, welcome
-                kits, stationery, and branded gear. Use coupon code <strong>RBC200</strong> at
+                kits, stationery, and branded gear. Use coupon code <strong>8809ZAHZ</strong> at
                 checkout to get ₹200 off on eligible orders. Verified active as of August 8, 2026.
               </p>
 
@@ -299,7 +299,7 @@ export default function PWStoreCouponCodePage() {
                   id="store-visit-btn"
                   className="btn-primary"
                 >
-                  Visit PW Store & Apply RBC200
+                  Visit PW Store & Apply 8809ZAHZ
                 </a>
                 <Link href="/" className="btn-secondary">
                   View All PW Coupon Codes
@@ -357,11 +357,11 @@ export default function PWStoreCouponCodePage() {
           </div>
         </section>
 
-        {/* How to Use RBC200 */}
-        <section className="section section-border" aria-labelledby="how-to-use-rbc200">
+        {/* How to Use 8809ZAHZ */}
+        <section className="section section-border" aria-labelledby="how-to-use-8809ZAHZ">
           <div className="container">
-            <h2 id="how-to-use-rbc200" className="section-heading">
-              How to Apply Coupon Code RBC200 at PW Store
+            <h2 id="how-to-use-8809ZAHZ" className="section-heading">
+              How to Apply Coupon Code 8809ZAHZ at PW Store
             </h2>
             <p
               style={{
@@ -371,7 +371,7 @@ export default function PWStoreCouponCodePage() {
                 marginTop: -8,
               }}
             >
-              Applying RBC200 takes less than a minute. Here is the exact checkout flow:
+              Applying 8809ZAHZ takes less than a minute. Here is the exact checkout flow:
             </p>
             <ol
               style={{
@@ -409,7 +409,7 @@ export default function PWStoreCouponCodePage() {
                 <strong>Have a Promo Code?</strong> — it appears just above the price breakdown.
               </li>
               <li>
-                Type or paste <strong>RBC200</strong> into the field — no spaces before or after.
+                Type or paste <strong>8809ZAHZ</strong> into the field — no spaces before or after.
               </li>
               <li>
                 Click <strong>Apply</strong>. The ₹200 discount reflects immediately in your
@@ -432,7 +432,7 @@ export default function PWStoreCouponCodePage() {
                 color: "var(--text-primary)",
               }}
             >
-              <strong>Troubleshooting:</strong> If RBC200 shows a &ldquo;Code Not Valid&rdquo;
+              <strong>Troubleshooting:</strong> If 8809ZAHZ shows a &ldquo;Code Not Valid&rdquo;
               error — check that there are no trailing spaces in the field after pasting, and
               confirm your cart meets any minimum order threshold shown on the checkout screen.
               For further help,{" "}
@@ -450,10 +450,10 @@ export default function PWStoreCouponCodePage() {
             {/* Quick copy CTA */}
             <div style={{ marginTop: 24, display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
               <span style={{ fontSize: 14, color: "var(--text-secondary)", fontWeight: 600 }}>
-                Copy RBC200 now:
+                Copy 8809ZAHZ now:
               </span>
               <CopyCouponButton
-                couponCode="RBC200"
+                couponCode="8809ZAHZ"
                 id="store-how-to-copy"
                 className="hero-coupon-btn"
               />
@@ -475,7 +475,7 @@ export default function PWStoreCouponCodePage() {
                 marginTop: -8,
               }}
             >
-              The store is organised into five main product categories. RBC200 applies to eligible
+              The store is organised into five main product categories. 8809ZAHZ applies to eligible
               items at checkout.
             </p>
             <div
@@ -569,7 +569,7 @@ export default function PWStoreCouponCodePage() {
                 },
                 {
                   title: "Affordable Pricing",
-                  desc: "PW Store pricing is significantly lower than similar publications from traditional coaching institutes. Apply RBC200 at checkout and save an additional ₹200.",
+                  desc: "PW Store pricing is significantly lower than similar publications from traditional coaching institutes. Apply 8809ZAHZ at checkout and save an additional ₹200.",
                 },
                 {
                   title: "Fast Pan-India Shipping",
@@ -627,11 +627,11 @@ export default function PWStoreCouponCodePage() {
                   marginBottom: 10,
                 }}
               >
-                Use RBC200 During Sale Windows
+                Use 8809ZAHZ During Sale Windows
               </h3>
               <p style={{ marginBottom: 16 }}>
                 The most effective strategy is to time your PW Store order during one of PW&apos;s
-                seasonal sale events and apply RBC200 at checkout on top. The next big opportunity
+                seasonal sale events and apply 8809ZAHZ at checkout on top. The next big opportunity
                 is the{" "}
                 <Link
                   href="/blog/pw-independence-day-sale-august-2026"
@@ -658,7 +658,7 @@ export default function PWStoreCouponCodePage() {
                 If you are enrolling in a PW batch this season, you get two separate discount
                 opportunities: one on the online batch (using the ambassador coupon from our{" "}
                 <Link href="/" style={{ color: "var(--pw-blue)" }}>home page</Link>), and one on
-                the physical study kit using RBC200. Both work independently — so use both.
+                the physical study kit using 8809ZAHZ. Both work independently — so use both.
               </p>
               <p>
                 For a deeper breakdown of all the ways to save on PW courses and the store, read
@@ -679,7 +679,7 @@ export default function PWStoreCouponCodePage() {
         <section className="section section-border" aria-labelledby="store-faq-heading">
           <div className="container">
             <h2 id="store-faq-heading" className="section-heading">
-              Frequently Asked Questions – PW Store Coupon Code RBC200
+              Frequently Asked Questions – PW Store Coupon Code 8809ZAHZ
             </h2>
             <div>
               {FAQ_DATA.map((item, i) => (
@@ -704,7 +704,7 @@ export default function PWStoreCouponCodePage() {
               }}
             >
               Use the verified ambassador coupon codes on pw.live to save on your online batch
-              alongside RBC200 on the PW Store.
+              alongside 8809ZAHZ on the PW Store.
             </p>
             <div
               style={{
@@ -773,7 +773,7 @@ export default function PWStoreCouponCodePage() {
                   href: "/blog/pw-independence-day-sale-august-2026",
                   title: "PW Independence Day Sale August 2026 – Discount Guide",
                   tag: "Sale Alert",
-                  desc: "Expected discounts on JEE, NEET, UPSC, GATE, SSC batches. Stack code RBC200 on store purchases during the sale.",
+                  desc: "Expected discounts on JEE, NEET, UPSC, GATE, SSC batches. Stack code 8809ZAHZ on store purchases during the sale.",
                 },
                 {
                   href: "/blog/5-ways-to-save-money-on-pw-courses",

@@ -50,7 +50,7 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-gate-coupon-code#coupon-primary",
-      name: "PW GATE Coupon Code 1662SALE – GATE Wallah Discount",
+      name: "PW GATE Coupon Code 8809ZAHZ – GATE Wallah Discount",
       discountCode: "7324RHBX",
       url: "https://www.coupondaily.in/pw-gate-coupon-code",
       validThrough: "2026-12-31",
@@ -74,7 +74,7 @@ const jsonLd = {
           name: "What is the PW GATE coupon code for 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Two verified PW GATE coupon codes are active in August 2026: 7324RHBX (verified ambassador code by Priyanshu from IIT Patna) and 1662SALE (verified ambassador code). Both work on all GATE Wallah batches for CS, ECE, ME, EE, CE and all other branches. Each gives ₹150–₹500 off depending on the batch price.",
+            text: "Two verified PW GATE coupon codes are active in August 2026: 7324RHBX (verified ambassador code by Priyanshu from IIT Patna) and 8809ZAHZ (verified ambassador code). Both work on all GATE Wallah batches for CS, ECE, ME, EE, CE and all other branches. Each gives ₹150–₹500 off depending on the batch price.",
           },
         },
         {
@@ -132,7 +132,7 @@ export default function PWGateCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["1662SALE", "5233SHIK"]}
+        codes={["8809ZAHZ", "5233SHIK"]}
         examName="GATE"
         h1="PW GATE Coupon Code 2026 – Discount on GATE Wallah Batches (All Engineering Branches)"
         subtitle="Two verified PW GATE coupon codes are active right now. Apply either at checkout on pw.live to save ₹150–₹500 on GATE Wallah batches for CS, ECE, ME, EE, CE, CH and all other engineering branches — including Parakram GATE 2027, Shreshtha GATE 2028, and Nirmaan GATE 2029."
@@ -165,7 +165,7 @@ For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The D
         faq={[
           {
             q: "What are the verified PW GATE coupon codes for August 2026?",
-            a: "Two verified codes are active as of August 8, 2026: 1662SALE (verified ambassador code by Priyanshu from IIT Patna) and 0031DIDI (verified ambassador code). Both give ₹150–₹500 off on all GATE Wallah batches for any engineering branch. Use either code — they have identical discount structures.",
+            a: "Two verified codes are active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna) and 0031DIDI (verified ambassador code). Both give ₹150–₹500 off on all GATE Wallah batches for any engineering branch. Use either code — they have identical discount structures.",
           },
           {
             q: "Which GATE Wallah batch is right for me — Parakram, Shreshtha, or Nirmaan?",
@@ -177,7 +177,7 @@ For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The D
           },
           {
             q: "Is GATE Wallah on a separate app from Physics Wallah?",
-            a: "GATE Wallah has its own dedicated app alongside pw.live. These verified codes (2402GZHZ and 1662SALE) work on pw.live as well as the GATE Wallah app. The checkout flow is similar — find the promo/coupon field at payment, paste the code, click Apply.",
+            a: "GATE Wallah has its own dedicated app alongside pw.live. These verified codes (2402GZHZ and 8809ZAHZ) work on pw.live as well as the GATE Wallah app. The checkout flow is similar — find the promo/coupon field at payment, paste the code, click Apply.",
           },
           {
             q: "What discount did GATE students get during the Guru Purnima Sale?",
@@ -187,7 +187,7 @@ For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The D
         relatedLinks={[
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS UPSC batch discounts" },
           { href: "/pw-jee-coupon-code", label: "PW JEE Coupon Code", desc: "Discount on Lakshya JEE & Arjuna JEE" },
-          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed GATE books, DPP modules & study kits at store.pw.live" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code 8809ZAHZ", desc: "₹200 off on printed GATE books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About the official ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
           { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },

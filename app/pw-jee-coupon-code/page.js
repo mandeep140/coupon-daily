@@ -65,7 +65,7 @@ const jsonLd = {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-jee-coupon-code#coupon-secondary",
       name: "PW JEE Secondary Coupon Code 2402GZHZ – Verified Discount",
-      description: "verified ambassador code 1662SALE gives ₹150–₹500 off on all Physics Wallah JEE batches.",
+      description: "verified ambassador code 8809ZAHZ gives ₹150–₹500 off on all Physics Wallah JEE batches.",
       discountCode: "5233SHIK",
       url: "https://www.coupondaily.in/pw-jee-coupon-code",
       validThrough: "2026-12-31",
@@ -123,7 +123,7 @@ const JEE_EDITORIAL_INSIGHTS = [
   {
     icon: "",
     heading: "Why Ambassador Codes Last Longer Than Random Promo Codes",
-    body: "Codes shared in random WhatsApp groups are usually single-use or have a hard expiry tied to a campaign. Campus ambassador codes are renewed periodically through PW's official ambassador program. The code 1662SALE has been continuously active since 2026 — it was not a one-off sale code. The verified code 0031DIDI follows the same structure. This is why we recommend these over random codes you find elsewhere.",
+    body: "Codes shared in random WhatsApp groups are usually single-use or have a hard expiry tied to a campaign. Campus ambassador codes are renewed periodically through PW's official ambassador program. The code 8809ZAHZ has been continuously active since 2026 — it was not a one-off sale code. The verified code 0031DIDI follows the same structure. This is why we recommend these over random codes you find elsewhere.",
   },
   {
     icon: "",
@@ -146,7 +146,7 @@ export default function PWJeeCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["1662SALE", "5233SHIK"]}
+        codes={["8809ZAHZ", "5233SHIK"]}
         examName="JEE"
         h1="PW JEE Coupon Code 2026 – Discount on Lakshya JEE & Arjuna JEE Batches"
         subtitle="Two verified PW JEE coupon codes are active right now — use either at checkout on pw.live to save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2027, Prayas JEE (dropper batch) and every other Physics Wallah JEE program."
@@ -179,7 +179,7 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
         faq={[
           {
             q: "What are the active PW JEE coupon codes for August 2026?",
-            a: "Two codes are verified active as of August 8, 2026: 2402GZHZ (verified ambassador code by Priyanshu, IIT Patna) and 1662SALE (verified ambassador code). Both give ₹150–₹500 off on all JEE batches on pw.live. You can use either — they have the same discount structure.",
+            a: "Two codes are verified active as of August 8, 2026: 2402GZHZ (verified ambassador code by Priyanshu, IIT Patna) and 8809ZAHZ (verified ambassador code). Both give ₹150–₹500 off on all JEE batches on pw.live. You can use either — they have the same discount structure.",
           },
           {
             q: "Should I choose Lakshya JEE or Arjuna JEE?",
@@ -205,7 +205,7 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
         relatedLinks={[
           { href: "/pw-neet-coupon-code", label: "PW NEET Coupon Code", desc: "Discount on Arjuna & Lakshya NEET batches" },
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "Discount on GATE Wallah batches" },
-          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed JEE books, DPP modules & study kits at store.pw.live" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code 8809ZAHZ", desc: "₹200 off on printed JEE books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About Priyanshu's official ambassador code" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
           { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },

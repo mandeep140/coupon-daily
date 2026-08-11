@@ -3,7 +3,7 @@ import ExamCouponContent from "../components/ExamCouponContent";
 export const metadata = {
   title: "PW Vidyapeeth Coupon Code 2026 – Physics Wallah Offline Center Discount | Priyanshu",
   description:
-    "Get PW Vidyapeeth coupon code 1662SALE by Priyanshu – an Official PW Campus Ambassador. Save maximum on Physics Wallah offline center admissions. 100% verified.",
+    "Get PW Vidyapeeth coupon code 8809ZAHZ by Priyanshu – an Official PW Campus Ambassador. Save maximum on Physics Wallah offline center admissions. 100% verified.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-vidyapeeth-coupon-code" },
   openGraph: {
@@ -56,7 +56,7 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the PW Vidyapeeth coupon code for 2026?",
-          acceptedAnswer: { "@type": "Answer", text: "The PW Vidyapeeth coupon code for 2026 is 1662SALE by Priyanshu, an Official PW Campus Ambassador. It gives you a great discount on Physics Wallah offline center admissions." },
+          acceptedAnswer: { "@type": "Answer", text: "The PW Vidyapeeth coupon code for 2026 is 8809ZAHZ by Priyanshu, an Official PW Campus Ambassador. It gives you a great discount on Physics Wallah offline center admissions." },
         },
         {
           "@type": "Question",
@@ -90,7 +90,7 @@ Priyanshu helps aspirants get the best deals and guidance for PW Vidyapeeth admi
   faq: [
     {
       q: "What is the PW Vidyapeeth coupon code for 2026?",
-      a: "The PW Vidyapeeth coupon code for 2026 is 1662SALE by Priyanshu. It gives you maximum discount on offline center admissions at Physics Wallah.",
+      a: "The PW Vidyapeeth coupon code for 2026 is 8809ZAHZ by Priyanshu. It gives you maximum discount on offline center admissions at Physics Wallah.",
     },
     {
       q: "Does the code 7324RHBX work for both JEE and NEET Vidyapeeth batches?",
@@ -118,7 +118,7 @@ export default function PWVidyapeethCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["1662SALE", "5233SHIK"]} {...VIDYAPEETH_PAGE_DATA} />
+        codes={["8809ZAHZ", "5233SHIK"]} {...VIDYAPEETH_PAGE_DATA} />
     </>
   );
 }

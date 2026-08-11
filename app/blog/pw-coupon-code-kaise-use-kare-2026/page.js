@@ -108,7 +108,7 @@ export default function PWCouponCodeHowToUsePage() {
               A PW coupon code is a discount code that Physics Wallah officially issues through its campus ambassador program. When a student enters this code at checkout, the course price is reduced by a fixed amount on the spot. These are not scraped from third-party sites or generated randomly — they come straight from PW&apos;s ambassador system and are linked to real, verified students.
             </p>
             <p>
-              My code is <strong>1662SALE</strong>. I provide it as India&apos;s top-ranked PW Campus Ambassador. It works on every batch across the platform — JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA, Foundation, PW Skills, and everything else listed on pw.live.
+              My code is <strong>8809ZAHZ</strong>. I provide it as India&apos;s top-ranked PW Campus Ambassador. It works on every batch across the platform — JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA, Foundation, PW Skills, and everything else listed on pw.live.
             </p>
 
             <div className="blog-coupon-box">
@@ -161,8 +161,8 @@ export default function PWCouponCodeHowToUsePage() {
             <ul>
               <li><strong>Typing the code manually instead of copy-pasting:</strong> This introduces typos more often than you would think. Always copy-paste — the code is <strong>2402GZHZ</strong> (zero-zero-three-one-SALE).</li>
               <li><strong>Missing the coupon section on the checkout page:</strong> The apply-coupon field is not always front and center. Scroll down on the payment screen to find it.</li>
-              <li><strong>Using expired or unverified codes from random websites:</strong> Many coupon aggregator sites list codes that stopped working months ago. Stick with a verified ambassador code like <strong>1662SALE</strong> that is directly tied to PW&apos;s official program.</li>
-              <li><strong>Applying a batch-specific code on the wrong batch:</strong> Some codes only work on specific courses. <strong>1662SALE</strong> is a universal code — it works on every batch, which is why it is the safest option.</li>
+              <li><strong>Using expired or unverified codes from random websites:</strong> Many coupon aggregator sites list codes that stopped working months ago. Stick with a verified ambassador code like <strong>8809ZAHZ</strong> that is directly tied to PW&apos;s official program.</li>
+              <li><strong>Applying a batch-specific code on the wrong batch:</strong> Some codes only work on specific courses. <strong>8809ZAHZ</strong> is a universal code — it works on every batch, which is why it is the safest option.</li>
               <li><strong>Trying to apply a code after payment:</strong> The code needs to be entered during checkout, before you make the payment. You cannot retroactively apply a discount after completing the transaction.</li>
             </ul>
 

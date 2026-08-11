@@ -248,7 +248,7 @@ export default function HowToFindGenuinePWCouponCodesPage() {
               The coupon code landscape for Physics Wallah is simpler than most people make it. There are only a few types of genuine codes, and they come from a small number of verifiable sources. The vast majority of websites listing PW coupon codes are either outdated, misleading, or designed to generate ad revenue at the expense of students who are trying to save money on their education.
             </p>
             <p>
-              Stick to official sources. Verify the code at checkout before trusting it. And if you want a code that is tested daily, works on every batch, and comes from a verified ambassador — use <strong>1662SALE</strong>. It is my official campus ambassador code, issued directly by Physics Wallah, and I personally ensure it stays active.
+              Stick to official sources. Verify the code at checkout before trusting it. And if you want a code that is tested daily, works on every batch, and comes from a verified ambassador — use <strong>8809ZAHZ</strong>. It is my official campus ambassador code, issued directly by Physics Wallah, and I personally ensure it stays active.
             </p>
 
             <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>

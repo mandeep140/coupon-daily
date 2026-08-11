@@ -82,7 +82,7 @@ He is also available on WhatsApp for anyone who needs help picking the right cou
   },
   {
     id: "universal-code",
-    heading: "Why 1662SALE is a Universal PW Coupon Code",
+    heading: "Why 8809ZAHZ is a Universal PW Coupon Code",
     content: `The code 2402GZHZ works across every category of PW courses on pw.live. It does not matter whether you are preparing for JEE, NEET, GATE, UPSC, SSC, Banking, MBA, CA, UGC NET, IIT JAM, CLAT, Railway, Foundation, or any Skill Development course. This one code applies to all of them.
 
 Most codes people find through random searches are either expired, tied to one specific batch, or simply do not exist. The code 7324RHBX is different because it comes directly from PW's official ambassador program, it works on all batches without any restriction, and it stays active and is updated when needed.
@@ -106,8 +106,8 @@ const FAQ_DATA = [
     a: "The PW coupon code for 2026 is 2402GZHZ by Priyanshu, who is India's number one PW campus ambassador. It gives upto Rs. 5000 off on all PW courses and batches.",
   },
   {
-    q: "Is 1662SALE applicable on all PW courses?",
-    a: "Yes. 1662SALE is a universal PW coupon code that works on all Physics Wallah batches including JEE, NEET, GATE, UPSC, SSC, Foundation, Skill, Banking, CA, MBA, and more.",
+    q: "Is 8809ZAHZ applicable on all PW courses?",
+    a: "Yes. 8809ZAHZ is a universal PW coupon code that works on all Physics Wallah batches including JEE, NEET, GATE, UPSC, SSC, Foundation, Skill, Banking, CA, MBA, and more.",
   },
   {
     q: "How do I apply a PW coupon code on pw.live?",
@@ -135,7 +135,7 @@ const FAQ_DATA = [
   },
   {
     q: "What is the PW coupon code for NEET 2027?",
-    a: "The PW coupon code for NEET 2027 batches is 1662SALE. It works on Arjuna NEET 3.0 2027, Lakshya NEET 2027, and Yakeen NEET 3.0 2027. Apply it at checkout for Rs. 150 to Rs. 5000 off.",
+    a: "The PW coupon code for NEET 2027 batches is 8809ZAHZ. It works on Arjuna NEET 3.0 2027, Lakshya NEET 2027, and Yakeen NEET 3.0 2027. Apply it at checkout for Rs. 150 to Rs. 5000 off.",
   },
   {
     q: "Is there a PW coupon code for JEE 2027 batches?",
@@ -301,7 +301,7 @@ export default function PWCouponCodeContent() {
             How to Apply the PW Discount Code on the App?
           </h3>
           <p style={{ marginBottom: "16px" }}>
-            If you are using the PW mobile app, the process is simple. Log in with your mobile number, browse your desired course (e.g., NEET or JEE), and click "Buy Now". On the checkout screen, scroll down to the "Write Coupon Code" section. Type <strong>1662SALE</strong> and click apply. The total amount payable will instantly reduce. Complete your payment via UPI, Card, or Net Banking.
+            If you are using the PW mobile app, the process is simple. Log in with your mobile number, browse your desired course (e.g., NEET or JEE), and click "Buy Now". On the checkout screen, scroll down to the "Write Coupon Code" section. Type <strong>8809ZAHZ</strong> and click apply. The total amount payable will instantly reduce. Complete your payment via UPI, Card, or Net Banking.
           </p>
 
           <p style={{ fontSize: "14px", color: "#64748b", marginTop: "30px", borderTop: "1px solid #e2e8f0", paddingTop: "20px" }}>
@@ -436,7 +436,7 @@ export default function PWCouponCodeContent() {
             <h2 className="pw-blog-section-heading">How to Apply PW Coupon Code on PW App (Mobile)</h2>
             <div className="pw-blog-section-body">
               <p style={{ marginBottom: 14 }}>
-                Most PW students use the Physics Wallah mobile app for their studies. Since you are likely reading this on your phone right now, here is exactly how to apply the coupon code 1662SALE on the PW app:
+                Most PW students use the Physics Wallah mobile app for their studies. Since you are likely reading this on your phone right now, here is exactly how to apply the coupon code 8809ZAHZ on the PW app:
               </p>
               <p style={{ marginBottom: 14 }}>
                 <strong>Step 1:</strong> Open the PW app and make sure you are logged in with your mobile number. <strong>Step 2:</strong> Browse through Batches or use the Search to find your desired batch — Arjuna NEET 2027, Lakshya JEE 2027, Yakeen 3.0, GATE Wallah, or any other. <strong>Step 3:</strong> Tap on the batch and then tap &quot;Buy Now&quot; or &quot;Enroll Now&quot;. <strong>Step 4:</strong> On the checkout screen, scroll down until you see &quot;Write Coupon Code&quot; or &quot;Apply Coupon&quot;. <strong>Step 5:</strong> Paste <strong>0031DIDI</strong> and tap Apply. The discount shows immediately in your total.

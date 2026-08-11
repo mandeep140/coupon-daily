@@ -2,13 +2,13 @@ import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
 
 export const metadata = {
-  title: "PW Store Coupon Code RBC200 (2026) – Complete Guide to Saving on Books & Study Kits",
+  title: "PW Store Coupon Code 8809ZAHZ (2026) – Complete Guide to Saving on Books & Study Kits",
   description:
-    "Everything you need to know about saving at the PW Store in 2026 — how to use coupon code RBC200, which products it works on, step-by-step checkout instructions, and the best times to order Physics Wallah books, DPP modules, and welcome kits.",
+    "Everything you need to know about saving at the PW Store in 2026 — how to use coupon code 8809ZAHZ, which products it works on, step-by-step checkout instructions, and the best times to order Physics Wallah books, DPP modules, and welcome kits.",
   openGraph: {
-    title: "PW Store Coupon Code RBC200 (2026) – Save on Books, Study Kits & Stationery",
+    title: "PW Store Coupon Code 8809ZAHZ (2026) – Save on Books, Study Kits & Stationery",
     description:
-      "Complete guide to PW Store coupon code RBC200 — what it gives, which products it covers, checkout steps, and the best sale windows to order. Updated August 2026 by Priyanshu Shekhar, Official PW Campus Ambassador from IIT Patna.",
+      "Complete guide to PW Store coupon code 8809ZAHZ — what it gives, which products it covers, checkout steps, and the best sale windows to order. Updated August 2026 by Priyanshu Shekhar, Official PW Campus Ambassador from IIT Patna.",
     url: "https://www.coupondaily.in/blog/pw-store-coupon-code-2026",
     siteName: "CouponDaily",
     type: "article",
@@ -17,7 +17,7 @@ export const metadata = {
         url: "https://www.coupondaily.in/og-image.png",
         width: 1200,
         height: 630,
-        alt: "PW Store Coupon Code RBC200 2026 – Complete Savings Guide",
+        alt: "PW Store Coupon Code 8809ZAHZ 2026 – Complete Savings Guide",
       },
     ],
     locale: "en_IN",
@@ -34,9 +34,9 @@ const articleJsonLd = {
       "@type": "BlogPosting",
       "@id": "https://www.coupondaily.in/blog/pw-store-coupon-code-2026#article",
       headline:
-        "PW Store Coupon Code RBC200 (2026) – Complete Guide to Saving on Books & Study Kits",
+        "PW Store Coupon Code 8809ZAHZ (2026) – Complete Guide to Saving on Books & Study Kits",
       description:
-        "Everything about saving at the PW Store in 2026 — how to use coupon code RBC200, which products it works on, step-by-step checkout, and best sale windows.",
+        "Everything about saving at the PW Store in 2026 — how to use coupon code 8809ZAHZ, which products it works on, step-by-step checkout, and best sale windows.",
       url: "https://www.coupondaily.in/blog/pw-store-coupon-code-2026",
       datePublished: "2026-08-08",
       dateModified: "2026-08-08T09:00:00.000Z",
@@ -67,7 +67,7 @@ const articleJsonLd = {
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       inLanguage: "en-IN",
       keywords:
-        "PW Store coupon code, RBC200, Physics Wallah store discount, pw store coupon 2026, store.pw.live coupon, PW books discount",
+        "PW Store coupon code, 8809ZAHZ, Physics Wallah store discount, pw store coupon 2026, store.pw.live coupon, PW books discount",
     },
     {
       "@type": "BreadcrumbList",
@@ -88,7 +88,7 @@ const articleJsonLd = {
         {
           "@type": "ListItem",
           position: 3,
-          name: "PW Store Coupon Code RBC200 2026",
+          name: "PW Store Coupon Code 8809ZAHZ 2026",
           item: "https://www.coupondaily.in/blog/pw-store-coupon-code-2026",
         },
       ],
@@ -110,7 +110,7 @@ export default function PWStoreCouponCodeBlogPage() {
           <div className="container">
             <div className="blog-article-tag">Store Guide</div>
             <h1 className="blog-article-h1">
-              PW Store Coupon Code RBC200 (2026) – Complete Guide to Saving on Books, Study Kits
+              PW Store Coupon Code 8809ZAHZ (2026) – Complete Guide to Saving on Books, Study Kits
               & Stationery
             </h1>
             <div className="blog-article-meta">
@@ -140,7 +140,7 @@ export default function PWStoreCouponCodeBlogPage() {
                 </Link>
                 <span style={{ margin: "0 6px" }}>›</span>
                 <span style={{ color: "var(--text-secondary)" }}>
-                  PW Store Coupon Code RBC200 2026
+                  PW Store Coupon Code 8809ZAHZ 2026
                 </span>
               </nav>
 
@@ -187,15 +187,15 @@ export default function PWStoreCouponCodeBlogPage() {
                         marginRight: 12,
                       }}
                     >
-                      RBC200
+                      8809ZAHZ
                     </span>
                     <span style={{ fontSize: 13, color: "var(--text-secondary)" }}>
                       ₹200 OFF — use at store.pw.live on books, kits & stationery
                     </span>
                   </div>
                   <CopyCouponButton
-                    couponCode="RBC200"
-                    id="blog-store-rbc200-top"
+                    couponCode="8809ZAHZ"
+                    id="blog-store-8809ZAHZ-top"
                     className="hero-coupon-btn"
                   />
                 </div>
@@ -211,7 +211,7 @@ export default function PWStoreCouponCodeBlogPage() {
                 enrolled in an online batch and want physical books to go along with it, or from
                 parents who want something tangible before committing to a course. So I put
                 together this guide covering everything: what the store sells, how coupon code{" "}
-                <strong>RBC200</strong> works, how to apply it without errors, and the best time
+                <strong>8809ZAHZ</strong> works, how to apply it without errors, and the best time
                 of year to place an order.
               </p>
               <p>
@@ -258,7 +258,7 @@ export default function PWStoreCouponCodeBlogPage() {
 
               <h2>What Is the PW Store Coupon Code for 2026?</h2>
               <p>
-                The active PW Store coupon code for 2026 is <strong>RBC200</strong>. It gives
+                The active PW Store coupon code for 2026 is <strong>8809ZAHZ</strong>. It gives
                 ₹200 off on eligible orders at store.pw.live — covering books, printed DPP
                 collections, welcome kits, and stationery. This is the code to use whenever you
                 are placing a physical order on the store.
@@ -269,7 +269,7 @@ export default function PWStoreCouponCodeBlogPage() {
                 <Link href="/pw-coupon-code" style={{ color: "var(--pw-blue)" }}>
                   PW Coupon Code page
                 </Link>
-                . Use RBC200 specifically at store.pw.live.
+                . Use 8809ZAHZ specifically at store.pw.live.
               </p>
 
               <h2>What Can You Actually Buy There?</h2>
@@ -329,9 +329,9 @@ export default function PWStoreCouponCodeBlogPage() {
                 .
               </p>
 
-              <h2>How to Apply Coupon Code RBC200 at PW Store – Step by Step</h2>
+              <h2>How to Apply Coupon Code 8809ZAHZ at PW Store – Step by Step</h2>
               <p>
-                Applying RBC200 takes less than a minute. Here is the exact flow:
+                Applying 8809ZAHZ takes less than a minute. Here is the exact flow:
               </p>
               <ol>
                 <li>
@@ -358,7 +358,7 @@ export default function PWStoreCouponCodeBlogPage() {
                   <strong>Have a Promo Code?</strong> — it appears just above the price breakdown.
                 </li>
                 <li>
-                  Type <strong>RBC200</strong> (no spaces before or after) and click{" "}
+                  Type <strong>8809ZAHZ</strong> (no spaces before or after) and click{" "}
                   <strong>Apply</strong>.
                 </li>
                 <li>
@@ -405,7 +405,7 @@ export default function PWStoreCouponCodeBlogPage() {
               <h3>Independence Day Sale – August 15, 2026 (Upcoming)</h3>
               <p>
                 Based on the past two years, PW runs a significant store sale around Independence
-                Day. Expect flat discounts on book bundles and module combos. Apply RBC200 at
+                Day. Expect flat discounts on book bundles and module combos. Apply 8809ZAHZ at
                 checkout on top of the sale price for combined savings. See our full{" "}
                 <Link
                   href="/blog/pw-independence-day-sale-august-2026"
@@ -446,14 +446,14 @@ export default function PWStoreCouponCodeBlogPage() {
               </p>
               <p>
                 For standard NCERT-aligned school books (CBSE Class 9–12), you will find similar
-                pricing elsewhere, but buying from the PW Store lets you apply RBC200 across a
+                pricing elsewhere, but buying from the PW Store lets you apply 8809ZAHZ across a
                 combined cart that includes exam-specific modules and school books together.
               </p>
 
-              <h2>Use RBC200 on the Store + Ambassador Codes on pw.live</h2>
+              <h2>Use 8809ZAHZ on the Store + Ambassador Codes on pw.live</h2>
               <p>
                 These work independently and you can use both in the same transaction window.
-                Use <strong>RBC200</strong> for physical store orders at store.pw.live, and use
+                Use <strong>8809ZAHZ</strong> for physical store orders at store.pw.live, and use
                 the{" "}
                 <Link href="/pw-ambassador-code" style={{ color: "var(--pw-blue)" }}>
                   PW ambassador code
@@ -489,7 +489,7 @@ export default function PWStoreCouponCodeBlogPage() {
                     marginBottom: 8,
                   }}
                 >
-                  Copy Code RBC200 Before You Checkout
+                  Copy Code 8809ZAHZ Before You Checkout
                 </div>
                 <div
                   style={{
@@ -502,8 +502,8 @@ export default function PWStoreCouponCodeBlogPage() {
                 </div>
                 <div style={{ display: "flex", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
                   <CopyCouponButton
-                    couponCode="RBC200"
-                    id="blog-cta-rbc200-bottom"
+                    couponCode="8809ZAHZ"
+                    id="blog-cta-8809ZAHZ-bottom"
                     className="hero-coupon-btn"
                   />
                 </div>
@@ -541,7 +541,7 @@ export default function PWStoreCouponCodeBlogPage() {
                   {[
                     {
                       href: "/pw-store-coupon-code",
-                      label: "PW Store Coupon Code RBC200 – Dedicated Page",
+                      label: "PW Store Coupon Code 8809ZAHZ – Dedicated Page",
                     },
                     {
                       href: "/",
