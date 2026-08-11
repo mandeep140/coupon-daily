@@ -382,12 +382,12 @@ export default function ExamCouponContent({
               <div style={{ flexGrow: 1 }}>
                 <div style={{ fontSize: 12, fontWeight: 600, color: "var(--text-muted)", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: 4 }}>PW Store Coupon Code</div>
                 <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                  <span style={{ fontFamily: "monospace", fontWeight: 700, fontSize: 18, color: "var(--pw-blue)" }}>8809ZAHZ</span>
+                  <span style={{ fontFamily: "monospace", fontWeight: 700, fontSize: 18, color: "var(--pw-blue)" }}>RBC200</span>
                   <span style={{ fontSize: 13, color: "var(--success)", fontWeight: 600 }}>₹200 OFF</span>
                 </div>
                 <div style={{ fontSize: 12, color: "var(--text-muted)", marginTop: 2 }}>Use at store.pw.live on books, kits & stationery</div>
               </div>
-              <CopyCouponButton couponCode="8809ZAHZ" id={`${examName.toLowerCase()}-store-8809ZAHZ`} className="hero-coupon-btn" />
+              <CopyCouponButton couponCode="RBC200" id={`${examName.toLowerCase()}-store-RBC200`} className="hero-coupon-btn" />
             </div>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
               <Link href="/pw-store-coupon-code" style={{ fontSize: 14, fontWeight: 600, color: "var(--pw-blue)", textDecoration: "none" }}>

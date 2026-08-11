@@ -249,19 +249,19 @@ export default function HomeContent() {
               </div>
               <div className="hero-coupon-card">
                 <div className="hero-coupon-left">
-                  <div className="hero-coupon-code">8809ZAHZ</div>
+                  <div className="hero-coupon-code">RBC200</div>
                   <div className="hero-coupon-discount">₹200 OFF</div>
                   <div className="hero-coupon-desc">Use at store.pw.live on physical books, DPP modules & stationery</div>
                 </div>
                 <CopyCouponButton
-                  couponCode="8809ZAHZ"
-                  id="hero-store-copy-8809ZAHZ"
+                  couponCode="RBC200"
+                  id="hero-store-copy-RBC200"
                   className="hero-coupon-btn"
                 />
               </div>
               <div style={{ marginTop: 8, paddingTop: 8, borderTop: "1px solid var(--border)" }}>
                 <span style={{ fontWeight: 600, color: "var(--text-primary)" }}>PW Store (store.pw.live):</span>{" "}
-                Use code <strong style={{ color: "var(--pw-blue)" }}>8809ZAHZ</strong> to get ₹200 off on books, study kits & stationery.{" "}
+                Use code <strong style={{ color: "var(--pw-blue)" }}>RBC200</strong> to get ₹200 off on books, study kits & stationery.{" "}
                 <Link href="/pw-store-coupon-code" style={{ color: "var(--pw-blue)", fontWeight: 600 }}>View PW Store Coupon →</Link>
               </div>
             </div>
@@ -629,13 +629,13 @@ export default function HomeContent() {
       <section className="section section-border" aria-labelledby="pw-store-heading">
         <div className="container">
           <h2 id="pw-store-heading" className="section-heading">
-            PW Store Coupon Code 8809ZAHZ – Save on Books, Study Kits &amp; Stationery
+            PW Store Coupon Code RBC200 – Save on Books, Study Kits &amp; Stationery
           </h2>
           <p style={{ fontSize: 15, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8, lineHeight: 1.7 }}>
             Beyond online batches, Physics Wallah runs an official store at{" "}
             <strong>store.pw.live</strong> for physical study materials — printed DPP modules,
             welcome kits, NCERT-aligned books, stationery, desk accessories, and branded
-            merchandise. Use coupon code <strong>8809ZAHZ</strong> at checkout to get ₹200 off
+            merchandise. Use coupon code <strong>RBC200</strong> at checkout to get ₹200 off
             on eligible orders.
           </p>
 
@@ -656,13 +656,13 @@ export default function HomeContent() {
 
           <div className="hero-coupon-card" style={{ marginBottom: 20 }}>
             <div className="hero-coupon-left">
-              <div className="hero-coupon-code">8809ZAHZ</div>
+              <div className="hero-coupon-code">RBC200</div>
               <div className="hero-coupon-discount">₹200 OFF</div>
               <div className="hero-coupon-desc">PW Store coupon — use at store.pw.live on books, kits &amp; stationery</div>
             </div>
             <CopyCouponButton
-              couponCode="8809ZAHZ"
-              id="home-store-copy-8809ZAHZ"
+              couponCode="RBC200"
+              id="home-store-copy-RBC200"
               className="hero-coupon-btn"
             />
           </div>

@@ -46,7 +46,7 @@
       "restrictions": "Same as primary code"
     },
     "store": {
-      "code": "8809ZAHZ",
+      "code": "RBC200",
       "label": "PW Store Coupon Code",
       "source": "Official PW Campus Ambassador Program",
       "validThrough": "2026-12-31",
@@ -54,7 +54,7 @@
       "status": "Active",
       "discount": "₹200 OFF",
       "applicableTo": "PW Store books, printed modules, study kits, and stationery at store.pw.live",
-      "note": "Use code 8809ZAHZ at store.pw.live checkout to get ₹200 off on eligible orders."
+      "note": "Use code RBC200 at store.pw.live checkout to get ₹200 off on eligible orders."
     }
   },
   "couponHistory": [
