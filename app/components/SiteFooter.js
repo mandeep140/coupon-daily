@@ -6,8 +6,6 @@ const { ambassador } = data;
 export default function SiteFooter() {
   const couponLinks = [
     { href: "/pw-coupon-code", label: "PW Coupon Code" },
-    { href: "/pw-ambassador-code", label: "Ambassador Code" },
-    { href: "/physics-wallah-coupon-code", label: "Physics Wallah Coupon" },
     { href: "/coupons", label: "All Coupons" },
     { href: "/how-to-use-pw-coupon-code", label: "How to Use PW Coupon" },
     { href: "/pw-store-coupon-code", label: "PW Store Coupon" },
@@ -65,7 +63,7 @@ export default function SiteFooter() {
             </div>
           </Link>
           <div style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 2 }}>
-            India&apos;s Official PW Campus Ambassador
+            Official PW Campus Ambassador (ranked #1 in 2024)
           </div>
           <div style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 2 }}>
             Student of IIT Patna
@@ -167,7 +165,7 @@ export default function SiteFooter() {
             © {currentYear} CouponDaily / PW with Priyanshu. All rights reserved.
           </p>
           <p style={{ fontSize: 12, color: "var(--text-muted)" }}>
-            India&apos;s Official PW Campus Ambassador from IIT Patna.
+            Official PW Campus Ambassador | IIT Patna | Ranked #1 in 2024.
           </p>
         </div>
 

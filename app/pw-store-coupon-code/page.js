@@ -1,6 +1,7 @@
 import Link from "next/link";
 import CopyCouponButton from "../components/CopyCouponButton";
 import FaqAccordion from "../components/FaqAccordion";
+import ReviewCollectionCTA from "../components/ReviewCollectionCTA";
 
 export const metadata = {
   title: "PW Store Coupon Code RBC200 – Save ₹200 on Books, Study Kits & Stationery (2026)",
@@ -63,19 +64,47 @@ const jsonLd = {
       ],
     },
     {
-      "@type": "Offer",
-      "@id": "https://www.coupondaily.in/pw-store-coupon-code#offer",
-      name: "PW Store Coupon Code RBC200",
-      description: "Use code RBC200 at store.pw.live to get ₹200 off on books, study kits, and stationery.",
+      "@type": "Coupon",
+      "@id": "https://www.coupondaily.in/pw-store-coupon-code#coupon",
+      name: "PW Store Coupon Code RBC200 – ₹200 OFF on Books, Study Kits & Stationery",
+      description: "Use coupon code RBC200 at store.pw.live to get ₹200 off on books, printed DPP modules, welcome kits, and stationery.",
+      discountCode: "RBC200",
       url: "https://www.coupondaily.in/pw-store-coupon-code",
-      seller: { "@id": "https://www.coupondaily.in/#organization" },
       validThrough: "2026-12-31",
-      priceSpecification: {
-        "@type": "PriceSpecification",
-        price: 0,
-        priceCurrency: "INR",
-        description: "₹200 discount on eligible PW Store orders",
-      },
+      offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.coupondaily.in/pw-store-coupon-code#howto",
+      name: "How to Apply PW Store Coupon Code RBC200 at store.pw.live",
+      description: "Step-by-step guide to applying coupon code RBC200 on the PW Store to save ₹200 on books and study kits.",
+      totalTime: "PT2M",
+      step: [
+        {
+          "@type": "HowToStep",
+          position: 1,
+          name: "Copy the Coupon Code",
+          text: "Copy the code RBC200 to your clipboard.",
+        },
+        {
+          "@type": "HowToStep",
+          position: 2,
+          name: "Visit store.pw.live",
+          text: "Go to store.pw.live and add your desired books, study kits, or stationery to the cart.",
+        },
+        {
+          "@type": "HowToStep",
+          position: 3,
+          name: "Proceed to Checkout",
+          text: "Click on Cart and proceed to checkout to view your order summary.",
+        },
+        {
+          "@type": "HowToStep",
+          position: 4,
+          name: "Apply Code RBC200",
+          text: "Enter RBC200 into the Apply Coupon field and click Apply to claim your ₹200 discount.",
+        },
+      ],
     },
     {
       "@type": "FAQPage",
@@ -658,7 +687,7 @@ export default function PWStoreCouponCodePage() {
                 If you are enrolling in a PW batch this season, you get two separate discount
                 opportunities: one on the online batch (using the ambassador coupon from our{" "}
                 <Link href="/" style={{ color: "var(--pw-blue)" }}>home page</Link>), and one on
-                the physical study kit using RBC200. Both work independently — so use both.
+                the physical study kit using RBC200. It works independently — so use both.
               </p>
               <p>
                 For a deeper breakdown of all the ways to save on PW courses and the store, read
@@ -685,6 +714,9 @@ export default function PWStoreCouponCodePage() {
               {FAQ_DATA.map((item, i) => (
                 <FaqAccordion key={i} question={item.q} answer={item.a} />
               ))}
+            </div>
+            <div style={{ marginTop: 24 }}>
+              <ReviewCollectionCTA />
             </div>
           </div>
         </section>
@@ -722,8 +754,8 @@ export default function PWStoreCouponCodePage() {
                 { label: "SSC Coupon Code", href: "/pw-ssc-coupon-code" },
                 { label: "PW Skills Coupon", href: "/pw-skills-coupon-code" },
                 { label: "Vidyapeeth Coupon", href: "/pw-vidyapeeth-coupon-code" },
-                { label: "Ambassador Code", href: "/pw-ambassador-code" },
-                { label: "Physics Wallah Coupon", href: "/physics-wallah-coupon-code" },
+                { label: "Ambassador Code", href: "/pw-coupon-code" },
+                { label: "Physics Wallah Coupon", href: "/pw-coupon-code" },
                 { label: "All Coupons", href: "/coupons" },
                 { label: "PW Courses", href: "/courses" },
               ].map((link) => (

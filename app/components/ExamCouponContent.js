@@ -5,6 +5,7 @@ import CopyCouponButton from "./CopyCouponButton";
 import FreshnessBar from "./FreshnessBar";
 import CouponHistoryWidget from "./CouponHistoryWidget";
 import EditorialInsightsBox from "./EditorialInsightsBox";
+import ReviewCollectionCTA from "./ReviewCollectionCTA";
 import SavingsCalculator from "./SavingsCalculator";
 import BatchFinderWizard from "./BatchFinderWizard";
 
@@ -283,7 +284,7 @@ export default function ExamCouponContent({
             ))}
           </div>
           <div className="pw-batches-note" style={{ marginTop: 16 }}>
-            <strong>Note:</strong> These verified ambassador codes work on all PW {examName} batches on pw.live, including any new batches launched after this page was updated. If you are unsure whether a specific batch qualifies, message Priyanshu on WhatsApp.
+            <strong>Note:</strong> The verified ambassador code work on all PW {examName} batches on pw.live, including any new batches launched after this page was updated. If you are unsure whether a specific batch qualifies, message Priyanshu on WhatsApp.
           </div>
         </div>
       </section>
@@ -325,7 +326,7 @@ export default function ExamCouponContent({
           </h2>
           <div className="pw-how-to-grid">
             {[
-              { step: 1, title: "Copy a Verified Code", desc: `Use the Copy button above to copy either ambassador code. Both 8809ZAHZ and 7324RHBX are currently active — pick either one.` },
+              { step: 1, title: "Copy a Verified Code", desc: `Use the Copy button above to copy the ambassador code. The code 8809ZAHZ are currently active — use it.` },
               { step: 2, title: "Open pw.live or PW App", desc: "Visit pw.live on any browser or open the PW app on Android or iOS. Log in with your mobile number." },
               { step: 3, title: `Select Your ${examName} Batch`, desc: `Browse the ${examName} section and choose the batch that matches your preparation stage and target exam year.` },
               { step: 4, title: "Apply at Checkout", desc: `Click Buy Now → look for the 'Apply Coupon' or 'Have a Promo Code?' field → paste the code → click Apply.` },
@@ -412,6 +413,9 @@ export default function ExamCouponContent({
               <FaqAccordion key={i} question={item.q} answer={item.a} />
             ))}
           </div>
+          <div style={{ marginTop: 24 }}>
+            <ReviewCollectionCTA />
+          </div>
         </div>
       </section>
 
@@ -422,7 +426,7 @@ export default function ExamCouponContent({
             Ready to Enroll in Your PW {examName} Batch?
           </h2>
           <p style={{ fontSize: 15, marginBottom: 8, opacity: 0.85 }}>
-            Two verified discount codes are active right now — use either at checkout on pw.live or the PW app.
+            The verified discount code is active right now — use it at checkout on pw.live or the PW app.
           </p>
           <p style={{ fontSize: 14, marginBottom: 24, opacity: 0.7 }}>
             Valid through December 2026 · Free to use · No hidden conditions

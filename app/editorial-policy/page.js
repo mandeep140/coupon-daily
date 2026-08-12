@@ -44,7 +44,7 @@ export default function EditorialPolicyPage() {
               Last updated: {lastUpdated}
             </p>
             <p style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.7 }}>
-              CouponDaily is operated by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador from IIT Patna.
+              CouponDaily is operated by Priyanshu Shekhar, Official PW Campus Ambassador | IIT Patna | Ranked #1 in 2024.
               Every coupon code, batch recommendation, and piece of content on this website is produced
               according to the standards described below.
             </p>
@@ -58,7 +58,7 @@ export default function EditorialPolicyPage() {
                 Who We Are
               </h2>
               <p style={{ marginBottom: 12 }}>
-                CouponDaily is run by <strong>Priyanshu Shekhar</strong>, a student at IIT Patna and the officially ranked PW Campus Ambassador in India, as officially recognized by Physics Wallah. Priyanshu participates directly in the PW Campus Ambassador program, which means he receives coupon codes and information directly from Physics Wallah — not from third-party sources.
+                CouponDaily is run by <strong>Priyanshu Shekhar</strong>, a student at IIT Patna and an Official PW Campus Ambassador, ranked #1 in India in 2024, as officially recognized by Physics Wallah. Priyanshu participates directly in the PW Campus Ambassador program, which means he receives coupon codes and information directly from Physics Wallah — not from third-party sources.
               </p>
               <p>
                 This direct relationship with PW gives CouponDaily a level of accuracy that random coupon aggregator websites cannot match. Every code published here comes from the same program that Priyanshu is officially part of.

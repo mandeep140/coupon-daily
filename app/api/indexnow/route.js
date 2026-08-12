@@ -21,7 +21,7 @@ const DEFAULT_URLS = [
   `${BASE_URL}`,
   `${BASE_URL}/pw-coupon-code`,
   `${BASE_URL}/coupons`,
-  `${BASE_URL}/pw-ambassador-code`,
+  `${BASE_URL}/pw-store-coupon-code`,
   `${BASE_URL}/pw-jee-coupon-code`,
   `${BASE_URL}/pw-neet-coupon-code`,
   `${BASE_URL}/pw-gate-coupon-code`,
@@ -29,9 +29,6 @@ const DEFAULT_URLS = [
   `${BASE_URL}/pw-ssc-coupon-code`,
   `${BASE_URL}/pw-skills-coupon-code`,
   `${BASE_URL}/pw-vidyapeeth-coupon-code`,
-  `${BASE_URL}/physics-wallah-coupon-code`,
-  `${BASE_URL}/pw-promo-code`,
-  `${BASE_URL}/pw-discount-code`,
   `${BASE_URL}/how-to-use-pw-coupon-code`,
   `${BASE_URL}/how-we-verify`,
   `${BASE_URL}/about`,
@@ -56,7 +53,9 @@ const DEFAULT_URLS = [
   `${BASE_URL}/blog/best-time-to-buy-pw-courses-2026`,
   `${BASE_URL}/blog/pw-independence-day-sale-august-2026`,
   `${BASE_URL}/blog/pw-store-coupon-code-2026`,
-  `${BASE_URL}/pw-store-coupon-code`
+  `${BASE_URL}/blog/pw-coupon-code-expired-fix`,
+  `${BASE_URL}/blog/pw-coupon-code-step-by-step-screenshots`,
+  `${BASE_URL}/blog/physics-wallah-vs-unacademy-vedantu-pricing-comparison`
 ];
 
 export async function POST(request) {

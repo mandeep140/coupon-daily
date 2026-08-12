@@ -455,7 +455,7 @@ export default function PWStoreCouponCodeBlogPage() {
                 These work independently and you can use both in the same transaction window.
                 Use <strong>RBC200</strong> for physical store orders at store.pw.live, and use
                 the{" "}
-                <Link href="/pw-ambassador-code" style={{ color: "var(--pw-blue)" }}>
+                <Link href="/pw-coupon-code" style={{ color: "var(--pw-blue)" }}>
                   PW ambassador code
                 </Link>{" "}
                 for your online batch enrollment at pw.live. Two separate platforms, two

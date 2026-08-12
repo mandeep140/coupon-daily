@@ -8,7 +8,7 @@ const NAV_ITEMS = [
   { href: "/", label: "Home" },
   { href: "/pw-coupon-code", label: "PW Coupon" },
   { href: "/pw-store-coupon-code", label: "Store Coupon" },
-  { href: "/pw-ambassador-code", label: "Ambassador Code" },
+  { href: "/coupons", label: "All Coupons" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
 ];

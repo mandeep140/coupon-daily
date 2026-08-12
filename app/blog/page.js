@@ -18,6 +18,33 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-coupon-code-expired-fix",
+    href: "/blog/pw-coupon-code-expired-fix",
+    tag: "Troubleshooting",
+    title: "PW Coupon Code Not Working After Expiry – What To Do",
+    excerpt: "What to do when a PW coupon code expires at checkout. How to identify invalid code errors and use active ambassador codes.",
+    date: "August 12, 2026",
+    readTime: "5 min read",
+  },
+  {
+    slug: "pw-coupon-code-step-by-step-screenshots",
+    href: "/blog/pw-coupon-code-step-by-step-screenshots",
+    tag: "Visual Guide",
+    title: "How to Apply PW Coupon Code – Step-by-Step With Screenshots",
+    excerpt: "Visual step-by-step tutorial showing where to enter the PW coupon code on pw.live web and the mobile app.",
+    date: "August 12, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "physics-wallah-vs-unacademy-vedantu-pricing-comparison",
+    href: "/blog/physics-wallah-vs-unacademy-vedantu-pricing-comparison",
+    tag: "Comparison",
+    title: "Physics Wallah vs Unacademy & Vedantu – Pricing & Discount Comparison (2026)",
+    excerpt: "Objective comparison of course pricing, subscription models, and discount structures across PW, Unacademy, and Vedantu.",
+    date: "August 12, 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "pw-store-coupon-code-2026",
     href: "/blog/pw-store-coupon-code-2026",
     tag: "Store Guide",
@@ -53,7 +80,7 @@ const BLOG_POSTS = [
     tag: "Strategy",
     title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Discount Strategy",
     excerpt:
-      "Complete PW sale calendar for 2026 with timing, discount levels, and a stacking strategy to combine sale prices with coupon code 7324RHBX for maximum savings.",
+      "Complete PW sale calendar for 2026 with timing, discount levels, and a stacking strategy to combine sale prices with coupon code 8809ZAHZ for maximum savings.",
     date: "August 1, 2026",
     readTime: "7 min read",
   },
@@ -83,7 +110,7 @@ const BLOG_POSTS = [
     tag: "Batch Guide",
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
     excerpt:
-      "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 0031DIDI.",
+      "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 8809ZAHZ.",
     date: "August 1, 2026",
     readTime: "6 min read",
   },
@@ -153,7 +180,7 @@ const BLOG_POSTS = [
     tag: "Sale Alert",
     title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
     excerpt:
-      "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, and how to combine sale prices with coupon code 2402GZHZ for maximum savings.",
+      "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, and how to combine sale prices with coupon code 8809ZAHZ for maximum savings.",
     date: "July 19, 2026",
     readTime: "4 min read",
   },

@@ -50,7 +50,7 @@ const jsonLd = {
       name: "Priyanshu Shekhar",
       givenName: "Priyanshu",
       familyName: "Shekhar",
-      jobTitle: "PW Campus Ambassador – an Official Ranked",
+      jobTitle: "Official PW Campus Ambassador | IIT Patna",
       description: ambassador.bio,
       url: "https://www.coupondaily.in/about",
       image: {
@@ -91,7 +91,7 @@ const jsonLd = {
         "IIT Patna",
         "Physics Wallah Batches",
       ],
-      award: "Official PW Campus Ambassador in India – officially ranked by Physics Wallah",
+      award: "Ranked #1 PW Campus Ambassador (2024)",
       nationality: "Indian",
     },
     {
@@ -145,7 +145,7 @@ export default function AboutPage() {
 
         <section style={{ padding: "32px 0 0" }}>
           <div className="container">
-            <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 24 }}>About Priyanshu Shekhar – India&apos;s Official PW Campus Ambassador</h1>
+            <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 24 }}>About Priyanshu Shekhar – Ranked #1 PW Campus Ambassador (2024)</h1>
 
             <div className="about-profile-card">
               <div className="about-avatar-wrap">
@@ -217,7 +217,7 @@ export default function AboutPage() {
             <h2 style={{ fontSize: 20, fontWeight: 700, marginBottom: 16 }}>Achievements &amp; Recognition</h2>
             <div style={{ display: "flex", flexDirection: "column", marginBottom: 0 }}>
               {[
-                "Official Rank in PW Campus Ambassador Program",
+                "Ranked #1 in PW Campus Ambassador Program (2024)",
                 "Student of IIT Patna",
                 "Helped 50,000+ students across India",
                 "₹2.5 Cr+ total savings for students",

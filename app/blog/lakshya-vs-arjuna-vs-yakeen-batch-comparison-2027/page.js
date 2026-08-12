@@ -4,7 +4,7 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 export const metadata = {
   title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
   description:
-    "Detailed comparison of Physics Wallah's Lakshya, Arjuna, and Yakeen batches for JEE and NEET 2027. Understand the differences in target audience, pace, pricing, and features — plus how to save with coupon code 7324RHBX.",
+    "Detailed comparison of Physics Wallah's Lakshya, Arjuna, and Yakeen batches for JEE and NEET 2027. Understand the differences in target audience, pace, pricing, and features — plus how to save with coupon code 8809ZAHZ.",
   openGraph: {
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose?",
     description:
@@ -153,8 +153,8 @@ export default function LakshyaVsArjunaVsYakeenPage() {
                   </tr>
                   <tr>
                     <td><strong>Coupon Code Works?</strong></td>
-                    <td>✓ Yes — 0031DIDI</td>
-                    <td>✓ Yes — 2402GZHZ</td>
+                    <td>✓ Yes — 8809ZAHZ</td>
+                    <td>✓ Yes — 8809ZAHZ</td>
                     <td>✓ Yes — 8809ZAHZ</td>
                   </tr>
                 </tbody>
@@ -209,7 +209,7 @@ export default function LakshyaVsArjunaVsYakeenPage() {
 
             <h2>How Much Can You Save on Each Batch?</h2>
             <p>
-              The discount from code <strong>7324RHBX</strong> is tiered based on the course price:
+              The discount from code <strong>8809ZAHZ</strong> is tiered based on the course price:
             </p>
             <ul>
               <li>Any order — at least <strong>Rs. 150 off</strong></li>
@@ -223,13 +223,13 @@ export default function LakshyaVsArjunaVsYakeenPage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">0031DIDI</div>
+              <div className="blog-coupon-box-code">8809ZAHZ</div>
               <div className="blog-coupon-box-label">
                 Works on Arjuna, Lakshya, Yakeen, Prayas, and all other PW batches
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="2402GZHZ"
+                  couponCode="8809ZAHZ"
                   id="blog-comparison-copy"
                   className="btn-primary"
                 />
@@ -267,7 +267,7 @@ export default function LakshyaVsArjunaVsYakeenPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador, IIT Patna
+                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador (ranked #1 in 2024), IIT Patna
               </p>
             </div>
           </article>

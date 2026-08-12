@@ -1,10 +1,15 @@
 {
+  "codes": {
+    "universal": "8809ZAHZ",
+    "store": "RBC200"
+  },
+  "reviewFormUrl": "https://forms.gle/PLACEHOLDER",
   "ambassador": {
     "name": "Priyanshu Shekhar",
-    "title": "Official PW Campus Ambassador | Student, IIT Patna",
-    "rank": "Verified Partner",
-    "tagline": "Verified PW Educational Savings Guide",
-    "bio": "Hey, I'm Priyanshu Shekhar — Official PW Campus Ambassador and student at IIT Patna. My mission is to help every student get quality education at the most affordable prices by providing verified PW coupon codes and honest batch recommendations.",
+    "title": "Official PW Campus Ambassador | IIT Patna",
+    "rank": "Ranked #1 PW Campus Ambassador (2024)",
+    "tagline": "Ranked #1 PW Campus Ambassador in 2024 · Verified Educational Savings Guide",
+    "bio": "Hey, I'm Priyanshu Shekhar — Official PW Campus Ambassador and student at IIT Patna. I was ranked #1 among all PW Campus Ambassadors in India in 2024. My mission is to help every student get quality education at the most affordable prices by providing verified PW coupon codes and honest batch recommendations.",
     "stats": {},
     "social": {
       "youtube": "https://youtube.com/@priyanshushekharpw",
@@ -34,16 +39,6 @@
       "status": "Active",
       "applicableTo": "All PW courses on pw.live and PW app",
       "restrictions": "Not applicable on batches priced below ₹100 or free trials"
-    },
-    "secondary": {
-      "code": "5233SHIK",
-      "label": "Verified Secondary Discount Code",
-      "source": "PW Ambassador Network",
-      "validThrough": "2026-12-31",
-      "lastVerified": "2026-08-04",
-      "status": "Active",
-      "applicableTo": "All PW courses — use as an alternative to primary code",
-      "restrictions": "Same as primary code"
     },
     "store": {
       "code": "RBC200",
@@ -153,70 +148,6 @@
       "expiresAt": "2026-12-31",
       "lastVerified": "2026-08-04",
       "successRate": 100,
-      "category": "all"
-    },
-    {
-      "id": "pw-coupon-1",
-      "code": "5233SHIK",
-      "discount": "Upto ₹500 OFF",
-      "discountValue": 500,
-      "discountType": "tiered",
-      "description": "Works on All PW Courses – Discount scales with course price",
-      "minOrderValue": 0,
-      "badge": "Verified",
-      "badgeColor": "blue",
-      "isActive": true,
-      "expiresAt": "2026-12-31",
-      "lastVerified": "2026-08-04",
-      "successRate": 99,
-      "category": "all"
-    },
-    {
-      "id": "pw-coupon-2",
-      "code": "7324RHBX",
-      "discount": "Upto ₹500 OFF",
-      "discountValue": 500,
-      "discountType": "tiered",
-      "description": "Works on All PW Courses – Discount scales with course price",
-      "minOrderValue": 0,
-      "badge": "Trending",
-      "badgeColor": "green",
-      "isActive": true,
-      "expiresAt": "2026-12-31",
-      "lastVerified": "2026-08-04",
-      "successRate": 98,
-      "category": "all"
-    },
-    {
-      "id": "pw-coupon-3",
-      "code": "0031DIDI",
-      "discount": "Upto ₹500 OFF",
-      "discountValue": 500,
-      "discountType": "tiered",
-      "description": "Works on All PW Courses – Discount scales with course price",
-      "minOrderValue": 0,
-      "badge": "Popular",
-      "badgeColor": "purple",
-      "isActive": true,
-      "expiresAt": "2026-12-31",
-      "lastVerified": "2026-08-04",
-      "successRate": 97,
-      "category": "all"
-    },
-    {
-      "id": "pw-coupon-4",
-      "code": "2402GZHZ",
-      "discount": "Upto ₹500 OFF",
-      "discountValue": 500,
-      "discountType": "tiered",
-      "description": "Works on All PW Courses – Discount scales with course price",
-      "minOrderValue": 0,
-      "badge": "Recommended",
-      "badgeColor": "orange",
-      "isActive": true,
-      "expiresAt": "2026-12-31",
-      "lastVerified": "2026-08-04",
-      "successRate": 96,
       "category": "all"
     }
   ],
@@ -480,6 +411,7 @@
       "thumbnail": "/images/skills-batch.jpg"
     }
   ],
+  "_reviewsNote": "Placeholder reviews below — replace manually as real Google Form responses come in. See reviewFormUrl for the collection form.",
   "reviews": [
     {
       "id": 1,

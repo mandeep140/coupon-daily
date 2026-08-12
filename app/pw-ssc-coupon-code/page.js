@@ -59,8 +59,8 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-ssc-coupon-code#coupon-secondary",
-      name: "PW SSC Secondary Coupon Code 5233SHIK",
-      discountCode: "7324RHBX",
+      name: "PW SSC Secondary Coupon Code 8809ZAHZ",
+      discountCode: "8809ZAHZ",
       url: "https://www.coupondaily.in/pw-ssc-coupon-code",
       validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -74,7 +74,7 @@ const jsonLd = {
           name: "What is the PW SSC coupon code for 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Two verified PW SSC coupon codes are active in August 2026: 7324RHBX (verified ambassador code by Priyanshu from IIT Patna) and 0031DIDI (verified ambassador code). Both give ₹150–₹300 off on SSC Wallah batches — CGL, CHSL, CPO, MTS, GD and all other SSC programs on pw.live.",
+            text: "The verified PW SSC coupon code is active in August 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹300 off on SSC Wallah batches — CGL, CHSL, CPO, MTS, GD and all other SSC programs on pw.live.",
           },
         },
         {
@@ -82,7 +82,7 @@ const jsonLd = {
           name: "Can I use the same PW coupon code for both SSC CGL and CHSL?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. These verified codes work on SSC CGL, CHSL, CPO, MTS, GD, JE, and all other SSC exam batches on pw.live. There is no exam-specific restriction. The discount is ₹150–₹300 depending on the batch price — SSC batches are typically priced ₹1,999–₹3,999.",
+            text: "Yes. The verified code works on SSC CGL, CHSL, CPO, MTS, GD, JE, and all other SSC exam batches on pw.live. There is no exam-specific restriction. The discount is ₹150–₹300 depending on the batch price — SSC batches are typically priced ₹1,999–₹3,999.",
           },
         },
       ],
@@ -128,16 +128,16 @@ export default function PWSscCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["8809ZAHZ", "5233SHIK"]}
+        codes={["8809ZAHZ"]}
         examName="SSC"
         h1="PW SSC Coupon Code 2026 – Discount on SSC Wallah CGL, CHSL, CPO & More"
-        subtitle="Two verified PW SSC coupon codes are active for August 2026. Apply either at checkout on pw.live to save ₹150–₹300 on SSC Wallah batches for CGL, CHSL, CPO, MTS, GD Constable and SSC Super Batch programs."
+        subtitle="The verified PW SSC coupon code is active for August 2026. Apply either at checkout on pw.live to save ₹150–₹300 on SSC Wallah batches for CGL, CHSL, CPO, MTS, GD Constable and SSC Super Batch programs."
         heroBadge="SSC Special"
         pwUrl="https://pw.live/study/batches/all/ssc"
         discountText="₹150–₹300 OFF on All SSC Wallah Batches"
         introText={`SSC Wallah by Physics Wallah is the dedicated SSC exam preparation vertical covering CGL, CHSL, CPO, MTS, GD Constable, JE, and all other Staff Selection Commission examinations. The platform offers live classes, recorded sessions, comprehensive mock tests in the actual SSC Tier 1 and Tier 2 format, and previous year paper analysis.
 
-These verified ambassador codes work on all SSC Wallah batches. SSC courses are typically priced between ₹1,999 and ₹3,999 — so the ambassador code gives you ₹150 to ₹300 off depending on the exact batch price. The SSC Super Batch (covering multiple exams) falls in the ₹3,999–₹4,999 range, where the code discount is ₹300–₹500.
+The verified ambassador code work on all SSC Wallah batches. SSC courses are typically priced between ₹1,999 and ₹3,999 — so the ambassador code gives you ₹150 to ₹300 off depending on the exact batch price. The SSC Super Batch (covering multiple exams) falls in the ₹3,999–₹4,999 range, where the code discount is ₹300–₹500.
 
 If you are preparing for multiple SSC exams in the same cycle, the Super Batch offers significantly better value than buying individual exam batches separately — and both ambassador codes work on it.`}
         eligibilityNote="These codes apply to all paid SSC Wallah batches on pw.live and the PW app. They work on individual exam batches (CGL, CHSL, CPO, etc.) as well as combined Super Batches. If the coupon field does not appear in your browser, switch to Chrome or use the PW mobile app."
@@ -161,7 +161,7 @@ The SSC CGL Super Batch is particularly well-timed to enroll in August because i
         faq={[
           {
             q: "What PW SSC coupon codes are verified active for August 2026?",
-            a: "Two codes are verified active as of August 8, 2026: 0031DIDI (verified ambassador code by Priyanshu from IIT Patna) and 2402GZHZ (verified ambassador code). Both give ₹150–₹300 off on all SSC Wallah batches — CGL, CHSL, CPO, MTS, GD and combined Super Batches.",
+            a: "The code is verified active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹300 off on all SSC Wallah batches — CGL, CHSL, CPO, MTS, GD and combined Super Batches.",
           },
           {
             q: "Can I use one code for both SSC CGL and CHSL preparation?",
@@ -169,7 +169,7 @@ The SSC CGL Super Batch is particularly well-timed to enroll in August because i
           },
           {
             q: "How much can I save on the SSC Super Batch?",
-            a: "The SSC Super Batch is typically priced ₹3,999–₹4,999. Using either verified ambassador code saves you ₹300–₹500 depending on the exact price. This is the best absolute saving available on SSC Wallah using the ambassador codes.",
+            a: "The SSC Super Batch is typically priced ₹3,999–₹4,999. Using the verified ambassador code saves you ₹300–₹500 depending on the exact price. This is the best absolute saving available on SSC Wallah using the ambassador codes.",
           },
           {
             q: "Why is SSC Wallah a separate brand from Physics Wallah?",
@@ -177,14 +177,14 @@ The SSC CGL Super Batch is particularly well-timed to enroll in August because i
           },
           {
             q: "Is the coupon code the same for SSC GD and SSC CGL?",
-            a: "Yes. These verified codes (2402GZHZ and 8809ZAHZ) work on all SSC exam batches without restriction. The same code works for CGL, CHSL, CPO, MTS, GD, and JE — you do not need exam-specific codes.",
+            a: "Yes. The verified code (8809ZAHZ) work on all SSC exam batches without restriction. The same code works for CGL, CHSL, CPO, MTS, GD, and JE — you do not need exam-specific codes.",
           },
         ]}
         relatedLinks={[
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS UPSC batch discounts" },
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "GATE Wallah batch discounts" },
           { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed SSC books, DPP modules & study kits at store.pw.live" },
-          { href: "/pw-ambassador-code", label: "PW Ambassador Code", desc: "About Priyanshu's verified ambassador codes" },
+          { href: "/pw-coupon-code", label: "PW Coupon Code", desc: "About Priyanshu's verified ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
           { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },
         ]}

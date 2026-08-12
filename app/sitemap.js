@@ -5,7 +5,7 @@ export default function sitemap() {
     // Tier 1: Highest priority
     {
       url: baseUrl,
-      lastModified: "2026-08-11",
+      lastModified: "2026-08-12",
       changeFrequency: "daily",
       priority: 1.0,
       images: [
@@ -15,21 +15,15 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/pw-coupon-code`,
-      lastModified: "2026-08-11",
+      lastModified: "2026-08-12",
       changeFrequency: "daily",
       priority: 0.95,
       images: [`${baseUrl}/og-image.png`],
     },
     {
       url: `${baseUrl}/coupons`,
-      lastModified: "2026-08-11",
+      lastModified: "2026-08-12",
       changeFrequency: "daily",
-      priority: 0.90,
-    },
-    {
-      url: `${baseUrl}/pw-ambassador-code`,
-      lastModified: "2026-08-08",
-      changeFrequency: "weekly",
       priority: 0.90,
     },
     // Tier 2: Exam-specific pages
@@ -78,21 +72,9 @@ export default function sitemap() {
     // Tier 3: Physics Wallah brand pages
     {
       url: `${baseUrl}/pw-store-coupon-code`,
-      lastModified: "2026-08-11",
+      lastModified: "2026-08-12",
       changeFrequency: "weekly",
       priority: 0.82,
-    },
-    {
-      url: `${baseUrl}/physics-wallah-coupon-code`,
-      lastModified: "2026-08-08",
-      changeFrequency: "weekly",
-      priority: 0.87,
-    },
-    {
-      url: `${baseUrl}/pw-promo-code`,
-      lastModified: "2026-08-08",
-      changeFrequency: "weekly",
-      priority: 0.85,
     },
     // Tier 4: Guides and informational
     {
@@ -151,9 +133,27 @@ export default function sitemap() {
     // Tier 6: Blog pages
     {
       url: `${baseUrl}/blog`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-08-12",
       changeFrequency: "weekly",
       priority: 0.80,
+    },
+    {
+      url: `${baseUrl}/blog/pw-coupon-code-expired-fix`,
+      lastModified: "2026-08-12",
+      changeFrequency: "monthly",
+      priority: 0.78,
+    },
+    {
+      url: `${baseUrl}/blog/pw-coupon-code-step-by-step-screenshots`,
+      lastModified: "2026-08-12",
+      changeFrequency: "monthly",
+      priority: 0.78,
+    },
+    {
+      url: `${baseUrl}/blog/physics-wallah-vs-unacademy-vedantu-pricing-comparison`,
+      lastModified: "2026-08-12",
+      changeFrequency: "monthly",
+      priority: 0.78,
     },
     {
       url: `${baseUrl}/blog/pw-coupon-code-not-working-fix`,

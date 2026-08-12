@@ -50,6 +50,22 @@ const nextConfig = {
         destination: "/pw-coupon-code",
         permanent: true,
       },
+      // Merged pages → consolidated into /pw-coupon-code
+      {
+        source: "/pw-promo-code",
+        destination: "/pw-coupon-code",
+        permanent: true,
+      },
+      {
+        source: "/pw-ambassador-code",
+        destination: "/pw-coupon-code",
+        permanent: true,
+      },
+      {
+        source: "/physics-wallah-coupon-code",
+        destination: "/pw-coupon-code",
+        permanent: true,
+      },
     ];
   },
   async headers() {

@@ -186,13 +186,13 @@ export default function PWSATScholarshipGuidePage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">7324RHBX</div>
+              <div className="blog-coupon-box-code">8809ZAHZ</div>
               <div className="blog-coupon-box-label">
                 Stack this on top of your PWSAT scholarship for additional savings
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="0031DIDI"
+                  couponCode="8809ZAHZ"
                   id="blog-pwsat-copy"
                   className="btn-primary"
                 />
@@ -214,7 +214,7 @@ export default function PWSATScholarshipGuidePage() {
               There is genuinely no reason not to. The test is free, takes one hour, and the worst case scenario is that you score below the scholarship threshold and walk away with nothing lost. The best case is that you get 50–90% off your course fees. Even a 30% scholarship on a Rs. 6,000 course saves you Rs. 1,800 — more than most coupon codes can offer alone.
             </p>
             <p>
-              My recommendation: take the PWSAT first to secure whatever scholarship you qualify for, then use coupon code <strong>2402GZHZ</strong> at checkout for the additional ambassador discount. This combination gives you the absolute lowest price available on any PW course.
+              My recommendation: take the PWSAT first to secure whatever scholarship you qualify for, then use coupon code <strong>8809ZAHZ</strong> at checkout for the additional ambassador discount. This combination gives you the absolute lowest price available on any PW course.
             </p>
 
             <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>
@@ -233,7 +233,7 @@ export default function PWSATScholarshipGuidePage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador, IIT Patna
+                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador (ranked #1 in 2024), IIT Patna
               </p>
             </div>
           </article>

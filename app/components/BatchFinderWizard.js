@@ -140,12 +140,12 @@ export default function BatchFinderWizard({ isMini = false, preselectedExam = ""
               <strong>Verified Discount:</strong> {recommendation?.discount} off instantly.
             </p>
             <p style={{ fontSize: "13px", color: "var(--text-secondary)" }}>
-              <strong>Coupon Code:</strong> The ambassador code <strong>0031DIDI</strong> is fully applicable for this batch.
+              <strong>Coupon Code:</strong> The ambassador code <strong>8809ZAHZ</strong> is fully applicable for this batch.
             </p>
           </div>
 
           <CopyCouponButton
-            couponCode="7324RHBX"
+            couponCode="8809ZAHZ"
             id={`wizard-copy-${exam}`}
             className="btn-primary"
             style={{ width: "100%", justifyContent: "center" }}

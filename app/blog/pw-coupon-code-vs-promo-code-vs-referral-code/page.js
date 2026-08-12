@@ -115,7 +115,7 @@ export default function PWCodeComparisonPage() {
               <li><strong>Works on:</strong> All batches and courses — universal</li>
               <li><strong>Discount range:</strong> Rs. 150 to Rs. 5,000 depending on course price</li>
               <li><strong>Reliability:</strong> Very high — ambassador codes are maintained and monitored by PW</li>
-              <li><strong>Example:</strong> <strong>7324RHBX</strong> (Priyanshu&apos;s code — India&apos;s Official PW Ambassador)</li>
+              <li><strong>Example:</strong> <strong>8809ZAHZ</strong> (Priyanshu&apos;s code — India&apos;s Official PW Ambassador)</li>
             </ul>
 
             <h3>2. PW Promo Code (Promotional Code)</h3>
@@ -229,13 +229,13 @@ export default function PWCodeComparisonPage() {
             </ul>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">0031DIDI</div>
+              <div className="blog-coupon-box-code">8809ZAHZ</div>
               <div className="blog-coupon-box-label">
                 Best all-round PW discount code — works on all batches, all year
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="2402GZHZ"
+                  couponCode="8809ZAHZ"
                   id="blog-codecomparison-copy"
                   className="btn-primary"
                 />
@@ -263,7 +263,7 @@ export default function PWCodeComparisonPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, India&apos;s Official PW Campus Ambassador, IIT Patna
+                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador (ranked #1 in 2024), IIT Patna
               </p>
             </div>
           </article>
