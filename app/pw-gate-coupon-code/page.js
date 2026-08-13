@@ -3,13 +3,13 @@ import ExamCouponContent from "../components/ExamCouponContent";
 export const metadata = {
   title: "PW GATE Coupon Code 2026 – GATE Wallah Discount (All Branches) | Priyanshu",
   description:
-    "Two verified PW GATE coupon codes active for August 2026. Save ₹150–₹500 on GATE Wallah batches for CS, ECE, ME, EE, CE and all engineering branches. Verified by Priyanshu, IIT Patna.",
+    "The verified PW GATE coupon code active for August 2026. Save ₹150–₹500 on GATE Wallah batches for CS, ECE, ME, EE, CE and all engineering branches. Verified by Priyanshu, IIT Patna.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-gate-coupon-code" },
   openGraph: {
     type: "article", locale: "en_IN", url: "https://www.coupondaily.in/pw-gate-coupon-code",
     title: "PW GATE Coupon Code 2026 – Discount on GATE Wallah Batches (All Branches)",
-    description: "Two verified PW GATE coupon codes — use either to save ₹150–₹500 on GATE Wallah batches for all engineering branches on pw.live.",
+    description: "The verified PW GATE coupon code — use it to save ₹150–₹500 on GATE Wallah batches for all engineering branches on pw.live.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW GATE Coupon Code" }],
   },
 };
@@ -82,7 +82,7 @@ const jsonLd = {
           name: "Which GATE Wallah batch is best for CS branch?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "For CS branch, GATE Wallah offers Parakram (for GATE 2027), Shreshtha (for GATE 2028), and Nirmaan (for GATE 2029). Parakram is the most intensive and best-suited for final-year students targeting GATE 2027. The verified code works on all these batches and give ₹500 off on courses priced above ₹4,999.",
+            text: "For CS branch, GATE Wallah offers Parakram (for GATE 2027), Shreshtha (for GATE 2028), and Nirmaan (for GATE 2029). Parakram is the most intensive and best-suited for final-year students targeting GATE 2027. The verified code works on all these batches and gives ₹500 off on courses priced above ₹4,999.",
           },
         },
       ],
@@ -94,7 +94,7 @@ const GATE_EDITORIAL_INSIGHTS = [
   {
     icon: "",
     heading: "GATE Checkout Issue Specific to Multi-Branch Students",
-    body: "Some engineering students studying non-CS branches try to use the CS batch coupon page to apply a code on their ME or EE batch. The verified code are universal — they work on any GATE Wallah batch regardless of branch. There is no need to look for branch-specific codes. Just apply 8809ZAHZ on any GATE Wallah batch and the discount applies.",
+    body: "Some engineering students studying non-CS branches try to use the CS batch coupon page to apply a code on their ME or EE batch. The verified code is universal — they work on any GATE Wallah batch regardless of branch. There is no need to look for branch-specific codes. Just apply 8809ZAHZ on any GATE Wallah batch and the discount applies.",
   },
   {
     icon: "",
@@ -135,7 +135,7 @@ export default function PWGateCouponCodePage() {
         codes={["8809ZAHZ"]}
         examName="GATE"
         h1="PW GATE Coupon Code 2026 – Discount on GATE Wallah Batches (All Engineering Branches)"
-        subtitle="The verified PW GATE coupon code is active right now. Apply either at checkout on pw.live to save ₹150–₹500 on GATE Wallah batches for CS, ECE, ME, EE, CE, CH and all other engineering branches — including Parakram GATE 2027, Shreshtha GATE 2028, and Nirmaan GATE 2029."
+        subtitle="The verified PW GATE coupon code is active right now. Apply the code at checkout on pw.live to save ₹150–₹500 on GATE Wallah batches for CS, ECE, ME, EE, CE, CH and all other engineering branches — including Parakram GATE 2027, Shreshtha GATE 2028, and Nirmaan GATE 2029."
         heroBadge="GATE Special"
         pwUrl="https://pw.live/study/batches/all/gate"
         discountText="₹150–₹500 OFF on All GATE Wallah Batches"
@@ -143,8 +143,8 @@ export default function PWGateCouponCodePage() {
 
 The platform covers all major engineering branches — CS and IT, ECE, ME, EE, CE, CH, IN, and more — with live batch options, recorded sessions, previous year question analysis, and dedicated doubt-clearing. The branch-specific approach means the content is tailored rather than generic.
 
-The verified ambassador code (8809ZAHZ) are active across all GATE Wallah batches. Since most GATE courses are priced above ₹4,999, applying either code at checkout saves you ₹500. This page is maintained by Priyanshu Shekhar, a student at IIT Patna — an institution where GATE performance is closely tied to admission into postgraduate programs.`}
-        eligibilityNote="These codes apply to all paid GATE Wallah courses on pw.live and the GATE Wallah app. They work on branch-specific batches (CS, ECE, ME, etc.), subject-wise test series, and ESE/IES preparation programs. Codes do not apply to free content or demo lectures."
+The verified ambassador code (8809ZAHZ) are active across all GATE Wallah batches. Since most GATE courses are priced above ₹4,999, applying the code at checkout saves you ₹500. This page is maintained by Priyanshu Shekhar, a student at IIT Patna — an institution where GATE performance is closely tied to admission into postgraduate programs.`}
+        eligibilityNote="This code applies to all paid GATE Wallah courses on pw.live and the GATE Wallah app. It works on branch-specific batches (CS, ECE, ME, etc.), subject-wise test series, and ESE/IES preparation programs. The code does not apply to free content or demo lectures."
         editorialInsights={GATE_EDITORIAL_INSIGHTS}
         comparisonTitle="GATE Wallah Batch Guide — Which Batch, When to Join, Expected Savings"
         comparisonHeaders={GATE_COMPARISON_HEADERS}
@@ -165,7 +165,7 @@ For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The D
         faq={[
           {
             q: "What are the verified PW GATE coupon codes for August 2026?",
-            a: "The verified code are active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna) and 8809ZAHZ (verified ambassador code). It gives ₹150–₹500 off on all GATE Wallah batches for any engineering branch.",
+            a: "The verified code is active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹500 off on all GATE Wallah batches for any engineering branch.",
           },
           {
             q: "Which GATE Wallah batch is right for me — Parakram, Shreshtha, or Nirmaan?",
@@ -173,7 +173,7 @@ For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The D
           },
           {
             q: "Does the GATE Wallah coupon code work on branch-specific courses?",
-            a: "Yes. These codes work on every branch — CS, ECE, ME, EE, CE, CH, IN, and others. There is no branch restriction on the ambassador codes. The discount is ₹500 for courses priced above ₹4,999, which covers most GATE Wallah batches.",
+            a: "Yes. The code works on every branch — CS, ECE, ME, EE, CE, CH, IN, and others. There is no branch restriction on the ambassador codes. The discount is ₹500 for courses priced above ₹4,999, which covers most GATE Wallah batches.",
           },
           {
             q: "Is GATE Wallah on a separate app from Physics Wallah?",

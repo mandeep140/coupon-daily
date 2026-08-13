@@ -200,7 +200,7 @@ function CouponHero() {
           ))}
 
           <p className="pw-blog-subtext">
-            Use verified coupon codes by Priyanshu, an official PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. These codes are universally active on all courses.
+            Use the verified coupon code by Priyanshu, an official PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. This code is universally active on all courses.
           </p>
 
           <div className="pw-blog-cta-row">

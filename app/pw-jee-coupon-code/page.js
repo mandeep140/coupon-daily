@@ -13,7 +13,7 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "PW JEE Coupon Code 2026 – Discount on Lakshya JEE & Arjuna JEE",
     description:
-      "Two verified PW JEE coupon codes by Priyanshu – save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2027 and all JEE batches on pw.live.",
+      "The verified PW JEE coupon codes by Priyanshu – save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2027 and all JEE batches on pw.live.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW JEE Coupon Code" }],
   },
 };
@@ -88,7 +88,7 @@ const jsonLd = {
           name: "Should I choose Lakshya JEE or Arjuna JEE?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Lakshya JEE is for Class 12 students targeting JEE in the current cycle with an intensive one-year approach. Arjuna JEE is for Class 11 students who want a two-year structured preparation. Both batches are priced above ₹4,999, so using either verified code gives you ₹500 off at checkout.",
+            text: "Lakshya JEE is for Class 12 students targeting JEE in the current cycle with an intensive one-year approach. Arjuna JEE is for Class 11 students who want a two-year structured preparation. Both batches are priced above ₹4,999, so using the verified code givess you ₹500 off at checkout.",
           },
         },
         {
@@ -96,7 +96,7 @@ const jsonLd = {
           name: "Does the PW JEE coupon code work on dropper batches?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. These codes work on Prayas JEE (dropper batch) as well as Lakshya JEE and Arjuna JEE. The dropper batch is typically priced in the ₹4,999+ range, qualifying for the maximum ₹500 ambassador code discount.",
+            text: "Yes. The code works on Prayas JEE (dropper batch) as well as Lakshya JEE and Arjuna JEE. The dropper batch is typically priced in the ₹4,999+ range, qualifying for the maximum ₹500 ambassador code discount.",
           },
         },
       ],
@@ -149,7 +149,7 @@ export default function PWJeeCouponCodePage() {
         codes={["8809ZAHZ"]}
         examName="JEE"
         h1="PW JEE Coupon Code 2026 – Discount on Lakshya JEE & Arjuna JEE Batches"
-        subtitle="The verified PW JEE coupon code is active right now — use either at checkout on pw.live to save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2027, Prayas JEE (dropper batch) and every other Physics Wallah JEE program."
+        subtitle="The verified PW JEE coupon code is active right now — use the code at checkout on pw.live to save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2027, Prayas JEE (dropper batch) and every other Physics Wallah JEE program."
         heroBadge="JEE Special"
         pwUrl="https://pw.live/study/batches/all/jee-main-advanced"
         discountText="₹150–₹500 OFF on All PW JEE Batches"
@@ -158,7 +158,7 @@ export default function PWJeeCouponCodePage() {
 Using a verified ambassador code at checkout on pw.live reduces your enrollment fee by ₹150 to ₹500 depending on the plan you choose. Most Infinity and Infinity Pro plans for JEE are priced above ₹4,999, so they qualify for the maximum ₹500 ambassador code discount.
 
 Priyanshu Shekhar is a student at IIT Patna and personally evaluated PW's JEE content during his own preparation. He helps students choose between Lakshya and Arjuna based on their current syllabus position, preparation gaps, and available study time. If you are stuck between plans or batches, a quick WhatsApp message will get you a specific recommendation within a few hours.`}
-        eligibilityNote="These codes are valid for any student enrolling in a paid JEE batch on pw.live or the PW app. They do not apply to free trial content, PW Khazana free lectures, or extremely low-priced introductory modules priced below ₹100. Full-priced Base, Infinity, and Infinity Pro plans all qualify."
+        eligibilityNote="This code is valid for any student enrolling in a paid JEE batch on pw.live or the PW app. It does not apply to free trial content, PW Khazana free lectures, or extremely low-priced introductory modules priced below ₹100. Full-priced Base, Infinity, and Infinity Pro plans all qualify."
         editorialInsights={JEE_EDITORIAL_INSIGHTS}
         comparisonTitle="PW JEE Batch Comparison — Discount & Eligibility (August 2026)"
         comparisonHeaders={JEE_COMPARISON_HEADERS}
@@ -179,7 +179,7 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
         faq={[
           {
             q: "What are the active PW JEE coupon codes for August 2026?",
-            a: "The code is verified active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹500 off on all JEE batches on pw.live. You can use either — they have the same discount structure.",
+            a: "The code is verified active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹500 off on all JEE batches on pw.live. ",
           },
           {
             q: "Should I choose Lakshya JEE or Arjuna JEE?",
@@ -195,7 +195,7 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
           },
           {
             q: "Can I use the PW JEE coupon code on the mobile app?",
-            a: "Yes. These codes work on pw.live and the Physics Wallah app (Android and iOS). The checkout flow is identical — locate the 'Apply Coupon' field on the payment screen, paste the code, and click Apply.",
+            a: "Yes. The code works on pw.live and the Physics Wallah app (Android and iOS). The checkout flow is identical — locate the 'Apply Coupon' field on the payment screen, paste the code, and click Apply.",
           },
           {
             q: "What is the PW JEE coupon code for IIT JAM?",

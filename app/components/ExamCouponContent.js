@@ -284,7 +284,7 @@ export default function ExamCouponContent({
             ))}
           </div>
           <div className="pw-batches-note" style={{ marginTop: 16 }}>
-            <strong>Note:</strong> The verified ambassador code work on all PW {examName} batches on pw.live, including any new batches launched after this page was updated. If you are unsure whether a specific batch qualifies, message Priyanshu on WhatsApp.
+            <strong>Note:</strong> The verified ambassador code works on all PW {examName} batches on pw.live, including any new batches launched after this page was updated. If you are unsure whether a specific batch qualifies, message Priyanshu on WhatsApp.
           </div>
         </div>
       </section>
@@ -326,7 +326,7 @@ export default function ExamCouponContent({
           </h2>
           <div className="pw-how-to-grid">
             {[
-              { step: 1, title: "Copy a Verified Code", desc: `Use the Copy button above to copy the ambassador code. The code 8809ZAHZ are currently active — use it.` },
+              { step: 1, title: "Copy a Verified Code", desc: `Use the Copy button above to copy the ambassador code. The code 8809ZAHZ is currently active — use it.` },
               { step: 2, title: "Open pw.live or PW App", desc: "Visit pw.live on any browser or open the PW app on Android or iOS. Log in with your mobile number." },
               { step: 3, title: `Select Your ${examName} Batch`, desc: `Browse the ${examName} section and choose the batch that matches your preparation stage and target exam year.` },
               { step: 4, title: "Apply at Checkout", desc: `Click Buy Now → look for the 'Apply Coupon' or 'Have a Promo Code?' field → paste the code → click Apply.` },

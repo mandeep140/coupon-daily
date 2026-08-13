@@ -35,7 +35,7 @@ export default function SavingsCalculator({ examName = "" }) {
             {examName ? `PW ${examName} ` : "PW "}Savings Calculator
           </div>
           <div className="savings-calc-subtitle">
-            Enter the course price to see your exact discount with either verified code
+            Enter the course price to see your exact discount with the verified code
           </div>
         </div>
       </div>
@@ -126,7 +126,7 @@ export default function SavingsCalculator({ examName = "" }) {
               </div>
             </div>
             <div className="savings-calc-codes-note">
-              The verified ambassador code (8809ZAHZ) give the same discount — apply either one at checkout on pw.live or the PW app
+              The verified ambassador code (8809ZAHZ) applies directly at checkout on pw.live or the PW app
               {hasSale && " — sale and code discounts stack for maximum savings"}.
             </div>
           </div>

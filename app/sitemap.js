@@ -5,7 +5,7 @@ export default function sitemap() {
     // Tier 1: Highest priority
     {
       url: baseUrl,
-      lastModified: "2026-08-12",
+      lastModified: "2026-08-13",
       changeFrequency: "daily",
       priority: 1.0,
       images: [
@@ -15,45 +15,45 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/pw-coupon-code`,
-      lastModified: "2026-08-12",
+      lastModified: "2026-08-13",
       changeFrequency: "daily",
       priority: 0.95,
       images: [`${baseUrl}/og-image.png`],
     },
     {
       url: `${baseUrl}/coupons`,
-      lastModified: "2026-08-12",
+      lastModified: "2026-08-13",
       changeFrequency: "daily",
       priority: 0.90,
     },
     // Tier 2: Exam-specific pages
     {
       url: `${baseUrl}/pw-jee-coupon-code`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-08-13",
       changeFrequency: "weekly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/pw-neet-coupon-code`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-08-13",
       changeFrequency: "weekly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/pw-gate-coupon-code`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-08-13",
       changeFrequency: "weekly",
       priority: 0.82,
     },
     {
       url: `${baseUrl}/pw-upsc-coupon-code`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-08-13",
       changeFrequency: "weekly",
       priority: 0.82,
     },
     {
       url: `${baseUrl}/pw-ssc-coupon-code`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-08-13",
       changeFrequency: "weekly",
       priority: 0.78,
     },

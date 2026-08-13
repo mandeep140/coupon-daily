@@ -130,23 +130,23 @@ const BLOG_POSTS = [
 const FAQ_DATA = [
   {
     q: "How do I use a PW coupon code during checkout?",
-    a: "The verified ambassador code is 8809ZAHZ. Copy either code, open the PW app or visit pw.live, select your batch, click Buy Now, locate the Apply Coupon field on the payment screen, paste the code, and click Apply. The discount applies instantly.",
+    a: "The verified ambassador code is 8809ZAHZ. Copy the code, open the PW app or visit pw.live, select your batch, click Buy Now, locate the Apply Coupon field on the payment screen, paste the code, and click Apply. The discount applies instantly.",
   },
   {
     q: "Are these PW coupon codes 100% verified and active for 2026?",
-    a: "Yes. These codes — 8809ZAHZ — are verified active as of August 8, 2026 by Priyanshu Shekhar, an official PW Campus Ambassador from IIT Patna. They are tested before being published here. If either code stops working, this page is updated within 24 hours.",
+    a: "Yes. The code 8809ZAHZ is verified active as of August 8, 2026 by Priyanshu Shekhar, an official PW Campus Ambassador from IIT Patna. They are tested before being published here. If the code stops working, this page is updated within 24 hours.",
   },
   {
-    q: "How much discount do these PW coupon codes give?",
-    a: "These codes operate on a tiered discount: ₹150 off on orders below ₹1,999 · ₹200 off on orders above ₹1,999 · ₹300 off on orders above ₹2,999 · ₹500 off on orders above ₹4,999. Premium long-term batches can save up to ₹5,000.",
+    q: "How much discount does the PW coupon code give?",
+    a: "The code operates on a tiered discount: ₹150 off on orders below ₹1,999 · ₹200 off on orders above ₹1,999 · ₹300 off on orders above ₹2,999 · ₹500 off on orders above ₹4,999. Premium long-term batches can save up to ₹5,000.",
   },
   {
-    q: "Can these coupon codes be used during the Independence Day Sale?",
-    a: "Yes. Both ambassador codes stack on top of sale discounts. During events like the Independence Day Sale (expected ~August 15, 2026), Guru Purnima Sale, or Vishwas Diwas, the ambassador code gives additional savings on top of the sale price. During the Guru Purnima Sale (ended August 3), UPSC students saved ₹1,000 total by stacking.",
+    q: "Does the PW coupon code stack with active sale discounts?",
+    a: "Yes. The ambassador code stacks on top of sale discounts. During events like the Independence Day Sale (expected ~August 15, 2026), Guru Purnima Sale, or Vishwas Diwas, the ambassador code gives additional savings on top of the sale price. During the Guru Purnima Sale (ended August 3), UPSC students saved ₹1,000 total by stacking.",
   },
   {
-    q: "Do these codes work for both JEE and NEET?",
-    a: "Yes. The code 8809ZAHZ are universal codes covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.",
+    q: "Does the code work for both JEE and NEET?",
+    a: "Yes. The code 8809ZAHZ is a universal code covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.",
   },
   {
     q: "Why is my PW coupon code showing as invalid?",
@@ -827,7 +827,7 @@ export default function HomeContent() {
               Why Trust CouponDaily?
             </h3>
             <p>
-              As an official PW Campus Ambassador and an active student at IIT Patna, Priyanshu Shekhar ensures that all coupon codes published here are 100% authentic, verified daily, and sourced directly from Physics Wallah. Over 50,000 students have used these codes to reduce their learning costs. Select your course, apply the code, and focus on your exam preparation.
+              As an official PW Campus Ambassador and an active student at IIT Patna, Priyanshu Shekhar ensures that all coupon codes published here are 100% authentic, verified daily, and sourced directly from Physics Wallah. Over 50,000 students have used this code to reduce their learning costs. Select your course, apply the code, and focus on your exam preparation.
             </p>
           </div>
         </div>
@@ -878,7 +878,7 @@ export default function HomeContent() {
             PW Savings Calculator — See Your Exact Discount
           </h2>
           <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 16, marginTop: -8 }}>
-            Enter your course price below to see exactly how much you save. Discount tiers are calculated automatically — The verified code give identical savings.
+            Enter your course price below to see exactly how much you save. Discount tiers are calculated automatically — The verified code gives identical savings.
           </p>
           <SavingsCalculator examName="" />
         </div>

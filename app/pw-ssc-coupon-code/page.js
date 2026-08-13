@@ -3,13 +3,13 @@ import ExamCouponContent from "../components/ExamCouponContent";
 export const metadata = {
   title: "PW SSC Coupon Code 2026 – SSC Wallah Discount (CGL, CHSL, CPO) | Priyanshu",
   description:
-    "Two verified PW SSC coupon codes active August 2026. Save ₹150–₹300 on SSC Wallah batches — SSC CGL, CHSL, CPO, MTS, GD and more. Verified by Priyanshu, IIT Patna. Updated August 8, 2026.",
+    "The verified PW SSC coupon codes active August 2026. Save ₹150–₹300 on SSC Wallah batches — SSC CGL, CHSL, CPO, MTS, GD and more. Verified by Priyanshu, IIT Patna. Updated August 8, 2026.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-ssc-coupon-code" },
   openGraph: {
     type: "article", locale: "en_IN", url: "https://www.coupondaily.in/pw-ssc-coupon-code",
     title: "PW SSC Coupon Code 2026 – Discount on SSC Wallah CGL, CHSL, CPO Batches",
-    description: "Two verified PW SSC coupon codes — save ₹150–₹300 on SSC Wallah batches for CGL, CHSL, CPO, MTS, GD and more on pw.live.",
+    description: "The verified PW SSC coupon codes — save ₹150–₹300 on SSC Wallah batches for CGL, CHSL, CPO, MTS, GD and more on pw.live.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW SSC Coupon Code" }],
   },
 };
@@ -131,16 +131,16 @@ export default function PWSscCouponCodePage() {
         codes={["8809ZAHZ"]}
         examName="SSC"
         h1="PW SSC Coupon Code 2026 – Discount on SSC Wallah CGL, CHSL, CPO & More"
-        subtitle="The verified PW SSC coupon code is active for August 2026. Apply either at checkout on pw.live to save ₹150–₹300 on SSC Wallah batches for CGL, CHSL, CPO, MTS, GD Constable and SSC Super Batch programs."
+        subtitle="The verified PW SSC coupon code is active for August 2026. Apply the code at checkout on pw.live to save ₹150–₹300 on SSC Wallah batches for CGL, CHSL, CPO, MTS, GD Constable and SSC Super Batch programs."
         heroBadge="SSC Special"
         pwUrl="https://pw.live/study/batches/all/ssc"
         discountText="₹150–₹300 OFF on All SSC Wallah Batches"
         introText={`SSC Wallah by Physics Wallah is the dedicated SSC exam preparation vertical covering CGL, CHSL, CPO, MTS, GD Constable, JE, and all other Staff Selection Commission examinations. The platform offers live classes, recorded sessions, comprehensive mock tests in the actual SSC Tier 1 and Tier 2 format, and previous year paper analysis.
 
-The verified ambassador code work on all SSC Wallah batches. SSC courses are typically priced between ₹1,999 and ₹3,999 — so the ambassador code gives you ₹150 to ₹300 off depending on the exact batch price. The SSC Super Batch (covering multiple exams) falls in the ₹3,999–₹4,999 range, where the code discount is ₹300–₹500.
+The verified ambassador code works on all SSC Wallah batches. SSC courses are typically priced between ₹1,999 and ₹3,999 — so the ambassador code gives you ₹150 to ₹300 off depending on the exact batch price. The SSC Super Batch (covering multiple exams) falls in the ₹3,999–₹4,999 range, where the code discount is ₹300–₹500.
 
-If you are preparing for multiple SSC exams in the same cycle, the Super Batch offers significantly better value than buying individual exam batches separately — and both ambassador codes work on it.`}
-        eligibilityNote="These codes apply to all paid SSC Wallah batches on pw.live and the PW app. They work on individual exam batches (CGL, CHSL, CPO, etc.) as well as combined Super Batches. If the coupon field does not appear in your browser, switch to Chrome or use the PW mobile app."
+If you are preparing for multiple SSC exams in the same cycle, the Super Batch offers significantly better value than buying individual exam batches separately — and the ambassador code works on it.`}
+        eligibilityNote="This code applies to all paid SSC Wallah batches on pw.live and the PW app. It works on individual exam batches (CGL, CHSL, CPO, etc.) as well as combined Super Batches. If the coupon field does not appear in your browser, switch to Chrome or use the PW mobile app."
         editorialInsights={SSC_EDITORIAL_INSIGHTS}
         comparisonTitle="SSC Wallah Batch Price & Discount Guide — All Exams (August 2026)"
         comparisonHeaders={SSC_COMPARISON_HEADERS}

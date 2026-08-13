@@ -191,7 +191,7 @@ const jsonLd = {
           name: "How to use PW coupon code by Priyanshu?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The verified ambassador code is 8809ZAHZ. Copy either code from this website, go to pw.live or open the PW app, select your desired batch, and paste the code in the coupon field at checkout. Click Apply and the discount will be applied instantly. These codes work on JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA and all other PW batches.",
+            text: "The verified ambassador code is 8809ZAHZ. Copy the code from this website, go to pw.live or open the PW app, select your desired batch, and paste the code in the coupon field at checkout. Click Apply and the discount will be applied instantly. The code works on JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA and all other PW batches.",
           },
         },
         {
@@ -215,7 +215,7 @@ const jsonLd = {
           name: "What PW coupon codes are best for JEE 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Two verified PW coupon codes are active for JEE 2026: 8809ZAHZ (verified ambassador code by Priyanshu, IIT Patna) and 8809ZAHZ (verified ambassador code). It gives ₹150 to ₹500 off on Lakshya JEE 2026, Arjuna JEE 2027, Prayas JEE dropper batch, and all other JEE programs on pw.live. Since most JEE batches are priced above ₹4,999, you will save ₹500 instantly at checkout. Verified August 2026.",
+            text: "The verified PW coupon codes are active for JEE 2026: 8809ZAHZ (verified ambassador code by Priyanshu, IIT Patna) and 8809ZAHZ (verified ambassador code). It gives ₹150 to ₹500 off on Lakshya JEE 2026, Arjuna JEE 2027, Prayas JEE dropper batch, and all other JEE programs on pw.live. Since most JEE batches are priced above ₹4,999, you will save ₹500 instantly at checkout. Verified August 2026.",
           },
         },
         {
@@ -231,15 +231,15 @@ const jsonLd = {
           name: "Do the PW coupon codes work on all batches?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. The verified code — 8809ZAHZ (primary) and 8809ZAHZ (secondary) — are universal PW coupon codes that work on every batch and course on pw.live and the PW app. This includes JEE (Lakshya JEE, Arjuna JEE), NEET (Lakshya NEET, Arjuna NEET, Yakeen NEET), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, MBA Wallah, CA Wallah, UGC NET/CSIR NET, IIT JAM, CLAT, Railway Wallah, Foundation (Class 6–10), and all PW Skills courses. These codes verified active as of August 8, 2026.",
+            text: "Yes. The verified code — 8809ZAHZ — is a universal PW coupon code that works on every batch and course on pw.live and the PW app. This includes JEE (Lakshya JEE, Arjuna JEE), NEET (Lakshya NEET, Arjuna NEET, Yakeen NEET), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, MBA Wallah, CA Wallah, UGC NET/CSIR NET, IIT JAM, CLAT, Railway Wallah, Foundation (Class 6–10), and all PW Skills courses. This code is verified active as of August 8, 2026.",
           },
         },
         {
           "@type": "Question",
-          name: "Is there any extra charge to use a PW coupon code?",
+          name: "Is there any extra fee or charge to use Priyanshu's PW coupon code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. Priyanshu's PW coupon codes are completely free to use. They only reduce the course price — no hidden fees, no registration charges, no extra conditions. You simply apply the code at checkout and pay the reduced price. There is never any charge for accessing or using these codes.",
+            text: "No. Priyanshu's PW coupon code is completely free to use. It only reduces the course price — no hidden fees, no registration charges, no extra conditions. You simply apply the code at checkout and pay the reduced price. There is never any charge for accessing or using this code.",
           },
         },
         {

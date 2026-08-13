@@ -3,13 +3,13 @@ import ExamCouponContent from "../components/ExamCouponContent";
 export const metadata = {
   title: "PW UPSC Coupon Code 2026 – PW OnlyIAS Discount | Priyanshu",
   description:
-    "Two verified PW UPSC coupon codes active August 2026. Save ₹150–₹500 on PW OnlyIAS batches — Sankalp 3.0, Prahar 4.0, Pinnacle 3.0 for UPSC Prelims & Mains. Verified by Priyanshu, IIT Patna.",
+    "The verified PW UPSC coupon codes active August 2026. Save ₹150–₹500 on PW OnlyIAS batches — Sankalp 3.0, Prahar 4.0, Pinnacle 3.0 for UPSC Prelims & Mains. Verified by Priyanshu, IIT Patna.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-upsc-coupon-code" },
   openGraph: {
     type: "article", locale: "en_IN", url: "https://www.coupondaily.in/pw-upsc-coupon-code",
     title: "PW UPSC Coupon Code 2026 – Discount on PW OnlyIAS Sankalp, Prahar & Pinnacle",
-    description: "Two verified PW UPSC coupon codes — save ₹150–₹500 on PW OnlyIAS UPSC batches for Prelims, Mains and Optional subjects.",
+    description: "The verified PW UPSC coupon codes — save ₹150–₹500 on PW OnlyIAS UPSC batches for Prelims, Mains and Optional subjects.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW UPSC Coupon Code" }],
   },
 };
@@ -135,16 +135,16 @@ export default function PWUpscCouponCodePage() {
         codes={["8809ZAHZ"]}
         examName="UPSC"
         h1="PW UPSC Coupon Code 2026 – Discount on PW OnlyIAS Sankalp, Prahar & Pinnacle Batches"
-        subtitle="The verified PW UPSC coupon code is active right now. Use either at checkout to save ₹150–₹500 on PW OnlyIAS UPSC batches — Sankalp 3.0 (comprehensive), Prahar 4.0 (Mains-focused), Pinnacle 3.0 (optional subjects), and UPSC Prarambh for beginners."
+        subtitle="The verified PW UPSC coupon code is active right now. Use the code at checkout to save ₹150–₹500 on PW OnlyIAS UPSC batches — Sankalp 3.0 (comprehensive), Prahar 4.0 (Mains-focused), Pinnacle 3.0 (optional subjects), and UPSC Prarambh for beginners."
         heroBadge="UPSC Special"
         pwUrl="https://pw.live/study/batches/all/upsc"
         discountText="₹200–₹500 OFF on All PW OnlyIAS Batches"
         introText={`PW OnlyIAS is Physics Wallah's dedicated civil services preparation brand, built specifically for UPSC CSE aspirants rather than repurposed from JEE or NEET content. The platform offers structured coverage of General Studies (Prelims and Mains), CSAT, Essay writing, and individual optional subjects.
 
-The verified ambassador code are active on all PW OnlyIAS batches. Most UPSC preparation programs are priced above ₹4,999 — which means applying either code at checkout saves you ₹500 immediately. Optional subject batches priced below ₹4,999 get ₹200–₹300 off.
+The verified ambassador code is active on all PW OnlyIAS batches. Most UPSC preparation programs are priced above ₹4,999 — which means applying the code at checkout saves you ₹500 immediately. Optional subject batches priced below ₹4,999 get ₹200–₹300 off.
 
 The Guru Purnima Sale that ended August 3, 2026 gave UPSC aspirants an additional ₹500 off on top of the ambassador code. A similar window is expected around Independence Day (August 15). This editorial note is updated as new information becomes available.`}
-        eligibilityNote="These codes apply to all paid PW OnlyIAS batches on pw.live. They work on Sankalp, Prahar, Pinnacle, Prarambh, and all optional subject batches. During certain sale campaigns, the system may show the code as inactive if a conflicting offer is already applied — this is a temporary platform behavior that resolves when the sale ends."
+        eligibilityNote="This code applies to all paid PW OnlyIAS batches on pw.live. It works on Sankalp, Prahar, Pinnacle, Prarambh, and all optional subject batches. During certain sale campaigns, the system may show the code as inactive if a conflicting offer is already applied — this is a temporary platform behavior that resolves when the sale ends."
         editorialInsights={UPSC_EDITORIAL_INSIGHTS}
         comparisonTitle="PW OnlyIAS Batch Comparison — Who Should Join Which Program"
         comparisonHeaders={UPSC_COMPARISON_HEADERS}
