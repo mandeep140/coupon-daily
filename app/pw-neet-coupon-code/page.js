@@ -1,4 +1,5 @@
 import ExamCouponContent from "../components/ExamCouponContent";
+import data from "../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW NEET Coupon Code 2026 – Lakshya NEET & Arjuna NEET Discount | Priyanshu",
@@ -55,18 +56,16 @@ const jsonLd = {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-neet-coupon-code#coupon-primary",
       name: "PW NEET Coupon Code 8809ZAHZ – Discount on All NEET Batches",
-      discountCode: "8809ZAHZ",
+      discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-neet-coupon-code",
-      validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-neet-coupon-code#coupon-secondary",
       name: "PW NEET Secondary Coupon Code 8809ZAHZ",
-      discountCode: "8809ZAHZ",
+      discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-neet-coupon-code",
-      validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
     {
@@ -136,7 +135,7 @@ export default function PWNeetCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["8809ZAHZ"]}
+        codes={[data.codes.universal]}
         examName="NEET"
         h1="PW NEET Coupon Code 2026 – Discount on Lakshya NEET, Arjuna NEET & Yakeen Batches"
         subtitle="The verified PW NEET coupon code is active for August 2026 — use the code at checkout on pw.live or the PW app and save ₹150 to ₹500 on Lakshya NEET 2027, Arjuna NEET 3.0, Yakeen NEET 3.0 (dropper), and every other Physics Wallah NEET batch."

@@ -1,4 +1,5 @@
 import ExamCouponContent from "../components/ExamCouponContent";
+import data from "../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW JEE Coupon Code 2026 – Lakshya JEE & Arjuna JEE Discount | Priyanshu",
@@ -56,9 +57,8 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/pw-jee-coupon-code#coupon-primary",
       name: "PW JEE Coupon Code 8809ZAHZ – Discount on Lakshya JEE & Arjuna JEE",
       description: "Verified ambassador code 8809ZAHZ gives ₹150–₹500 off on all Physics Wallah JEE batches.",
-      discountCode: "8809ZAHZ",
+      discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-jee-coupon-code",
-      validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
     {
@@ -66,9 +66,8 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/pw-jee-coupon-code#coupon-secondary",
       name: "PW JEE Secondary Coupon Code 8809ZAHZ – Verified Discount",
       description: "verified ambassador code 8809ZAHZ gives ₹150–₹500 off on all Physics Wallah JEE batches.",
-      discountCode: "8809ZAHZ",
+      discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-jee-coupon-code",
-      validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
     {
@@ -146,7 +145,7 @@ export default function PWJeeCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["8809ZAHZ"]}
+        codes={[data.codes.universal]}
         examName="JEE"
         h1="PW JEE Coupon Code 2026 – Discount on Lakshya JEE & Arjuna JEE Batches"
         subtitle="The verified PW JEE coupon code is active right now — use the code at checkout on pw.live to save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2027, Prayas JEE (dropper batch) and every other Physics Wallah JEE program."

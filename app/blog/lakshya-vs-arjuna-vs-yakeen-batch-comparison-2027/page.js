@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
+import data from "../../../public/data/coupons.json";
 
 export const metadata = {
   title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
@@ -204,12 +205,12 @@ export default function LakshyaVsArjunaVsYakeenPage() {
               <li><strong>Infinity Pro:</strong> Everything in Infinity + personal mentorship, one-on-one sessions, offline test series access, and advanced analytics.</li>
             </ul>
             <p>
-              The coupon code <strong>8809ZAHZ</strong> works across all plan tiers. So whether you are enrolling in Arjuna Base or Lakshya Infinity Pro, the discount applies at checkout.
+              The coupon code <strong>{data.codes.universal}</strong> works across all plan tiers. So whether you are enrolling in Arjuna Base or Lakshya Infinity Pro, the discount applies at checkout.
             </p>
 
             <h2>How Much Can You Save on Each Batch?</h2>
             <p>
-              The discount from code <strong>8809ZAHZ</strong> is tiered based on the course price:
+              The discount from code <strong>{data.codes.universal}</strong> is tiered based on the course price:
             </p>
             <ul>
               <li>Any order — at least <strong>Rs. 150 off</strong></li>
@@ -223,13 +224,13 @@ export default function LakshyaVsArjunaVsYakeenPage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8809ZAHZ</div>
+              <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
                 Works on Arjuna, Lakshya, Yakeen, Prayas, and all other PW batches
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8809ZAHZ"
+                  couponCode={data.codes.universal}
                   id="blog-comparison-copy"
                   className="btn-primary"
                 />
@@ -267,7 +268,7 @@ export default function LakshyaVsArjunaVsYakeenPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador (ranked #1 in 2024), IIT Patna
+                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

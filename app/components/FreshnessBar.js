@@ -38,14 +38,14 @@ export default function FreshnessBar({
           </div>
         </div>
         <div className="freshness-divider" />
-        <div className="freshness-item">
+        {/* <div className="freshness-item">
           <div>
             <div className="freshness-label">Last Verified</div>
             <div className="freshness-value">
               <span className="freshness-verified-badge">Live</span> {lastVerified}
             </div>
           </div>
-        </div>
+        </div> */}
         <div className="freshness-divider" />
         <div className="freshness-item">
           <div>

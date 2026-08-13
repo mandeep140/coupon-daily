@@ -70,12 +70,12 @@ const jsonLd = {
           name: "Expiry Verification",
           text: "The code's validity period is confirmed through the ambassador program. Expiry dates displayed on the website are accurate as of the last verification date.",
         },
-        {
-          "@type": "HowToStep",
-          position: 5,
-          name: "Last Verified Date Update",
-          text: "After passing all steps, the 'Last Verified' date on the coupon card is updated to reflect when the code was last confirmed working.",
-        },
+        // {
+        //   "@type": "HowToStep",
+        //   position: 5,
+        //   name: "Last Verified Date Update",
+        //   text: "After passing all steps, the 'Last Verified' date on the coupon card is updated to reflect when the code was last confirmed working.",
+        // },
       ],
     },
     {
@@ -140,13 +140,13 @@ const VERIFICATION_STEPS = [
     desc: "The code's validity period is confirmed through Priyanshu's ambassador account. The expiry date displayed on the coupon card reflects the actual expiry date as communicated by Physics Wallah.",
     detail: "If a code is set to expire, we monitor it and remove or update it before the expiry date.",
   },
-  {
-    step: "Step 5",
-    title: "Last Verified Date Update",
-    icon: "",
-    desc: "After a code passes all four previous steps, the 'Last Verified' date on its coupon card is updated. This date is visible on every coupon and tells you exactly when the code was last confirmed working.",
-    detail: "A recent Last Verified date is the strongest signal that a code is currently active.",
-  },
+  // {
+  //   step: "Step 5",
+  //   title: "Last Verified Date Update",
+  //   icon: "",
+  //   desc: "After a code passes all four previous steps, the 'Last Verified' date on its coupon card is updated. This date is visible on every coupon and tells you exactly when the code was last confirmed working.",
+  //   detail: "A recent Last Verified date is the strongest signal that a code is currently active.",
+  // },
 ];
 
 export default function HowWeVerifyPage() {

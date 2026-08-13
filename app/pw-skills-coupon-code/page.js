@@ -1,4 +1,5 @@
 import ExamCouponContent from "../components/ExamCouponContent";
+import data from "../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW Skills Coupon Code 2026 – PW Skills Discount | Priyanshu",
@@ -37,8 +38,7 @@ const jsonLd = {
     {
       "@type": "Coupon", "@id": "https://www.coupondaily.in/pw-skills-coupon-code#coupon",
       name: "PW Skills Coupon Code 8809ZAHZ – Discount on Coding & Data Science",
-      discountCode: "8809ZAHZ", url: "https://www.coupondaily.in/pw-skills-coupon-code",
-      validThrough: "2026-12-31",
+      discountCode: data.codes.universal, url: "https://www.coupondaily.in/pw-skills-coupon-code",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
   ],
@@ -49,7 +49,7 @@ export default function PWSkillsCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["8809ZAHZ"]}
+        codes={[data.codes.universal]}
         examName="Skills"
         h1="PW Skills Coupon Code 2026 – Discount on Coding, Data Science & Finance Courses"
         subtitle="Use PW Skills coupon code 8809ZAHZ by Priyanshu – an Official PW Campus Ambassador – and save ₹250 to ₹1000 on all PW Skills courses including Full Stack Development, Data Science, Finance and more."

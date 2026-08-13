@@ -150,7 +150,7 @@ export default function HowToUsePWCouponCodePage() {
               </div>
               <h1 className="hero-h1">How to Use PW Coupon Code on pw.live</h1>
               <p className="hero-subtext">
-                A complete step-by-step guide to applying PW coupon code <strong>8809ZAHZ</strong> on pw.live and the Physics Wallah app — by Priyanshu, Official PW Campus Ambassador | IIT Patna | Ranked #1 in 2024.
+                A complete step-by-step guide to applying PW coupon code <strong>{data.codes.universal}</strong> on pw.live and the Physics Wallah app — by Priyanshu, Official PW Campus Ambassador | IIT Patna.
               </p>
               <p style={{ fontSize: 13, color: "var(--text-muted)", marginTop: 8 }}>
                 Last updated: {new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" })} · Takes 2 minutes
@@ -204,7 +204,7 @@ export default function HowToUsePWCouponCodePage() {
             {/* Quick coupon code reminder */}
             <div style={{ background: "var(--pw-yellow-light)", border: "1px solid var(--pw-yellow)", borderRadius: 12, padding: 20, marginTop: 24, textAlign: "center" }}>
               <div style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 4 }}>Your PW Coupon Code</div>
-              <div style={{ fontSize: 28, fontWeight: 800, letterSpacing: 3, color: "var(--pw-black)", marginBottom: 8 }}>8809ZAHZ</div>
+              <div style={{ fontSize: 28, fontWeight: 800, letterSpacing: 3, color: "var(--pw-black)", marginBottom: 8 }}>{data.codes.universal}</div>
               <Link href="/pw-coupon-code" className="btn-primary" style={{ fontSize: 14 }}>
                 Get Code + Copy
               </Link>
@@ -298,7 +298,7 @@ export default function HowToUsePWCouponCodePage() {
           <div className="container" style={{ textAlign: "center" }}>
             <h2 style={{ fontSize: 22, fontWeight: 700, marginBottom: 8 }}>Ready to Apply Your Coupon?</h2>
             <p style={{ fontSize: 15, opacity: 0.85, marginBottom: 24 }}>
-              Code <strong>8809ZAHZ</strong> — saves ₹150 to ₹5000 on all PW batches.
+              Code <strong>{data.codes.universal}</strong> — saves ₹150 to ₹5000 on all PW batches.
             </p>
             <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
               <Link href="/pw-coupon-code" className="btn-primary" id="howto-final-coupon">

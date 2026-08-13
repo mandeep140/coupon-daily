@@ -47,7 +47,7 @@ const articleJsonLd = {
         name: "Priyanshu Shekhar",
         url: "https://www.coupondaily.in/about",
         jobTitle: "Official PW Campus Ambassador | IIT Patna",
-        award: "Ranked #1 PW Campus Ambassador (2024)",
+        award: "Official PW Campus Ambassador",
         affiliation: {
           "@type": "Organization",
           name: "Physics Wallah",

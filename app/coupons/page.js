@@ -80,7 +80,6 @@ const jsonLd = {
           description: `PW coupon code ${coupon.code} gives ${coupon.discount} ${coupon.description}`,
           discountCode: coupon.code,
           url: "https://www.coupondaily.in/coupons",
-          validThrough: coupon.expiresAt,
           offeredBy: {
             "@type": "Person",
             name: "Priyanshu Shekhar",

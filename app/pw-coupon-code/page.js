@@ -1,5 +1,6 @@
 import PWCouponCodeContent from "../components/PWCouponCodeContent";
 import Link from "next/link";
+import data from "../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW Coupon Code 2026 – Upto ₹5000 Discount on All Courses | Priyanshu",
@@ -75,9 +76,8 @@ const jsonLd = {
       name: "PW Coupon Code 8809ZAHZ – Upto ₹5000 OFF on All PW Courses",
       description:
         "Universal PW coupon code 8809ZAHZ by Priyanshu Shekhar, an Official PW Campus Ambassador. Get up to ₹5000 discount on all Physics Wallah online batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.",
-      discountCode: "8809ZAHZ",
+      discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-coupon-code",
-      validThrough: "2026-12-31",
       offeredBy: {
         "@type": "Person",
         "@id": "https://www.coupondaily.in/#person",
@@ -134,7 +134,7 @@ const jsonLd = {
           name: "What is the PW coupon code for 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The PW coupon code for 2026 is 8809ZAHZ by Priyanshu, who is Ranked #1 PW Campus Ambassador in 2024. It gives upto ₹5000 off on all PW courses and batches on pw.live.",
+            text: "The PW coupon code for 2026 is 8809ZAHZ by Priyanshu, who is an Official PW Campus Ambassador. It gives upto ₹5000 off on all PW courses and batches on pw.live.",
           },
         },
         {
@@ -158,7 +158,7 @@ const jsonLd = {
           name: "Is Priyanshu's PW coupon code genuine?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. Priyanshu is Ranked #1 PW Campus Ambassador in 2024, ranked number one among all ambassadors by Physics Wallah itself. His coupon code comes directly from PW's official ambassador program.",
+            text: "Yes. Priyanshu is an Official PW Campus Ambassador, ranked number one among all ambassadors by Physics Wallah itself. His coupon code comes directly from PW's official ambassador program.",
           },
         },
         {

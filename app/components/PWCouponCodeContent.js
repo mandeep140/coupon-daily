@@ -68,16 +68,16 @@ PW coupon codes are completely free to use. There is no hidden charge, no regist
     heading: "PW campus ambassador Code Explained",
     content: `Physics Wallah runs an official campus ambassador Program where top students from colleges and universities across India are appointed as PW campus ambassadors. Each ambassador gets a unique coupon code to share with other students.
 
-Priyanshu Shekhar is ranked #1 in this program across all of India in 2024. Physics Wallah officially recognised him as the top-performing ambassador in the country in 2024. His coupon code, 8809ZAHZ, is a universal code that works on every course and batch listed on pw.live.
+Priyanshu Shekhar is an Official PW Campus Ambassador, appointed directly by Physics Wallah. His coupon code, 8809ZAHZ, is a universal code that works on every course and batch listed on pw.live.
 
 Most coupon codes you come across online are either expired, limited to one specific batch, or completely fake. Priyanshu's code is directly issued by Physics Wallah and stays active throughout the year.`,
   },
   {
     id: "about-priyanshu",
-    heading: "Who is Priyanshu? Ranked #1 PW Campus Ambassador in 2024",
-    content: `Priyanshu Shekhar is a student at IIT Patna and was ranked #1 among all PW Campus Ambassadors in India in 2024. This ranking is officially given by Physics Wallah based on performance in the ambassador program.
+    heading: "Who is Priyanshu? an Official PW Campus Ambassador",
+    content: `Priyanshu Shekhar is a student at IIT Patna and is an Official PW Campus Ambassador, appointed directly by Physics Wallah.
 
-Priyanshu was ranked #1 among all PW Campus Ambassadors in India in 2024. He is currently studying at IIT Patna. He has helped over 50,000 students save money on PW courses. Total savings across all students he has assisted is over Rs. 2.5 Crore. All coupon codes he shares are tested and verified before being published.
+He is currently studying at IIT Patna. He has helped over 50,000 students save money on PW courses. Total savings across all students he has assisted is over Rs. 2.5 Crore. All coupon codes he shares are tested and verified before being published.
 
 He is also available on WhatsApp for anyone who needs help picking the right course or has trouble applying the coupon code.`,
   },
@@ -104,7 +104,7 @@ So the more expensive the course, the more you save. For long-term batches like 
 const FAQ_DATA = [
   {
     q: "What is the PW coupon code for 2026?",
-    a: "The PW coupon code for 2026 is 8809ZAHZ by Priyanshu, who is Ranked #1 PW Campus Ambassador in 2024. It gives upto Rs. 5000 off on all PW courses and batches.",
+    a: "The PW coupon code for 2026 is 8809ZAHZ by Priyanshu, who is an Official PW Campus Ambassador. It gives upto Rs. 5000 off on all PW courses and batches.",
   },
   {
     q: "Is 8809ZAHZ applicable on all PW courses?",
@@ -116,7 +116,7 @@ const FAQ_DATA = [
   },
   {
     q: "Is Priyanshu's PW coupon code genuine?",
-    a: "Yes. Priyanshu is Ranked #1 PW Campus Ambassador in 2024, ranked number one among all ambassadors by Physics Wallah itself. His coupon code comes directly from PW's official ambassador program.",
+    a: "Yes. Priyanshu is an Official PW Campus Ambassador, ranked number one among all ambassadors by Physics Wallah itself. His coupon code comes directly from PW's official ambassador program.",
   },
   {
     q: "Can I contact Priyanshu if I have any trouble?",
@@ -193,9 +193,9 @@ function CouponHero() {
                 label="Copy Code"
                 successLabel="Copied! Apply on pw.live"
               />
-              <div className="pw-coupon-showcase-note">
+              {/* <div className="pw-coupon-showcase-note">
                 Last verified: {coupon.lastVerified}
-              </div>
+              </div> */}
             </div>
           ))}
 
@@ -283,7 +283,7 @@ export default function PWCouponCodeContent() {
             Why Use Our Physics Wallah Coupon Code?
           </h3>
           <p style={{ marginBottom: "16px" }}>
-            Finding a working <strong>Physics Wallah coupon code</strong> online can be frustrating. Many websites provide expired or fake codes. Our exclusive campus ambassador code <strong>8809ZAHZ</strong> is officially recognized by Physics Wallah and remains active throughout the year. Here is why you should use it:
+            Finding a working <strong>Physics Wallah coupon code</strong> online can be frustrating. Many websites provide expired or fake codes. Our exclusive campus ambassador code <strong>{data.codes.universal}</strong> is officially recognized by Physics Wallah and remains active throughout the year. Here is why you should use it:
           </p>
           <ul style={{ listStyleType: "disc", paddingLeft: "24px", marginBottom: "20px" }}>
             <li style={{ marginBottom: "8px" }}><strong>Universal Application:</strong> This single PW discount code works across all categories, including Vidyapeeth, Pathshala, and purely online batches on the PW App.</li>
@@ -302,7 +302,7 @@ export default function PWCouponCodeContent() {
             How to Apply the PW Discount Code on the App?
           </h3>
           <p style={{ marginBottom: "16px" }}>
-            If you are using the PW mobile app, the process is simple. Log in with your mobile number, browse your desired course (e.g., NEET or JEE), and click "Buy Now". On the checkout screen, scroll down to the "Write Coupon Code" section. Type <strong>8809ZAHZ</strong> and click apply. The total amount payable will instantly reduce. Complete your payment via UPI, Card, or Net Banking.
+            If you are using the PW mobile app, the process is simple. Log in with your mobile number, browse your desired course (e.g., NEET or JEE), and click "Buy Now". On the checkout screen, scroll down to the "Write Coupon Code" section. Type <strong>{data.codes.universal}</strong> and click apply. The total amount payable will instantly reduce. Complete your payment via UPI, Card, or Net Banking.
           </p>
 
           <p style={{ fontSize: "14px", color: "#64748b", marginTop: "30px", borderTop: "1px solid #e2e8f0", paddingTop: "20px" }}>
@@ -343,7 +343,7 @@ export default function PWCouponCodeContent() {
           <section id="pw-coupon-code-applicable-batches" className="pw-blog-section section-border">
             <h2 className="pw-blog-section-heading">All PW Batches Where 8809ZAHZ Works</h2>
             <p className="pw-blog-section-intro">
-              The PW coupon code <strong>8809ZAHZ</strong> is a universal code. It works on every batch and course on Physics Wallah. Below is the full list of batches where you can apply this code.
+              The PW coupon code <strong>{data.codes.universal}</strong> is a universal code. It works on every batch and course on Physics Wallah. Below is the full list of batches where you can apply this code.
             </p>
 
             <div className="pw-batches-grid">
@@ -400,11 +400,11 @@ export default function PWCouponCodeContent() {
           </div>
 
           <section id="about-priyanshu-ambassador" className="pw-blog-section section-border">
-            <h2 className="pw-blog-section-heading">About Priyanshu, Ranked #1 PW Campus Ambassador in 2024</h2>
+            <h2 className="pw-blog-section-heading">About Priyanshu, an Official PW Campus Ambassador</h2>
             <div className="pw-ambassador-blog-card">
               <div className="pw-ambassador-blog-info">
                 <div className="pw-ambassador-blog-name">Priyanshu Shekhar</div>
-                <div className="pw-ambassador-blog-title">Ranked #1 PW Campus Ambassador in 2024 and Top Performer</div>
+                <div className="pw-ambassador-blog-title">an Official PW Campus Ambassador and Top Performer</div>
                 <div className="pw-ambassador-blog-tag">Student of IIT Patna</div>
                 <p className="pw-ambassador-blog-bio">
                   Priyanshu Shekhar is India&apos;s top-ranked campus ambassador for Physics Wallah in 2024 (<Link href="/about#gallery" style={{ color: "var(--pw-blue)", fontWeight: 600 }}>see proof on About page</Link>). He was appointed directly by PW and has helped over 50,000 students across India save money on PW courses using his verified coupon code 8809ZAHZ. Being a student at IIT Patna, he understands what students need and helps them make the right decisions about course selection and enrollment.
@@ -440,7 +440,7 @@ export default function PWCouponCodeContent() {
                 Most PW students use the Physics Wallah mobile app for their studies. Since you are likely reading this on your phone right now, here is exactly how to apply the coupon code 8809ZAHZ on the PW app:
               </p>
               <p style={{ marginBottom: 14 }}>
-                <strong>Step 1:</strong> Open the PW app and make sure you are logged in with your mobile number. <strong>Step 2:</strong> Browse through Batches or use the Search to find your desired batch — Arjuna NEET 2027, Lakshya JEE 2027, Yakeen 3.0, GATE Wallah, or any other. <strong>Step 3:</strong> Tap on the batch and then tap &quot;Buy Now&quot; or &quot;Enroll Now&quot;. <strong>Step 4:</strong> On the checkout screen, scroll down until you see &quot;Write Coupon Code&quot; or &quot;Apply Coupon&quot;. <strong>Step 5:</strong> Paste <strong>8809ZAHZ</strong> and tap Apply. The discount shows immediately in your total.
+                <strong>Step 1:</strong> Open the PW app and make sure you are logged in with your mobile number. <strong>Step 2:</strong> Browse through Batches or use the Search to find your desired batch — Arjuna NEET 2027, Lakshya JEE 2027, Yakeen 3.0, GATE Wallah, or any other. <strong>Step 3:</strong> Tap on the batch and then tap &quot;Buy Now&quot; or &quot;Enroll Now&quot;. <strong>Step 4:</strong> On the checkout screen, scroll down until you see &quot;Write Coupon Code&quot; or &quot;Apply Coupon&quot;. <strong>Step 5:</strong> Paste <strong>{data.codes.universal}</strong> and tap Apply. The discount shows immediately in your total.
               </p>
               <p style={{ marginBottom: 14 }}>
                 If the coupon field is not visible, try scrolling down on the payment screen — it is sometimes placed below the price breakdown on mobile screens. If you still cannot find it or the code gives an error, try switching to pw.live in your mobile browser. The code works on both platforms.
@@ -452,7 +452,7 @@ export default function PWCouponCodeContent() {
             <h2 className="pw-blog-section-heading">PW Coupon Code for 2027 Batches — JEE, NEET &amp; Dropper</h2>
             <div className="pw-blog-section-body">
               <p style={{ marginBottom: 14 }}>
-                With the 2026 exam cycle completed, Physics Wallah has launched its 2027 preparation batches. All of these new batches accept the coupon code <strong>8809ZAHZ</strong> at checkout. Here is a quick overview of the key 2027 batches currently enrolling:
+                With the 2026 exam cycle completed, Physics Wallah has launched its 2027 preparation batches. All of these new batches accept the coupon code <strong>{data.codes.universal}</strong> at checkout. Here is a quick overview of the key 2027 batches currently enrolling:
               </p>
               <p style={{ marginBottom: 14 }}>
                 <strong>NEET 2027:</strong> Arjuna NEET 3.0 2027 (Class 11 students), Lakshya NEET 2027 (Class 12 students), and Yakeen NEET 3.0 2027 (Droppers — launched July 26, 2026). All three accept the universal ambassador code.

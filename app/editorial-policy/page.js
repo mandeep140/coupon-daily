@@ -44,7 +44,7 @@ export default function EditorialPolicyPage() {
               Last updated: {lastUpdated}
             </p>
             <p style={{ fontSize: 15, color: "var(--text-secondary)", lineHeight: 1.7 }}>
-              CouponDaily is operated by Priyanshu Shekhar, Official PW Campus Ambassador | IIT Patna | Ranked #1 in 2024.
+              CouponDaily is operated by Priyanshu Shekhar, Official PW Campus Ambassador | IIT Patna.
               Every coupon code, batch recommendation, and piece of content on this website is produced
               according to the standards described below.
             </p>
@@ -58,7 +58,7 @@ export default function EditorialPolicyPage() {
                 Who We Are
               </h2>
               <p style={{ marginBottom: 12 }}>
-                CouponDaily is run by <strong>Priyanshu Shekhar</strong>, a student at IIT Patna and an Official PW Campus Ambassador, ranked #1 in India in 2024, as officially recognized by Physics Wallah. Priyanshu participates directly in the PW Campus Ambassador program, which means he receives coupon codes and information directly from Physics Wallah — not from third-party sources.
+                CouponDaily is run by <strong>Priyanshu Shekhar</strong>, a student at IIT Patna and an Official PW Campus Ambassador. Priyanshu participates directly in the PW Campus Ambassador program, which means he receives coupon codes and information directly from Physics Wallah — not from third-party sources.
               </p>
               <p>
                 This direct relationship with PW gives CouponDaily a level of accuracy that random coupon aggregator websites cannot match. Every code published here comes from the same program that Priyanshu is officially part of.
@@ -97,11 +97,11 @@ export default function EditorialPolicyPage() {
                     title: "Expiry Check",
                     desc: "We verify the coupon's validity through December 2026. If Physics Wallah changes a code, Priyanshu is notified through the ambassador program and the website is updated immediately.",
                   },
-                  {
-                    step: "Step 5",
-                    title: "Last Verified Date Update",
-                    desc: "After verification, we update the 'Last Verified' date on the coupon card. This date tells visitors exactly when the code was last confirmed working.",
-                  },
+                  // {
+                  //   step: "Step 5",
+                  //   title: "Last Verified Date Update",
+                  //   desc: "After verification, we update the 'Last Verified' date on the coupon card. This date tells visitors exactly when the code was last confirmed working.",
+                  // },
                 ].map((item, i, arr) => (
                   <div
                     key={i}
@@ -147,9 +147,9 @@ export default function EditorialPolicyPage() {
               <p style={{ marginBottom: 12 }}>
                 Coupon codes are reviewed and re-verified regularly. When Physics Wallah changes a code or discount structure, Priyanshu is informed through the ambassador program. The website is updated as quickly as possible — typically the same day.
               </p>
-              <p style={{ marginBottom: 12 }}>
+              {/* <p style={{ marginBottom: 12 }}>
                 Each coupon card displays a <strong>&quot;Last Verified&quot;</strong> date so visitors always know how recently a code was confirmed working.
-              </p>
+              </p> */}
               <p>
                 Batch information, course pricing, and discount tiers are reviewed monthly or whenever Physics Wallah announces changes to their course structure.
               </p>

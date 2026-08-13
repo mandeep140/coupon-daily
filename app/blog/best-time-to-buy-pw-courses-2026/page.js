@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
+import data from "../../../public/data/coupons.json";
 
 export const metadata = {
   title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Discount Strategy",
@@ -107,13 +108,13 @@ export default function BestTimeToBuyPWCoursesPage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8809ZAHZ</div>
+              <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
                 This code works year-round, including during sales. Apply it on top of any sale discount for additional savings.
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8809ZAHZ"
+                  couponCode={data.codes.universal}
                   id="blog-best-time-copy"
                   className="btn-primary"
                 />
@@ -160,7 +161,7 @@ export default function BestTimeToBuyPWCoursesPage() {
 
             <h2>The Discount Stacking Strategy</h2>
             <p>
-              Here is the key insight that most students miss: you do not have to choose between a sale discount and a coupon code. The campus ambassador code <strong>8809ZAHZ</strong> stacks on top of sale prices. This means during any of the sale events listed above, you can first benefit from the platform-wide sale discount and then apply the ambassador code at checkout for an additional Rs. 150 to Rs. 500 off.
+              Here is the key insight that most students miss: you do not have to choose between a sale discount and a coupon code. The campus ambassador code <strong>{data.codes.universal}</strong> stacks on top of sale prices. This means during any of the sale events listed above, you can first benefit from the platform-wide sale discount and then apply the ambassador code at checkout for an additional Rs. 150 to Rs. 500 off.
             </p>
             <p>
               For example, during the Guru Purnima Sale in July 2026, UPSC batches are discounted by Rs. 500. If you apply 8809ZAHZ at checkout on top of the sale price, you get an additional ambassador discount. Your total savings become the sale discount plus the ambassador code discount — effectively paying the lowest price the batch has ever been available at.
@@ -250,7 +251,7 @@ export default function BestTimeToBuyPWCoursesPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador (ranked #1 in 2024), IIT Patna
+                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

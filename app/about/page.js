@@ -91,7 +91,7 @@ const jsonLd = {
         "IIT Patna",
         "Physics Wallah Batches",
       ],
-      award: "Ranked #1 PW Campus Ambassador (2024)",
+      award: "Official PW Campus Ambassador",
       nationality: "Indian",
     },
     {
@@ -145,7 +145,7 @@ export default function AboutPage() {
 
         <section style={{ padding: "32px 0 0" }}>
           <div className="container">
-            <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 24 }}>About Priyanshu Shekhar – Ranked #1 PW Campus Ambassador (2024)</h1>
+            <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 24 }}>About Priyanshu Shekhar – Official PW Campus Ambassador</h1>
 
             <div className="about-profile-card">
               <div className="about-avatar-wrap">
@@ -217,10 +217,9 @@ export default function AboutPage() {
             <h2 style={{ fontSize: 20, fontWeight: 700, marginBottom: 16 }}>Achievements &amp; Recognition</h2>
             <div style={{ display: "flex", flexDirection: "column", marginBottom: 0 }}>
               {[
-                "Ranked #1 in PW Campus Ambassador Program (2024)",
+                "Official PW Campus Ambassador Program Member",
                 "Student of IIT Patna",
-                "Helped 50,000+ students across India",
-                "₹2.5 Cr+ total savings for students",
+                "Helped 5000+ students across India",
                 "100% verified PW coupon codes",
                 "Covering JEE, NEET, GATE, UPSC, SSC & more batches",
               ].map((text, i, arr) => (

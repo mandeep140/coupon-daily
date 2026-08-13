@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
+import data from "../../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW Independence Day Sale August 2026 – Complete Discount Guide for All Batches",
@@ -109,13 +110,13 @@ export default function IndependenceDaySaleBlogPage() {
           </nav>
           <article className="blog-article-body">
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8809ZAHZ</div>
+              <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
                 Apply at checkout on top of any Independence Day Sale price for additional savings
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8809ZAHZ"
+                  couponCode={data.codes.universal}
                   id="blog-independence-day-sale-copy"
                   className="btn-primary"
                 />
@@ -163,7 +164,7 @@ export default function IndependenceDaySaleBlogPage() {
               <li>Open pw.live or the PW app and browse to the batch you want to enroll in. During the sale, the discounted price will be visible on the batch card itself.</li>
               <li>Click Buy Now or Enroll Now to proceed to the checkout screen.</li>
               <li>On the payment summary page, find the Apply Coupon field.</li>
-              <li>Enter <strong>8809ZAHZ</strong> and click Apply.</li>
+              <li>Enter <strong>{data.codes.universal}</strong> and click Apply.</li>
               <li>You will see an additional Rs. 150 to Rs. 500 deducted from the already-discounted sale price.</li>
               <li>Review the final amount and complete payment via UPI, card, or net banking.</li>
             </ol>
@@ -184,10 +185,10 @@ export default function IndependenceDaySaleBlogPage() {
               If your target batch is already open for enrollment and classes have not yet started, waiting until August 15 for the sale makes sense — especially for batches priced above Rs. 4,999 where the combination of sale discount and ambassador code can save you Rs. 800 to Rs. 1,000 or more.
             </p>
             <p>
-              However, if the batch you want has already started classes and you are missing content by waiting, enroll now and apply <strong>8809ZAHZ</strong> at checkout. The ambassador code is active year-round and gives you immediate savings without needing to wait for a sale. Catching up on missed lectures is harder than missing a sale discount.
+              However, if the batch you want has already started classes and you are missing content by waiting, enroll now and apply <strong>{data.codes.universal}</strong> at checkout. The ambassador code is active year-round and gives you immediate savings without needing to wait for a sale. Catching up on missed lectures is harder than missing a sale discount.
             </p>
             <p>
-              For batches that are newly launched — like IIT JAM Saakaar 4.0 (classes starting August 10) or MBA Fastrack 2026 — the current launch pricing is already at its lowest. Whether the Independence Day Sale applies to these batches depends on how PW structures the offer. Apply <strong>8809ZAHZ</strong> at checkout regardless, since the ambassador discount is confirmed to work on new launches.
+              For batches that are newly launched — like IIT JAM Saakaar 4.0 (classes starting August 10) or MBA Fastrack 2026 — the current launch pricing is already at its lowest. Whether the Independence Day Sale applies to these batches depends on how PW structures the offer. Apply <strong>{data.codes.universal}</strong> at checkout regardless, since the ambassador discount is confirmed to work on new launches.
             </p>
 
             <h2>PW Store Books and Study Materials</h2>
@@ -233,7 +234,7 @@ export default function IndependenceDaySaleBlogPage() {
 
             <h2>My Recommendation</h2>
             <p>
-              If you have been holding off on enrolling in a JEE, NEET, GATE, or UPSC batch because you were waiting for a good price, the Independence Day Sale window (around August 13 to 17) is a genuine opportunity. The combination of the sale discount plus code <strong>8809ZAHZ</strong> at checkout typically gives the deepest price of the year outside of the Anniversary Sale in May.
+              If you have been holding off on enrolling in a JEE, NEET, GATE, or UPSC batch because you were waiting for a good price, the Independence Day Sale window (around August 13 to 17) is a genuine opportunity. The combination of the sale discount plus code <strong>{data.codes.universal}</strong> at checkout typically gives the deepest price of the year outside of the Anniversary Sale in May.
             </p>
             <p>
               If you need help deciding between batches — Arjuna vs Lakshya, Parakram vs Shreshth for GATE, or which UPSC batch fits your current preparation stage — send me a message on WhatsApp before the sale opens. That way you already know which batch you want when the prices drop, and you do not miss the window while figuring out your options.
@@ -255,7 +256,7 @@ export default function IndependenceDaySaleBlogPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador (ranked #1 in 2024), IIT Patna. This page will be updated with confirmed sale details as soon as PW announces the Independence Day Sale 2026.
+                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna. This page will be updated with confirmed sale details as soon as PW announces the Independence Day Sale 2026.
               </p>
             </div>
           </article>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import data from "../public/data/coupons.json";
 
 export const metadata = {
   title: "Page Not Found – CouponDaily",
@@ -33,7 +34,7 @@ export default function NotFound() {
         <p style={{ marginTop: 32, fontSize: 13, color: "var(--text-muted)" }}>
           Looking for a PW coupon code?{" "}
           <Link href="/pw-coupon-code" style={{ color: "var(--text-primary)", fontWeight: 600 }}>
-            Use code 0031LEEL
+            Use code {data.codes.universal}
           </Link>{" "}
           for up to ₹5000 off.
         </p>

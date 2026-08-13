@@ -1,4 +1,5 @@
 import ExamCouponContent from "../components/ExamCouponContent";
+import data from "../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW GATE Coupon Code 2026 – GATE Wallah Discount (All Branches) | Priyanshu",
@@ -51,18 +52,16 @@ const jsonLd = {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-gate-coupon-code#coupon-primary",
       name: "PW GATE Coupon Code 8809ZAHZ – GATE Wallah Discount",
-      discountCode: "8809ZAHZ",
+      discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-gate-coupon-code",
-      validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-gate-coupon-code#coupon-secondary",
       name: "PW GATE Secondary Coupon Code 8809ZAHZ",
-      discountCode: "8809ZAHZ",
+      discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-gate-coupon-code",
-      validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
     {
@@ -132,7 +131,7 @@ export default function PWGateCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["8809ZAHZ"]}
+        codes={[data.codes.universal]}
         examName="GATE"
         h1="PW GATE Coupon Code 2026 – Discount on GATE Wallah Batches (All Engineering Branches)"
         subtitle="The verified PW GATE coupon code is active right now. Apply the code at checkout on pw.live to save ₹150–₹500 on GATE Wallah batches for CS, ECE, ME, EE, CE, CH and all other engineering branches — including Parakram GATE 2027, Shreshtha GATE 2028, and Nirmaan GATE 2029."

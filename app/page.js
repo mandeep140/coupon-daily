@@ -111,7 +111,7 @@ const jsonLd = {
         "IIT Entrance Exam",
         "Physics Wallah Batches",
       ],
-      award: "Ranked #1 PW Campus Ambassador (2024)",
+      award: "Official PW Campus Ambassador",
       honorificSuffix: "IIT Patna",
       nationality: "Indian",
     },
@@ -177,7 +177,6 @@ const jsonLd = {
               description: "Up to ₹5000 discount",
             },
             seller: { "@id": "https://www.coupondaily.in/#organization" },
-            validThrough: "2026-12-31",
           }
         }
       ]
@@ -247,7 +246,7 @@ const jsonLd = {
           name: "What is a PW campus ambassador code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "A PW campus ambassador code is a unique discount code officially issued by Physics Wallah to its top-performing campus ambassadors. These ambassadors are real students appointed by PW through their official program. Priyanshu Shekhar is an Official PW Campus Ambassador (ranked #1 in 2024) and his code 8809ZAHZ is issued directly by Physics Wallah. Unlike random coupon codes found online, an ambassador code is tied to a verified person you can contact directly on WhatsApp.",
+            text: "A PW campus ambassador code is a unique discount code officially issued by Physics Wallah to its top-performing campus ambassadors. These ambassadors are real students appointed by PW through their official program. Priyanshu Shekhar is an Official PW Campus Ambassador and his code 8809ZAHZ is issued directly by Physics Wallah. Unlike random coupon codes found online, an ambassador code is tied to a verified person you can contact directly on WhatsApp.",
           },
         },
       ],

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
+import data from "../../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW Foundation Coupon Code 2026 – Discount for Class 6, 7, 8, 9 & 10 Batches",
@@ -100,17 +101,17 @@ export default function PWFoundationCouponPage() {
           <article className="blog-article-body">
 
             <p>
-              Most people think PW is only for JEE and NEET students, but Physics Wallah has been running Foundation batches for school students in Class 6 through Class 10 for a while now. These batches cover CBSE, ICSE, and State Board syllabi with the same quality of teaching that PW is known for — live classes, recorded sessions, practice problems, and doubt support. And yes, the coupon code <strong>8809ZAHZ</strong> works on all Foundation batches.
+              Most people think PW is only for JEE and NEET students, but Physics Wallah has been running Foundation batches for school students in Class 6 through Class 10 for a while now. These batches cover CBSE, ICSE, and State Board syllabi with the same quality of teaching that PW is known for — live classes, recorded sessions, practice problems, and doubt support. And yes, the coupon code <strong>{data.codes.universal}</strong> works on all Foundation batches.
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8809ZAHZ</div>
+              <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
                 Works on all PW Foundation batches — Class 6 through Class 10
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8809ZAHZ"
+                  couponCode={data.codes.universal}
                   id="blog-foundation-copy"
                   className="btn-primary"
                 />
@@ -154,11 +155,11 @@ export default function PWFoundationCouponPage() {
               <li>Go to <strong>pw.live</strong> or open the PW app.</li>
               <li>Navigate to the Foundation section and select the batch for your child&apos;s class.</li>
               <li>Click <strong>Buy Now</strong> or <strong>Enroll Now</strong> to go to checkout.</li>
-              <li>In the coupon code field, paste <strong>8809ZAHZ</strong> and click Apply.</li>
+              <li>In the coupon code field, paste <strong>{data.codes.universal}</strong> and click Apply.</li>
               <li>The discount is applied instantly. Complete the payment at the reduced price.</li>
             </ol>
             <p>
-              The code <strong>8809ZAHZ</strong> is universal — it works on Foundation batches, JEE batches, NEET batches, and everything else on pw.live. There is no separate code for school students.
+              The code <strong>{data.codes.universal}</strong> is universal — it works on Foundation batches, JEE batches, NEET batches, and everything else on pw.live. There is no separate code for school students.
             </p>
 
             <h2>How Much Can You Save?</h2>
@@ -180,7 +181,7 @@ export default function PWFoundationCouponPage() {
               Since Foundation batch purchases are usually made by parents on behalf of their children, I want to address a few common questions I get from parents:
             </p>
             <ul>
-              <li><strong>&quot;Is this coupon code legitimate?&quot;</strong> — Yes. I am an officially appointed PW Campus Ambassador, ranked #1 in India by Physics Wallah in 2024. The code 8809ZAHZ is directly issued through PW&apos;s official ambassador program. It is not a hack, a trick, or a third-party workaround.</li>
+              <li><strong>&quot;Is this coupon code legitimate?&quot;</strong> — Yes. I am an officially appointed PW Campus Ambassador. The code 8809ZAHZ is directly issued through PW&apos;s official ambassador program. It is not a hack, a trick, or a third-party workaround.</li>
               <li><strong>&quot;Will the course quality be the same with a discount?&quot;</strong> — Absolutely. The coupon code only reduces the price. The course content, live class access, recorded lectures, practice problems, and doubt support are all identical regardless of whether you used a code or paid full price.</li>
               <li><strong>&quot;Can I use this for multiple children?&quot;</strong> — Yes. You can use the code 8809ZAHZ on separate purchases for different children. Each purchase gets its own discount. There is no limit on the number of times the code can be used across different accounts.</li>
               <li><strong>&quot;What if my child needs help choosing the right batch?&quot;</strong> — Message me on WhatsApp. I help parents and students select the appropriate Foundation batch based on the child&apos;s class, board, and preparation goals. This guidance is free.</li>
@@ -210,7 +211,7 @@ export default function PWFoundationCouponPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador (ranked #1 in 2024), IIT Patna
+                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

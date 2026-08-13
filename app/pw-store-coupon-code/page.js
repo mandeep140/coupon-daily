@@ -2,6 +2,7 @@ import Link from "next/link";
 import CopyCouponButton from "../components/CopyCouponButton";
 import FaqAccordion from "../components/FaqAccordion";
 import ReviewCollectionCTA from "../components/ReviewCollectionCTA";
+import data from "../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW Store Coupon Code RBC200 – Save ₹200 on Books, Study Kits & Stationery (2026)",
@@ -68,9 +69,8 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/pw-store-coupon-code#coupon",
       name: "PW Store Coupon Code RBC200 – ₹200 OFF on Books, Study Kits & Stationery",
       description: "Use coupon code RBC200 at store.pw.live to get ₹200 off on books, printed DPP modules, welcome kits, and stationery.",
-      discountCode: "RBC200",
+      discountCode: data.codes.store,
       url: "https://www.coupondaily.in/pw-store-coupon-code",
-      validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
     {
@@ -299,14 +299,14 @@ export default function PWStoreCouponCodePage() {
               <div style={{ marginTop: 28 }}>
                 <div className="hero-coupon-card">
                   <div className="hero-coupon-left">
-                    <div className="hero-coupon-code">RBC200</div>
+                    <div className="hero-coupon-code">{data.codes.store}</div>
                     <div className="hero-coupon-discount">₹200 OFF</div>
                     <div className="hero-coupon-desc">
                       PW Store coupon — use at store.pw.live on books, kits & stationery
                     </div>
                   </div>
                   <CopyCouponButton
-                    couponCode="RBC200"
+                    couponCode={data.codes.store}
                     id="store-hero-copy-RBC200"
                     className="hero-coupon-btn"
                   />
@@ -316,7 +316,7 @@ export default function PWStoreCouponCodePage() {
               <p className="hero-subtext" style={{ marginTop: 16 }}>
                 The PW Store at <strong>store.pw.live</strong> is Physics Wallah&apos;s official
                 platform for physical study materials — printed JEE and NEET modules, welcome
-                kits, stationery, and branded gear. Use coupon code <strong>RBC200</strong> at
+                kits, stationery, and branded gear. Use coupon code <strong>{data.codes.store}</strong> at
                 checkout to get ₹200 off on eligible orders. Verified active as of August 8, 2026.
               </p>
 
@@ -438,7 +438,7 @@ export default function PWStoreCouponCodePage() {
                 <strong>Have a Promo Code?</strong> — it appears just above the price breakdown.
               </li>
               <li>
-                Type or paste <strong>RBC200</strong> into the field — no spaces before or after.
+                Type or paste <strong>{data.codes.store}</strong> into the field — no spaces before or after.
               </li>
               <li>
                 Click <strong>Apply</strong>. The ₹200 discount reflects immediately in your
@@ -482,7 +482,7 @@ export default function PWStoreCouponCodePage() {
                 Copy RBC200 now:
               </span>
               <CopyCouponButton
-                couponCode="RBC200"
+                couponCode={data.codes.store}
                 id="store-how-to-copy"
                 className="hero-coupon-btn"
               />

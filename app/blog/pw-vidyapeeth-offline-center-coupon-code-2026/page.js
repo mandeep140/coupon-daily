@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
+import data from "../../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW Vidyapeeth Offline Center Fees & Discount Guide (2026)",
@@ -163,17 +164,17 @@ export default function PWVidyapeethOfflineGuidePage() {
 
             <h3>4. Using Campus Ambassador Referral Benefits</h3>
             <p>
-              When registering for offline Vidyapeeth admission through the PW mobile app or online portal, using an official ambassador code like <strong>8809ZAHZ</strong> registers your referral record, ensuring you qualify for maximum available promotional add-ons, test series access, and book bundle discounts.
+              When registering for offline Vidyapeeth admission through the PW mobile app or online portal, using an official ambassador code like <strong>{data.codes.universal}</strong> registers your referral record, ensuring you qualify for maximum available promotional add-ons, test series access, and book bundle discounts.
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8809ZAHZ</div>
+              <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
                 Use when registering on PW App or website for Vidyapeeth & Online Courses
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8809ZAHZ"
+                  couponCode={data.codes.universal}
                   id="blog-vidyapeeth-copy"
                   className="btn-primary"
                 />

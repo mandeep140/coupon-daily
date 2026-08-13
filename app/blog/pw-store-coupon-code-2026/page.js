@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
+import data from "../../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW Store Coupon Code RBC200 (2026) – Complete Guide to Saving on Books & Study Kits",
@@ -194,7 +195,7 @@ export default function PWStoreCouponCodeBlogPage() {
                     </span>
                   </div>
                   <CopyCouponButton
-                    couponCode="RBC200"
+                    couponCode={data.codes.store}
                     id="blog-store-RBC200-top"
                     className="hero-coupon-btn"
                   />
@@ -211,7 +212,7 @@ export default function PWStoreCouponCodeBlogPage() {
                 enrolled in an online batch and want physical books to go along with it, or from
                 parents who want something tangible before committing to a course. So I put
                 together this guide covering everything: what the store sells, how coupon code{" "}
-                <strong>RBC200</strong> works, how to apply it without errors, and the best time
+                <strong>{data.codes.store}</strong> works, how to apply it without errors, and the best time
                 of year to place an order.
               </p>
               <p>
@@ -258,7 +259,7 @@ export default function PWStoreCouponCodeBlogPage() {
 
               <h2>What Is the PW Store Coupon Code for 2026?</h2>
               <p>
-                The active PW Store coupon code for 2026 is <strong>RBC200</strong>. It gives
+                The active PW Store coupon code for 2026 is <strong>{data.codes.store}</strong>. It gives
                 ₹200 off on eligible orders at store.pw.live — covering books, printed DPP
                 collections, welcome kits, and stationery. This is the code to use whenever you
                 are placing a physical order on the store.
@@ -358,7 +359,7 @@ export default function PWStoreCouponCodeBlogPage() {
                   <strong>Have a Promo Code?</strong> — it appears just above the price breakdown.
                 </li>
                 <li>
-                  Type <strong>RBC200</strong> (no spaces before or after) and click{" "}
+                  Type <strong>{data.codes.store}</strong> (no spaces before or after) and click{" "}
                   <strong>Apply</strong>.
                 </li>
                 <li>
@@ -453,7 +454,7 @@ export default function PWStoreCouponCodeBlogPage() {
               <h2>Use RBC200 on the Store + Ambassador Codes on pw.live</h2>
               <p>
                 These work independently and you can use both in the same transaction window.
-                Use <strong>RBC200</strong> for physical store orders at store.pw.live, and use
+                Use <strong>{data.codes.store}</strong> for physical store orders at store.pw.live, and use
                 the{" "}
                 <Link href="/pw-coupon-code" style={{ color: "var(--pw-blue)" }}>
                   PW ambassador code
@@ -502,7 +503,7 @@ export default function PWStoreCouponCodeBlogPage() {
                 </div>
                 <div style={{ display: "flex", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
                   <CopyCouponButton
-                    couponCode="RBC200"
+                    couponCode={data.codes.store}
                     id="blog-cta-RBC200-bottom"
                     className="hero-coupon-btn"
                   />

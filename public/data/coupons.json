@@ -3,13 +3,11 @@
     "universal": "8809ZAHZ",
     "store": "RBC200"
   },
-  "reviewFormUrl": "https://forms.gle/PLACEHOLDER",
   "ambassador": {
     "name": "Priyanshu Shekhar",
     "title": "Official PW Campus Ambassador | IIT Patna",
-    "rank": "Ranked #1 PW Campus Ambassador (2024)",
-    "tagline": "Ranked #1 PW Campus Ambassador in 2024 · Verified Educational Savings Guide",
-    "bio": "Hey, I'm Priyanshu Shekhar — Official PW Campus Ambassador and student at IIT Patna. I was ranked #1 among all PW Campus Ambassadors in India in 2024. My mission is to help every student get quality education at the most affordable prices by providing verified PW coupon codes and honest batch recommendations.",
+    "tagline": "Official PW Campus Ambassador · Verified Educational Savings Guide",
+    "bio": "Hey, I'm Priyanshu Shekhar — Official PW Campus Ambassador and student at IIT Patna. My mission is to help every student get quality education at the most affordable prices by providing verified PW coupon codes and honest batch recommendations.",
     "stats": {},
     "social": {
       "youtube": "https://youtube.com/@priyanshushekharpw",
@@ -34,22 +32,22 @@
       "label": "Primary Ambassador Code",
       "source": "Official PW Campus Ambassador Program",
       "issuedBy": "Priyanshu Shekhar",
-      "validThrough": "2026-12-31",
       "lastVerified": "2026-08-04",
       "status": "Active",
       "applicableTo": "All PW courses on pw.live and PW app",
-      "restrictions": "Not applicable on batches priced below ₹100 or free trials"
+      "restrictions": "Not applicable on batches priced below ₹100 or free trials",
+      "rotationNote": "Ambassador codes have a limited number of uses. Once the usage cap is reached, PW issues a new code — this page is updated with the current active code the same day."
     },
     "store": {
       "code": "RBC200",
       "label": "PW Store Coupon Code",
       "source": "Official PW Campus Ambassador Program",
-      "validThrough": "2026-12-31",
       "lastVerified": "2026-08-08",
       "status": "Active",
       "discount": "₹200 OFF",
       "applicableTo": "PW Store books, printed modules, study kits, and stationery at store.pw.live",
-      "note": "Use code RBC200 at store.pw.live checkout to get ₹200 off on eligible orders."
+      "note": "Use code RBC200 at store.pw.live checkout to get ₹200 off on eligible orders.",
+      "rotationNote": "This code is capped at a fixed number of redemptions. It is replaced with a new code once the limit is reached."
     }
   },
   "couponHistory": [
@@ -138,9 +136,8 @@
       "badge": "Best Seller",
       "badgeColor": "gold",
       "isActive": true,
-      "expiresAt": "2026-12-31",
       "lastVerified": "2026-08-04",
-      "successRate": 100,
+      "usageNote": "Ambassador codes are capped at a limited number of redemptions and are replaced with a new code once the cap is reached.",
       "category": "all"
     }
   ],
@@ -404,69 +401,7 @@
       "thumbnail": "/images/skills-batch.jpg"
     }
   ],
-  "_reviewsNote": "Placeholder reviews below — replace manually as real Google Form responses come in. See reviewFormUrl for the collection form.",
-  "reviews": [
-    {
-      "id": 1,
-      "name": "Priya Sharma",
-      "avatar": "PS",
-      "rating": 5,
-      "review": "Thanks to Priyanshu bhaiya, I got ₹200 off on Lakshya batch. His coupons really work!",
-      "saved": "₹200",
-      "course": "Lakshya JEE 2026",
-      "date": "2026-05-10"
-    },
-    {
-      "id": 2,
-      "name": "Rahul Verma",
-      "avatar": "RV",
-      "rating": 5,
-      "review": "Best PW campus ambassador! Genuine discounts and honest reviews. Helped me a lot.",
-      "saved": "₹300",
-      "course": "Arjuna NEET 2026",
-      "date": "2026-05-08"
-    },
-    {
-      "id": 3,
-      "name": "Aditya Singh",
-      "avatar": "AS",
-      "rating": 5,
-      "review": "Being an IIT Patna student himself, Priyanshu bhaiya gives the best guidance. Code worked instantly!",
-      "saved": "₹200",
-      "course": "Foundation Class 9-10",
-      "date": "2026-05-05"
-    },
-    {
-      "id": 4,
-      "name": "Sneha Gupta",
-      "avatar": "SG",
-      "rating": 5,
-      "review": "Amazing coupons! Got huge discount on Lakshya NEET batch. Priyanshu bhaiya is the best!",
-      "saved": "₹300",
-      "course": "Lakshya NEET 2026",
-      "date": "2026-05-01"
-    },
-    {
-      "id": 5,
-      "name": "Aryan Kumar",
-      "avatar": "AK",
-      "rating": 5,
-      "review": "100% working coupon code. Saved on my JEE batch. Highly recommended!",
-      "saved": "₹200",
-      "course": "Arjuna JEE 2026",
-      "date": "2026-04-28"
-    },
-    {
-      "id": 6,
-      "name": "Kavya Mishra",
-      "avatar": "KM",
-      "rating": 5,
-      "review": "Verified coupons that actually work. Thanks Priyanshu for making education affordable!",
-      "saved": "₹500",
-      "course": "GATE Wallah 2026",
-      "date": "2026-04-25"
-    }
-  ],
+  "reviews": [],
   "freeResources": [
     {
       "id": 1,

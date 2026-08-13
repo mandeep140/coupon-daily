@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
+import data from "../../../public/data/coupons.json";
 
 export const metadata = {
   title: "How to Find and Identify Genuine PW Coupon Codes in 2026 – Complete Guide",
@@ -107,13 +108,13 @@ export default function HowToFindGenuinePWCouponCodesPage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8809ZAHZ</div>
+              <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
                 Verified genuine code — officially issued through PW Campus Ambassador program. Tested and working today.
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8809ZAHZ"
+                  couponCode={data.codes.universal}
                   id="blog-genuine-codes-copy"
                   className="btn-primary"
                 />
@@ -248,7 +249,7 @@ export default function HowToFindGenuinePWCouponCodesPage() {
               The coupon code landscape for Physics Wallah is simpler than most people make it. There are only a few types of genuine codes, and they come from a small number of verifiable sources. The vast majority of websites listing PW coupon codes are either outdated, misleading, or designed to generate ad revenue at the expense of students who are trying to save money on their education.
             </p>
             <p>
-              Stick to official sources. Verify the code at checkout before trusting it. And if you want a code that is tested daily, works on every batch, and comes from a verified ambassador — use <strong>8809ZAHZ</strong>. It is my official campus ambassador code, issued directly by Physics Wallah, and I personally ensure it stays active.
+              Stick to official sources. Verify the code at checkout before trusting it. And if you want a code that is tested daily, works on every batch, and comes from a verified ambassador — use <strong>{data.codes.universal}</strong>. It is my official campus ambassador code, issued directly by Physics Wallah, and I personally ensure it stays active.
             </p>
 
             <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>
@@ -267,7 +268,7 @@ export default function HowToFindGenuinePWCouponCodesPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador (ranked #1 in 2024), IIT Patna
+                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import CopyCouponButton from "./CopyCouponButton";
+import data from "../../public/data/coupons.json";
 
 /**
  * Interactive Batch Finder & Eligibility Checker
@@ -140,12 +141,12 @@ export default function BatchFinderWizard({ isMini = false, preselectedExam = ""
               <strong>Verified Discount:</strong> {recommendation?.discount} off instantly.
             </p>
             <p style={{ fontSize: "13px", color: "var(--text-secondary)" }}>
-              <strong>Coupon Code:</strong> The ambassador code <strong>8809ZAHZ</strong> is fully applicable for this batch.
+              <strong>Coupon Code:</strong> The ambassador code <strong>{data.codes.universal}</strong> is fully applicable for this batch.
             </p>
           </div>
 
           <CopyCouponButton
-            couponCode="8809ZAHZ"
+            couponCode={data.codes.universal}
             id={`wizard-copy-${exam}`}
             className="btn-primary"
             style={{ width: "100%", justifyContent: "center" }}

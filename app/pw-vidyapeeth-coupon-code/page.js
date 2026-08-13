@@ -1,4 +1,5 @@
 import ExamCouponContent from "../components/ExamCouponContent";
+import data from "../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW Vidyapeeth Coupon Code 2026 – Physics Wallah Offline Center Discount | Priyanshu",
@@ -44,9 +45,8 @@ const jsonLd = {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-vidyapeeth-coupon-code#coupon",
       name: "PW Vidyapeeth Coupon Code 8809ZAHZ – Discount on PW Offline Centers",
-      discountCode: "8809ZAHZ",
+      discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-vidyapeeth-coupon-code",
-      validThrough: "2026-12-31",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
     },
     {
@@ -118,7 +118,7 @@ export default function PWVidyapeethCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={["8809ZAHZ"]} {...VIDYAPEETH_PAGE_DATA} />
+        codes={[data.codes.universal]} {...VIDYAPEETH_PAGE_DATA} />
     </>
   );
 }

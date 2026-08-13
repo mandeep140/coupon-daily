@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
+import data from "../../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW Guru Purnima Sale July 2026 – UPSC & GATE Batch Discounts + New Launches",
@@ -109,13 +110,13 @@ export default function GuruPurnimaSaleBlogPage() {
           </nav>
           <article className="blog-article-body">
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8809ZAHZ</div>
+              <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
                 Use on top of Guru Purnima Sale prices for additional savings
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8809ZAHZ"
+                  couponCode={data.codes.universal}
                   id="blog-guru-purnima-sale-copy"
                   className="btn-primary"
                 />
@@ -167,7 +168,7 @@ export default function GuruPurnimaSaleBlogPage() {
             <ol>
               <li>Go to pw.live or the PW app and select your UPSC, GATE, IIT JAM, or MBA batch — the sale price should already be visible</li>
               <li>Proceed to checkout and look for the Apply Coupon section</li>
-              <li>Paste <strong>8809ZAHZ</strong> in the coupon box and hit Apply</li>
+              <li>Paste <strong>{data.codes.universal}</strong> in the coupon box and hit Apply</li>
               <li>An additional Rs. 150 to Rs. 500 will be taken off the already-discounted price</li>
               <li>Verify the final amount and complete the payment</li>
             </ol>
@@ -184,7 +185,7 @@ export default function GuruPurnimaSaleBlogPage() {
               <li><strong>What is Included:</strong> Live and recorded classes, test series, Daily Practice Problems (DPPs), Doubt Engine for query resolution, study materials, and PW Prerna mentorship support</li>
             </ul>
             <p>
-              IIT JAM is one of the most important entrance exams for students who want to pursue an M.Sc. or integrated Ph.D. at the IITs. The Saakaar batch is PW&apos;s dedicated IIT JAM program, now in its 4th edition. Enrolling during the launch window and applying coupon code <strong>8809ZAHZ</strong> at checkout gets you Rs. 250 off on top of the launch price — the lowest this batch will ever be.
+              IIT JAM is one of the most important entrance exams for students who want to pursue an M.Sc. or integrated Ph.D. at the IITs. The Saakaar batch is PW&apos;s dedicated IIT JAM program, now in its 4th edition. Enrolling during the launch window and applying coupon code <strong>{data.codes.universal}</strong> at checkout gets you Rs. 250 off on top of the launch price — the lowest this batch will ever be.
             </p>
 
             <h2>New Batch Launch — MBA Fastrack 2026 (CAT + OMETs) (Rs. 250 OFF)</h2>
@@ -198,7 +199,7 @@ export default function GuruPurnimaSaleBlogPage() {
               <li><strong>Best For:</strong> Students who want to cover the entire CAT + OMET syllabus efficiently in a shorter timeframe</li>
             </ul>
             <p>
-              A <strong>Rs. 250 launch discount</strong> is available for early enrollments. This is on top of any coupon code savings. Apply <strong>8809ZAHZ</strong> at checkout for an additional ambassador discount. If you are targeting CAT 2026 and have not started structured preparation yet, this is your opportunity to begin at the lowest possible cost.
+              A <strong>Rs. 250 launch discount</strong> is available for early enrollments. This is on top of any coupon code savings. Apply <strong>{data.codes.universal}</strong> at checkout for an additional ambassador discount. If you are targeting CAT 2026 and have not started structured preparation yet, this is your opportunity to begin at the lowest possible cost.
             </p>
 
             <h2>Summary of All Active Discounts</h2>
@@ -232,7 +233,7 @@ export default function GuruPurnimaSaleBlogPage() {
 
             <h2>My Recommendation</h2>
             <p>
-              If you are preparing for UPSC or GATE, the Guru Purnima Sale gives you a straightforward price drop that stacks with the ambassador code. There is no complex eligibility — just select your batch, apply <strong>8809ZAHZ</strong>, and pay the reduced amount.
+              If you are preparing for UPSC or GATE, the Guru Purnima Sale gives you a straightforward price drop that stacks with the ambassador code. There is no complex eligibility — just select your batch, apply <strong>{data.codes.universal}</strong>, and pay the reduced amount.
             </p>
             <p>
               For IIT JAM and MBA aspirants, the launch pricing on Saakaar 4.0 and MBA Fastrack 2026 is as low as these batches will ever be. Once the launch window closes, prices will go up and there is no guarantee of another comparable discount.
@@ -257,7 +258,7 @@ export default function GuruPurnimaSaleBlogPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 26, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador (ranked #1 in 2024), IIT Patna
+                Last updated: July 26, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

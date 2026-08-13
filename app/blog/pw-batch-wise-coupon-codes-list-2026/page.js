@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
+import data from "../../../public/data/coupons.json";
 
 export const metadata = {
   title: "PW Batch Wise Coupon Codes & Discount List (2026)",
@@ -147,13 +148,13 @@ export default function PWBatchWiseCouponCodesPage() {
             </p>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8809ZAHZ</div>
+              <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
                 Universal Ambassador Code for All PW Batches
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8809ZAHZ"
+                  couponCode={data.codes.universal}
                   id="blog-batch-list-copy"
                   className="btn-primary"
                 />
@@ -162,7 +163,7 @@ export default function PWBatchWiseCouponCodesPage() {
 
             <h2>Comprehensive PW Batch Fee & Discount Breakdown</h2>
             <p>
-              The table below outlines current batch pricing across major verticals on pw.live and the PW mobile application when applying the verified campus ambassador code <strong>8809ZAHZ</strong>.
+              The table below outlines current batch pricing across major verticals on pw.live and the PW mobile application when applying the verified campus ambassador code <strong>{data.codes.universal}</strong>.
             </p>
 
             {BATCH_DATA.map((group, idx) => (
@@ -216,7 +217,7 @@ export default function PWBatchWiseCouponCodesPage() {
               <li>Navigate to your desired batch (for instance, Arjuna JEE 2027 or Yakeen NEET 3.0).</li>
               <li>Click <strong>Buy Now</strong> to reach the payment summary screen.</li>
               <li>Locate the <strong>Apply Coupon</strong> box on the right sidebar (on desktop) or bottom drawer (on mobile).</li>
-              <li>Enter <strong>8809ZAHZ</strong> into the text field and click <strong>Apply</strong>.</li>
+              <li>Enter <strong>{data.codes.universal}</strong> into the text field and click <strong>Apply</strong>.</li>
               <li>Confirm that the total payable fee updates before completing the payment via UPI, debit/credit card, or net banking.</li>
             </ol>
 

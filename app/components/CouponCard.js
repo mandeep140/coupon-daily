@@ -41,26 +41,9 @@ export default function CouponCard({ coupon }) {
         {coupon.description}
       </p>
 
-      {verifiedDate && (
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 6,
-            marginBottom: 4,
-            fontSize: 12,
-            color: "var(--success)",
-            fontWeight: 600,
-          }}
-          title="This coupon was last verified on this date"
-        >
-          <span aria-hidden="true">✓</span>
-          <span>Last verified: {verifiedDate}</span>
-        </div>
-      )}
 
       <p style={{ fontSize: 13, color: "var(--text-muted)", marginBottom: 20 }}>
-        Valid until: {coupon.expiresAt}
+        Usage-limited code — replaced with a new one once the redemption cap is reached.
       </p>
 
       <div style={{ display: "flex", gap: 10 }}>
@@ -93,9 +76,6 @@ export default function CouponCard({ coupon }) {
         >
           How we verify →
         </Link>
-        <span style={{ fontSize: 11, color: "var(--text-muted)" }}>
-          {coupon.successRate}% success rate
-        </span>
       </div>
     </article>
   );

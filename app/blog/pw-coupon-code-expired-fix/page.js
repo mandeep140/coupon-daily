@@ -47,7 +47,7 @@ const articleJsonLd = {
         name: "Priyanshu Shekhar",
         url: "https://www.coupondaily.in/about",
         jobTitle: "Official PW Campus Ambassador | IIT Patna",
-        award: "Ranked #1 PW Campus Ambassador (2024)",
+        award: "Official PW Campus Ambassador",
         affiliation: {
           "@type": "Organization",
           name: "Physics Wallah",
@@ -169,7 +169,7 @@ export default function PWCouponCodeExpiredFixPage() {
                 <CopyCouponButton couponCode={codes.universal} id="expired-fix-copy-btn" className="hero-coupon-btn" />
               </div>
               <div style={{ fontSize: 13, color: "var(--text-secondary)", marginTop: 8 }}>
-                Maintained by Priyanshu Shekhar (Ranked #1 PW Campus Ambassador in 2024, IIT Patna).
+                Maintained by Priyanshu Shekhar (an Official PW Campus Ambassador, IIT Patna).
               </div>
             </div>
 
@@ -185,7 +185,7 @@ export default function PWCouponCodeExpiredFixPage() {
 
             <h2>Direct Support for Unresolved Issues</h2>
             <p>
-              If you have tried entering the ambassador code <strong>{codes.universal}</strong> and still encounter issues, you can reach out directly for guidance. As an official PW Campus Ambassador from IIT Patna (ranked #1 in 2024), Priyanshu helps students troubleshoot checkout errors personally.
+              If you have tried entering the ambassador code <strong>{codes.universal}</strong> and still encounter issues, you can reach out directly for guidance. As an official PW Campus Ambassador from IIT Patna, Priyanshu helps students troubleshoot checkout errors personally.
             </p>
             <p>
               Send a message via <a href={ambassador.social.whatsapp} target="_blank" rel="noopener noreferrer" style={{ color: "var(--pw-blue)", fontWeight: 600 }}>WhatsApp</a> with a screenshot of the checkout screen, and you will receive assistance with active batch discounts.

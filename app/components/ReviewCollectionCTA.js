@@ -1,10 +1,8 @@
-import Link from "next/link";
 import data from "../../public/data/coupons.json";
 
 /**
- * Static CTA linking to a Google Form for collecting real user reviews.
+ * Static CTA linking to WhatsApp for collecting real user feedback.
  * No database, no API, no server-side storage — just an outbound link.
- * The form URL is sourced from coupons.json so it can be updated in one place.
  */
 export default function ReviewCollectionCTA() {
   return (
@@ -30,7 +28,7 @@ export default function ReviewCollectionCTA() {
         </div>
       </div>
       <a
-        href={data.reviewFormUrl}
+        href={data.ambassador.social.whatsapp}
         target="_blank"
         rel="noopener noreferrer"
         style={{

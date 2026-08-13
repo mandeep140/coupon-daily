@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
+import data from "../../../public/data/coupons.json";
 
 export const metadata = {
   title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
@@ -151,19 +152,19 @@ export default function GoatSaleBlogPage() {
             <ol>
               <li>Go to pw.live or the PW app and select your batch — the sale price should already be visible</li>
               <li>Proceed to checkout and look for the Apply Coupon section</li>
-              <li>Paste <strong>8809ZAHZ</strong> in the coupon box and hit Apply</li>
+              <li>Paste <strong>{data.codes.universal}</strong> in the coupon box and hit Apply</li>
               <li>An additional Rs. 150 to Rs. 500 will be taken off the already-discounted price</li>
               <li>Verify the final amount and complete the payment</li>
             </ol>
 
             <div className="blog-coupon-box">
-              <div className="blog-coupon-box-code">8809ZAHZ</div>
+              <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
                 Use on top of GOAT Sale prices for additional savings
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="8809ZAHZ"
+                  couponCode={data.codes.universal}
                   id="blog-goat-sale-copy"
                   className="btn-primary"
                 />
@@ -172,14 +173,14 @@ export default function GoatSaleBlogPage() {
 
             <h2>Other Offers Running Right Now</h2>
             <ul>
-              <li><strong>MBA Fastrack 2026 (CAT + OMETs):</strong> A new batch starting August 6, 2026. The code <strong>8809ZAHZ</strong> works on this batch for an extra discount on early enrollment.</li>
+              <li><strong>MBA Fastrack 2026 (CAT + OMETs):</strong> A new batch starting August 6, 2026. The code <strong>{data.codes.universal}</strong> works on this batch for an extra discount on early enrollment.</li>
               <li><strong>Free Batches:</strong> PW has launched several free batches including the MP ADPO 2026 Free Batch (started July 16). Check the app for similar free batches relevant to your state or exam.</li>
               <li><strong>PW Store Books:</strong> The Kitaab Utsav sale has ended (it ran until July 15), but regular discounts and prepaid offers on study materials are still available through the PW Store app.</li>
             </ul>
 
             <h2>My Recommendation</h2>
             <p>
-              If you are planning to enroll in a JEE or NEET batch for the 2027 session, do it before July 20. The GOAT Sale pricing combined with the <strong>8809ZAHZ</strong> coupon code gives you the lowest total cost you are going to see for these batches this year. Once the sale ends, prices revert to their standard levels and there is no telling when the next comparable offer will come.
+              If you are planning to enroll in a JEE or NEET batch for the 2027 session, do it before July 20. The GOAT Sale pricing combined with the <strong>{data.codes.universal}</strong> coupon code gives you the lowest total cost you are going to see for these batches this year. Once the sale ends, prices revert to their standard levels and there is no telling when the next comparable offer will come.
             </p>
             <p>
               For CBSE and ICSE students, you have until July 26, but I would recommend not waiting until the last day in case batch capacity fills up.
@@ -204,7 +205,7 @@ export default function GoatSaleBlogPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 19, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador (ranked #1 in 2024), IIT Patna
+                Last updated: July 19, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>
