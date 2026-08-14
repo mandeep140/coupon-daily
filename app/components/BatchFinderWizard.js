@@ -74,8 +74,9 @@ export default function BatchFinderWizard({ isMini = false, preselectedExam = ""
           
           {!preselectedExam && (
             <div>
-              <label style={{ display: "block", fontSize: "14px", fontWeight: "600", marginBottom: "8px" }}>1. Select Target Exam</label>
+              <label htmlFor="wizard-exam-select" style={{ display: "block", fontSize: "14px", fontWeight: "600", marginBottom: "8px" }}>1. Select Target Exam</label>
               <select 
+                id="wizard-exam-select"
                 value={exam} 
                 onChange={(e) => { setExam(e.target.value); setStudentClass(""); }}
                 style={{ width: "100%", padding: "12px", borderRadius: "8px", border: "1px solid var(--border)", fontSize: "14px" }}
@@ -91,10 +92,11 @@ export default function BatchFinderWizard({ isMini = false, preselectedExam = ""
 
           {exam && (
             <div>
-              <label style={{ display: "block", fontSize: "14px", fontWeight: "600", marginBottom: "8px" }}>
+              <label htmlFor="wizard-class-select" style={{ display: "block", fontSize: "14px", fontWeight: "600", marginBottom: "8px" }}>
                 {!preselectedExam ? "2." : "1."} Select Your Current Class / Status
               </label>
               <select 
+                id="wizard-class-select"
                 value={studentClass} 
                 onChange={(e) => setStudentClass(e.target.value)}
                 style={{ width: "100%", padding: "12px", borderRadius: "8px", border: "1px solid var(--border)", fontSize: "14px" }}

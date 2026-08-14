@@ -7,10 +7,10 @@
   --bg-light: #FAFAFA;
   --text-primary: #111111;
   --text-secondary: #666666;
-  --text-muted: #999999;
+  --text-muted: #6b6b6b;
   --border: #EAEAEA;
   --border-dark: #D4D4D4;
-  --success: #16a34a;
+  --success: #0e7a3a;
   --success-light: #f0fdf4;
   --radius-btn: 12px;
   --radius-card: 16px;
@@ -963,7 +963,7 @@ h6 {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  background: #25D366;
+  background: #0e7a38;
   color: #FFFFFF;
   font-weight: 600;
   font-size: 15px;
@@ -977,7 +977,7 @@ h6 {
 }
 
 .btn-whatsapp:hover {
-  background: #1ebe5d;
+  background: #0a5c2a;
 }
 
 .btn-youtube {
@@ -1702,7 +1702,7 @@ h6 {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  background: #25D366;
+  background: #0e7a38;
   color: #FFFFFF;
   font-weight: 600;
   font-size: 15px;
@@ -1716,7 +1716,7 @@ h6 {
 }
 
 .btn-whatsapp:hover {
-  background: #1ebe5a;
+  background: #0a5c2a;
 }
 
 /* ── Site Header ────────────────────────────────────────────── */

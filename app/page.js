@@ -1,31 +1,33 @@
 import HomeContent from "./components/HomeContent";
 import { getSiteData } from "../lib/siteData";
 
-export const metadata = {
-  title: "PW Coupon Code 2026 – Verified Physics Wallah Codes | Save Up to ₹5000",
-  description:
-    "Get a regularly verified Physics Wallah coupon code for 2026 by Priyanshu – an Official PW Campus Ambassador from IIT Patna – and save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC batches. Updated when codes change.",
-  openGraph: {
+export async function generateMetadata() {
+  const data = await getSiteData();
+  const code = data.codes.universal;
+  return {
     title: "PW Coupon Code 2026 – Verified Physics Wallah Codes | Save Up to ₹5000",
-    description:
-      "Get a regularly verified Physics Wallah coupon code for JEE, NEET, GATE, UPSC, SSC batches by Priyanshu – an Official PW Campus Ambassador from IIT Patna.",
-    url: "https://www.coupondaily.in",
-    siteName: "CouponDaily",
-    images: [
-      {
-        url: "https://www.coupondaily.in/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "CouponDaily – PW Coupon Code 2026 – Save Up To ₹5000",
-      },
-    ],
-    locale: "en_IN",
-    type: "website",
-  },
-  alternates: {
-    canonical: "https://www.coupondaily.in",
-  },
-};
+    description: `Get PW coupon code ${code} by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Regularly verified and updated when codes change. Save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC batches.`,
+    openGraph: {
+      title: "PW Coupon Code 2026 – Verified Physics Wallah Codes | Save Up to ₹5000",
+      description: `Use PW coupon code ${code} by Priyanshu – an Official PW Campus Ambassador from IIT Patna – and save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC batches.`,
+      url: "https://www.coupondaily.in",
+      siteName: "CouponDaily",
+      images: [
+        {
+          url: "https://www.coupondaily.in/og-image.png",
+          width: 1200,
+          height: 630,
+          alt: "CouponDaily – PW Coupon Code 2026 – Save Up To ₹5000",
+        },
+      ],
+      locale: "en_IN",
+      type: "website",
+    },
+    alternates: {
+      canonical: "https://www.coupondaily.in",
+    },
+  };
+}
 
 function buildJsonLd(data) {
   return {
