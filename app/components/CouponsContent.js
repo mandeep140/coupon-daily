@@ -1,10 +1,10 @@
 import Link from "next/link";
-import data from "../../public/data/coupons.json";
+import { getSiteData } from "../../lib/siteData";
 import CouponTabsGrid from "./CouponTabsGrid";
 
-const { coupons, ambassador } = data;
-
-export default function CouponsContent() {
+export default async function CouponsContent() {
+  const data = await getSiteData();
+  const { coupons, ambassador } = data;
   return (
     <div style={{ paddingBottom: 80 }}>
       <div style={{ padding: "12px 0" }}>
@@ -21,7 +21,7 @@ export default function CouponsContent() {
           Latest Working Coupons
         </h1>
         <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20 }}>
-          All coupons are verified and updated daily.
+          All coupons are regularly checked and updated when a code changes.
         </p>
       </div>
       <CouponTabsGrid coupons={coupons} />

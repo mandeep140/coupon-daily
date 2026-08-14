@@ -1,5 +1,5 @@
 import ExamCouponContent from "../components/ExamCouponContent";
-import data from "../../public/data/coupons.json";
+import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
   title: "PW NEET Coupon Code 2026 – Lakshya NEET & Arjuna NEET Discount | Priyanshu",
@@ -19,7 +19,8 @@ export const metadata = {
   },
 };
 
-const jsonLd = {
+function buildJsonLd(data) {
+  return {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -29,7 +30,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
-      dateModified: "2026-08-08T07:00:00.000Z",
+      dateModified: data.couponCodes.primary.lastVerified,
       inLanguage: "en-IN",
     },
     {
@@ -41,7 +42,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-08-08T07:00:00.000Z",
+      dateModified: data.couponCodes.primary.lastVerified,
     },
     {
       "@type": "BreadcrumbList",
@@ -55,15 +56,7 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-neet-coupon-code#coupon-primary",
-      name: "PW NEET Coupon Code 8809ZAHZ – Discount on All NEET Batches",
-      discountCode: data.codes.universal,
-      url: "https://www.coupondaily.in/pw-neet-coupon-code",
-      offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
-    },
-    {
-      "@type": "Coupon",
-      "@id": "https://www.coupondaily.in/pw-neet-coupon-code#coupon-secondary",
-      name: "PW NEET Secondary Coupon Code 8809ZAHZ",
+      name: `PW NEET Coupon Code ${data.codes.universal} – Discount on All NEET Batches`,
       discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-neet-coupon-code",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -74,10 +67,10 @@ const jsonLd = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "What PW NEET coupon codes are active for August 2026?",
+          name: "What PW NEET coupon codes are currently active?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The PW NEET coupon code is verified active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹500 off on Lakshya NEET, Arjuna NEET, Yakeen NEET and all NEET batches on pw.live.",
+            text: `The PW NEET coupon code is verified active: ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). It gives ₹150–₹500 off on Lakshya NEET, Arjuna NEET, Yakeen NEET and all NEET batches on pw.live.`,
           },
         },
         {
@@ -91,7 +84,8 @@ const jsonLd = {
       ],
     },
   ],
-};
+  };
+}
 
 const NEET_EDITORIAL_INSIGHTS = [
   {
@@ -130,7 +124,9 @@ const NEET_COMPARISON_TABLE = [
   ["NEET Foundation (Class 10)", "Early NEET starters", "1 year", "₹1,500–₹2,500", { type: "active", value: "₹150–₹200 OFF" }],
 ];
 
-export default function PWNeetCouponCodePage() {
+export default async function PWNeetCouponCodePage() {
+  const data = await getSiteData();
+  const jsonLd = buildJsonLd(data);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -167,8 +163,8 @@ For students on a strict budget: the best approach is to use the ambassador code
         ]}
         faq={[
           {
-            q: "What PW NEET coupon codes are verified active for August 2026?",
-            a: "The code is verified active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹500 off on all NEET batches on pw.live. You can use the code 8809ZAHZ — they work identically.",
+            q: "What PW NEET coupon codes are currently verified active?",
+            a: `The code is verified active: ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). It gives ₹150–₹500 off on all NEET batches on pw.live.`,
           },
           {
             q: "Can I use the PW NEET coupon code on Yakeen NEET 3.0 2027?",
@@ -190,7 +186,7 @@ For students on a strict budget: the best approach is to use the ambassador code
         relatedLinks={[
           { href: "/pw-jee-coupon-code", label: "PW JEE Coupon Code", desc: "Discount on Lakshya JEE & Arjuna JEE" },
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS UPSC batch discounts" },
-          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed NEET books, DPP modules & study kits at store.pw.live" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code", desc: "₹200 off on printed NEET books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-coupon-code", label: "PW Coupon Code", desc: "About Priyanshu's verified ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
           { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },

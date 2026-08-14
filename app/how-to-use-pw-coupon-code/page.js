@@ -1,12 +1,11 @@
 import Link from "next/link";
-import data from "../../public/data/coupons.json";
-
-const { ambassador } = data;
+import { getSiteData } from "../../lib/siteData";
+import { formatDate } from "../../lib/formatDate";
 
 export const metadata = {
   title: "How to Use PW Coupon Code on pw.live – Step by Step Guide | Priyanshu",
   description:
-    "Complete step-by-step guide on how to use PW coupon code 8809ZAHZ on pw.live. How to apply PW coupon code on app, troubleshoot errors, and save up to ₹5000. By Priyanshu – an Official PW Campus Ambassador.",
+    "Complete step-by-step guide on how to use the current PW coupon code on pw.live. How to apply PW coupon code on app, troubleshoot errors, and save up to ₹5000. By Priyanshu – an Official PW Campus Ambassador.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/how-to-use-pw-coupon-code" },
   openGraph: {
@@ -16,12 +15,15 @@ export const metadata = {
     siteName: "CouponDaily – PW Coupon Code 2026",
     title: "How to Use PW Coupon Code – Step by Step Guide",
     description:
-      "Learn exactly how to apply PW coupon code 8809ZAHZ on pw.live and the PW app. Includes troubleshooting for common errors. By Priyanshu – an Official PW Campus Ambassador.",
+      "Learn exactly how to apply the current PW coupon code on pw.live and the PW app. Includes troubleshooting for common errors. By Priyanshu – an Official PW Campus Ambassador.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – How to Use PW Coupon Code" }],
   },
 };
 
-const jsonLd = {
+function buildJsonLd(data) {
+  const code = data.codes.universal;
+  const lastVerified = data.couponCodes.primary.lastVerified;
+  return {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -29,13 +31,12 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/how-to-use-pw-coupon-code#webpage",
       url: "https://www.coupondaily.in/how-to-use-pw-coupon-code",
       name: "How to Use PW Coupon Code on pw.live – Step by Step Guide",
-      description:
-        "Step-by-step guide on how to apply PW coupon code 8809ZAHZ on pw.live and the Physics Wallah app to save up to ₹5000.",
+      description: `Step-by-step guide on how to apply the PW coupon code (${code}) on pw.live and the Physics Wallah app to save up to ₹5000.`,
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-01-15T00:00:00.000Z",
+      dateModified: lastVerified,
     },
     {
       "@type": "BreadcrumbList",
@@ -50,15 +51,15 @@ const jsonLd = {
       "@type": "HowTo",
       "@id": "https://www.coupondaily.in/how-to-use-pw-coupon-code#howto",
       name: "How to Use PW Coupon Code on pw.live",
-      description: "Step-by-step instructions to apply the PW coupon code 8809ZAHZ at checkout on pw.live and save up to ₹5000.",
+      description: `Step-by-step instructions to apply the PW coupon code (${code}) at checkout on pw.live and save up to ₹5000.`,
       totalTime: "PT2M",
       step: [
-        { "@type": "HowToStep", position: 1, name: "Get the Coupon Code", text: "Visit coupondaily.in/pw-coupon-code and copy the code 8809ZAHZ. You can click the Copy Code button — the code is saved to your clipboard automatically." },
+        { "@type": "HowToStep", position: 1, name: "Get the Coupon Code", text: `Visit coupondaily.in/pw-coupon-code and copy the current code (${code}). You can click the Copy Code button — the code is saved to your clipboard automatically.` },
         { "@type": "HowToStep", position: 2, name: "Open pw.live", text: "Go to pw.live in your browser or open the Physics Wallah app on your phone. Make sure you are logged in to your PW account before proceeding." },
         { "@type": "HowToStep", position: 3, name: "Select Your Batch", text: "Browse the course listing and click on the batch you want to enrol in — JEE, NEET, GATE, UPSC, SSC, or any other. Click the Enrol / Buy Now button." },
         { "@type": "HowToStep", position: 4, name: "Go to Checkout", text: "You will be taken to the order summary or checkout page. Review the batch name and price before proceeding." },
         { "@type": "HowToStep", position: 5, name: "Find the Coupon Code Field", text: "On the checkout page, look for a field labelled Coupon Code, Promo Code, or Have a Code? Tap or click on it to open the input box." },
-        { "@type": "HowToStep", position: 6, name: "Enter the Code and Apply", text: "Paste or type 8809ZAHZ into the coupon code field and click Apply or Redeem. The discount will be applied to your order total immediately." },
+        { "@type": "HowToStep", position: 6, name: "Enter the Code and Apply", text: `Paste or type ${code} into the coupon code field and click Apply or Redeem. The discount will be applied to your order total immediately.` },
         { "@type": "HowToStep", position: 7, name: "Confirm and Pay", text: "Verify the reduced price shown on screen. If the discount has been applied, proceed to complete the payment using UPI, card, or net banking." },
       ],
     },
@@ -69,17 +70,17 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "Where do I enter the PW coupon code?",
-          acceptedAnswer: { "@type": "Answer", text: "You enter the PW coupon code on the checkout page on pw.live. After selecting your batch and clicking Enrol, look for the Coupon Code or Promo Code field on the payment screen. Type or paste 8809ZAHZ and click Apply." },
+          acceptedAnswer: { "@type": "Answer", text: `You enter the PW coupon code on the checkout page on pw.live. After selecting your batch and clicking Enrol, look for the Coupon Code or Promo Code field on the payment screen. Type or paste ${code} and click Apply.` },
         },
         {
           "@type": "Question",
           name: "My PW coupon code is not working. What do I do?",
-          acceptedAnswer: { "@type": "Answer", text: "If the code 8809ZAHZ is not working, try these steps: (1) Make sure you are entering it on the correct page — it only applies at checkout, not on the course detail page. (2) Check if the code is entered correctly with no extra spaces. (3) If the issue persists, message Priyanshu on WhatsApp — he will help troubleshoot or provide the latest working code." },
+          acceptedAnswer: { "@type": "Answer", text: `If the code ${code} is not working, try these steps: (1) Make sure you are entering it on the correct page — it only applies at checkout, not on the course detail page. (2) Check if the code is entered correctly with no extra spaces. (3) The code may have hit its usage cap and been replaced — check this page for the current one, or message Priyanshu on WhatsApp.` },
         },
         {
           "@type": "Question",
           name: "Can I use the PW coupon code on the app?",
-          acceptedAnswer: { "@type": "Answer", text: "Yes. The code 8809ZAHZ works on both pw.live (website) and the Physics Wallah mobile app. Look for the coupon code field during checkout in the app the same way as on the website." },
+          acceptedAnswer: { "@type": "Answer", text: `Yes. The code ${code} works on both pw.live (website) and the Physics Wallah mobile app. Look for the coupon code field during checkout in the app the same way as on the website.` },
         },
         {
           "@type": "Question",
@@ -89,7 +90,7 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "Does the PW coupon code work on all PW batches?",
-          acceptedAnswer: { "@type": "Answer", text: "Yes. The code 8809ZAHZ works on all batches on pw.live — JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA, UGC NET, IIT JAM, CLAT, Railway, Foundation, and Skill courses." },
+          acceptedAnswer: { "@type": "Answer", text: `Yes. The code ${code} works on all batches on pw.live — JEE, NEET, GATE, UPSC, SSC, Banking, CA, MBA, UGC NET, IIT JAM, CLAT, Railway, Foundation, and Skill courses.` },
         },
         {
           "@type": "Question",
@@ -99,27 +100,38 @@ const jsonLd = {
       ],
     },
   ],
-};
+  };
+}
 
-const STEPS = [
-  { num: 1, title: "Get the Code", desc: "Visit coupondaily.in and copy 8809ZAHZ using the Copy Code button." },
+function getSteps(code) {
+  return [
+  { num: 1, title: "Get the Code", desc: `Visit coupondaily.in and copy ${code} using the Copy Code button.` },
   { num: 2, title: "Open pw.live", desc: "Go to pw.live in your browser or open the PW app. Log in to your account." },
   { num: 3, title: "Select Your Batch", desc: "Browse to your desired batch — JEE, NEET, GATE, UPSC, SSC or any other — and click Enrol." },
   { num: 4, title: "Go to Checkout", desc: "Review the order summary page. Confirm the batch name and price." },
   { num: 5, title: "Find the Coupon Field", desc: "Look for the Coupon Code or Have a Code? field on the checkout screen." },
-  { num: 6, title: "Enter & Apply", desc: "Paste 8809ZAHZ and click Apply. The discount applies instantly." },
+  { num: 6, title: "Enter & Apply", desc: `Paste ${code} and click Apply. The discount applies instantly.` },
   { num: 7, title: "Confirm & Pay", desc: "Verify the discounted price. Complete payment via UPI, card, or net banking." },
-];
+  ];
+}
 
-const TROUBLESHOOT = [
-  { issue: "Code shows as invalid", fix: "Check for extra spaces. The code is 8809ZAHZ — 8 characters, uppercase. Try copying it directly from the copy button." },
+function getTroubleshoot(code) {
+  return [
+  { issue: "Code shows as invalid", fix: `Check for extra spaces. The current code is ${code}. Try copying it directly from the copy button. It may also have been replaced with a new one if it hit its usage cap — check this page for the latest.` },
   { issue: "Discount not showing", fix: "Make sure you clicked the Apply button after entering the code. The discount only shows after you tap Apply." },
   { issue: "Code not working on app", fix: "Update the PW app to the latest version. Older versions may not show the coupon field. Then retry at checkout." },
   { issue: "Field not visible at checkout", fix: "Scroll down on the checkout page — the coupon field is sometimes below the payment options. On the app, look for a small text link labelled Have a coupon?" },
   { issue: "Still not working", fix: "Message Priyanshu on WhatsApp. He will personally confirm the latest working code for your specific batch." },
-];
+  ];
+}
 
-export default function HowToUsePWCouponCodePage() {
+export default async function HowToUsePWCouponCodePage() {
+  const data = await getSiteData();
+  const { ambassador } = data;
+  const code = data.codes.universal;
+  const jsonLd = buildJsonLd(data);
+  const STEPS = getSteps(code);
+  const TROUBLESHOOT = getTroubleshoot(code);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -153,7 +165,7 @@ export default function HowToUsePWCouponCodePage() {
                 A complete step-by-step guide to applying PW coupon code <strong>{data.codes.universal}</strong> on pw.live and the Physics Wallah app — by Priyanshu, Official PW Campus Ambassador | IIT Patna.
               </p>
               <p style={{ fontSize: 13, color: "var(--text-muted)", marginTop: 8 }}>
-                Last updated: {new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" })} · Takes 2 minutes
+                Code last verified: {formatDate(data.couponCodes.primary.lastVerified)} · Takes 2 minutes
               </p>
             </div>
           </div>
@@ -224,7 +236,7 @@ export default function HowToUsePWCouponCodePage() {
                 "Open the PW app and tap on the batch you want to join.",
                 "Tap the Enrol or Buy Now button on the batch detail screen.",
                 "On the payment screen, scroll down to find the Have a coupon? link or the Coupon Code input.",
-                "Tap on it, type 8809ZAHZ, and tap Apply.",
+                `Tap on it, type ${code}, and tap Apply.`,
                 "The discount appears on the order summary. Tap Pay to complete your purchase.",
               ].map((tip, i) => (
                 <div key={i} style={{ display: "flex", gap: 12, alignItems: "flex-start" }}>
@@ -280,7 +292,7 @@ export default function HowToUsePWCouponCodePage() {
               {[
                 { q: "Where do I enter the PW coupon code?", a: "On the checkout page of pw.live — look for the Coupon Code or Have a Code? field after selecting your batch." },
                 { q: "Can I apply the coupon code after paying?", a: "No. The code must be applied before completing payment. Once paid, it cannot be applied retroactively." },
-                { q: "Does it work on the PW app?", a: "Yes. The same code 8809ZAHZ works on the Physics Wallah mobile app during checkout." },
+                { q: "Does it work on the PW app?", a: `Yes. The same code (${code}) works on the Physics Wallah mobile app during checkout.` },
                 { q: "Is there a limit on how many times I can use it?", a: "Each account can typically use the code once per purchase. For multiple purchases, message Priyanshu on WhatsApp." },
                 { q: "How do I know the discount was applied?", a: "After clicking Apply, the order total on screen will decrease. If the price does not change, the code did not apply — check for typos or contact Priyanshu." },
               ].map((item, i, arr) => (

@@ -1,15 +1,15 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
   description:
-    "Full breakdown of the PW GOAT Sale July 2026 — sale dates, discounted JEE and NEET batches, Infinity plans, CBSE and ICSE offers, and how to stack coupon code 8809ZAHZ for maximum savings. Updated July 19, 2026.",
+    "Full breakdown of the PW GOAT Sale July 2026 — sale dates, discounted JEE and NEET batches, Infinity plans, CBSE and ICSE offers, and how to stack the ambassador coupon code for maximum savings.",
   openGraph: {
     title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
     description:
-      "Everything about the ongoing PW GOAT Sale. Sale dates, covered batches, and how to save extra with coupon code 8809ZAHZ.",
+      "Everything about the ongoing PW GOAT Sale. Sale dates, covered batches, and how to save extra with the ambassador coupon code.",
     url: "https://www.coupondaily.in/blog/physics-wallah-goat-sale-july-2026",
   },
   alternates: {
@@ -66,7 +66,8 @@ const articleJsonLd = {
   ],
 };
 
-export default function GoatSaleBlogPage() {
+export default async function GoatSaleBlogPage() {
+  const data = await getSiteData();
   return (
     <>
       <script

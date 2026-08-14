@@ -1,5 +1,5 @@
 import ExamCouponContent from "../components/ExamCouponContent";
-import data from "../../public/data/coupons.json";
+import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
   title: "PW GATE Coupon Code 2026 – GATE Wallah Discount (All Branches) | Priyanshu",
@@ -15,7 +15,8 @@ export const metadata = {
   },
 };
 
-const jsonLd = {
+function buildJsonLd(data) {
+  return {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -25,7 +26,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
-      dateModified: "2026-08-08T07:00:00.000Z",
+      dateModified: data.couponCodes.primary.lastVerified,
       inLanguage: "en-IN",
     },
     {
@@ -37,7 +38,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-08-08T07:00:00.000Z",
+      dateModified: data.couponCodes.primary.lastVerified,
     },
     {
       "@type": "BreadcrumbList",
@@ -51,15 +52,7 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-gate-coupon-code#coupon-primary",
-      name: "PW GATE Coupon Code 8809ZAHZ – GATE Wallah Discount",
-      discountCode: data.codes.universal,
-      url: "https://www.coupondaily.in/pw-gate-coupon-code",
-      offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
-    },
-    {
-      "@type": "Coupon",
-      "@id": "https://www.coupondaily.in/pw-gate-coupon-code#coupon-secondary",
-      name: "PW GATE Secondary Coupon Code 8809ZAHZ",
+      name: `PW GATE Coupon Code ${data.codes.universal} – GATE Wallah Discount`,
       discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-gate-coupon-code",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -73,7 +66,7 @@ const jsonLd = {
           name: "What is the PW GATE coupon code for 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The verified PW GATE coupon code is active in August 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It works on all GATE Wallah batches for CS, ECE, ME, EE, CE and all other branches. Each gives ₹150–₹500 off depending on the batch price.",
+            text: `The verified PW GATE coupon code is active: ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna). It works on all GATE Wallah batches for CS, ECE, ME, EE, CE and all other branches. Each gives ₹150–₹500 off depending on the batch price.`,
           },
         },
         {
@@ -87,13 +80,14 @@ const jsonLd = {
       ],
     },
   ],
-};
+  };
+}
 
 const GATE_EDITORIAL_INSIGHTS = [
   {
     icon: "",
     heading: "GATE Checkout Issue Specific to Multi-Branch Students",
-    body: "Some engineering students studying non-CS branches try to use the CS batch coupon page to apply a code on their ME or EE batch. The verified code is universal — they work on any GATE Wallah batch regardless of branch. There is no need to look for branch-specific codes. Just apply 8809ZAHZ on any GATE Wallah batch and the discount applies.",
+    body: "Some engineering students studying non-CS branches try to use the CS batch coupon page to apply a code on their ME or EE batch. The verified code is universal — it works on any GATE Wallah batch regardless of branch. There is no need to look for branch-specific codes. Just apply the current ambassador code on any GATE Wallah batch and the discount applies.",
   },
   {
     icon: "",
@@ -126,7 +120,9 @@ const GATE_COMPARISON_TABLE = [
   ["ESE / IES Preparation", "ESE 2027", "Civil, Mechanical, EE, ECE", "₹4,999–₹6,000", { type: "active", value: "₹500 OFF" }],
 ];
 
-export default function PWGateCouponCodePage() {
+export default async function PWGateCouponCodePage() {
+  const data = await getSiteData();
+  const jsonLd = buildJsonLd(data);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -142,7 +138,7 @@ export default function PWGateCouponCodePage() {
 
 The platform covers all major engineering branches — CS and IT, ECE, ME, EE, CE, CH, IN, and more — with live batch options, recorded sessions, previous year question analysis, and dedicated doubt-clearing. The branch-specific approach means the content is tailored rather than generic.
 
-The verified ambassador code (8809ZAHZ) are active across all GATE Wallah batches. Since most GATE courses are priced above ₹4,999, applying the code at checkout saves you ₹500. This page is maintained by Priyanshu Shekhar, a student at IIT Patna — an institution where GATE performance is closely tied to admission into postgraduate programs.`}
+The verified ambassador code (${data.codes.universal}) is active across all GATE Wallah batches. Since most GATE courses are priced above ₹4,999, applying the code at checkout saves you ₹500. This page is maintained by Priyanshu Shekhar, a student at IIT Patna — an institution where GATE performance is closely tied to admission into postgraduate programs.`}
         eligibilityNote="This code applies to all paid GATE Wallah courses on pw.live and the GATE Wallah app. It works on branch-specific batches (CS, ECE, ME, etc.), subject-wise test series, and ESE/IES preparation programs. The code does not apply to free content or demo lectures."
         editorialInsights={GATE_EDITORIAL_INSIGHTS}
         comparisonTitle="GATE Wallah Batch Guide — Which Batch, When to Join, Expected Savings"
@@ -163,8 +159,8 @@ For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The D
         ]}
         faq={[
           {
-            q: "What are the verified PW GATE coupon codes for August 2026?",
-            a: "The verified code is active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹500 off on all GATE Wallah batches for any engineering branch.",
+            q: "What is the currently verified PW GATE coupon code?",
+            a: `The verified code is ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). It gives ₹150–₹500 off on all GATE Wallah batches for any engineering branch.`,
           },
           {
             q: "Which GATE Wallah batch is right for me — Parakram, Shreshtha, or Nirmaan?",
@@ -176,7 +172,7 @@ For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The D
           },
           {
             q: "Is GATE Wallah on a separate app from Physics Wallah?",
-            a: "GATE Wallah has its own dedicated app alongside pw.live. The verified code (8809ZAHZ) work on pw.live as well as the GATE Wallah app. The checkout flow is similar — find the promo/coupon field at payment, paste the code, click Apply.",
+            a: `GATE Wallah has its own dedicated app alongside pw.live. The verified code (${data.codes.universal}) works on pw.live as well as the GATE Wallah app. The checkout flow is similar — find the promo/coupon field at payment, paste the code, click Apply.`,
           },
           {
             q: "What discount did GATE students get during the Guru Purnima Sale?",
@@ -186,7 +182,7 @@ For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The D
         relatedLinks={[
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS UPSC batch discounts" },
           { href: "/pw-jee-coupon-code", label: "PW JEE Coupon Code", desc: "Discount on Lakshya JEE & Arjuna JEE" },
-          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed GATE books, DPP modules & study kits at store.pw.live" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code", desc: "₹200 off on printed GATE books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-coupon-code", label: "PW Coupon Code", desc: "About the official ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
           { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },

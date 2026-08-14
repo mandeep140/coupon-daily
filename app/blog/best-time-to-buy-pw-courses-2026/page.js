@@ -1,11 +1,11 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Discount Strategy",
   description:
-    "When is the best time to buy Physics Wallah courses at the cheapest price? Complete PW sale calendar for 2026 covering GOAT Sale, Vishwas Diwas, Guru Purnima, batch launches, and seasonal offers. Learn how to combine sale prices with coupon code 8809ZAHZ for maximum savings.",
+    "When is the best time to buy Physics Wallah courses at the cheapest price? Complete PW sale calendar for 2026 covering GOAT Sale, Vishwas Diwas, Guru Purnima, batch launches, and seasonal offers. Learn how to combine sale prices with the ambassador coupon code for maximum savings.",
   openGraph: {
     title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Discount Strategy",
     description:
@@ -66,7 +66,8 @@ const articleJsonLd = {
   ],
 };
 
-export default function BestTimeToBuyPWCoursesPage() {
+export default async function BestTimeToBuyPWCoursesPage() {
+  const data = await getSiteData();
   return (
     <>
       <script
@@ -164,7 +165,7 @@ export default function BestTimeToBuyPWCoursesPage() {
               Here is the key insight that most students miss: you do not have to choose between a sale discount and a coupon code. The campus ambassador code <strong>{data.codes.universal}</strong> stacks on top of sale prices. This means during any of the sale events listed above, you can first benefit from the platform-wide sale discount and then apply the ambassador code at checkout for an additional Rs. 150 to Rs. 500 off.
             </p>
             <p>
-              For example, during the Guru Purnima Sale in July 2026, UPSC batches are discounted by Rs. 500. If you apply 8809ZAHZ at checkout on top of the sale price, you get an additional ambassador discount. Your total savings become the sale discount plus the ambassador code discount — effectively paying the lowest price the batch has ever been available at.
+              For example, during the Guru Purnima Sale in July 2026, UPSC batches are discounted by Rs. 500. If you apply {data.codes.universal} at checkout on top of the sale price, you get an additional ambassador discount. Your total savings become the sale discount plus the ambassador code discount — effectively paying the lowest price the batch has ever been available at.
             </p>
 
             <h2>When Is the Absolute Best Time to Buy?</h2>
@@ -174,7 +175,7 @@ export default function BestTimeToBuyPWCoursesPage() {
 
             <h3>JEE and NEET Batches</h3>
             <p>
-              The cheapest prices for JEE and NEET batches typically appear during the PW Anniversary Sale in May-June and during new session launches. Since most JEE and NEET batches for the 2027 session launched between June and July 2026, the launch pricing is often the introductory rate. If you missed the launch window, the next best opportunities are the Independence Day Sale in August and the Diwali Sale in October-November. Throughout the year, apply 8809ZAHZ at checkout regardless of whether a sale is active.
+              The cheapest prices for JEE and NEET batches typically appear during the PW Anniversary Sale in May-June and during new session launches. Since most JEE and NEET batches for the 2027 session launched between June and July 2026, the launch pricing is often the introductory rate. If you missed the launch window, the next best opportunities are the Independence Day Sale in August and the Diwali Sale in October-November. Throughout the year, apply {data.codes.universal} at checkout regardless of whether a sale is active.
             </p>
 
             <h3>GATE and UPSC Batches</h3>
@@ -208,7 +209,7 @@ export default function BestTimeToBuyPWCoursesPage() {
               <strong>Wait if:</strong> You know a sale event is happening within the next 7-10 days (such as the Guru Purnima Sale on July 29, 2026 that is currently live), you are considering a high-value batch where the sale discount would be Rs. 1,000 or more, or the batch has not started classes yet so you would not miss any content by waiting.
             </p>
             <p>
-              <strong>My honest recommendation:</strong> Do not wait more than two weeks for a sale. Missing two weeks of live classes and DPPs to save Rs. 300 is almost never worth it. Use the ambassador code 8809ZAHZ now, and if a sale happens later — you would have paid only Rs. 150 to Rs. 500 more than the sale price anyway. Your preparation time is worth more than that difference.
+              <strong>My honest recommendation:</strong> Do not wait more than two weeks for a sale. Missing two weeks of live classes and DPPs to save Rs. 300 is almost never worth it. Use the ambassador code {data.codes.universal} now, and if a sale happens later — you would have paid only Rs. 150 to Rs. 500 more than the sale price anyway. Your preparation time is worth more than that difference.
             </p>
 
             <h2>Pro Tips for Getting the Lowest Price</h2>
@@ -229,7 +230,7 @@ export default function BestTimeToBuyPWCoursesPage() {
               <li><strong>Independence Day Sale (Upcoming — August 15):</strong> PW's Independence Day Sale is one of the biggest discount events of the year. Based on past years, expect discounts on JEE, NEET, UPSC, GATE, and SSC batches of Rs. 200 to Rs. 600 depending on category. Watch the PW app home screen from August 13 onwards for the sale to go live.</li>
               <li><strong>Guru Purnima Sale (Concluded):</strong> The sale offered Rs. 500 off on UPSC batches and Rs. 400 off on GATE batches. The PW Store Guru Purnima Sale (code GURU15 for 15% off on books) also ran until August 3 and has now concluded.</li>
               <li><strong>New Batch Launch Discounts:</strong> IIT JAM Saakaar 4.0 (classes started August 10) and MBA Fastrack 2026 both carry launch discounts of Rs. 250. Yakeen NEET 3.0 2027 is also live and enrolling.</li>
-              <li><strong>Ambassador Code 8809ZAHZ:</strong> Active year-round on all batches, all categories, all plans. Apply at checkout for Rs. 150 to Rs. 500 additional savings on top of any sale price.</li>
+              <li><strong>Ambassador Code {data.codes.universal}:</strong> Active year-round on all batches, all categories, all plans. Apply at checkout for Rs. 150 to Rs. 500 additional savings on top of any sale price.</li>
             </ul>
 
             <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>

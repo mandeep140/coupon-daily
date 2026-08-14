@@ -1,8 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../../app/components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
-
-const { codes, ambassador } = data;
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "How to Apply PW Coupon Code – Step-by-Step With Screenshots (2026)",
@@ -38,7 +36,7 @@ const articleJsonLd = {
       "@id": "https://www.coupondaily.in/blog/pw-coupon-code-step-by-step-screenshots#article",
       headline: "How to Apply PW Coupon Code – Step-by-Step With Screenshots",
       description:
-        "Visual walkthrough for applying Physics Wallah coupon code 8809ZAHZ on pw.live web and PW mobile app.",
+        "Visual walkthrough for applying the current Physics Wallah coupon code on pw.live web and PW mobile app.",
       url: "https://www.coupondaily.in/blog/pw-coupon-code-step-by-step-screenshots",
       datePublished: "2026-08-12",
       dateModified: "2026-08-12T00:00:00.000Z",
@@ -82,7 +80,9 @@ const articleJsonLd = {
   ],
 };
 
-export default function PWCouponCodeStepByStepScreenshotsPage() {
+export default async function PWCouponCodeStepByStepScreenshotsPage() {
+  const data = await getSiteData();
+  const { codes, ambassador } = data;
   return (
     <>
       <script

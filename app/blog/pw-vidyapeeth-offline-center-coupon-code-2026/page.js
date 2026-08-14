@@ -1,6 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "PW Vidyapeeth Offline Center Fees & Discount Guide (2026)",
@@ -66,7 +66,8 @@ const articleJsonLd = {
   ],
 };
 
-export default function PWVidyapeethOfflineGuidePage() {
+export default async function PWVidyapeethOfflineGuidePage() {
+  const data = await getSiteData();
   return (
     <>
       <script

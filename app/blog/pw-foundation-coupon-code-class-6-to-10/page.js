@@ -1,15 +1,15 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "PW Foundation Coupon Code 2026 – Discount for Class 6, 7, 8, 9 & 10 Batches",
   description:
-    "Get PW Foundation coupon code 8809ZAHZ for Class 6–10 batches. Save ₹150–₹500 on Physics Wallah school Foundation courses for CBSE, ICSE, and State Board students. Verified by Priyanshu, an Official PW Campus Ambassador.",
+    "Get the current PW Foundation coupon code for Class 6–10 batches. Save ₹150–₹500 on Physics Wallah school Foundation courses for CBSE, ICSE, and State Board students. Verified by Priyanshu, an Official PW Campus Ambassador.",
   openGraph: {
     title: "PW Foundation Coupon Code 2026 – Discount for Class 6–10 Batches",
     description:
-      "Save ₹150–₹500 on PW Foundation batches for Class 6, 7, 8, 9, and 10. Use verified code 8809ZAHZ.",
+      "Save ₹150–₹500 on PW Foundation batches for Class 6, 7, 8, 9, and 10. Use the current verified ambassador code.",
     url: "https://www.coupondaily.in/blog/pw-foundation-coupon-code-class-6-to-10",
   },
   alternates: {
@@ -66,7 +66,8 @@ const articleJsonLd = {
   ],
 };
 
-export default function PWFoundationCouponPage() {
+export default async function PWFoundationCouponPage() {
+  const data = await getSiteData();
   return (
     <>
       <script
@@ -181,9 +182,9 @@ export default function PWFoundationCouponPage() {
               Since Foundation batch purchases are usually made by parents on behalf of their children, I want to address a few common questions I get from parents:
             </p>
             <ul>
-              <li><strong>&quot;Is this coupon code legitimate?&quot;</strong> — Yes. I am an officially appointed PW Campus Ambassador. The code 8809ZAHZ is directly issued through PW&apos;s official ambassador program. It is not a hack, a trick, or a third-party workaround.</li>
+              <li><strong>&quot;Is this coupon code legitimate?&quot;</strong> — Yes. I am an officially appointed PW Campus Ambassador. The code {data.codes.universal} is directly issued through PW&apos;s official ambassador program. It is not a hack, a trick, or a third-party workaround.</li>
               <li><strong>&quot;Will the course quality be the same with a discount?&quot;</strong> — Absolutely. The coupon code only reduces the price. The course content, live class access, recorded lectures, practice problems, and doubt support are all identical regardless of whether you used a code or paid full price.</li>
-              <li><strong>&quot;Can I use this for multiple children?&quot;</strong> — Yes. You can use the code 8809ZAHZ on separate purchases for different children. Each purchase gets its own discount. There is no limit on the number of times the code can be used across different accounts.</li>
+              <li><strong>&quot;Can I use this for multiple children?&quot;</strong> — Yes. You can use the code {data.codes.universal} on separate purchases for different children. Each purchase gets its own discount. There is no limit on the number of times the code can be used across different accounts.</li>
               <li><strong>&quot;What if my child needs help choosing the right batch?&quot;</strong> — Message me on WhatsApp. I help parents and students select the appropriate Foundation batch based on the child&apos;s class, board, and preparation goals. This guidance is free.</li>
             </ul>
 

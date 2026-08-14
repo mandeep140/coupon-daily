@@ -1,11 +1,11 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "How to Use PW Coupon Code – Step-by-Step Guide (July 2026)",
   description:
-    "Learn exactly how to apply a Physics Wallah coupon code on pw.live and the PW app. Updated step-by-step guide covering the latest checkout flow, common mistakes, and verified code 8809ZAHZ. July 2026.",
+    "Learn exactly how to apply a Physics Wallah coupon code on pw.live and the PW app. Updated step-by-step guide covering the latest checkout flow, common mistakes, and the current verified ambassador code.",
   openGraph: {
     title: "How to Use PW Coupon Code – Step-by-Step Guide (July 2026)",
     description:
@@ -66,7 +66,8 @@ const articleJsonLd = {
   ],
 };
 
-export default function PWCouponCodeHowToUsePage() {
+export default async function PWCouponCodeHowToUsePage() {
+  const data = await getSiteData();
   return (
     <>
       <script

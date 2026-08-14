@@ -1,5 +1,5 @@
 import ExamCouponContent from "../components/ExamCouponContent";
-import data from "../../public/data/coupons.json";
+import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
   title: "PW JEE Coupon Code 2026 – Lakshya JEE & Arjuna JEE Discount | Priyanshu",
@@ -19,7 +19,8 @@ export const metadata = {
   },
 };
 
-const jsonLd = {
+function buildJsonLd(data) {
+  return {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -29,7 +30,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
-      dateModified: "2026-08-08T07:00:00.000Z",
+      dateModified: data.couponCodes.primary.lastVerified,
       inLanguage: "en-IN",
     },
     {
@@ -41,7 +42,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-08-08T07:00:00.000Z",
+      dateModified: data.couponCodes.primary.lastVerified,
     },
     {
       "@type": "BreadcrumbList",
@@ -55,17 +56,8 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-jee-coupon-code#coupon-primary",
-      name: "PW JEE Coupon Code 8809ZAHZ – Discount on Lakshya JEE & Arjuna JEE",
-      description: "Verified ambassador code 8809ZAHZ gives ₹150–₹500 off on all Physics Wallah JEE batches.",
-      discountCode: data.codes.universal,
-      url: "https://www.coupondaily.in/pw-jee-coupon-code",
-      offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
-    },
-    {
-      "@type": "Coupon",
-      "@id": "https://www.coupondaily.in/pw-jee-coupon-code#coupon-secondary",
-      name: "PW JEE Secondary Coupon Code 8809ZAHZ – Verified Discount",
-      description: "verified ambassador code 8809ZAHZ gives ₹150–₹500 off on all Physics Wallah JEE batches.",
+      name: `PW JEE Coupon Code ${data.codes.universal} – Discount on Lakshya JEE & Arjuna JEE`,
+      description: `Verified ambassador code ${data.codes.universal} gives ₹150–₹500 off on all Physics Wallah JEE batches.`,
       discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-jee-coupon-code",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -79,7 +71,7 @@ const jsonLd = {
           name: "What is the PW JEE coupon code for 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The verified PW JEE coupon code is active: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹500 off on Lakshya JEE, Arjuna JEE and all other JEE batches on pw.live. Verified August 2026.",
+            text: `The verified PW JEE coupon code is active: ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹500 off on Lakshya JEE, Arjuna JEE and all other JEE batches on pw.live. Last verified ${data.couponCodes.primary.lastVerified.slice(0, 10)}.`,
           },
         },
         {
@@ -87,7 +79,7 @@ const jsonLd = {
           name: "Should I choose Lakshya JEE or Arjuna JEE?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Lakshya JEE is for Class 12 students targeting JEE in the current cycle with an intensive one-year approach. Arjuna JEE is for Class 11 students who want a two-year structured preparation. Both batches are priced above ₹4,999, so using the verified code givess you ₹500 off at checkout.",
+            text: "Lakshya JEE is for Class 12 students targeting JEE in the current cycle with an intensive one-year approach. Arjuna JEE is for Class 11 students who want a two-year structured preparation. Both batches are priced above ₹4,999, so using the verified code gives you ₹500 off at checkout.",
           },
         },
         {
@@ -101,7 +93,8 @@ const jsonLd = {
       ],
     },
   ],
-};
+  };
+}
 
 const JEE_EDITORIAL_INSIGHTS = [
   {
@@ -121,8 +114,8 @@ const JEE_EDITORIAL_INSIGHTS = [
   },
   {
     icon: "",
-    heading: "Why Ambassador Codes Last Longer Than Random Promo Codes",
-    body: "Codes shared in random WhatsApp groups are usually single-use or have a hard expiry tied to a campaign. Campus ambassador codes are renewed periodically through PW's official ambassador program. The code 8809ZAHZ has been continuously active since 2026 — it was not a one-off sale code. The verified code 8809ZAHZ follows the same structure. This is why we recommend these over random codes you find elsewhere.",
+    heading: "Why Ambassador Codes Are More Reliable Than Random Promo Codes",
+    body: "Codes shared in random WhatsApp groups are usually single-use or tied to a campaign that ends without notice. Campus ambassador codes are also usage-capped — they get replaced once the redemption limit is hit — but because they come directly from PW's official ambassador program, the replacement code is published here the same day instead of leaving visitors with a dead code. This is why we recommend checking this page over random codes shared elsewhere.",
   },
   {
     icon: "",
@@ -140,7 +133,9 @@ const JEE_COMPARISON_TABLE = [
   ["JEE Base Plan", "JEE Main only", "₹1,999–₹2,999", { type: "active", value: "₹200–₹300 OFF" }, "Budget-conscious"],
 ];
 
-export default function PWJeeCouponCodePage() {
+export default async function PWJeeCouponCodePage() {
+  const data = await getSiteData();
+  const jsonLd = buildJsonLd(data);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -177,8 +172,8 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
         ]}
         faq={[
           {
-            q: "What are the active PW JEE coupon codes for August 2026?",
-            a: "The code is verified active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹500 off on all JEE batches on pw.live. ",
+            q: "What are the active PW JEE coupon codes right now?",
+            a: `The current verified code is ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). It gives ₹150–₹500 off on all JEE batches on pw.live.`,
           },
           {
             q: "Should I choose Lakshya JEE or Arjuna JEE?",
@@ -198,13 +193,13 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
           },
           {
             q: "What is the PW JEE coupon code for IIT JAM?",
-            a: "The IIT JAM Saakaar 4.0 batch also accepts the verified code 8809ZAHZ (8809ZAHZ). The batch launched in July 2026 with live classes starting August 10. Depending on the plan you choose, the discount is ₹250–₹500.",
+            a: `The IIT JAM Saakaar 4.0 batch also accepts the verified code ${data.codes.universal}. The batch launched in July 2026 with live classes starting August 10. Depending on the plan you choose, the discount is ₹250–₹500.`,
           },
         ]}
         relatedLinks={[
           { href: "/pw-neet-coupon-code", label: "PW NEET Coupon Code", desc: "Discount on Arjuna & Lakshya NEET batches" },
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "Discount on GATE Wallah batches" },
-          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed JEE books, DPP modules & study kits at store.pw.live" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code", desc: "₹200 off on printed JEE books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-coupon-code", label: "PW Coupon Code", desc: "About Priyanshu's official ambassador code" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
           { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },

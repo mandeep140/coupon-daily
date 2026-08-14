@@ -1,6 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "PW Batch Wise Coupon Codes & Discount List (2026)",
@@ -26,7 +26,7 @@ const articleJsonLd = {
       headline: "PW Batch Wise Coupon Codes &amp; Discount List (2026)",
       url: "https://www.coupondaily.in/blog/pw-batch-wise-coupon-codes-list-2026",
       datePublished: "2026-07-22",
-      dateModified: "2026-07-22T00:00:00.000Z",
+      dateModified: "2026-08-04T00:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",
@@ -66,47 +66,51 @@ const articleJsonLd = {
   ],
 };
 
-const BATCH_DATA = [
+function getBatchData(code) {
+  return [
   {
     category: "JEE Batches",
     batches: [
-      { name: "Arjuna JEE 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: "8809ZAHZ", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Lakshya JEE 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: "8809ZAHZ", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Prayas JEE 2027 (Droppers)", standardFee: "Rs. 5,200", coupon: "8809ZAHZ", finalFee: "Rs. 4,700", savings: "Rs. 500 OFF" },
+      { name: "Arjuna JEE 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: code, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Lakshya JEE 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: code, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Prayas JEE 2027 (Droppers)", standardFee: "Rs. 5,200", coupon: code, finalFee: "Rs. 4,700", savings: "Rs. 500 OFF" },
     ],
   },
   {
     category: "NEET Batches",
     batches: [
-      { name: "Arjuna NEET 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: "8809ZAHZ", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Lakshya NEET 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: "8809ZAHZ", finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Yakeen NEET 3.0 2027 (Droppers)", standardFee: "Rs. 4,600", coupon: "8809ZAHZ", finalFee: "Rs. 4,100", savings: "Rs. 500 OFF" },
+      { name: "Arjuna NEET 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: code, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Lakshya NEET 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: code, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Yakeen NEET 3.0 2027 (Droppers)", standardFee: "Rs. 4,600", coupon: code, finalFee: "Rs. 4,100", savings: "Rs. 500 OFF" },
     ],
   },
   {
     category: "GATE & Engineering",
     batches: [
-      { name: "Parakram GATE 2027 (CS/IT/EC/EE/ME/CE)", standardFee: "Rs. 6,500", coupon: "8809ZAHZ", finalFee: "Rs. 6,000", savings: "Rs. 500 OFF" },
-      { name: "Shreshtha GATE 2028 (2-Year Batch)", standardFee: "Rs. 10,500", coupon: "8809ZAHZ", finalFee: "Rs. 9,500", savings: "Rs. 1,000 OFF" },
+      { name: "Parakram GATE 2027 (CS/IT/EC/EE/ME/CE)", standardFee: "Rs. 6,500", coupon: code, finalFee: "Rs. 6,000", savings: "Rs. 500 OFF" },
+      { name: "Shreshtha GATE 2028 (2-Year Batch)", standardFee: "Rs. 10,500", coupon: code, finalFee: "Rs. 9,500", savings: "Rs. 1,000 OFF" },
     ],
   },
   {
     category: "UPSC CSE & State PCS",
     batches: [
-      { name: "Sankalp UPSC CSE 2027 (Bilingual)", standardFee: "Rs. 10,999", coupon: "8809ZAHZ", finalFee: "Rs. 9,999", savings: "Rs. 1,000 OFF" },
-      { name: "Prahar UPSC CSE 2027 (English/Hindi)", standardFee: "Rs. 9,999", coupon: "8809ZAHZ", finalFee: "Rs. 8,999", savings: "Rs. 1,000 OFF" },
+      { name: "Sankalp UPSC CSE 2027 (Bilingual)", standardFee: "Rs. 10,999", coupon: code, finalFee: "Rs. 9,999", savings: "Rs. 1,000 OFF" },
+      { name: "Prahar UPSC CSE 2027 (English/Hindi)", standardFee: "Rs. 9,999", coupon: code, finalFee: "Rs. 8,999", savings: "Rs. 1,000 OFF" },
     ],
   },
   {
     category: "SSC, Banking & Government Exams",
     batches: [
-      { name: "SSC CGL Super Batch 2026", standardFee: "Rs. 2,499", coupon: "8809ZAHZ", finalFee: "Rs. 2,299", savings: "Rs. 200 OFF" },
-      { name: "Bank Foundation Mahapack 2026", standardFee: "Rs. 3,199", coupon: "8809ZAHZ", finalFee: "Rs. 2,899", savings: "Rs. 300 OFF" },
+      { name: "SSC CGL Super Batch 2026", standardFee: "Rs. 2,499", coupon: code, finalFee: "Rs. 2,299", savings: "Rs. 200 OFF" },
+      { name: "Bank Foundation Mahapack 2026", standardFee: "Rs. 3,199", coupon: code, finalFee: "Rs. 2,899", savings: "Rs. 300 OFF" },
     ],
   },
-];
+  ];
+}
 
-export default function PWBatchWiseCouponCodesPage() {
+export default async function PWBatchWiseCouponCodesPage() {
+  const data = await getSiteData();
+  const BATCH_DATA = getBatchData(data.codes.universal);
   return (
     <>
       <script

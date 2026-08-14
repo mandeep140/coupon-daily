@@ -1,6 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "5 Proven Ways to Save Money on Physics Wallah Courses in 2026",
@@ -66,7 +66,8 @@ const articleJsonLd = {
   ],
 };
 
-export default function FiveWaysToSaveBlogPage() {
+export default async function FiveWaysToSaveBlogPage() {
+  const data = await getSiteData();
   return (
     <>
       <script
@@ -191,7 +192,7 @@ export default function FiveWaysToSaveBlogPage() {
               Here is a rough sense of how much each strategy can save you:
             </p>
             <ul>
-              <li>Ambassador code (8809ZAHZ): <strong>Rs. 150 to Rs. 5,000 off</strong></li>
+              <li>Ambassador code ({data.codes.universal}): <strong>Rs. 150 to Rs. 5,000 off</strong></li>
               <li>Seasonal sale (GOAT, Vishwas Diwas): <strong>20 to 40 percent off</strong></li>
               <li>PWSAT scholarship: <strong>50 to 100 percent fee waiver</strong></li>
               <li>Referral cashback: <strong>Rs. 100 to Rs. 500 per referral</strong></li>

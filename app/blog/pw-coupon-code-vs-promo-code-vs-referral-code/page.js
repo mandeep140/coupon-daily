@@ -1,6 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "PW Coupon Code vs Promo Code vs Referral Code – What's the Difference?",
@@ -66,7 +66,8 @@ const articleJsonLd = {
   ],
 };
 
-export default function PWCodeComparisonPage() {
+export default async function PWCodeComparisonPage() {
+  const data = await getSiteData();
   return (
     <>
       <script

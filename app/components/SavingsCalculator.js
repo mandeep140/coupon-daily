@@ -126,7 +126,7 @@ export default function SavingsCalculator({ examName = "" }) {
               </div>
             </div>
             <div className="savings-calc-codes-note">
-              The verified ambassador code (8809ZAHZ) applies directly at checkout on pw.live or the PW app
+              The verified ambassador code applies directly at checkout on pw.live or the PW app
               {hasSale && " — sale and code discounts stack for maximum savings"}.
             </div>
           </div>

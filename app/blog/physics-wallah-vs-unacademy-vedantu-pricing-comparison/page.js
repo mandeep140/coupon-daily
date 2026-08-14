@@ -1,8 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../../app/components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
-
-const { codes, ambassador } = data;
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "Physics Wallah vs Unacademy & Vedantu – Pricing & Discount Comparison (2026)",
@@ -82,7 +80,9 @@ const articleJsonLd = {
   ],
 };
 
-export default function PWVsUnacademyVedantuPricingComparisonPage() {
+export default async function PWVsUnacademyVedantuPricingComparisonPage() {
+  const data = await getSiteData();
+  const { codes, ambassador } = data;
   return (
     <>
       <script

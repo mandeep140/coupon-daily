@@ -1,15 +1,15 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "PW Guru Purnima Sale July 2026 – UPSC & GATE Batch Discounts + New Launches",
   description:
-    "Complete guide to the Physics Wallah Guru Purnima Sale July 2026 — Rs. 500 off on 7 UPSC batches, Rs. 400 off on 4 GATE batches, plus new IIT JAM Saakaar 4.0 and MBA Fastrack 2026 launches with Rs. 250 off. Stack coupon code 8809ZAHZ for extra savings.",
+    "Complete guide to the Physics Wallah Guru Purnima Sale July 2026 — Rs. 500 off on 7 UPSC batches, Rs. 400 off on 4 GATE batches, plus new IIT JAM Saakaar 4.0 and MBA Fastrack 2026 launches with Rs. 250 off. Stack the ambassador coupon code for extra savings.",
   openGraph: {
     title: "PW Guru Purnima Sale July 2026 – UPSC & GATE Discounts + New Launches",
     description:
-      "Rs. 500 off on UPSC batches, Rs. 400 off on GATE batches, and Rs. 250 off on new IIT JAM and MBA launches. Stack with code 8809ZAHZ.",
+      "Rs. 500 off on UPSC batches, Rs. 400 off on GATE batches, and Rs. 250 off on new IIT JAM and MBA launches. Stack with the ambassador code.",
     url: "https://www.coupondaily.in/blog/pw-guru-purnima-sale-july-2026",
     siteName: "CouponDaily",
     type: "article",
@@ -77,7 +77,8 @@ const articleJsonLd = {
   ],
 };
 
-export default function GuruPurnimaSaleBlogPage() {
+export default async function GuruPurnimaSaleBlogPage() {
+  const data = await getSiteData();
   return (
     <>
       <script
@@ -210,7 +211,7 @@ export default function GuruPurnimaSaleBlogPage() {
                     <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Category</th>
                     <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Sale Discount</th>
                     <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Batches Covered</th>
-                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Extra with 8809ZAHZ</th>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Extra with {data.codes.universal}</th>
                   </tr>
                 </thead>
                 <tbody>

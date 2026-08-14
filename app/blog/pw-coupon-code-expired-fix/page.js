@@ -1,8 +1,6 @@
 import Link from "next/link";
 import CopyCouponButton from "../../../app/components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
-
-const { codes, ambassador } = data;
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "PW Coupon Code Not Working After Expiry – What To Do | CouponDaily",
@@ -82,7 +80,9 @@ const articleJsonLd = {
   ],
 };
 
-export default function PWCouponCodeExpiredFixPage() {
+export default async function PWCouponCodeExpiredFixPage() {
+  const data = await getSiteData();
+  const { codes, ambassador } = data;
   return (
     <>
       <script

@@ -19,7 +19,7 @@ export const metadata = {
     template: "%s | Priyanshu PW – an Official PW Campus Ambassador",
   },
   description:
-    "PW Coupon Code 2026: Get Physics Wallah coupon codes upto ₹5000 OFF on all PW online batches – JEE, NEET, GATE, UPSC, SSC, Foundation & Skill. 100% verified codes by Priyanshu, an Official PW Campus Ambassador from IIT Patna. Updated daily!",
+    "PW Coupon Code 2026: Get Physics Wallah coupon codes upto ₹5000 OFF on all PW online batches – JEE, NEET, GATE, UPSC, SSC, Foundation & Skill. Regularly verified codes by Priyanshu, an Official PW Campus Ambassador from IIT Patna.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   creator: "Priyanshu Shekhar",
   publisher: "CouponDaily",
@@ -50,7 +50,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "PW Coupon Code 2026 – Physics Wallah Coupon",
     description:
-      "Get Physics Wallah coupon codes upto ₹5000 OFF. Verified by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Updated daily!",
+      "Get Physics Wallah coupon codes upto ₹5000 OFF. Verified by Priyanshu – an Official PW Campus Ambassador from IIT Patna.",
     images: ["/og-image.png"],
   },
   robots: {

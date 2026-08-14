@@ -1,5 +1,6 @@
 import Link from "next/link";
-import data from "../../public/data/coupons.json";
+import { getSiteData } from "../../lib/siteData";
+import { formatDate } from "../../lib/formatDate";
 import FaqAccordion from "./FaqAccordion";
 import CopyCouponButton from "./CopyCouponButton";
 import FreshnessBar from "./FreshnessBar";
@@ -8,10 +9,6 @@ import EditorialInsightsBox from "./EditorialInsightsBox";
 import ReviewCollectionCTA from "./ReviewCollectionCTA";
 import SavingsCalculator from "./SavingsCalculator";
 import BatchFinderWizard from "./BatchFinderWizard";
-
-const { ambassador, editorialMeta, couponHistory } = data;
-
-
 
 /**
  * Reusable exam-specific coupon page component.
@@ -34,7 +31,7 @@ const { ambassador, editorialMeta, couponHistory } = data;
  * @param {string}  props.bestTimeNote     - Editorial note on best time to purchase
  * @param {string}  props.eligibilityNote  - Who should / should not use this coupon
  */
-export default function ExamCouponContent({
+export default async function ExamCouponContent({
   examName,
   h1,
   subtitle,
@@ -53,6 +50,8 @@ export default function ExamCouponContent({
   eligibilityNote = "",
   codes = [],
 }) {
+  const data = await getSiteData();
+  const { ambassador, editorialMeta, couponHistory } = data;
   const examHistory = couponHistory.slice(0, 6);
 
   // Fallback to first two coupons if no codes provided
@@ -81,8 +80,8 @@ export default function ExamCouponContent({
         <div className="container">
           <FreshnessBar
             publishedDate={editorialMeta.publishedDate}
-            lastUpdated="August 8, 2026"
-            lastVerified="August 8, 2026"
+            lastUpdated={formatDate(data.couponCodes.primary.lastVerified)}
+            lastVerified={formatDate(data.couponCodes.primary.lastVerified)}
             author={editorialMeta.author}
             authorTitle={editorialMeta.authorTitle}
             reviewer={editorialMeta.reviewer}
@@ -100,7 +99,7 @@ export default function ExamCouponContent({
               <span className="hero-badge">✓ {heroBadge}</span>
               <span className="hero-badge">✓ Official Ambassador Code</span>
               <span className="hero-badge">✓ IIT Patna</span>
-              <span className="hero-badge">✓ 100% Verified</span>
+              <span className="hero-badge">✓ Regularly Verified</span>
             </div>
             <h1 className="hero-h1">{h1}</h1>
             <p className="hero-subtext">{subtitle}</p>
@@ -323,7 +322,7 @@ export default function ExamCouponContent({
           </h2>
           <div className="pw-how-to-grid">
             {[
-              { step: 1, title: "Copy a Verified Code", desc: `Use the Copy button above to copy the ambassador code. The code 8809ZAHZ is currently active — use it.` },
+              { step: 1, title: "Copy a Verified Code", desc: `Use the Copy button above to copy the ambassador code. The code ${data.codes.universal} is currently active — use it.` },
               { step: 2, title: "Open pw.live or PW App", desc: "Visit pw.live on any browser or open the PW app on Android or iOS. Log in with your mobile number." },
               { step: 3, title: `Select Your ${examName} Batch`, desc: `Browse the ${examName} section and choose the batch that matches your preparation stage and target exam year.` },
               { step: 4, title: "Apply at Checkout", desc: `Click Buy Now → look for the 'Apply Coupon' or 'Have a Promo Code?' field → paste the code → click Apply.` },
@@ -385,7 +384,7 @@ export default function ExamCouponContent({
                 </div>
                 <div style={{ fontSize: 12, color: "var(--text-muted)", marginTop: 2 }}>Use at store.pw.live on books, kits & stationery</div>
               </div>
-              <CopyCouponButton couponCode={data.codes.store} id={`${examName.toLowerCase()}-store-RBC200`} className="hero-coupon-btn" />
+              <CopyCouponButton couponCode={data.codes.store} id={`${examName.toLowerCase()}-store-code`} className="hero-coupon-btn" />
             </div>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
               <Link href="/pw-store-coupon-code" style={{ fontSize: 14, fontWeight: 600, color: "var(--pw-blue)", textDecoration: "none" }}>
@@ -426,7 +425,7 @@ export default function ExamCouponContent({
             The verified discount code is active right now — use it at checkout on pw.live or the PW app.
           </p>
           <p style={{ fontSize: 14, marginBottom: 24, opacity: 0.7 }}>
-            Valid through December 2026 · Free to use · No hidden conditions
+            Free to use · No hidden conditions · Usage-limited, refreshed when the cap is reached
           </p>
           <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
             <a href={pwUrl} target="_blank" rel="noopener noreferrer" className="btn-primary" id={`${examName.toLowerCase()}-final-pw`}>

@@ -60,7 +60,7 @@ const BLOG_POSTS = [
     tag: "Sale Alert",
     title: "PW Independence Day Sale August 2026 – Complete Discount Guide",
     excerpt:
-      "Full breakdown of the PW Independence Day Sale 2026 — expected discounts on JEE, NEET, UPSC, GATE, SSC batches, sale timing, and how to stack coupon code 8809ZAHZ for maximum savings.",
+      "Full breakdown of the PW Independence Day Sale 2026 — expected discounts on JEE, NEET, UPSC, GATE, SSC batches, sale timing, and how to stack the ambassador coupon code for maximum savings.",
     date: "August 1, 2026",
     readTime: "5 min read",
   },
@@ -80,7 +80,7 @@ const BLOG_POSTS = [
     tag: "Strategy",
     title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Discount Strategy",
     excerpt:
-      "Complete PW sale calendar for 2026 with timing, discount levels, and a stacking strategy to combine sale prices with coupon code 8809ZAHZ for maximum savings.",
+      "Complete PW sale calendar for 2026 with timing, discount levels, and a stacking strategy to combine sale prices with the ambassador coupon code for maximum savings.",
     date: "August 1, 2026",
     readTime: "7 min read",
   },
@@ -110,7 +110,7 @@ const BLOG_POSTS = [
     tag: "Batch Guide",
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
     excerpt:
-      "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 8809ZAHZ.",
+      "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using the ambassador coupon code.",
     date: "August 1, 2026",
     readTime: "6 min read",
   },
@@ -180,7 +180,7 @@ const BLOG_POSTS = [
     tag: "Sale Alert",
     title: "Physics Wallah GOAT Sale July 2026 – Complete Discount Breakdown",
     excerpt:
-      "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, and how to combine sale prices with coupon code 8809ZAHZ for maximum savings.",
+      "Everything about the ongoing PW GOAT Sale — which batches are discounted, sale dates, and how to combine sale prices with the ambassador coupon code for maximum savings.",
     date: "July 19, 2026",
     readTime: "4 min read",
   },

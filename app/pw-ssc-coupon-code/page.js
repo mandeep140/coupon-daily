@@ -1,5 +1,5 @@
 import ExamCouponContent from "../components/ExamCouponContent";
-import data from "../../public/data/coupons.json";
+import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
   title: "PW SSC Coupon Code 2026 – SSC Wallah Discount (CGL, CHSL, CPO) | Priyanshu",
@@ -15,7 +15,8 @@ export const metadata = {
   },
 };
 
-const jsonLd = {
+function buildJsonLd(data) {
+  return {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -25,7 +26,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
-      dateModified: "2026-08-08T07:00:00.000Z",
+      dateModified: data.couponCodes.primary.lastVerified,
       inLanguage: "en-IN",
     },
     {
@@ -37,7 +38,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-08-08T07:00:00.000Z",
+      dateModified: data.couponCodes.primary.lastVerified,
     },
     {
       "@type": "BreadcrumbList",
@@ -51,15 +52,7 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-ssc-coupon-code#coupon-primary",
-      name: "PW SSC Coupon Code 8809ZAHZ – Discount on SSC Wallah Batches",
-      discountCode: data.codes.universal,
-      url: "https://www.coupondaily.in/pw-ssc-coupon-code",
-      offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
-    },
-    {
-      "@type": "Coupon",
-      "@id": "https://www.coupondaily.in/pw-ssc-coupon-code#coupon-secondary",
-      name: "PW SSC Secondary Coupon Code 8809ZAHZ",
+      name: `PW SSC Coupon Code ${data.codes.universal} – Discount on SSC Wallah Batches`,
       discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-ssc-coupon-code",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -70,10 +63,10 @@ const jsonLd = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "What is the PW SSC coupon code for 2026?",
+          name: "What is the current PW SSC coupon code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The verified PW SSC coupon code is active in August 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹300 off on SSC Wallah batches — CGL, CHSL, CPO, MTS, GD and all other SSC programs on pw.live.",
+            text: `The verified PW SSC coupon code is active: ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). It gives ₹150–₹300 off on SSC Wallah batches — CGL, CHSL, CPO, MTS, GD and all other SSC programs on pw.live.`,
           },
         },
         {
@@ -87,7 +80,8 @@ const jsonLd = {
       ],
     },
   ],
-};
+  };
+}
 
 const SSC_EDITORIAL_INSIGHTS = [
   {
@@ -122,7 +116,9 @@ const SSC_COMPARISON_TABLE = [
   ["SSC Super Batch (CGL + CHSL)", "₹3,999–₹4,999", { type: "active", value: "₹300–₹500 OFF" }, "Is the Super Batch", "Best value for multi-exam prep"],
 ];
 
-export default function PWSscCouponCodePage() {
+export default async function PWSscCouponCodePage() {
+  const data = await getSiteData();
+  const jsonLd = buildJsonLd(data);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -159,8 +155,8 @@ The SSC CGL Super Batch is particularly well-timed to enroll in August because i
         ]}
         faq={[
           {
-            q: "What PW SSC coupon codes are verified active for August 2026?",
-            a: "The code is verified active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹300 off on all SSC Wallah batches — CGL, CHSL, CPO, MTS, GD and combined Super Batches.",
+            q: "What is the currently verified PW SSC coupon code?",
+            a: `The code is verified active: ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). It gives ₹150–₹300 off on all SSC Wallah batches — CGL, CHSL, CPO, MTS, GD and combined Super Batches.`,
           },
           {
             q: "Can I use one code for both SSC CGL and CHSL preparation?",
@@ -176,13 +172,13 @@ The SSC CGL Super Batch is particularly well-timed to enroll in August because i
           },
           {
             q: "Is the coupon code the same for SSC GD and SSC CGL?",
-            a: "Yes. The verified code (8809ZAHZ) work on all SSC exam batches without restriction. The same code works for CGL, CHSL, CPO, MTS, GD, and JE — you do not need exam-specific codes.",
+            a: `Yes. The verified code (${data.codes.universal}) works on all SSC exam batches without restriction. The same code works for CGL, CHSL, CPO, MTS, GD, and JE — you do not need exam-specific codes.`,
           },
         ]}
         relatedLinks={[
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS UPSC batch discounts" },
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "GATE Wallah batch discounts" },
-          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed SSC books, DPP modules & study kits at store.pw.live" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code", desc: "₹200 off on printed SSC books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-coupon-code", label: "PW Coupon Code", desc: "About Priyanshu's verified ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
           { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },

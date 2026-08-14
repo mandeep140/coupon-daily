@@ -1,7 +1,8 @@
 import Link from "next/link";
 import FaqAccordion from "./FaqAccordion";
 import CopyCouponButton from "./CopyCouponButton";
-import data from "../../public/data/coupons.json";
+import { getSiteData } from "../../lib/siteData";
+import { formatDate } from "../../lib/formatDate";
 import ReviewCard from "./ReviewCard";
 import BatchCard from "./BatchCard";
 import BlogCard from "./BlogCard";
@@ -13,7 +14,7 @@ import ReviewCollectionCTA from "./ReviewCollectionCTA";
 import SavingsCalculator from "./SavingsCalculator";
 import BatchFinderWizard from "./BatchFinderWizard";
 
-const { coupons, batches, reviews, ambassador, couponHistory, editorialMeta } = data;
+
 
 
 const BLOG_POSTS = [
@@ -31,7 +32,7 @@ const BLOG_POSTS = [
     href: "/blog/best-time-to-buy-pw-courses-2026",
     tag: "Strategy",
     title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Strategy",
-    excerpt: "Complete PW sale calendar for 2026 with discount stacking strategy to combine sale prices with coupon code 8809ZAHZ for maximum savings.",
+    excerpt: "Complete PW sale calendar for 2026 with discount stacking strategy to combine sale prices with the current ambassador coupon code for maximum savings.",
     date: "August 1, 2026",
     readTime: "7 min read",
   },
@@ -40,7 +41,7 @@ const BLOG_POSTS = [
     href: "/blog/pw-independence-day-sale-august-2026",
     tag: "Sale Alert",
     title: "PW Independence Day Sale August 2026 – Discount Guide for All PW Batches",
-    excerpt: "Complete guide to PW Independence Day Sale 2026 — what discounts to expect, which batches are covered, and how to stack code 8809ZAHZ for maximum savings on JEE, NEET, UPSC, GATE, and SSC.",
+    excerpt: "Complete guide to PW Independence Day Sale 2026 — what discounts to expect, which batches are covered, and how to stack the ambassador coupon code for maximum savings on JEE, NEET, UPSC, GATE, and SSC.",
     date: "August 1, 2026",
     readTime: "5 min read",
   },
@@ -67,7 +68,7 @@ const BLOG_POSTS = [
     href: "/blog/lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027",
     tag: "Batch Guide",
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
-    excerpt: "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using coupon code 8809ZAHZ.",
+    excerpt: "Detailed comparison of PW's three main batch types — target audience, pace, pricing, and how to save on each using the ambassador coupon code.",
     date: "August 1, 2026",
     readTime: "6 min read",
   },
@@ -121,20 +122,21 @@ const BLOG_POSTS = [
     href: "/blog/pw-store-coupon-code-2026",
     tag: "Store Guide",
     title: "PW Store Coupon Code 2026 – Save on Books, Study Kits & Stationery",
-    excerpt: "Complete guide to saving at the PW Store — active codes like EMD200, which products they work on, step-by-step checkout instructions, and the best sale windows to order physical books and kits.",
+    excerpt: "Complete guide to saving at the PW Store — the current active store code, which products it works on, step-by-step checkout instructions, and the best sale windows to order physical books and kits.",
     date: "August 8, 2026",
     readTime: "7 min read",
   },
 ];
 
-const FAQ_DATA = [
+function getFaqData(code, lastVerified) {
+  return [
   {
     q: "How do I use a PW coupon code during checkout?",
-    a: "The verified ambassador code is 8809ZAHZ. Copy the code, open the PW app or visit pw.live, select your batch, click Buy Now, locate the Apply Coupon field on the payment screen, paste the code, and click Apply. The discount applies instantly.",
+    a: `The current verified ambassador code is ${code}. Copy the code, open the PW app or visit pw.live, select your batch, click Buy Now, locate the Apply Coupon field on the payment screen, paste the code, and click Apply. The discount applies instantly.`,
   },
   {
-    q: "Are these PW coupon codes 100% verified and active for 2026?",
-    a: "Yes. The code 8809ZAHZ is verified active as of August 8, 2026 by Priyanshu Shekhar, an official PW Campus Ambassador from IIT Patna. They are tested before being published here. If the code stops working, this page is updated within 24 hours.",
+    q: "Are these PW coupon codes regularly verified and active?",
+    a: `Yes. The code ${code} is verified active (last checked ${lastVerified.slice(0, 10)}) by Priyanshu Shekhar, an official PW Campus Ambassador from IIT Patna. Codes are usage-capped and replaced with a new one the same day they are retired.`,
   },
   {
     q: "How much discount does the PW coupon code give?",
@@ -146,62 +148,65 @@ const FAQ_DATA = [
   },
   {
     q: "Does the code work for both JEE and NEET?",
-    a: "Yes. The code 8809ZAHZ is a universal code covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.",
+    a: `Yes. The code ${code} is a universal code covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.`,
   },
   {
     q: "Why is my PW coupon code showing as invalid?",
-    a: "Common causes: (1) Extra space before/after the code when pasting — the field is space-sensitive. (2) PW app not updated to latest version. (3) PW wallet credits applied before the code — remove wallet credits, apply code first, then re-add wallet balance. (4) Code applied on browse screen instead of checkout — must be applied on the payment summary screen after clicking Buy Now.",
+    a: "Common causes: (1) Extra space before/after the code when pasting — the field is space-sensitive. (2) PW app not updated to latest version. (3) PW wallet credits applied before the code — remove wallet credits, apply code first, then re-add wallet balance. (4) Code applied on browse screen instead of checkout — must be applied on the payment summary screen after clicking Buy Now. (5) The code may have hit its usage cap and been replaced — check this page for the current one.",
   },
   {
     q: "How can I contact the ambassador directly?",
     a: "Message Priyanshu Shekhar on WhatsApp using the link on this page. He personally helps students choose between batches and resolves code-related issues. As an official PW Campus Ambassador and a student at IIT Patna, he typically responds within a few hours.",
   },
-];
+  ];
+}
 
-const EXAM_CATEGORIES = [
+function getExamCategories(code) {
+  return [
   {
     title: "JEE Main & Advanced",
     description: "Arjuna JEE, Lakshya JEE, Prayas JEE Droppers, and Infinity Plans.",
     discount: "Save up to Rs. 500",
-    code: "8809ZAHZ",
+    code,
     link: "/pw-jee-coupon-code",
   },
   {
     title: "NEET UG Medical",
     description: "Arjuna NEET, Lakshya NEET, Yakeen NEET 3.0 Droppers, and Real Test Series.",
     discount: "Save up to Rs. 500",
-    code: "8809ZAHZ",
+    code,
     link: "/pw-neet-coupon-code",
   },
   {
     title: "GATE & Engineering",
     description: "Parakram GATE 2027, Shreshtha GATE 2028, CS, IT, ME, EC, EE, and CE streams.",
     discount: "Save up to Rs. 1,000",
-    code: "8809ZAHZ",
+    code,
     link: "/pw-gate-coupon-code",
   },
   {
     title: "UPSC CSE & State PCS",
     description: "PW OnlyIAS Sankalp, Prahar, and Optional Foundation batches.",
     discount: "Save up to Rs. 1,000",
-    code: "8809ZAHZ",
+    code,
     link: "/pw-upsc-coupon-code",
   },
   {
     title: "SSC, Banking & Govt Exams",
     description: "SSC CGL Super Batch, Banking Mahapack, Railways, and Teaching exams.",
     discount: "Save up to Rs. 300",
-    code: "8809ZAHZ",
+    code,
     link: "/pw-ssc-coupon-code",
   },
   {
     title: "PW Vidyapeeth Offline",
     description: "Kota, Patna, Delhi, Lucknow, and Jaipur offline classroom programs.",
     discount: "Scholarship & Concessions",
-    code: "8809ZAHZ",
+    code,
     link: "/pw-vidyapeeth-coupon-code",
   },
-];
+  ];
+}
 
 function HeroCouponCard({ coupon }) {
   return (
@@ -220,7 +225,11 @@ function HeroCouponCard({ coupon }) {
   );
 }
 
-export default function HomeContent() {
+export default async function HomeContent() {
+  const data = await getSiteData();
+  const { coupons, batches, reviews, ambassador, couponHistory, editorialMeta } = data;
+  const FAQ_DATA = getFaqData(data.codes.universal, data.couponCodes.primary.lastVerified);
+  const EXAM_CATEGORIES = getExamCategories(data.codes.universal);
   return (
     <div style={{ paddingBottom: 80 }}>
       {/* Hero Section */}
@@ -231,14 +240,14 @@ export default function HomeContent() {
             <div className="hero-badge-strip">
               <span className="hero-badge">Official PW Campus Ambassador</span>
               <span className="hero-badge">IIT Patna</span>
-              <span className="hero-badge">Updated Daily (2026)</span>
-              <span className="hero-badge">100% Verified</span>
+              <span className="hero-badge">Regularly Updated</span>
+              <span className="hero-badge">Regularly Verified</span>
             </div>
 
             <h1 className="hero-h1">
               PW Coupon Code 2026 – Save Up to Rs. 5000 on Physics Wallah Courses
             </h1>
-            <div className="hero-coupons-grid" aria-label="Latest PW coupon codes">
+            <div aria-label="Latest PW coupon codes">
               {coupons.map((coupon) => (
                 <HeroCouponCard key={coupon.id} coupon={coupon} />
               ))}
@@ -256,7 +265,7 @@ export default function HomeContent() {
                 </div>
                 <CopyCouponButton
                   couponCode={data.codes.store}
-                  id="hero-store-copy-RBC200"
+                  id="hero-store-copy-code"
                   className="hero-coupon-btn"
                 />
               </div>
@@ -279,8 +288,8 @@ export default function HomeContent() {
             <div className="container">
               <FreshnessBar
                 publishedDate="January 2026"
-                lastUpdated="August 8, 2026"
-                lastVerified="August 8, 2026"
+                lastUpdated={formatDate(data.couponCodes.primary.lastVerified)}
+                lastVerified={formatDate(data.couponCodes.primary.lastVerified)}
                 author={editorialMeta.author}
                 authorTitle={editorialMeta.authorTitle}
                 reviewer={editorialMeta.reviewer}
@@ -324,7 +333,7 @@ export default function HomeContent() {
             {[
               "Official PW Campus Ambassador",
               "Student of IIT Patna",
-              "Codes Tested & Updated Daily",
+              "Regularly Tested & Updated",
               "Student First Mentorship",
             ].map((text, i) => (
               <div key={i} className="trust-strip-item">
@@ -471,7 +480,7 @@ export default function HomeContent() {
                   <strong>Validity:</strong> March 31, 2027<br />
                   <strong>Includes:</strong> Live + recorded classes, test series, DPPs, doubt engine, study materials, and PW Prerna mentorship support.
                 </div>
-                <div className="new-launch-card-code">Code: 8809ZAHZ — apply at checkout for extra savings</div>
+                <div className="new-launch-card-code">Code: {data.codes.universal} — apply at checkout for extra savings</div>
               </div>
 
               {/* MBA Card */}
@@ -487,7 +496,7 @@ export default function HomeContent() {
                   <strong>Includes:</strong> Live interactive classes, recorded lectures, mock test series, sectional practice, OMET-specific modules, doubt resolution, and mentorship.<br />
                   <strong>Best For:</strong> Students who want structured CAT + OMET preparation in an accelerated format.
                 </div>
-                <div className="new-launch-card-code">Code: 8809ZAHZ — apply at checkout for extra savings</div>
+                <div className="new-launch-card-code">Code: {data.codes.universal} — apply at checkout for extra savings</div>
               </div>
             </div>
 
@@ -522,7 +531,7 @@ export default function HomeContent() {
               <div className="tip-card-number">Tip 2</div>
               <div className="tip-card-title">Time Your Enrollment Around Seasonal Sales</div>
               <div className="tip-card-desc">
-                PW runs major discount events several times a year — the Guru Purnima Sale in late July, Vishwas Diwas around Republic Day, the Anniversary Sale in May, and special pricing during batch launches. Right now, the Independence Day Sale window is approaching on August 15 — one of PW's biggest sales of the year. The PW Store Guru Purnima Sale also ran extended until August 3 with 15% off on books. Enrolling during a sale and applying code 8809ZAHZ at checkout stacks both discounts for the lowest possible price.
+                PW runs major discount events several times a year — the Guru Purnima Sale in late July, Vishwas Diwas around Republic Day, the Anniversary Sale in May, and special pricing during batch launches. Right now, the Independence Day Sale window is approaching on August 15 — one of PW's biggest sales of the year. The PW Store Guru Purnima Sale also ran extended until August 3 with 15% off on books. Enrolling during a sale and applying the current ambassador code at checkout stacks both discounts for the lowest possible price.
               </div>
             </div>
             <div className="tip-card">
@@ -630,7 +639,7 @@ export default function HomeContent() {
       <section className="section section-border" aria-labelledby="pw-store-heading">
         <div className="container">
           <h2 id="pw-store-heading" className="section-heading">
-            PW Store Coupon Code RBC200 – Save on Books, Study Kits &amp; Stationery
+            PW Store Coupon Code – Save on Books, Study Kits &amp; Stationery
           </h2>
           <p style={{ fontSize: 15, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8, lineHeight: 1.7 }}>
             Beyond online batches, Physics Wallah runs an official store at{" "}
@@ -663,7 +672,7 @@ export default function HomeContent() {
             </div>
             <CopyCouponButton
               couponCode={data.codes.store}
-              id="home-store-copy-RBC200"
+              id="home-store-copy-code"
               className="hero-coupon-btn"
             />
           </div>
@@ -730,7 +739,7 @@ export default function HomeContent() {
               Preparing for competitive examinations in India demands consistent effort and quality guidance. Physics Wallah (PW) has established itself as India&apos;s leading education platform by making quality online coaching affordable. However, by using an official PW coupon code during checkout, you can unlock additional fee reductions across almost every online batch and test series.
             </p>
             <p style={{ marginBottom: 16 }}>
-              All promo codes listed on CouponDaily are manually verified and updated daily. Instead of paying full standard course fees, applying the campus ambassador code <strong>{data.codes.universal}</strong> during checkout ensures you secure the lowest possible enrollment price on pw.live and the Physics Wallah mobile app.
+              All promo codes listed on CouponDaily are manually verified and updated whenever a code changes. Instead of paying full standard course fees, applying the campus ambassador code <strong>{data.codes.universal}</strong> during checkout ensures you secure the lowest possible enrollment price on pw.live and the Physics Wallah mobile app.
             </p>
 
             <h3 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", marginTop: 24, marginBottom: 12 }}>
@@ -829,7 +838,7 @@ export default function HomeContent() {
               Why Trust CouponDaily?
             </h3>
             <p>
-              As an official PW Campus Ambassador and an active student at IIT Patna, Priyanshu Shekhar ensures that all coupon codes published here are 100% authentic, verified daily, and sourced directly from Physics Wallah. Over 50,000 students have used this code to reduce their learning costs. Select your course, apply the code, and focus on your exam preparation.
+              As an official PW Campus Ambassador and an active student at IIT Patna, Priyanshu Shekhar ensures that all coupon codes published here are sourced directly from Physics Wallah and checked regularly. Students across India have used this code to reduce their learning costs. Select your course, apply the code, and focus on your exam preparation.
             </p>
           </div>
         </div>

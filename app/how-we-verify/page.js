@@ -130,7 +130,7 @@ const VERIFICATION_STEPS = [
     step: "Step 3",
     title: "Cross-Category Testing",
     icon: "",
-    desc: "For universal codes like 8809ZAHZ, we test the code across multiple categories — at minimum JEE, NEET, and one other category (GATE or UPSC) — to confirm it is not restricted to a single batch or exam type.",
+    desc: "For universal ambassador codes, we test the code across multiple categories — at minimum JEE, NEET, and one other category (GATE or UPSC) — to confirm it is not restricted to a single batch or exam type.",
     detail: "Category-specific codes (e.g. a code that only works for GATE) are clearly labeled as such on the website.",
   },
   {
@@ -180,7 +180,7 @@ export default function HowWeVerifyPage() {
               </div>
               <h1 className="hero-h1">How We Verify PW Coupon Codes</h1>
               <p className="hero-subtext">
-                Every coupon code on CouponDaily goes through a 5-step verification process before it appears on this website. Here is exactly how we ensure every code is 100% working.
+                Every coupon code on CouponDaily goes through a 5-step verification process before it appears on this website. Here is exactly how we confirm every code is working before it goes live.
               </p>
             </div>
           </div>
@@ -195,7 +195,7 @@ export default function HowWeVerifyPage() {
                 Most coupon websites do not verify the codes they publish. They collect codes from social media, other coupon sites, or bot-scraped sources — and publish them without ever testing whether they work. The result is that students waste time trying codes that expired months ago, are restricted to specific batches, or were never real to begin with.
               </p>
               <p>
-                CouponDaily is different because Priyanshu is an <strong>official PW Campus Ambassador</strong>. The coupon code 8809ZAHZ is issued directly to him by Physics Wallah through the ambassador program. This means he is not guessing, searching, or compiling from third-party sources — the code comes from the same official source as Physics Wallah itself.
+                CouponDaily is different because Priyanshu is an <strong>official PW Campus Ambassador</strong>. The active coupon code shown on this site is issued directly to him by Physics Wallah through the ambassador program. This means he is not guessing, searching, or compiling from third-party sources — the code comes from the same official source as Physics Wallah itself.
               </p>
             </div>
           </div>

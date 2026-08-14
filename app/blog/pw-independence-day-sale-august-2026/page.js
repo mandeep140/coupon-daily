@@ -1,15 +1,15 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "PW Independence Day Sale August 2026 – Complete Discount Guide for All Batches",
   description:
-    "Full breakdown of the PW Independence Day Sale August 2026 — expected discounts on JEE, NEET, UPSC, GATE, SSC batches, which categories are usually covered, and how to stack coupon code 8809ZAHZ for maximum savings.",
+    "Full breakdown of the PW Independence Day Sale August 2026 — expected discounts on JEE, NEET, UPSC, GATE, SSC batches, which categories are usually covered, and how to stack the ambassador coupon code for maximum savings.",
   openGraph: {
     title: "PW Independence Day Sale August 2026 – Complete Discount Guide",
     description:
-      "Full guide to PW Independence Day Sale 2026 — what to expect, which batches are covered, and how to stack code 8809ZAHZ for extra savings.",
+      "Full guide to PW Independence Day Sale 2026 — what to expect, which batches are covered, and how to stack the ambassador code for extra savings.",
     url: "https://www.coupondaily.in/blog/pw-independence-day-sale-august-2026",
     siteName: "CouponDaily",
     type: "article",
@@ -77,7 +77,8 @@ const articleJsonLd = {
   ],
 };
 
-export default function IndependenceDaySaleBlogPage() {
+export default async function IndependenceDaySaleBlogPage() {
+  const data = await getSiteData();
   return (
     <>
       <script
@@ -206,7 +207,7 @@ export default function IndependenceDaySaleBlogPage() {
                   <tr style={{ background: "var(--pw-yellow-light)", borderBottom: "2px solid var(--pw-yellow)" }}>
                     <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Category</th>
                     <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Expected Sale Discount</th>
-                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>With Code 8809ZAHZ</th>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>With Code {data.codes.universal}</th>
                   </tr>
                 </thead>
                 <tbody>

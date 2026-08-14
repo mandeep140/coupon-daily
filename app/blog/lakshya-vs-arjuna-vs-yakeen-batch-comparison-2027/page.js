@@ -1,11 +1,11 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose? (2027)",
   description:
-    "Detailed comparison of Physics Wallah's Lakshya, Arjuna, and Yakeen batches for JEE and NEET 2027. Understand the differences in target audience, pace, pricing, and features — plus how to save with coupon code 8809ZAHZ.",
+    "Detailed comparison of Physics Wallah's Lakshya, Arjuna, and Yakeen batches for JEE and NEET 2027. Understand the differences in target audience, pace, pricing, and features — plus how to save with the ambassador coupon code.",
   openGraph: {
     title: "Lakshya vs Arjuna vs Yakeen – Which PW Batch Should You Choose?",
     description:
@@ -66,7 +66,8 @@ const articleJsonLd = {
   ],
 };
 
-export default function LakshyaVsArjunaVsYakeenPage() {
+export default async function LakshyaVsArjunaVsYakeenPage() {
+  const data = await getSiteData();
   return (
     <>
       <script
@@ -154,9 +155,9 @@ export default function LakshyaVsArjunaVsYakeenPage() {
                   </tr>
                   <tr>
                     <td><strong>Coupon Code Works?</strong></td>
-                    <td>✓ Yes — 8809ZAHZ</td>
-                    <td>✓ Yes — 8809ZAHZ</td>
-                    <td>✓ Yes — 8809ZAHZ</td>
+                    <td>✓ Yes — {data.codes.universal}</td>
+                    <td>✓ Yes — {data.codes.universal}</td>
+                    <td>✓ Yes — {data.codes.universal}</td>
                   </tr>
                 </tbody>
               </table>

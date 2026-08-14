@@ -1,5 +1,5 @@
 import ExamCouponContent from "../components/ExamCouponContent";
-import data from "../../public/data/coupons.json";
+import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
   title: "PW UPSC Coupon Code 2026 – PW OnlyIAS Discount | Priyanshu",
@@ -15,7 +15,8 @@ export const metadata = {
   },
 };
 
-const jsonLd = {
+function buildJsonLd(data) {
+  return {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -25,7 +26,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
-      dateModified: "2026-08-08T07:00:00.000Z",
+      dateModified: data.couponCodes.primary.lastVerified,
       inLanguage: "en-IN",
     },
     {
@@ -37,7 +38,7 @@ const jsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-01-15",
-      dateModified: "2026-08-08T07:00:00.000Z",
+      dateModified: data.couponCodes.primary.lastVerified,
     },
     {
       "@type": "BreadcrumbList",
@@ -51,15 +52,7 @@ const jsonLd = {
     {
       "@type": "Coupon",
       "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#coupon-primary",
-      name: "PW UPSC Coupon Code 8809ZAHZ – Discount on PW OnlyIAS Batches",
-      discountCode: data.codes.universal,
-      url: "https://www.coupondaily.in/pw-upsc-coupon-code",
-      offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
-    },
-    {
-      "@type": "Coupon",
-      "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#coupon-secondary",
-      name: "PW UPSC Secondary Coupon Code 8809ZAHZ",
+      name: `PW UPSC Coupon Code ${data.codes.universal} – Discount on PW OnlyIAS Batches`,
       discountCode: data.codes.universal,
       url: "https://www.coupondaily.in/pw-upsc-coupon-code",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
@@ -70,10 +63,10 @@ const jsonLd = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "What is the PW OnlyIAS coupon code for 2026?",
+          name: "What is the current PW OnlyIAS coupon code?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The PW OnlyIAS UPSC coupon code is verified active in August 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹150–₹500 off on Sankalp, Prahar, Pinnacle and all other PW OnlyIAS UPSC batches on pw.live.",
+            text: `The PW OnlyIAS UPSC coupon code is verified active: ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). It gives ₹150–₹500 off on Sankalp, Prahar, Pinnacle and all other PW OnlyIAS UPSC batches on pw.live.`,
           },
         },
         {
@@ -87,7 +80,8 @@ const jsonLd = {
       ],
     },
   ],
-};
+  };
+}
 
 const UPSC_EDITORIAL_INSIGHTS = [
   {
@@ -126,7 +120,9 @@ const UPSC_COMPARISON_TABLE = [
   ["UPSC Prarambh 2029", "Beginners, 3+ years ahead", "Foundation GS coverage", "₹4,999–₹6,999", { type: "active", value: "₹500 OFF" }],
 ];
 
-export default function PWUpscCouponCodePage() {
+export default async function PWUpscCouponCodePage() {
+  const data = await getSiteData();
+  const jsonLd = buildJsonLd(data);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -163,8 +159,8 @@ For Mains-focused aspirants (Prahar batch): enrollment timing should align with 
         ]}
         faq={[
           {
-            q: "What PW UPSC coupon codes are verified active in August 2026?",
-            a: "The code is verified active as of August 8, 2026: 8809ZAHZ (verified ambassador code by Priyanshu from IIT Patna). It gives ₹200–₹500 off on PW OnlyIAS Sankalp, Prahar, Pinnacle, and all other UPSC batches on pw.live.",
+            q: "What is the currently verified PW UPSC coupon code?",
+            a: `The code is verified active: ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). It gives ₹200–₹500 off on PW OnlyIAS Sankalp, Prahar, Pinnacle, and all other UPSC batches on pw.live.`,
           },
           {
             q: "Should I join Sankalp or Prahar for UPSC?",
@@ -180,13 +176,13 @@ For Mains-focused aspirants (Prahar batch): enrollment timing should align with 
           },
           {
             q: "Why did my PW UPSC code show zero discount?",
-            a: "During active sale campaigns on PW OnlyIAS batches, the system sometimes applies the sale price first and blocks additional coupon codes temporarily. This resolves when the sale ends. You can also try applying the verified code (8809ZAHZ) as an alternative, or message Priyanshu for assistance.",
+            a: "During active sale campaigns on PW OnlyIAS batches, the system sometimes applies the sale price first and blocks additional coupon codes temporarily. This resolves when the sale ends. You can also message Priyanshu for assistance.",
           },
         ]}
         relatedLinks={[
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "GATE Wallah batch discounts" },
           { href: "/pw-ssc-coupon-code", label: "PW SSC Coupon Code", desc: "SSC Wallah CGL, CHSL discounts" },
-          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code RBC200", desc: "₹200 off on printed UPSC books, DPP modules & study kits at store.pw.live" },
+          { href: "/pw-store-coupon-code", label: "PW Store Coupon Code", desc: "₹200 off on printed UPSC books, DPP modules & study kits at store.pw.live" },
           { href: "/pw-coupon-code", label: "PW Coupon Code", desc: "About Priyanshu's verified ambassador codes" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
           { href: "/blog/pw-store-coupon-code-2026", label: "PW Store Guide 2026", desc: "Complete guide to saving on books, kits & stationery" },

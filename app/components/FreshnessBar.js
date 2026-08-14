@@ -64,7 +64,7 @@ export default function FreshnessBar({
           </summary>
           <div style={{ marginTop: "12px", background: "var(--bg-light)", padding: "16px", borderRadius: "8px", border: "1px solid var(--border)" }}>
             <p style={{ marginBottom: "12px", fontSize: "13px" }}>
-              Every coupon code on this page undergoes manual testing before publication to ensure 100% accuracy and functionality.
+              Every coupon code on this page undergoes manual testing before publication to confirm it is accurate and working.
               Our <strong>Revision History</strong> logs these updates every {verificationFrequency.toLowerCase()}.
             </p>
             <ul style={{ listStyleType: "none", padding: 0, margin: 0, display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "10px", fontSize: "13px" }}>

@@ -90,7 +90,7 @@ export default function EditorialPolicyPage() {
                   {
                     step: "Step 3",
                     title: "Category Confirmation",
-                    desc: "We confirm which batch categories the code applies to. Since 8809ZAHZ is a universal code, we test it across multiple categories (JEE, NEET, GATE, UPSC, SSC) to confirm universal applicability.",
+                    desc: "We confirm which batch categories the code applies to. Since the ambassador code is universal, we test it across multiple categories (JEE, NEET, GATE, UPSC, SSC) to confirm universal applicability.",
                   },
                   {
                     step: "Step 4",
@@ -183,7 +183,7 @@ export default function EditorialPolicyPage() {
                 <li>All coupon codes published are tested and confirmed working at the time of publication.</li>
                 <li>Discount amounts are stated accurately based on Physics Wallah&apos;s current pricing structure.</li>
                 <li>Student reviews shown on the site are genuine reviews from students who have used the coupon codes.</li>
-                <li>Statistics such as &quot;50,000+ students helped&quot; and &quot;₹2.5 Cr+ total savings&quot; reflect Priyanshu&apos;s actual ambassador program performance as recognized by Physics Wallah.</li>
+                <li>We avoid quoting specific student-count or total-savings figures on this site unless they can be backed by a verifiable source, since Physics Wallah does not publish a public ledger of ambassador performance statistics.</li>
                 <li>We do not fabricate data, fake reviews, or invent testimonials.</li>
                 <li>Content is written in plain English to be genuinely helpful to students, not merely for search engine ranking.</li>
               </ul>

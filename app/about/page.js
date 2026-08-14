@@ -7,7 +7,7 @@ const { ambassador } = data;
 export const metadata = {
   title: "About Priyanshu Shekhar – an Official PW Campus Ambassador | IIT Patna",
   description:
-    "Meet Priyanshu Shekhar, an Official PW Campus Ambassador and proud student of IIT Patna. Helping 50,000+ students save on PW courses with verified coupon codes. Read his story, achievements, and mission.",
+    "Meet Priyanshu Shekhar, an Official PW Campus Ambassador and proud student of IIT Patna. He shares verified PW coupon codes to help students save on courses. Read his story, achievements, and mission.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: {
     canonical: "https://www.coupondaily.in/about",
@@ -16,7 +16,7 @@ export const metadata = {
     type: "profile",
     title: "About Priyanshu Shekhar – an Official PW Campus Ambassador | IIT Patna",
     description:
-      "Meet Priyanshu Shekhar, an Official PW Campus Ambassador & IIT Patna student. Helped 50,000+ students save ₹2.5 Cr+ on PW courses. Read his story and mission.",
+      "Meet Priyanshu Shekhar, an Official PW Campus Ambassador & IIT Patna student. He shares verified PW coupon codes to help students save on courses.",
     url: "https://www.coupondaily.in/about",
     images: [
       {
@@ -37,7 +37,7 @@ const jsonLd = {
       "@id": "https://www.coupondaily.in/about#profilepage",
       url: "https://www.coupondaily.in/about",
       name: "About Priyanshu Shekhar – an Official PW Campus Ambassador, IIT Patna",
-      description: "Official profile of Priyanshu Shekhar, an Official PW Campus Ambassador from IIT Patna. Helping 50,000+ students save on Physics Wallah courses.",
+      description: "Official profile of Priyanshu Shekhar, an Official PW Campus Ambassador from IIT Patna, sharing verified coupon codes to help students save on Physics Wallah courses.",
       mainEntity: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
@@ -219,8 +219,8 @@ export default function AboutPage() {
               {[
                 "Official PW Campus Ambassador Program Member",
                 "Student of IIT Patna",
-                "Helped 5000+ students across India",
-                "100% verified PW coupon codes",
+                "Officially appointed PW Campus Ambassador",
+                "Regularly verified PW coupon codes",
                 "Covering JEE, NEET, GATE, UPSC, SSC & more batches",
               ].map((text, i, arr) => (
                 <div

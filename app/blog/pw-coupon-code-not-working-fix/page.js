@@ -1,11 +1,11 @@
 import Link from "next/link";
 import CopyCouponButton from "../../components/CopyCouponButton";
-import data from "../../../public/data/coupons.json";
+import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
   title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (August 2026)",
   description:
-    "PW coupon code not working? Here are 7 real reasons why your Physics Wallah coupon code might fail — and how to fix each one. Includes verified working code 8809ZAHZ by Priyanshu. Updated August 2026.",
+    "PW coupon code not working? Here are 7 real reasons why your Physics Wallah coupon code might fail — and how to fix each one. Includes the current verified working code by Priyanshu.",
   openGraph: {
     title: "PW Coupon Code Not Working? 7 Fixes That Actually Work (July 2026)",
     description:
@@ -66,7 +66,8 @@ const articleJsonLd = {
   ],
 };
 
-export default function PWCouponCodeNotWorkingPage() {
+export default async function PWCouponCodeNotWorkingPage() {
+  const data = await getSiteData();
   return (
     <>
       <script
