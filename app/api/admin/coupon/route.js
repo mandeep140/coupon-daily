@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { revalidatePath } from "next/cache";
 import { requireAdmin } from "../../../../lib/requireAdmin";
 import { getCouponSettings, updateCouponCode, getCouponHistory } from "../../../../lib/couponSettings";
 
@@ -50,6 +51,13 @@ export async function POST(request) {
       code: code.trim().toUpperCase(),
       updatedBy: session.u || "admin",
     });
+
+    // Purge Vercel's Full Route Cache for all pages that display the coupon code.
+    // revalidatePath('/', 'layout') marks the entire app layout stale — every page
+    // under it will be regenerated on the next incoming request instead of serving
+    // the pre-built HTML with the old code baked in.
+    revalidatePath("/", "layout");
+
     return NextResponse.json({ ok: true, settings: updated });
   } catch (err) {
     console.error("Failed to update coupon code:", err.message);
