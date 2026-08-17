@@ -39,10 +39,10 @@ const BLOG_POSTS = [
   {
     slug: "pw-independence-day-sale-august-2026",
     href: "/blog/pw-independence-day-sale-august-2026",
-    tag: "Sale Alert",
-    title: "PW Independence Day Sale August 2026 – Discount Guide for All PW Batches",
-    excerpt: "Complete guide to PW Independence Day Sale 2026 — what discounts to expect, which batches are covered, and how to stack the ambassador coupon code for maximum savings on JEE, NEET, UPSC, GATE, and SSC.",
-    date: "August 1, 2026",
+    tag: "Sale Recap",
+    title: "PW Independence Day Sale August 2026 – Recap & What's Next (Diwali Sale)",
+    excerpt: "PW Independence Day Sale ran August 13–15, 2026. Read the recap: which batches were discounted, how stacking with the ambassador coupon code worked, and what to expect from the Diwali Sale 2026.",
+    date: "August 17, 2026",
     readTime: "5 min read",
   },
   {
@@ -123,7 +123,7 @@ const BLOG_POSTS = [
     tag: "Store Guide",
     title: "PW Store Coupon Code 2026 – Save on Books, Study Kits & Stationery",
     excerpt: "Complete guide to saving at the PW Store — the current active store code, which products it works on, step-by-step checkout instructions, and the best sale windows to order physical books and kits.",
-    date: "August 8, 2026",
+    date: "August 17, 2026",
     readTime: "7 min read",
   },
 ];
@@ -144,7 +144,7 @@ function getFaqData(code, lastVerified) {
   },
   {
     q: "Does the PW coupon code stack with active sale discounts?",
-    a: "Yes. The ambassador code stacks on top of sale discounts. During events like the Independence Day Sale (expected ~August 15, 2026), Guru Purnima Sale, or Vishwas Diwas, the ambassador code gives additional savings on top of the sale price. During the Guru Purnima Sale (ended August 3), UPSC students saved ₹1,000 total by stacking.",
+    a: "Yes. The ambassador code stacks on top of sale discounts. During events like the Guru Purnima Sale (ended August 3, 2026) and the Independence Day Sale (August 13–15, 2026), the ambassador code gave additional savings on top of the already-discounted price. During the Guru Purnima Sale, UPSC students saved ₹1,000 total by stacking. The next major sale window is Diwali 2026 (October–November).",
   },
   {
     q: "Does the code work for both JEE and NEET?",
@@ -391,62 +391,61 @@ export default async function HomeContent() {
         </div>
       </section>
 
-      {/* Independence Day Sale Section */}
+      {/* Diwali Sale 2026 — Next Major Sale */}
       <section className="section section-border" aria-labelledby="sale-alert-heading">
         <div className="container">
           <div className="sale-alert-section">
-            <div className="sale-alert-badge">INDEPENDENCE DAY SALE — AUGUST 2026</div>
+            <div className="sale-alert-badge">NEXT MAJOR SALE — DIWALI 2026</div>
             <h2 id="sale-alert-heading" className="sale-alert-title">
-              PW Independence Day Sale August 2026 — Discounts Across All Exam Categories
+              PW Diwali Sale 2026 — Up to ₹1,000 Off on All Exam Batches (Expected Oct–Nov)
             </h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 18, lineHeight: 1.6 }}>
-              Physics Wallah is gearing up for its Independence Day Sale this August. Early announcements for GATE and ESE aspirants begin on <strong>August 9, 2026</strong>, with wider discounts across JEE, NEET, UPSC, and SSC expected to follow through mid-August. You can stack these sale prices with the ambassador code <strong>{data.codes.universal}</strong> at checkout on pw.live for additional guaranteed savings.
+              The PW Independence Day Sale (August 13–15, 2026) has concluded. The next major discount event on Physics Wallah is the <strong>Diwali Sale</strong>, expected in October–November 2026. Based on past years, this is one of the deepest discount windows of the year — covering every exam category with ₹300 to ₹1,000 off on long-term batches. Until then, the PW coupon code <strong>{data.codes.universal}</strong> gives you ₹150–₹500 off immediately at checkout — no sale required.
             </p>
 
-            {/* JEE / NEET Category */}
+            {/* What to expect */}
             <div className="sale-category">
               <div className="sale-category-header">
                 <span className="sale-category-icon">JEE</span>
                 <div>
-                  <span className="sale-category-title">JEE and NEET 2027 Batches</span>
-                  <span className="sale-category-discount">Discount Expected</span>
+                  <span className="sale-category-title">JEE, NEET, GATE and UPSC Batches</span>
+                  <span className="sale-category-discount">₹500–₹1,000 OFF expected during Diwali</span>
                 </div>
               </div>
               <ul className="batch-tags-grid" role="list">
                 <li className="batch-tag">Arjuna JEE 2027</li>
-                <li className="batch-tag">Lakshya JEE 3.0 2027 (New)</li>
-                <li className="batch-tag">Prayas JEE 2027 (Droppers)</li>
+                <li className="batch-tag">Lakshya JEE 3.0 2027</li>
                 <li className="batch-tag">Arjuna NEET 3.0 2027</li>
-                <li className="batch-tag">Lakshya NEET 2027</li>
-                <li className="batch-tag">Yakeen NEET 3.0 2027 (New)</li>
+                <li className="batch-tag">Yakeen NEET 3.0 2027</li>
+                <li className="batch-tag">Parakram 2.0 GATE 2027</li>
+                <li className="batch-tag">OnlyIAS UPSC Batches</li>
               </ul>
             </div>
 
-            {/* UPSC / GATE Category */}
             <div className="sale-category">
               <div className="sale-category-header">
-                <span className="sale-category-icon">UPSC</span>
+                <span className="sale-category-icon">SSC</span>
                 <div>
-                  <span className="sale-category-title">UPSC, GATE, SSC and Banking</span>
-                  <span className="sale-category-discount">Discount Expected</span>
+                  <span className="sale-category-title">SSC, Banking, Foundation and PW Skills</span>
+                  <span className="sale-category-discount">₹150–₹500 OFF expected during Diwali</span>
                 </div>
               </div>
               <ul className="batch-tags-grid" role="list">
-                <li className="batch-tag">OnlyIAS SRIJAN Mains 2026</li>
-                <li className="batch-tag">Uday Foundation Batch</li>
-                <li className="batch-tag">Parakram 2.0 GATE 2027 (Aug 9 Promo)</li>
-                <li className="batch-tag">Shreshth 2.0 GATE 2028</li>
-                <li className="batch-tag">SSC CGL Surya Batch</li>
+                <li className="batch-tag">SSC CGL Super Batch</li>
                 <li className="batch-tag">Banking Mahapack</li>
+                <li className="batch-tag">Foundation Class 6–10</li>
+                <li className="batch-tag">PW Skills Coding</li>
+                <li className="batch-tag">CA Wallah Foundation</li>
+                <li className="batch-tag">MBA Wallah CAT 2026</li>
               </ul>
             </div>
 
             <div className="sale-alert-tip" style={{ marginTop: 16 }}>
-              Pro Tip: The ambassador coupon code <strong>{data.codes.universal}</strong> stacks on top of Independence Day Sale prices. When a batch is already discounted during the sale, you still get an additional ambassador discount on top by entering the code at checkout.
+              Don&apos;t wait for the sale to start saving. The PW coupon code <strong>{data.codes.universal}</strong> gives you ₹500 off on courses priced above ₹4,999 right now — and it stacks on top of sale prices when Diwali arrives. Apply it at checkout on pw.live or the PW app.
             </div>
             <div style={{ textAlign: "center", marginTop: 16 }}>
               <Link href="/blog/pw-independence-day-sale-august-2026" style={{ fontSize: 14, fontWeight: 700, color: "var(--pw-yellow-hover)", textDecoration: "none" }}>
-                Read the Complete PW Independence Day Sale Guide →
+                Read the PW Independence Day Sale Recap →
               </Link>
             </div>
           </div>
@@ -529,9 +528,9 @@ export default async function HomeContent() {
             </div>
             <div className="tip-card">
               <div className="tip-card-number">Tip 2</div>
-              <div className="tip-card-title">Time Your Enrollment Around Seasonal Sales</div>
+              <div className="tip-card-title">Stack Sale Discounts with a Coupon Code</div>
               <div className="tip-card-desc">
-                PW runs major discount events several times a year — the Guru Purnima Sale in late July, Vishwas Diwas around Republic Day, the Anniversary Sale in May, and special pricing during batch launches. Right now, the Independence Day Sale window is approaching on August 15 — one of PW's biggest sales of the year. The PW Store Guru Purnima Sale also ran extended until August 3 with 15% off on books. Enrolling during a sale and applying the current ambassador code at checkout stacks both discounts for the lowest possible price.
+                PW runs major discount events several times a year — the Guru Purnima Sale (July), Vishwas Diwas (Republic Day), the Anniversary Sale (May–June), and the Diwali Sale (Oct–Nov). During any of these events, the PW coupon code <strong>{data.codes.universal}</strong> stacks on top of the already-discounted sale price, giving you the lowest possible cost at checkout. The Independence Day Sale (August 13–15, 2026) has concluded — the next anticipated window is the Diwali Sale. Until then, use the code for guaranteed ₹150–₹500 off on any batch right now.
               </div>
             </div>
             <div className="tip-card">

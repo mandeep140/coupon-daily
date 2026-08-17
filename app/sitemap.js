@@ -5,7 +5,7 @@ export default function sitemap() {
     // Tier 1: Highest priority
     {
       url: baseUrl,
-      lastModified: "2026-08-13",
+      lastModified: "2026-08-17",
       changeFrequency: "daily",
       priority: 1.0,
       images: [
@@ -15,14 +15,14 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/pw-coupon-code`,
-      lastModified: "2026-08-13",
+      lastModified: "2026-08-17",
       changeFrequency: "daily",
       priority: 0.95,
       images: [`${baseUrl}/og-image.png`],
     },
     {
       url: `${baseUrl}/coupons`,
-      lastModified: "2026-08-13",
+      lastModified: "2026-08-17",
       changeFrequency: "daily",
       priority: 0.90,
     },

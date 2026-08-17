@@ -180,7 +180,7 @@ export default async function BestTimeToBuyPWCoursesPage() {
 
             <h3>GATE and UPSC Batches</h3>
             <p>
-              GATE and UPSC batches tend to get their deepest discounts during the Guru Purnima Sale (July) and the Anniversary Sale (May-June). Right now, the Guru Purnima Sale is live with Rs. 500 off on UPSC and Rs. 400 off on GATE batches — this is one of the better discount windows of the year for these categories.
+              GATE and UPSC batches tend to get their deepest discounts during the Guru Purnima Sale (July) and the Anniversary Sale (May-June). The Guru Purnima Sale concluded August 3, 2026, and the Independence Day Sale (August 13–15, 2026) has also now concluded. The next major anticipated sale for GATE and UPSC is the Diwali Sale in October–November 2026.
             </p>
 
             <h3>SSC, Banking, and Government Exam Batches</h3>
@@ -206,7 +206,7 @@ export default async function BestTimeToBuyPWCoursesPage() {
               <strong>Buy now if:</strong> Classes for your target batch have already started, the batch content is being uploaded and you are falling behind, or your exam is approaching and every week of preparation matters. The cost difference between buying now with a coupon code versus waiting for a sale is typically Rs. 200 to Rs. 500 — a small amount compared to the value of weeks of missed lectures.
             </p>
             <p>
-              <strong>Wait if:</strong> You know a sale event is happening within the next 7-10 days (such as the Guru Purnima Sale on July 29, 2026 that is currently live), you are considering a high-value batch where the sale discount would be Rs. 1,000 or more, or the batch has not started classes yet so you would not miss any content by waiting.
+              <strong>Wait if:</strong> You know a sale event is happening within the next 7-10 days and you are considering a high-value batch where the sale discount would be Rs. 1,000 or more, or the batch has not started classes yet. The next major anticipated sale is the Diwali Sale (October–November 2026).
             </p>
             <p>
               <strong>My honest recommendation:</strong> Do not wait more than two weeks for a sale. Missing two weeks of live classes and DPPs to save Rs. 300 is almost never worth it. Use the ambassador code {data.codes.universal} now, and if a sale happens later — you would have paid only Rs. 150 to Rs. 500 more than the sale price anyway. Your preparation time is worth more than that difference.
@@ -222,15 +222,15 @@ export default async function BestTimeToBuyPWCoursesPage() {
               <li><strong>Use the Refer and Earn feature.</strong> Share your referral link with friends. When they enroll, you earn cashback that can be applied to your next purchase.</li>
             </ol>
 
-            <h2>Currently Live Offers (August 2026)</h2>
+            <h2>Currently Active Offers (August 2026)</h2>
             <p>
-              As of August 1, 2026, the following offers are active or upcoming on Physics Wallah:
+              As of August 17, 2026, here is the current offer status on Physics Wallah:
             </p>
             <ul>
-              <li><strong>Independence Day Sale (Upcoming — August 15):</strong> PW's Independence Day Sale is one of the biggest discount events of the year. Based on past years, expect discounts on JEE, NEET, UPSC, GATE, and SSC batches of Rs. 200 to Rs. 600 depending on category. Watch the PW app home screen from August 13 onwards for the sale to go live.</li>
+              <li><strong>Independence Day Sale (Concluded — August 13–15):</strong> PW’s Independence Day Sale ran from August 13 to 15, 2026 and has now ended. If you missed it, the ambassador code is still active year-round for immediate savings.</li>
               <li><strong>Guru Purnima Sale (Concluded):</strong> The sale offered Rs. 500 off on UPSC batches and Rs. 400 off on GATE batches. The PW Store Guru Purnima Sale (code GURU15 for 15% off on books) also ran until August 3 and has now concluded.</li>
-              <li><strong>New Batch Launch Discounts:</strong> IIT JAM Saakaar 4.0 (classes started August 10) and MBA Fastrack 2026 both carry launch discounts of Rs. 250. Yakeen NEET 3.0 2027 is also live and enrolling.</li>
-              <li><strong>Ambassador Code {data.codes.universal}:</strong> Active year-round on all batches, all categories, all plans. Apply at checkout for Rs. 150 to Rs. 500 additional savings on top of any sale price.</li>
+              <li><strong>Next Anticipated Sale — Diwali 2026:</strong> Expected October–November 2026. Based on past years, this covers all exam categories with Rs. 300–Rs. 1,000 off on long-term batches.</li>
+              <li><strong>Ambassador Code {data.codes.universal}:</strong> Active year-round on all batches, all categories, all plans. Apply at checkout for Rs. 150 to Rs. 500 savings immediately — no sale required.</li>
             </ul>
 
             <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>

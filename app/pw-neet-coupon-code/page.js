@@ -142,7 +142,7 @@ export default async function PWNeetCouponCodePage() {
 
 The verified ambassador code is active on the full range of NEET batches: Arjuna NEET 3.0 for Class 11 students, Lakshya NEET for Class 12, and Yakeen NEET 3.0 for students taking a drop year. The NEET Real Test Series and chapter-wise test packages also qualify.
 
-Since most full NEET batches are priced above ₹4,999, applying the code at checkout saves you ₹500 immediately. Combined with an active sale window like the upcoming Independence Day Sale (expected around August 15), total savings can go higher.`}
+Since most full NEET batches are priced above ₹4,999, applying the code at checkout saves you ₹500 immediately. The Independence Day Sale (August 13–15, 2026) has now concluded. The next major discount window is the Diwali Sale in October–November 2026.`}
         eligibilityNote="This code applies to paid NEET batches on pw.live and the PW app. It does not apply to free content, PW Khazana lectures, or individual chapters priced below ₹100. NEET aspirants using wallet credits should apply the code first, then add wallet balance — applying in the reverse order can cause the code field to disappear."
         editorialInsights={NEET_EDITORIAL_INSIGHTS}
         comparisonTitle="PW NEET Batch Comparison — Who Should Enroll & Expected Savings"
@@ -150,9 +150,9 @@ Since most full NEET batches are priced above ₹4,999, applying the code at che
         comparisonTable={NEET_COMPARISON_TABLE}
         bestTimeNote={`NEET batch enrollments peak in two windows: August (when new academic-year batches open) and October–November (Diwali sale period). The Yakeen NEET 3.0 2027 batch for droppers launched in late July 2026 — this is still in the early enrollment window, making August 2026 one of the better times to join at the lowest combined price.
 
-The Guru Purnima Sale in July 2026 offered ₹500 off on UPSC and GATE batches, but NEET batch discounts were modest. The Independence Day Sale window (around August 15) historically includes NEET batches and stacks with ambassador codes.
+The Guru Purnima Sale in July 2026 offered ₹500 off on UPSC and GATE batches, but NEET batch discounts were modest. The Independence Day Sale (August 13–15, 2026) has now concluded. The next anticipated major window for additional savings is the Diwali Sale in October–November 2026.
 
-For students on a strict budget: the best approach is to use the ambassador code today (guaranteed ₹500 off on batches above ₹4,999), and if a sale happens before August 15, PW allows switching or upgrading plans in some cases. Check with Priyanshu on WhatsApp about the current upgrade policy before committing to a lower plan just to wait for a sale.`}
+For students on a strict budget: the best approach is to use the ambassador code today (guaranteed ₹500 off on batches above ₹4,999). Do not delay preparation to wait for the next sale — the difference is typically Rs. 200–Rs. 500, which is never worth missing weeks of live content.`}
         batches={[
           { name: "Lakshya NEET 2026", category: "Class 12 | NEET UG" },
           { name: "Arjuna NEET 2026", category: "Class 11 | NEET UG" },

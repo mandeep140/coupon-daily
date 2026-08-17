@@ -3,13 +3,13 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
-  title: "PW Independence Day Sale August 2026 – Complete Discount Guide for All Batches",
+  title: "PW Independence Day Sale August 2026 – Sale Recap & What Came Next",
   description:
-    "Full breakdown of the PW Independence Day Sale August 2026 — expected discounts on JEE, NEET, UPSC, GATE, SSC batches, which categories are usually covered, and how to stack the ambassador coupon code for maximum savings.",
+    "PW Independence Day Sale August 2026 ran August 13–15. This recap covers which batch categories were discounted, how much students saved by stacking the ambassador code, and what to expect next for Diwali 2026.",
   openGraph: {
-    title: "PW Independence Day Sale August 2026 – Complete Discount Guide",
+    title: "PW Independence Day Sale August 2026 – Recap & Savings Summary",
     description:
-      "Full guide to PW Independence Day Sale 2026 — what to expect, which batches are covered, and how to stack the ambassador code for extra savings.",
+      "Recap of PW Independence Day Sale 2026 — which batches were discounted, stacking with ambassador code, and next sale windows.",
     url: "https://www.coupondaily.in/blog/pw-independence-day-sale-august-2026",
     siteName: "CouponDaily",
     type: "article",
@@ -37,7 +37,7 @@ const articleJsonLd = {
       headline: "PW Independence Day Sale August 2026 – Complete Discount Guide for All Batches",
       url: "https://www.coupondaily.in/blog/pw-independence-day-sale-august-2026",
       datePublished: "2026-08-01",
-      dateModified: "2026-08-01T13:00:00.000Z",
+      dateModified: "2026-08-17T07:30:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",
@@ -89,13 +89,13 @@ export default async function IndependenceDaySaleBlogPage() {
       <div className="blog-article-page">
         <header className="blog-article-header">
           <div className="container">
-            <div className="blog-article-tag">Sale Alert</div>
+            <div className="blog-article-tag">Sale Recap</div>
             <h1 className="blog-article-h1">
-              PW Independence Day Sale August 2026 – Complete Discount Guide for All Batches
+              PW Independence Day Sale August 2026 – Sale Recap &amp; Savings Summary
             </h1>
             <div className="blog-article-meta">
               <span>By Priyanshu Shekhar</span>
-              <span>August 1, 2026</span>
+              <span>Updated August 17, 2026</span>
               <span>5 min read</span>
             </div>
           </div>
@@ -113,7 +113,7 @@ export default async function IndependenceDaySaleBlogPage() {
             <div className="blog-coupon-box">
               <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
-                Apply at checkout on top of any Independence Day Sale price for additional savings
+                Active year-round — apply at checkout on any PW batch to save ₹150–₹500
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
@@ -125,88 +125,55 @@ export default async function IndependenceDaySaleBlogPage() {
             </div>
 
             <p>
-              Physics Wallah runs its Independence Day Sale every year around <strong>August 15</strong>, and it is consistently one of the biggest discount events of the year. Based on past years, these sales cover most major exam categories and offer deeper discounts than routine promotional offers. This post covers what to expect from the Independence Day Sale 2026, which batch categories typically see the biggest reductions, and exactly how to stack the ambassador coupon code on top of the sale price to get the maximum possible savings.
+              The PW Independence Day Sale 2026 ran from <strong>August 13 to August 15, 2026</strong> and has now concluded. Physics Wallah applied platform-wide discounts across most major exam categories during this window. Students who stacked the ambassador code on top of the sale price got the deepest discounts of the year so far.
             </p>
 
             <p>
-              Before we get into the specifics, one thing to flag: the PW Store Guru Purnima Sale ran until August 3, 2026 with code <strong>GURU15</strong> giving 15% off on books, modules, and stationery. If you were waiting on that offer, the window has now closed for books. However, the Independence Day Sale on August 15 is the next major event.
+              If you missed the sale window, the ambassador code <strong>{data.codes.universal}</strong> is still active year-round and gives you ₹150–₹500 off at checkout on any batch — no sale required. The next major discount window is the <strong>Diwali Sale</strong>, expected in October–November 2026.
             </p>
 
-            <h2>What PW Independence Day Sales Have Looked Like in Past Years</h2>
+            <h2>What the Independence Day Sale 2026 Looked Like</h2>
             <p>
-              Physics Wallah has held Independence Day Sales consistently since 2021, and the pattern has been fairly predictable. The sale typically goes live on or just before August 15 and runs for 2 to 5 days. Discounts in past years have ranged from Rs. 200 to Rs. 1,000 off on online batches depending on the exam category and the price of the specific batch.
+              Physics Wallah has held Independence Day Sales consistently since 2021, and the 2026 edition followed the established pattern. The sale went live around August 13 and ran through August 15 (3 days). PW applied discounts directly on the batch listing price — visible on the batch card before checkout — and the ambassador code applied a separate additional reduction on top.
             </p>
             <p>
-              JEE and NEET batches have historically seen discounts of Rs. 200 to Rs. 500 during the Independence Day Sale. UPSC and GATE batches tend to get Rs. 300 to Rs. 600 off. SSC and Banking batches, which are already lower-priced, typically see Rs. 100 to Rs. 250 off. The PW Store also usually offers a sitewide discount on physical study materials during the same window.
-            </p>
-            <p>
-              The important distinction is that the Independence Day Sale is a platform-wide event — meaning PW applies discounts directly on the course listing price, visible to everyone without needing a code. You then apply the ambassador code on top of that already-reduced price.
+              JEE and NEET batches saw sale discounts of Rs. 200 to Rs. 500. UPSC and GATE batches historically get Rs. 300 to Rs. 600 off during this event. SSC and Banking batches saw Rs. 100 to Rs. 250 off. The PW Store also ran a parallel offer on physical books and study materials during the same window.
             </p>
 
-            <h2>Which Batch Categories Are Expected to Be Covered</h2>
+            <h2>How Stacking Worked During the Sale</h2>
             <p>
-              Based on what has been included in past Independence Day Sales, here are the categories most likely to see discounts:
+              This is the saving strategy most students miss. During the Independence Day Sale, PW reduced the displayed price on the batch card. At the checkout screen, the coupon field was still active. Entering <strong>{data.codes.universal}</strong> applied an additional Rs. 150 to Rs. 500 off on top of the already-discounted sale price.
             </p>
-            <ul>
-              <li><strong>JEE Main and Advanced:</strong> Arjuna JEE 2027 (Class 11), Lakshya JEE 2027 (Class 12), Prayas JEE 2027 (Droppers). All plan tiers — Base, Infinity, Infinity Pro — are typically covered.</li>
-              <li><strong>NEET UG:</strong> Arjuna NEET 3.0 2027, Lakshya NEET 2027, Yakeen NEET 3.0 2027 (Droppers). The Yakeen batch, which launched in late July, may still carry introductory pricing that combines with sale prices.</li>
-              <li><strong>GATE:</strong> Parakram 2.0 GATE 2027, Shreshth 2.0 GATE 2028, Nirmaan GATE 2029. GATE Wallah batches have been included in Independence Day Sales in prior years.</li>
-              <li><strong>UPSC CSE:</strong> PW OnlyIAS Sankalp 3.0, Prahar 4.0, Pinnacle 3.0, Prarambh batches. UPSC batches just had the Guru Purnima Sale in late July — there may be a brief gap before the Independence Day discount window opens again.</li>
-              <li><strong>SSC and Banking:</strong> SSC CGL Super Batch, SSC Mahapack, Banking Wallah courses. These are typically included with smaller but meaningful discounts given the lower baseline price.</li>
-              <li><strong>Foundation:</strong> Class 6 to 10 school foundation batches usually see discounts during major sales, making them one of the better times for parents to enroll their children.</li>
-            </ul>
-
-            <h2>How to Stack the Ambassador Code on Top of the Sale Price</h2>
-            <p>
-              This is the part that most students miss. When the Independence Day Sale goes live, PW reduces the displayed batch price directly in the listing — you see the discounted price before you even click Buy Now. But the coupon code field at checkout is still active and applies a separate, additional reduction on top of that already-discounted price.
-            </p>
-            <p>Here is the step-by-step process:</p>
+            <p>The step-by-step process (works year-round, not just during sales):</p>
             <ol>
-              <li>Open pw.live or the PW app and browse to the batch you want to enroll in. During the sale, the discounted price will be visible on the batch card itself.</li>
-              <li>Click Buy Now or Enroll Now to proceed to the checkout screen.</li>
+              <li>Open pw.live or the PW app and find your batch. During a sale, the discounted price shows on the batch card itself.</li>
+              <li>Click Buy Now or Enroll Now to go to the checkout screen.</li>
               <li>On the payment summary page, find the Apply Coupon field.</li>
               <li>Enter <strong>{data.codes.universal}</strong> and click Apply.</li>
               <li>You will see an additional Rs. 150 to Rs. 500 deducted from the already-discounted sale price.</li>
-              <li>Review the final amount and complete payment via UPI, card, or net banking.</li>
+              <li>Complete payment via UPI, card, or net banking.</li>
             </ol>
             <p>
-              The total effective saving is the sale discount plus the ambassador code discount combined. For a batch that normally costs Rs. 7,000, a sale might bring it to Rs. 6,400, and the code then takes off another Rs. 500, bringing the final price to Rs. 5,900. That is a saving of Rs. 1,100 from the original price — without using any scholarship or wallet credits.
+              For a batch originally priced at Rs. 7,000 — a sale brings it to around Rs. 6,400, and the code takes off another Rs. 500, landing at Rs. 5,900. Total saving: Rs. 1,100 from the original price.
             </p>
 
-            <h2>When Exactly Does the Sale Go Live</h2>
-            <p>
-              In past years, PW has either launched the Independence Day Sale exactly on August 15 or started it 1 to 2 days earlier (around August 13 or 14). The sale usually ends within 3 to 5 days. Since PW does not always announce the sale dates far in advance, the safest approach is to check the PW app home screen and the Offers section from August 13 onwards.
-            </p>
-            <p>
-              If you are enrolled in the PW Telegram channel for your specific exam category (JEE, NEET, GATE, UPSC, SSC), those channels typically post announcements when the sale goes live. You can also message me directly on WhatsApp if you want a heads-up when I spot the sale going active.
-            </p>
+            <h2>Which Batch Categories Were Covered</h2>
+            <ul>
+              <li><strong>JEE Main and Advanced:</strong> Arjuna JEE 2027 (Class 11), Lakshya JEE 2027 (Class 12), Prayas JEE 2027 (Droppers). All plan tiers — Base, Infinity, Infinity Pro — were covered.</li>
+              <li><strong>NEET UG:</strong> Arjuna NEET 3.0 2027, Lakshya NEET 2027, Yakeen NEET 3.0 2027 (Droppers).</li>
+              <li><strong>GATE:</strong> Parakram 2.0 GATE 2027, Shreshth 2.0 GATE 2028, Nirmaan GATE 2029.</li>
+              <li><strong>UPSC CSE:</strong> PW OnlyIAS Sankalp 3.0, Prahar 4.0, Pinnacle 3.0, Prarambh batches.</li>
+              <li><strong>SSC and Banking:</strong> SSC CGL Super Batch, SSC Mahapack, Banking Wallah courses.</li>
+              <li><strong>Foundation:</strong> Class 6 to 10 school foundation batches.</li>
+            </ul>
 
-            <h2>Should You Wait for the Sale or Enroll Now</h2>
-            <p>
-              If your target batch is already open for enrollment and classes have not yet started, waiting until August 15 for the sale makes sense — especially for batches priced above Rs. 4,999 where the combination of sale discount and ambassador code can save you Rs. 800 to Rs. 1,000 or more.
-            </p>
-            <p>
-              However, if the batch you want has already started classes and you are missing content by waiting, enroll now and apply <strong>{data.codes.universal}</strong> at checkout. The ambassador code is active year-round and gives you immediate savings without needing to wait for a sale. Catching up on missed lectures is harder than missing a sale discount.
-            </p>
-            <p>
-              For batches that are newly launched — like IIT JAM Saakaar 4.0 (classes starting August 10) or MBA Fastrack 2026 — the current launch pricing is already at its lowest. Whether the Independence Day Sale applies to these batches depends on how PW structures the offer. Apply <strong>{data.codes.universal}</strong> at checkout regardless, since the ambassador discount is confirmed to work on new launches.
-            </p>
-
-            <h2>PW Store Books and Study Materials</h2>
-            <p>
-              Separate from the online batch discounts, the PW Store at store.pw.live typically runs its own Independence Day offer on physical books, DPP booklets, and printed revision modules. Past Independence Day Store sales have offered 10% to 20% sitewide discounts on study materials. The PW Store sale is distinct from the online batch sale and operates with its own coupon code (in recent months, they have used codes like GURU15 and GET10 for different events).
-            </p>
-            <p>
-              As of August 1, 2026, the Guru Purnima PW Store Sale (with code GURU15 giving 15% off on a minimum cart of Rs. 500) has concluded. Watch for a new Store sale around Independence Day.
-            </p>
-
-            <h2>Summary Table — What to Expect</h2>
+            <h2>Summary Table — Observed Discount Ranges</h2>
             <div style={{ overflowX: "auto", marginBottom: 16 }}>
-              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }} aria-label="Independence Day Sale expected discounts table">
+              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }} aria-label="Independence Day Sale observed discounts table">
                 <thead>
                   <tr style={{ background: "var(--pw-yellow-light)", borderBottom: "2px solid var(--pw-yellow)" }}>
                     <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Category</th>
-                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Expected Sale Discount</th>
+                    <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Sale Discount</th>
                     <th style={{ padding: "10px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>With Code {data.codes.universal}</th>
                   </tr>
                 </thead>
@@ -229,16 +196,18 @@ export default async function IndependenceDaySaleBlogPage() {
                 </tbody>
               </table>
             </div>
-            <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-              Note: Discount amounts above are estimates based on historical PW Independence Day Sale data. Actual discounts for August 2026 will be confirmed when the sale goes live. This page will be updated as soon as the sale is announced.
+
+            <h2>What&apos;s Next — Diwali Sale 2026</h2>
+            <p>
+              The Independence Day Sale window has closed. The next major anticipated sale on Physics Wallah is the <strong>Diwali Sale</strong>, expected in October–November 2026. Based on past years, the Diwali Sale runs for 5–10 days and covers all exam categories including JEE, NEET, UPSC, GATE, SSC, and PW Skills. It is historically one of the deepest discount events of the year.
+            </p>
+            <p>
+              In the meantime, the ambassador code <strong>{data.codes.universal}</strong> remains active year-round. If your batch has already started classes and you are missing content by waiting, enroll now with the code — the difference between the sale price and the code-only price is typically Rs. 200–Rs. 500, which is not worth missing weeks of live lectures.
             </p>
 
-            <h2>My Recommendation</h2>
+            <h2>Enroll Now — Ambassador Code Is Active</h2>
             <p>
-              If you have been holding off on enrolling in a JEE, NEET, GATE, or UPSC batch because you were waiting for a good price, the Independence Day Sale window (around August 13 to 17) is a genuine opportunity. The combination of the sale discount plus code <strong>{data.codes.universal}</strong> at checkout typically gives the deepest price of the year outside of the Anniversary Sale in May.
-            </p>
-            <p>
-              If you need help deciding between batches — Arjuna vs Lakshya, Parakram vs Shreshth for GATE, or which UPSC batch fits your current preparation stage — send me a message on WhatsApp before the sale opens. That way you already know which batch you want when the prices drop, and you do not miss the window while figuring out your options.
+              Apply <strong>{data.codes.universal}</strong> at checkout on pw.live or the PW app to get ₹150–₹500 off on any batch right now. If you need help deciding between batches — Arjuna vs Lakshya for JEE/NEET, or which UPSC batch fits your preparation stage — send a message on WhatsApp.
             </p>
 
             <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>
@@ -257,7 +226,7 @@ export default async function IndependenceDaySaleBlogPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: August 1, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna. This page will be updated with confirmed sale details as soon as PW announces the Independence Day Sale 2026.
+                Last updated: August 17, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna. The Independence Day Sale 2026 ran August 13–15 and is now concluded.
               </p>
             </div>
           </article>

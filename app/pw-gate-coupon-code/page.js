@@ -102,7 +102,7 @@ const GATE_EDITORIAL_INSIGHTS = [
   {
     icon: "",
     heading: "Guru Purnima Sale July 2026 — GATE Students Got ₹400 Extra Off",
-    body: "During the Guru Purnima Sale that ended August 3, 2026, GATE Wallah batches had an additional ₹400 off stacked on top of the regular ambassador code. This brought the total saving on a ₹6,000 batch to approximately ₹900. The Independence Day Sale window expected around August 15 may offer similar stacking. If you can wait a week, it could be worth it for GATE specifically, since the batches are higher-priced.",
+    body: "During the Guru Purnima Sale that ended August 3, 2026, GATE Wallah batches had an additional ₹400 off stacked on top of the regular ambassador code. This brought the total saving on a ₹6,000 batch to approximately ₹900. The Independence Day Sale (August 13–15, 2026) has now concluded. The next anticipated major discount event for GATE is the Diwali Sale in October–November 2026.",
   },
   {
     icon: "",
@@ -146,9 +146,9 @@ The verified ambassador code (${data.codes.universal}) is active across all GATE
         comparisonTable={GATE_COMPARISON_TABLE}
         bestTimeNote={`For GATE 2027 specifically — August 2026 is very close to the ideal enrollment deadline for serious preparation. GATE is scheduled for February 2027, giving you approximately 6 months from now. Parakram 2.0 GATE 2027 is designed to cover the full GATE syllabus in 5–6 months of structured preparation.
 
-The Guru Purnima Sale just concluded (extended to August 3, 2026) with ₹400 additional off on GATE batches. The Independence Day Sale window expected around August 15 may carry similar discounts. If your target is GATE 2027 and you are reading this before August 15, it could be worth a short wait for the sale window — but beyond mid-August, enrolling as soon as possible is more important than additional savings.
+The Guru Purnima Sale concluded August 3, 2026 with ₹400 additional off on GATE batches. The Independence Day Sale (August 13–15, 2026) has now also concluded. The next anticipated sale window for GATE is the Diwali Sale in October–November 2026.
 
-For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The Diwali Sale in October–November 2026 typically includes GATE Wallah batches and could be a good window for Shreshtha and Nirmaan batches.`}
+For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The Diwali Sale in October–November 2026 typically includes GATE Wallah batches and could be a good window for Shreshtha and Nirmaan batches. In the meantime, the ambassador code is active year-round.`}
         batches={[
           { name: "GATE CS 2027 (Parakram 2.0)", category: "Computer Science & IT" },
           { name: "GATE ECE 2027 (Parakram 2.0)", category: "Electronics & Communication" },
@@ -176,7 +176,7 @@ For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The D
           },
           {
             q: "What discount did GATE students get during the Guru Purnima Sale?",
-            a: "During the Guru Purnima Sale (July 21–August 3, 2026), GATE Wallah batches had an additional ₹400 off stacked on top of the ambassador code discount. Total savings on a ₹6,000 GATE batch reached approximately ₹900. The next expected sale window is around Independence Day (August 15).",
+            a: "During the Guru Purnima Sale (July 21–August 3, 2026), GATE Wallah batches had an additional ₹400 off stacked on top of the ambassador code discount. Total savings on a ₹6,000 GATE batch reached approximately ₹900. The Independence Day Sale (August 13–15, 2026) has now also concluded. The next major sale window is the Diwali Sale in October–November 2026.",
           },
         ]}
         relatedLinks={[
