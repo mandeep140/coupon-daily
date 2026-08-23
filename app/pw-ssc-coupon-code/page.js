@@ -2,9 +2,9 @@ import ExamCouponContent from "../components/ExamCouponContent";
 import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
-  title: "PW SSC Coupon Code 2026 – SSC Wallah Discount (CGL, CHSL, CPO) | Priyanshu",
+  title: "PW SSC Coupon Code 2026–2027 – SSC CGL, SSC JE, RRB JE & Railway Wallah | Priyanshu",
   description:
-    "The verified PW SSC coupon code active August 2026. Save ₹150–₹300 on SSC Wallah batches — SSC CGL, CHSL, CPO, MTS, GD and more. Verified by Priyanshu, IIT Patna. Updated August 17, 2026.",
+    "Verified PW SSC coupon codes August 2026. Save ₹150–₹300 on SSC Wallah batches: SSC CGL, SSC JE, RRB JE, AE JE, CHSL, CPO, Railway, and Banking Wallah. Verified by Priyanshu, IIT Patna.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-ssc-coupon-code" },
   openGraph: {
@@ -75,6 +75,38 @@ function buildJsonLd(data) {
           acceptedAnswer: {
             "@type": "Answer",
             text: "Yes. The verified code works on SSC CGL, CHSL, CPO, MTS, GD, JE, and all other SSC exam batches on pw.live. There is no exam-specific restriction. The discount is ₹150–₹300 depending on the batch price — SSC batches are typically priced ₹1,999–₹3,999.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW coupon code for SSC CGL?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Use ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna) for PW SSC CGL batches on pw.live. It gives ₹150–₹300 off at checkout. The same code works for SSC CHSL, SSC CPO, and all other SSC Wallah batches.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW coupon code for SSC JE batch?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The ambassador code ${data.codes.universal} works on PW SSC JE (Junior Engineer) batches on pw.live. SSC JE batches cover Civil, Electrical, and Mechanical engineering. Apply the code at checkout for ₹150–₹300 off.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW coupon code for RRB JE or AE JE batch?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Yes. The ambassador code ${data.codes.universal} works on PW Railway Wallah batches including RRB JE (Railway Recruitment Board Junior Engineer) and AE JE (Assistant Engineer) batches on pw.live. Apply the code at checkout to save on Railway exam preparation.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW coupon code for Railway exam batches?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Yes. The ambassador code ${data.codes.universal} is valid for all PW Railway Wallah batches on pw.live, including RRB NTPC, RRB Group D, RRB JE, and RRB ALP. Apply at checkout for ₹150–₹300 off.`,
           },
         },
       ],

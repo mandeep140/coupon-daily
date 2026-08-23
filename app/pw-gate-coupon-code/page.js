@@ -2,9 +2,9 @@ import ExamCouponContent from "../components/ExamCouponContent";
 import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
-  title: "PW GATE Coupon Code 2026 – GATE Wallah Discount (All Branches) | Priyanshu",
+  title: "PW GATE Coupon Code 2027 – GATE Wallah All Branches, ESE & Parakram | Priyanshu",
   description:
-    "The verified PW GATE coupon code active for August 2026. Save ₹150–₹500 on GATE Wallah batches for CS, ECE, ME, EE, CE and all engineering branches. Verified by Priyanshu, IIT Patna.",
+    "The verified PW GATE coupon code for August 2026. Save ₹150–₹500 on GATE Wallah 2027 batches for CS, ECE, ME, EE, CE and all branches. Also covers ESE, Parakram batch, GATE Khazana, and batch extension. Verified by Priyanshu, IIT Patna.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-gate-coupon-code" },
   openGraph: {
@@ -75,6 +75,38 @@ function buildJsonLd(data) {
           acceptedAnswer: {
             "@type": "Answer",
             text: "For CS branch, GATE Wallah offers Parakram (for GATE 2027), Shreshtha (for GATE 2028), and Nirmaan (for GATE 2029). Parakram is the most intensive and best-suited for final-year students targeting GATE 2027. The verified code works on all these batches and gives ₹500 off on courses priced above ₹4,999.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW coupon code for GATE 2027?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The current PW coupon code for GATE 2027 is ${data.codes.universal} (verified ambassador code by Priyanshu, IIT Patna). It works on GATE Wallah Parakram batch 2027 for all engineering branches including CS, ECE, ME, EE, CE, and more. Apply at checkout on pw.live.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW coupon code for GATE ESE batch?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Yes. The ambassador code ${data.codes.universal} works on PW GATE ESE (Engineering Services Examination) batches on pw.live. Both GATE and ESE batches on the GATE Wallah platform accept this code.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW Gate Wallah coupon code for batch extension?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `For GATE batch renewals and extensions, use the ambassador code ${data.codes.universal} at the checkout. It applies to both new enrollments and batch extension purchases on pw.live.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW GATE Khazana coupon code?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `PW GATE Khazana is the free content section on the GATE Wallah platform. Since Khazana lectures are free, coupon codes do not apply. For paid GATE Wallah batches, use ${data.codes.universal} at checkout.`,
           },
         },
       ],

@@ -2,9 +2,9 @@ import ExamCouponContent from "../components/ExamCouponContent";
 import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
-  title: "PW Vidyapeeth Coupon Code 2026 – Physics Wallah Offline Center Discount | Priyanshu",
+  title: "PW Vidyapeeth Coupon Code 2026–2027 – Offline Center Seat Booking & Registration Discount | Priyanshu",
   description:
-    "Get a regularly verified PW Vidyapeeth coupon code by Priyanshu – an Official PW Campus Ambassador. Save on Physics Wallah offline center admissions.",
+    "Get the verified PW Vidyapeeth coupon code for offline center seat booking and registration by Priyanshu – Official PW Campus Ambassador, IIT Patna. Discount on JEE, NEET offline admissions at PW Vidyapeeth Kota, Patna, Delhi & Lucknow centers.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-vidyapeeth-coupon-code" },
   openGraph: {
@@ -63,6 +63,30 @@ function buildJsonLd(data) {
           "@type": "Question",
           name: `Does the code ${data.codes.universal} work on all PW Vidyapeeth centers?`,
           acceptedAnswer: { "@type": "Answer", text: `Yes. The code ${data.codes.universal} works across PW Vidyapeeth offline and hybrid centers for admissions. Apply it at the time of fee payment to get the discount.` },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW Vidyapeeth coupon code for seat booking?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `For PW Vidyapeeth offline center seat booking, contact Priyanshu directly on WhatsApp — he is an Official PW Campus Ambassador and can help you secure the best available discount on seat booking fees at PW Vidyapeeth centers in Kota, Patna, Delhi, and Lucknow. The ambassador code ${data.codes.universal} may be applicable at the time of fee payment depending on the center and batch.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW Vidyapeeth coupon code for registration?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `For PW Vidyapeeth registration discounts, the ambassador code ${data.codes.universal} by Priyanshu can be applied at the fee payment stage. Message Priyanshu on WhatsApp with your chosen center and batch — he will confirm whether the code applies to your specific registration and guide you through the process.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Which PW Vidyapeeth offline centers are available?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "PW Vidyapeeth offline centers are available in Kota, Patna, Delhi (NCR), Lucknow, and other cities across India. Each center offers JEE and NEET preparation batches with live classroom teaching. Contact Priyanshu on WhatsApp to confirm availability at your nearest center and to apply the ambassador discount.",
+          },
         },
       ],
     },

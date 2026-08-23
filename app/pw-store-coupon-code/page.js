@@ -5,13 +5,13 @@ import ReviewCollectionCTA from "../components/ReviewCollectionCTA";
 import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
-  title: "PW Store Coupon Code – Save ₹200 on Books, Study Kits & Stationery (2026)",
+  title: "PW Store Coupon Code 2026–2027 – ₹200–₹500 Off Books, Modules & Study Kits | Priyanshu",
   description:
-    "Use the current PW Store coupon code to get ₹200 off on books, printed DPP modules, welcome kits, and stationery at store.pw.live. Regularly verified by Priyanshu Shekhar, Official PW Campus Ambassador from IIT Patna.",
+    "Use the PW Store coupon code to save ₹200–₹500 on books, printed DPP modules, welcome kits, and stationery at store.pw.live. Maximum discount coupon code for PW books. Verified by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna.",
   openGraph: {
-    title: "PW Store Coupon Code – Save ₹200 on Books, Study Kits & Stationery (2026)",
+    title: "PW Store Coupon Code 2026–2027 – ₹200–₹500 Off Books, Modules & Study Kits",
     description:
-      "Use the current PW Store coupon code to save ₹200 on books, DPP modules, welcome kits, and stationery at store.pw.live. Verified by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna.",
+      "PW Store coupon code for maximum discount on books, printed DPP modules, welcome kits, and stationery at store.pw.live. Verified by Priyanshu Shekhar, IIT Patna.",
     url: "https://www.coupondaily.in/pw-store-coupon-code",
     siteName: "CouponDaily",
     images: [
@@ -158,6 +158,38 @@ function buildJsonLd(data) {
           acceptedAnswer: {
             "@type": "Answer",
             text: "Top products include: BASE Welcome Kit 2026 (bag + pens + tracker diary), Combo Batch Kit (bag + Infinity Pro diary + stationery set), PW UDAAN Welcome Kit, printed JEE and NEET DPP collections, UPSC printed notes, CBSE school books, study lamps, and branded water bottles.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW book coupon code?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The current PW book coupon code for store.pw.live is ${storeCode}. It gives ₹200 off on printed JEE books, NEET books, UPSC printed notes, CBSE books, and other study materials at the PW Store. Apply it at checkout on store.pw.live.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW Store coupon code for ₹500 off?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The standard PW Store coupon code ${storeCode} gives ₹200 off on eligible orders. For savings of ₹500 or more at the PW Store, you typically need to wait for a sale event (such as the PW Independence Day Sale or Diwali Sale) where additional discounts are stacked with the coupon code. The combined saving during sale events can reach ₹500+.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW coupon code for study material discount?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Yes. Use ${storeCode} at store.pw.live to get ₹200 off on printed study materials including DPP modules, formula booklets, revision notes, and chapter-wise practice books. This is the maximum discount coupon code for PW store study material as of August 2026.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW module coupon code?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `For PW printed modules and DPP booklets at store.pw.live, use the coupon code ${storeCode} at checkout. It gives ₹200 off on module orders that meet the minimum order value.`,
           },
         },
       ],

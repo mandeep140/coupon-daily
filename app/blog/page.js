@@ -18,6 +18,16 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-say100-coupon-code-jee-neet-foundation",
+    href: "/blog/pw-say100-coupon-code-jee-neet-foundation",
+    tag: "JEE · NEET · Foundation",
+    title: "SAY100 PW Coupon Code – JEE, NEET & Foundation Batch Discount (2027)",
+    excerpt:
+      "PW coupon code SAY100 is valid for JEE, NEET, and Foundation batches on pw.live — covers Arjuna JEE 2027, Lakshya JEE 2027, Yakeen NEET 2.0 2027, Lakshya NEET 2027, and Class 6–10 Foundation. Eligibility table and step-by-step guide inside.",
+    date: "August 23, 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "pw-coupon-code-expired-fix",
     href: "/blog/pw-coupon-code-expired-fix",
     tag: "Troubleshooting",
@@ -210,7 +220,7 @@ const blogJsonLd = {
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
       datePublished: "2026-07-19",
-      dateModified: "2026-08-01T13:00:00.000Z",
+      dateModified: "2026-08-23T00:00:00.000Z",
     },
     {
       "@type": "BreadcrumbList",

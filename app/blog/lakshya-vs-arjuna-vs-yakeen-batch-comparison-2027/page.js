@@ -154,10 +154,10 @@ export default async function LakshyaVsArjunaVsYakeenPage() {
                     <td>Primarily NEET (Yakeen), JEE (Prayas)</td>
                   </tr>
                   <tr>
-                    <td><strong>Coupon Code Works?</strong></td>
-                    <td>✓ Yes — {data.codes.universal}</td>
-                    <td>✓ Yes — {data.codes.universal}</td>
-                    <td>✓ Yes — {data.codes.universal}</td>
+                    <td><strong>Coupon Codes Valid</strong></td>
+                    <td>{data.codes.universal} / SAY100</td>
+                    <td>{data.codes.universal} / SAY100</td>
+                    <td>{data.codes.universal} / SAY100</td>
                   </tr>
                 </tbody>
               </table>
@@ -227,13 +227,27 @@ export default async function LakshyaVsArjunaVsYakeenPage() {
             <div className="blog-coupon-box">
               <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
-                Works on Arjuna, Lakshya, Yakeen, Prayas, and all other PW batches
+                Universal code — works on Arjuna, Lakshya, Yakeen, Prayas, and all PW batches
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
                   couponCode={data.codes.universal}
-                  id="blog-comparison-copy"
+                  id="blog-comparison-copy-universal"
                   className="btn-primary"
+                />
+              </div>
+            </div>
+
+            <div className="blog-coupon-box" style={{ marginTop: 12 }}>
+              <div className="blog-coupon-box-code">SAY100</div>
+              <div className="blog-coupon-box-label">
+                Category-specific code — valid for JEE, NEET &amp; Foundation batches
+              </div>
+              <div style={{ marginTop: 12 }}>
+                <CopyCouponButton
+                  couponCode="SAY100"
+                  id="blog-comparison-copy-say100"
+                  className="btn-outline"
                 />
               </div>
             </div>
@@ -257,6 +271,9 @@ export default async function LakshyaVsArjunaVsYakeenPage() {
               <Link href="/coupons" className="btn-primary">
                 View All Coupon Codes
               </Link>
+              <Link href="/blog/pw-say100-coupon-code-jee-neet-foundation" className="btn-outline">
+                SAY100 Code Details
+              </Link>
               <a
                 href="https://wa.me/message/MU75BTWC3XWUK1"
                 target="_blank"
@@ -269,7 +286,7 @@ export default async function LakshyaVsArjunaVsYakeenPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
+                Last updated: August 23, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

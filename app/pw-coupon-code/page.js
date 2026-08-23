@@ -2,9 +2,9 @@ import PWCouponCodeContent from "../components/PWCouponCodeContent";
 import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
-  title: "PW Coupon Code 2026 – Upto ₹5000 Discount on All Courses | Priyanshu",
+  title: "PW Coupon Code 2026–2027 – ₹100 to ₹5000 Off All PW Batches | Priyanshu",
   description:
-    "Get a regularly verified PW coupon code by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Upto ₹5000 discount on all Physics Wallah courses including JEE, NEET, GATE, UPSC, SSC, Foundation & Skill batches.",
+    "Get PW coupon code today by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹100 to ₹5000 on all Physics Wallah batches: JEE 2027, NEET 2027, GATE, UPSC, SSC, CA, MBA, Banking, Foundation & Skill. Works for new users. Also try SAY100 for JEE, NEET & Foundation.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: {
     canonical: "https://www.coupondaily.in/pw-coupon-code",
@@ -14,9 +14,9 @@ export const metadata = {
     locale: "en_IN",
     url: "https://www.coupondaily.in/pw-coupon-code",
     siteName: "CouponDaily – PW Coupon Code 2026",
-    title: "PW Coupon Code 2026 – Upto ₹5000 Discount on All PW Courses",
+    title: "PW Coupon Code 2026–2027 – ₹100 to ₹5000 Off All PW Batches",
     description:
-      "Use the current PW coupon code by Priyanshu – an Official PW Campus Ambassador – and get upto ₹5000 off on all Physics Wallah batches. JEE, NEET, GATE, UPSC, SSC, Foundation & Skill courses.",
+      "Use PW coupon code today by Priyanshu – Official PW Campus Ambassador – and save ₹100 to ₹5000 on all Physics Wallah batches. JEE 2027, NEET 2027, GATE, UPSC, SSC, Foundation, CA & Skill. Works for new users.",
     images: [
       {
         url: "/priyanshu.jpg",
@@ -28,9 +28,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "PW Coupon Code 2026 – Upto ₹5000 Off on All PW Courses",
+    title: "PW Coupon Code 2026–2027 – ₹100 to ₹5000 Off All PW Batches",
     description:
-      "Get the current regularly verified PW coupon code by Priyanshu – an Official PW Campus Ambassador. Upto ₹5000 discount on all PW batches.",
+      "Get the current PW coupon code today by Priyanshu – an Official PW Campus Ambassador. Save ₹100 to ₹5000 on all PW batches. Works for new users and all exam categories.",
     images: ["/priyanshu.jpg"],
   },
 };
@@ -185,10 +185,34 @@ function buildJsonLd(data) {
         },
         {
           "@type": "Question",
-          name: "Can I get a PW coupon code for JEE and NEET both?",
+          name: `Can I use the PW coupon code for JEE and NEET both?`,
           acceptedAnswer: {
             "@type": "Answer",
-            text: `Yes. The code ${data.codes.universal} works on both JEE batches (Lakshya JEE, Arjuna JEE) and NEET batches (Lakshya NEET, Arjuna NEET). The same universal code applies to all exam categories.`,
+            text: `Yes. The code ${data.codes.universal} works on both JEE batches (Lakshya JEE 2027, Arjuna JEE 2027) and NEET batches (Lakshya NEET 2027, Arjuna NEET 2027, Yakeen NEET 2.0 2027). The same universal code applies to all exam categories. Additionally, SAY100 is a category-specific code also valid for JEE, NEET, and Foundation batches.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW coupon code for new users?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `New users can use ${data.codes.universal} at checkout on pw.live — it works for first-time purchases as well as returning users. There is no separate new-user code. Simply create your account, select a batch, and apply ${data.codes.universal} at the payment screen.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What PW coupon code gives ₹500 off?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The code ${data.codes.universal} gives ₹500 off on PW batches priced above ₹4,999. Most full JEE and NEET batches (Arjuna JEE 2027, Lakshya JEE 2027, Yakeen NEET 2.0 2027, Lakshya NEET 2027) are priced above this threshold, so you will save ₹500 at checkout. For batches priced ₹1,999–₹2,999 the saving is ₹200, and for batches above ₹2,999 it is ₹300.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW coupon code for ₹250 off or ₹100 off?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The code ${data.codes.universal} automatically gives ₹150 off on batches below ₹1,999, ₹200 off on batches between ₹1,999–₹2,999, and ₹300 off on batches between ₹2,999–₹4,999. There is no separate code for a fixed ₹250 or ₹100 discount — the saving is tiered automatically based on the batch price at checkout.`,
           },
         },
       ],

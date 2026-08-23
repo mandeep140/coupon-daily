@@ -143,9 +143,25 @@
       "badge": "Best Seller",
       "badgeColor": "gold",
       "isActive": true,
-      "lastVerified": "2026-08-04",
+      "lastVerified": "2026-08-23",
       "usageNote": "Ambassador codes are capped at a limited number of redemptions and are replaced with a new code once the cap is reached.",
       "category": "all"
+    },
+    {
+      "id": "pw-coupon-say100",
+      "code": "SAY100",
+      "discount": "Special Discount",
+      "discountValue": 100,
+      "discountType": "fixed",
+      "description": "Valid on Arjuna, Lakshya, Yakeen NEET 2.0 & Class 6–10 Foundation Batches",
+      "minOrderValue": 0,
+      "badge": "JEE · NEET · Foundation",
+      "badgeColor": "green",
+      "isActive": true,
+      "lastVerified": "2026-08-23",
+      "usageNote": "Scoped specifically for JEE, NEET, and school Foundation batches on pw.live and the PW app.",
+      "category": "jee",
+      "categories": ["jee", "neet", "foundation"]
     }
   ],
   "discountTiers": [

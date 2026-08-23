@@ -2,9 +2,9 @@ import ExamCouponContent from "../components/ExamCouponContent";
 import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
-  title: "PW JEE Coupon Code 2026 – Lakshya JEE & Arjuna JEE Discount | Priyanshu",
+  title: "PW JEE Coupon Code 2027 – Arjuna JEE, Lakshya JEE & Prayas Dropper | Priyanshu",
   description:
-    "Use verified PW JEE coupon codes by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2027 and all Physics Wallah JEE batches. Updated August 2026.",
+    "Use verified PW JEE coupon codes by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150–₹500 on Arjuna JEE 2027, Lakshya JEE 2027, Prayas JEE dropper 2027, and IIT JAM batches on pw.live. Also try SAY100 for JEE batches.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-jee-coupon-code" },
   openGraph: {
@@ -12,9 +12,9 @@ export const metadata = {
     locale: "en_IN",
     url: "https://www.coupondaily.in/pw-jee-coupon-code",
     siteName: "CouponDaily – PW Coupon Code 2026",
-    title: "PW JEE Coupon Code 2026 – Discount on Lakshya JEE & Arjuna JEE",
+    title: "PW JEE Coupon Code 2027 – Arjuna JEE, Lakshya JEE & Prayas Dropper Discount",
     description:
-      "The verified PW JEE coupon codes by Priyanshu – save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2027 and all JEE batches on pw.live.",
+      "Verified PW JEE coupon code for Arjuna JEE 2027, Lakshya JEE 2027, Prayas JEE dropper 2027 and all JEE batches on pw.live. Save ₹150–₹500 at checkout.",
     images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu – PW JEE Coupon Code" }],
   },
 };
@@ -90,6 +90,38 @@ function buildJsonLd(data) {
             text: "Yes. The code works on Prayas JEE (dropper batch) as well as Lakshya JEE and Arjuna JEE. The dropper batch is typically priced in the ₹4,999+ range, qualifying for the maximum ₹500 ambassador code discount.",
           },
         },
+        {
+          "@type": "Question",
+          name: "What is the PW coupon code for Arjuna JEE 2027?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The verified PW coupon code for Arjuna JEE 2027 is ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). Arjuna JEE 2027 is the two-year program for Class 11 students. Apply the code at checkout on pw.live to save ₹500 off (batch is priced above ₹4,999). Also try SAY100 as an additional code for JEE batches.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW coupon code for Lakshya JEE 2027?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The current verified PW coupon code for Lakshya JEE 2027 is ${data.codes.universal}. Lakshya JEE 2027 is the one-year intensive program for Class 12 students targeting JEE in this academic cycle. The batch is priced above ₹4,999, so applying the code gives you ₹500 off at checkout.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW coupon code for Prayas JEE dropper batch 2027?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The code ${data.codes.universal} works on Prayas JEE 2027 (the dropper batch for students repeating JEE). The Prayas batch is priced above ₹4,999 for most plan variants, qualifying for the maximum ₹500 discount. Also try SAY100 for the Prayas JEE dropper batch.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW coupon code 1000 off for JEE?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The ambassador code ${data.codes.universal} gives ₹500 off on JEE batches priced above ₹4,999. For savings of ₹1000 or more on JEE, you need to combine the ambassador code with an active PW sale event (such as Diwali Sale). The combined saving can be ₹800–₹1500 during major sale windows.`,
+          },
+        },
       ],
     },
   ],
@@ -140,16 +172,20 @@ export default async function PWJeeCouponCodePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={[data.codes.universal]}
+        codes={[data.codes.universal, "SAY100"]}
         examName="JEE"
-        h1="PW JEE Coupon Code 2026 – Discount on Lakshya JEE & Arjuna JEE Batches"
-        subtitle="The verified PW JEE coupon code is active right now — use the code at checkout on pw.live to save ₹150–₹500 on Lakshya JEE 2026, Arjuna JEE 2027, Prayas JEE (dropper batch) and every other Physics Wallah JEE program."
+        h1="PW JEE Coupon Code 2027 – Arjuna JEE, Lakshya JEE & Prayas Dropper Discount"
+        subtitle={`Two verified PW JEE coupon codes are active right now — use ${data.codes.universal} (universal ambassador code) or SAY100 (JEE-specific code) at checkout on pw.live to save ₹150–₹500 on Arjuna JEE 2027, Lakshya JEE 2027, Prayas JEE dropper 2027, and every other Physics Wallah JEE program.`}
         heroBadge="JEE Special"
         pwUrl="https://pw.live/study/batches/all/jee-main-advanced"
         discountText="₹150–₹500 OFF on All PW JEE Batches"
-        introText={`Physics Wallah's JEE preparation batches sit among India's most popular engineering exam programs for a straightforward reason: the content quality rivals top institutes at a fraction of the price. Lakshya JEE covers a full Class 12 year with live lectures, periodic tests, PYQ deep-dives, and doubt-clearing sessions. Arjuna JEE does the same over two years for Class 11 students building from fundamentals.
+        introText={`Physics Wallah's JEE preparation batches sit among India's most popular engineering exam programs for a straightforward reason: the content quality rivals top institutes at a fraction of the price. Lakshya JEE 2027 covers a full Class 12 year with live lectures, periodic tests, PYQ deep-dives, and doubt-clearing sessions. Arjuna JEE 2027 does the same over two years for Class 11 students building from fundamentals.
 
-Using a verified ambassador code at checkout on pw.live reduces your enrollment fee by ₹150 to ₹500 depending on the plan you choose. Most Infinity and Infinity Pro plans for JEE are priced above ₹4,999, so they qualify for the maximum ₹500 ambassador code discount.
+Two verified codes are active for JEE batches right now:
+• ${data.codes.universal} — the universal ambassador code by Priyanshu (IIT Patna). Works on all PW batches across every category.
+• SAY100 — a category-specific code valid for JEE, NEET, and Foundation batches.
+
+Try both at checkout — apply whichever gives the higher discount for your specific batch and plan. Most Infinity and Infinity Pro plans for JEE are priced above ₹4,999, qualifying for the maximum ₹500 ambassador code discount.
 
 Priyanshu Shekhar is a student at IIT Patna and personally evaluated PW's JEE content during his own preparation. He helps students choose between Lakshya and Arjuna based on their current syllabus position, preparation gaps, and available study time. If you are stuck between plans or batches, a quick WhatsApp message will get you a specific recommendation within a few hours.`}
         eligibilityNote="This code is valid for any student enrolling in a paid JEE batch on pw.live or the PW app. It does not apply to free trial content, PW Khazana free lectures, or extremely low-priced introductory modules priced below ₹100. Full-priced Base, Infinity, and Infinity Pro plans all qualify."
@@ -173,27 +209,27 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
         faq={[
           {
             q: "What are the active PW JEE coupon codes right now?",
-            a: `The current verified code is ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). It gives ₹150–₹500 off on all JEE batches on pw.live.`,
+            a: `Two codes are currently verified for JEE batches: (1) ${data.codes.universal} — the universal ambassador code by Priyanshu from IIT Patna, works on all PW batches (last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). (2) SAY100 — a JEE-specific code also valid for NEET and Foundation batches. Try both at checkout on pw.live and use whichever gives the higher discount.`,
           },
           {
             q: "Should I choose Lakshya JEE or Arjuna JEE?",
-            a: "If you are in Class 12 and targeting JEE this academic year, Lakshya JEE is the right choice — it is designed for intensive one-year preparation. If you are in Class 11 and want a structured two-year program, Arjuna JEE covers both Class 11 and 12 content. Both batches are priced above ₹4,999, so the ambassador code gives you ₹500 off.",
+            a: "If you are in Class 12 and targeting JEE this academic year, Lakshya JEE 2027 is the right choice — it is designed for intensive one-year preparation. If you are in Class 11 and want a structured two-year program, Arjuna JEE 2027 covers both Class 11 and 12 content. Both batches are priced above ₹4,999, so both codes (${data.codes.universal} and SAY100) give you ₹500 off.",
           },
           {
             q: "Do these JEE coupon codes work on the dropper batch?",
-            a: "Yes. The verified code works on Prayas JEE (the dropper batch), Lakshya JEE, Arjuna JEE, and all other JEE programs on pw.live. The dropper batch is typically priced above ₹4,999, qualifying for the maximum ₹500 discount.",
+            a: `Yes. Both ${data.codes.universal} and SAY100 work on Prayas JEE 2027 (the dropper batch), Lakshya JEE 2027, Arjuna JEE 2027, and all other JEE programs on pw.live. The dropper batch is typically priced above ₹4,999, qualifying for the maximum ₹500 discount.`,
           },
           {
             q: "How much can I save on Lakshya JEE using the coupon code?",
-            a: "Lakshya JEE 2026 and Lakshya JEE 2027 are priced above ₹4,999 for most plan variants. Using the verified ambassador code saves you ₹500 at checkout. The Infinity Pro plan gives the same ₹500 ambassador code discount, but the base saving on a higher plan price makes it a better percentage deal.",
+            a: "Lakshya JEE 2027 is priced above ₹4,999 for most plan variants. Using either the ambassador code or SAY100 saves you ₹500 at checkout. Try both and apply whichever gives the larger saving for your chosen plan.",
           },
           {
             q: "Can I use the PW JEE coupon code on the mobile app?",
-            a: "Yes. The code works on pw.live and the Physics Wallah app (Android and iOS). The checkout flow is identical — locate the 'Apply Coupon' field on the payment screen, paste the code, and click Apply.",
+            a: "Yes. Both codes work on pw.live and the Physics Wallah app (Android and iOS). The checkout flow is identical — locate the 'Apply Coupon' field on the payment screen, paste the code, and click Apply.",
           },
           {
             q: "What is the PW JEE coupon code for IIT JAM?",
-            a: `The IIT JAM Saakaar 4.0 batch also accepts the verified code ${data.codes.universal}. The batch launched in July 2026 with live classes starting August 10. Depending on the plan you choose, the discount is ₹250–₹500.`,
+            a: `Both ${data.codes.universal} and SAY100 work on the IIT JAM batch on pw.live. Depending on the plan you choose, the discount is ₹250–₹500.`,
           },
         ]}
         relatedLinks={[

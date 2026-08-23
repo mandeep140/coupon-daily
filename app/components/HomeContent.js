@@ -130,81 +130,83 @@ const BLOG_POSTS = [
 
 function getFaqData(code, lastVerified) {
   return [
-  {
-    q: "How do I use a PW coupon code during checkout?",
-    a: `The current verified ambassador code is ${code}. Copy the code, open the PW app or visit pw.live, select your batch, click Buy Now, locate the Apply Coupon field on the payment screen, paste the code, and click Apply. The discount applies instantly.`,
-  },
-  {
-    q: "Are these PW coupon codes regularly verified and active?",
-    a: `Yes. The code ${code} is verified active (last checked ${lastVerified.slice(0, 10)}) by Priyanshu Shekhar, an official PW Campus Ambassador from IIT Patna. Codes are usage-capped and replaced with a new one the same day they are retired.`,
-  },
-  {
-    q: "How much discount does the PW coupon code give?",
-    a: "The code operates on a tiered discount: ₹150 off on orders below ₹1,999 · ₹200 off on orders above ₹1,999 · ₹300 off on orders above ₹2,999 · ₹500 off on orders above ₹4,999. Premium long-term batches can save up to ₹5,000.",
-  },
-  {
-    q: "Does the PW coupon code stack with active sale discounts?",
-    a: "Yes. The ambassador code stacks on top of sale discounts. During events like the Guru Purnima Sale (ended August 3, 2026) and the Independence Day Sale (August 13–15, 2026), the ambassador code gave additional savings on top of the already-discounted price. During the Guru Purnima Sale, UPSC students saved ₹1,000 total by stacking. The next major sale window is Diwali 2026 (October–November).",
-  },
-  {
-    q: "Does the code work for both JEE and NEET?",
-    a: `Yes. The code ${code} is a universal code covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers.`,
-  },
-  {
-    q: "Why is my PW coupon code showing as invalid?",
-    a: "Common causes: (1) Extra space before/after the code when pasting — the field is space-sensitive. (2) PW app not updated to latest version. (3) PW wallet credits applied before the code — remove wallet credits, apply code first, then re-add wallet balance. (4) Code applied on browse screen instead of checkout — must be applied on the payment summary screen after clicking Buy Now. (5) The code may have hit its usage cap and been replaced — check this page for the current one.",
-  },
-  {
-    q: "How can I contact the ambassador directly?",
-    a: "Message Priyanshu Shekhar on WhatsApp using the link on this page. He personally helps students choose between batches and resolves code-related issues. As an official PW Campus Ambassador and a student at IIT Patna, he typically responds within a few hours.",
-  },
+    {
+      q: "How do I use a PW coupon code during checkout?",
+      a: `The current verified ambassador code is ${code}. Copy the code, open the PW app or visit pw.live, select your batch, click Buy Now, locate the Apply Coupon field on the payment screen, paste the code, and click Apply. The discount applies instantly.`,
+    },
+    {
+      q: "Are these PW coupon codes regularly verified and active?",
+      a: `Yes. The code ${code} is verified active (last checked ${lastVerified.slice(0, 10)}) by Priyanshu Shekhar, an official PW Campus Ambassador from IIT Patna. Codes are usage-capped and replaced with a new one the same day they are retired.`,
+    },
+    {
+      q: "How much discount does the PW coupon code give?",
+      a: "The code operates on a tiered discount: ₹150 off on orders below ₹1,999 · ₹200 off on orders above ₹1,999 · ₹300 off on orders above ₹2,999 · ₹500 off on orders above ₹4,999. Premium long-term batches can save up to ₹5,000.",
+    },
+    {
+      q: "Does the PW coupon code stack with active sale discounts?",
+      a: "Yes. The ambassador code stacks on top of sale discounts. During events like the Guru Purnima Sale (ended August 3, 2026) and the Independence Day Sale (August 13–15, 2026), the ambassador code gave additional savings on top of the already-discounted price. During the Guru Purnima Sale, UPSC students saved ₹1,000 total by stacking. The next major sale window is Diwali 2026 (October–November).",
+    },
+    {
+      q: "Does the code work for both JEE and NEET?",
+      a: `Yes. The code ${code} is a universal code covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers. Additionally, SAY100 is an active category-specific coupon code valid for JEE, NEET, and Foundation batches.`,
+    },
+    {
+      q: "Why is my PW coupon code showing as invalid?",
+      a: "Common causes: (1) Extra space before/after the code when pasting — the field is space-sensitive. (2) PW app not updated to latest version. (3) PW wallet credits applied before the code — remove wallet credits, apply code first, then re-add wallet balance. (4) Code applied on browse screen instead of checkout — must be applied on the payment summary screen after clicking Buy Now. (5) The code may have hit its usage cap and been replaced — check this page for the current one.",
+    },
+    {
+      q: "How can I contact the ambassador directly?",
+      a: "Message Priyanshu Shekhar on WhatsApp using the link on this page. He personally helps students choose between batches and resolves code-related issues. As an official PW Campus Ambassador and a student at IIT Patna, he typically responds within a few hours.",
+    },
   ];
 }
 
 function getExamCategories(code) {
   return [
-  {
-    title: "JEE Main & Advanced",
-    description: "Arjuna JEE, Lakshya JEE, Prayas JEE Droppers, and Infinity Plans.",
-    discount: "Save up to Rs. 500",
-    code,
-    link: "/pw-jee-coupon-code",
-  },
-  {
-    title: "NEET UG Medical",
-    description: "Arjuna NEET, Lakshya NEET, Yakeen NEET 3.0 Droppers, and Real Test Series.",
-    discount: "Save up to Rs. 500",
-    code,
-    link: "/pw-neet-coupon-code",
-  },
-  {
-    title: "GATE & Engineering",
-    description: "Parakram GATE 2027, Shreshtha GATE 2028, CS, IT, ME, EC, EE, and CE streams.",
-    discount: "Save up to Rs. 1,000",
-    code,
-    link: "/pw-gate-coupon-code",
-  },
-  {
-    title: "UPSC CSE & State PCS",
-    description: "PW OnlyIAS Sankalp, Prahar, and Optional Foundation batches.",
-    discount: "Save up to Rs. 1,000",
-    code,
-    link: "/pw-upsc-coupon-code",
-  },
-  {
-    title: "SSC, Banking & Govt Exams",
-    description: "SSC CGL Super Batch, Banking Mahapack, Railways, and Teaching exams.",
-    discount: "Save up to Rs. 300",
-    code,
-    link: "/pw-ssc-coupon-code",
-  },
-  {
-    title: "PW Vidyapeeth Offline",
-    description: "Kota, Patna, Delhi, Lucknow, and Jaipur offline classroom programs.",
-    discount: "Scholarship & Concessions",
-    code,
-    link: "/pw-vidyapeeth-coupon-code",
-  },
+    {
+      title: "JEE Main & Advanced",
+      description: "Arjuna JEE, Lakshya JEE, Prayas JEE Droppers, and Infinity Plans.",
+      discount: "Save up to Rs. 500",
+      code,
+      altCode: "SAY100",
+      link: "/pw-jee-coupon-code",
+    },
+    {
+      title: "NEET UG Medical",
+      description: "Arjuna NEET, Lakshya NEET, Yakeen NEET 3.0 Droppers, and Real Test Series.",
+      discount: "Save up to Rs. 500",
+      code,
+      altCode: "SAY100",
+      link: "/pw-neet-coupon-code",
+    },
+    {
+      title: "GATE & Engineering",
+      description: "Parakram GATE 2027, Shreshtha GATE 2028, CS, IT, ME, EC, EE, and CE streams.",
+      discount: "Save up to Rs. 1,000",
+      code,
+      link: "/pw-gate-coupon-code",
+    },
+    {
+      title: "UPSC CSE & State PCS",
+      description: "PW OnlyIAS Sankalp, Prahar, and Optional Foundation batches.",
+      discount: "Save up to Rs. 1,000",
+      code,
+      link: "/pw-upsc-coupon-code",
+    },
+    {
+      title: "SSC, Banking & Govt Exams",
+      description: "SSC CGL Super Batch, Banking Mahapack, Railways, and Teaching exams.",
+      discount: "Save up to Rs. 300",
+      code,
+      link: "/pw-ssc-coupon-code",
+    },
+    {
+      title: "PW Vidyapeeth Offline",
+      description: "Kota, Patna, Delhi, Lucknow, and Jaipur offline classroom programs.",
+      discount: "Scholarship & Concessions",
+      code,
+      link: "/pw-vidyapeeth-coupon-code",
+    },
   ];
 }
 
@@ -273,6 +275,29 @@ export default async function HomeContent() {
                 <span style={{ fontWeight: 600, color: "var(--text-primary)" }}>PW Store (store.pw.live):</span>{" "}
                 Use code <strong style={{ color: "var(--pw-blue)" }}>{data.codes.store}</strong> to get ₹200 off on books, study kits & stationery.{" "}
                 <Link href="/pw-store-coupon-code" style={{ color: "var(--pw-blue)", fontWeight: 600 }}>View PW Store Coupon →</Link>
+              </div>
+            </div>
+
+            <div style={{ marginTop: 16 }}>
+              <div style={{ display: "inline-block", fontSize: 12, fontWeight: 700, color: "#16a34a", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: 8, padding: "4px 8px", background: "rgba(22, 163, 74, 0.1)", borderRadius: 4 }}>
+                For JEE, NEET &amp; Foundation Batches
+              </div>
+              <div className="hero-coupon-card">
+                <div className="hero-coupon-left">
+                  <div className="hero-coupon-code">SAY100</div>
+                  <div className="hero-coupon-discount">Special Discount</div>
+                  <div className="hero-coupon-desc">Valid on Arjuna, Lakshya, Yakeen NEET 2.0 &amp; Class 6–10 Foundation batches</div>
+                </div>
+                <CopyCouponButton
+                  couponCode="SAY100"
+                  id="hero-say100-copy-code"
+                  className="hero-coupon-btn"
+                />
+              </div>
+              <div style={{ marginTop: 8, paddingTop: 8, borderTop: "1px solid var(--border)" }}>
+                <span style={{ fontWeight: 600, color: "var(--text-primary)" }}>JEE, NEET &amp; Foundation:</span>{" "}
+                Use code <strong style={{ color: "#16a34a" }}>SAY100</strong> for exclusive savings on JEE, NEET and Foundation courses.{" "}
+                <Link href="/blog/pw-say100-coupon-code-jee-neet-foundation" style={{ color: "#16a34a", fontWeight: 600 }}>Read SAY100 Guide →</Link>
               </div>
             </div>
             <p className="hero-subtext" style={{ marginTop: "32px" }}>
@@ -909,7 +934,7 @@ export default async function HomeContent() {
         </div>
       </section>
 
-      {/* Coupon History & Active Codes */}
+      {/* Coupon History & Active Codes
       <section className="section section-border" aria-labelledby="coupon-history-heading">
         <div className="container">
           <h2 id="coupon-history-heading" className="section-heading">
@@ -920,7 +945,7 @@ export default async function HomeContent() {
           </p>
           <CouponHistoryWidget history={couponHistory.slice(0, 7)} showCopyForActive={true} />
         </div>
-      </section>
+      </section> */}
 
       {/* Editorial Insights */}
       <section className="section section-border" aria-labelledby="editorial-insights-heading">

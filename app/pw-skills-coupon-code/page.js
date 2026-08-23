@@ -2,8 +2,8 @@ import ExamCouponContent from "../components/ExamCouponContent";
 import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
-  title: "PW Skills Coupon Code 2026 – PW Skills Discount | Priyanshu",
-  description: "Get a regularly verified PW Skills coupon code by Priyanshu – an Official PW Campus Ambassador. Save ₹250–₹1000 on PW Skills coding, data science & finance courses.",
+  title: "PW Skills Coupon Code 2026–2027 – Data Analytics, DSA, Video Editing & PW Talk | Priyanshu",
+  description: "Verified PW Skills coupon code by Priyanshu – Official PW Campus Ambassador, IIT Patna. Save ₹250–₹1000 on PW Skills courses: Data Analytics, Full Stack, DSA, Video Editing, English Speaking (PW Talk). Updated August 2026.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-skills-coupon-code" },
   openGraph: {
@@ -41,6 +41,44 @@ function buildJsonLd(data) {
       name: `PW Skills Coupon Code ${data.codes.universal} – Discount on Coding & Data Science`,
       discountCode: data.codes.universal, url: "https://www.coupondaily.in/pw-skills-coupon-code",
       offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.coupondaily.in/pw-skills-coupon-code#faq",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is there a PW Skills coupon code for Data Analytics course?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Yes. The ambassador code ${data.codes.universal} works on the PW Skills Data Analytics course on pwskills.com. The course covers SQL, Excel, Power BI, and Python for data analysis. Apply the code at checkout to save ₹250–₹1000 depending on the course price.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW coupon code for DSA course?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Yes. The code ${data.codes.universal} works on PW Skills DSA (Data Structures and Algorithms) courses on pwskills.com. Apply it at checkout for ₹250–₹1000 off.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW coupon code for Video Editing course?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Yes. The ambassador code ${data.codes.universal} is valid for PW Skills Video Editing courses on pwskills.com. Apply the code at checkout to save on the course fee.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW Talk coupon code?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `PW Talk is Physics Wallah's English speaking and communication skills app. Use the ambassador code ${data.codes.universal} on PW Talk subscription plans on the PW Talk app or pw.live. The code gives you a discount on paid English communication courses.`,
+          },
+        },
+      ],
     },
   ],
   };

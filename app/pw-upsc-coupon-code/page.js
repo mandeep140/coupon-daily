@@ -2,9 +2,9 @@ import ExamCouponContent from "../components/ExamCouponContent";
 import { getSiteData } from "../../lib/siteData";
 
 export const metadata = {
-  title: "PW UPSC Coupon Code 2026 – PW OnlyIAS Discount | Priyanshu",
+  title: "PW UPSC Coupon Code 2026–2027 – PW OnlyIAS, BPSC, MPPSC & UPPSC Discount | Priyanshu",
   description:
-    "The verified PW UPSC coupon codes active August 2026. Save ₹150–₹500 on PW OnlyIAS batches — Sankalp 3.0, Prahar 4.0, Pinnacle 3.0 for UPSC Prelims & Mains. Verified by Priyanshu, IIT Patna.",
+    "Verified PW UPSC coupon codes active August 2026. Save ₹150–₹500 on PW OnlyIAS batches (Sankalp, Prahar, Pinnacle) for UPSC Prelims & Mains, BPSC, MPPSC, UPPSC. Verified by Priyanshu, IIT Patna.",
   authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
   alternates: { canonical: "https://www.coupondaily.in/pw-upsc-coupon-code" },
   openGraph: {
@@ -75,6 +75,30 @@ function buildJsonLd(data) {
           acceptedAnswer: {
             "@type": "Answer",
             text: "During the Guru Purnima Sale (July 21–August 3, 2026), PW OnlyIAS UPSC batches had an additional ₹500 off stacked on top of the ambassador code discount. The next sale window expected is around Independence Day (August 15, 2026).",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW coupon code for BPSC batch?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Yes. The ambassador code ${data.codes.universal} works on PW BPSC (Bihar Public Service Commission) preparation batches on pw.live. Apply the code at checkout to save ₹150–₹500 depending on the batch price.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW coupon code for MPPSC or UPPSC batches?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Yes. The ambassador code ${data.codes.universal} is valid on PW MPPSC (Madhya Pradesh PSC) and UPPSC (Uttar Pradesh PSC) preparation batches on pw.live. All state PSC batches accept the same universal ambassador code.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW OnlyIAS coupon code for UPSC 2026 batch?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The current PW OnlyIAS coupon code is ${data.codes.universal}, verified by Priyanshu from IIT Patna. It works on Sankalp, Prahar, Pinnacle, and all PW OnlyIAS UPSC batches on pw.live. Apply it at checkout for ₹150–₹500 off.`,
           },
         },
       ],

@@ -71,17 +71,25 @@ function getBatchData(code) {
   {
     category: "JEE Batches",
     batches: [
-      { name: "Arjuna JEE 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: code, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Lakshya JEE 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: code, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Prayas JEE 2027 (Droppers)", standardFee: "Rs. 5,200", coupon: code, finalFee: "Rs. 4,700", savings: "Rs. 500 OFF" },
+      { name: "Arjuna JEE 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: `${code} / SAY100`, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Lakshya JEE 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: `${code} / SAY100`, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Prayas JEE 2027 (Droppers)", standardFee: "Rs. 5,200", coupon: `${code} / SAY100`, finalFee: "Rs. 4,700", savings: "Rs. 500 OFF" },
     ],
   },
   {
     category: "NEET Batches",
     batches: [
-      { name: "Arjuna NEET 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: code, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Lakshya NEET 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: code, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
-      { name: "Yakeen NEET 3.0 2027 (Droppers)", standardFee: "Rs. 4,600", coupon: code, finalFee: "Rs. 4,100", savings: "Rs. 500 OFF" },
+      { name: "Arjuna NEET 2027 (Class 11)", standardFee: "Rs. 4,800", coupon: `${code} / SAY100`, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Lakshya NEET 2027 (Class 12)", standardFee: "Rs. 4,800", coupon: `${code} / SAY100`, finalFee: "Rs. 4,300", savings: "Rs. 500 OFF" },
+      { name: "Yakeen NEET 3.0 2027 (Droppers)", standardFee: "Rs. 4,600", coupon: `${code} / SAY100`, finalFee: "Rs. 4,100", savings: "Rs. 500 OFF" },
+    ],
+  },
+  {
+    category: "Foundation Batches (Class 6–10)",
+    batches: [
+      { name: "Class 8 Foundation (Neev 2027)", standardFee: "Rs. 1,800", coupon: `${code} / SAY100`, finalFee: "Rs. 1,650", savings: "Rs. 150 OFF" },
+      { name: "Class 9 Foundation (Neev 2027)", standardFee: "Rs. 2,200", coupon: `${code} / SAY100`, finalFee: "Rs. 2,000", savings: "Rs. 200 OFF" },
+      { name: "Class 10 Foundation (Udaan 2027)", standardFee: "Rs. 2,500", coupon: `${code} / SAY100`, finalFee: "Rs. 2,300", savings: "Rs. 200 OFF" },
     ],
   },
   {
@@ -154,13 +162,27 @@ export default async function PWBatchWiseCouponCodesPage() {
             <div className="blog-coupon-box">
               <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
-                Universal Ambassador Code for All PW Batches
+                Universal Ambassador Code — Valid for All PW Batches
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
                   couponCode={data.codes.universal}
-                  id="blog-batch-list-copy"
+                  id="blog-batch-list-copy-universal"
                   className="btn-primary"
+                />
+              </div>
+            </div>
+
+            <div className="blog-coupon-box" style={{ marginTop: 12 }}>
+              <div className="blog-coupon-box-code">SAY100</div>
+              <div className="blog-coupon-box-label">
+                JEE, NEET &amp; Foundation Code — Valid on Arjuna, Lakshya, Yakeen &amp; Class 6–10 Batches
+              </div>
+              <div style={{ marginTop: 12 }}>
+                <CopyCouponButton
+                  couponCode="SAY100"
+                  id="blog-batch-list-copy-say100"
+                  className="btn-outline"
                 />
               </div>
             </div>
@@ -229,6 +251,9 @@ export default async function PWBatchWiseCouponCodesPage() {
               <Link href="/coupons" className="btn-primary">
                 View All Active Coupons
               </Link>
+              <Link href="/blog/pw-say100-coupon-code-jee-neet-foundation" className="btn-outline">
+                SAY100 Code Details
+              </Link>
               <a
                 href="https://wa.me/message/MU75BTWC3XWUK1"
                 target="_blank"
@@ -241,7 +266,7 @@ export default async function PWBatchWiseCouponCodesPage() {
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 22, 2026 — Authored by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
+                Last updated: August 23, 2026 — Authored by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

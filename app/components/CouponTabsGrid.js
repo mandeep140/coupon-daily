@@ -25,7 +25,14 @@ export default function CouponTabsGrid({ coupons }) {
   const [activeTab, setActiveTab] = useState("all");
 
   const filtered =
-    activeTab === "all" ? coupons : coupons.filter((c) => c.category === activeTab);
+    activeTab === "all"
+      ? coupons
+      : coupons.filter(
+          (c) =>
+            c.category === "all" ||
+            c.category === activeTab ||
+            (Array.isArray(c.categories) && c.categories.includes(activeTab))
+        );
 
   return (
     <>

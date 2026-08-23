@@ -5,11 +5,11 @@ export async function generateMetadata() {
   const data = await getSiteData();
   const code = data.codes.universal;
   return {
-    title: "PW Coupon Code 2026 – Verified Physics Wallah Codes | Save Up to ₹5000",
-    description: `Get PW coupon code ${code} by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Regularly verified and updated when codes change. Save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC batches.`,
+    title: "PW Coupon Code 2026–2027 – Verified Physics Wallah Codes Today | Save Up to ₹5000",
+    description: `Get PW coupon code ${code} by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Updated today. Save ₹100 to ₹5000 on JEE, NEET, GATE, UPSC, SSC, CA, Foundation & Skill batches. Works for new users and all batches.`,
     openGraph: {
-      title: "PW Coupon Code 2026 – Verified Physics Wallah Codes | Save Up to ₹5000",
-      description: `Use PW coupon code ${code} by Priyanshu – an Official PW Campus Ambassador from IIT Patna – and save ₹150 to ₹5000 on JEE, NEET, GATE, UPSC, SSC batches.`,
+      title: "PW Coupon Code 2026–2027 – Verified Physics Wallah Codes Today | Save Up to ₹5000",
+      description: `Use PW coupon code ${code} by Priyanshu – an Official PW Campus Ambassador from IIT Patna – and save ₹100 to ₹5000 on JEE, NEET, GATE, UPSC, SSC, CA, Foundation & Skill batches. Works for new users.`,
       url: "https://www.coupondaily.in",
       siteName: "CouponDaily",
       images: [
@@ -248,6 +248,38 @@ function buildJsonLd(data) {
           acceptedAnswer: {
             "@type": "Answer",
             text: `A PW campus ambassador code is a unique discount code officially issued by Physics Wallah to its campus ambassadors. These ambassadors are real students appointed by PW through their official program. Priyanshu Shekhar is an Official PW Campus Ambassador and his current code (${data.codes.universal}) is issued directly by Physics Wallah. Unlike random coupon codes found online, an ambassador code is tied to a verified person you can contact directly on WhatsApp.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the PW coupon code today?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The current PW coupon code today is ${data.codes.universal}, verified by Priyanshu – an Official PW Campus Ambassador from IIT Patna (last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). This is the latest active code — use it at checkout on pw.live or the PW app on any JEE, NEET, GATE, UPSC, SSC, CA, Foundation, or Skill batch.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there any PW coupon code for new users?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Yes. The current PW coupon code ${data.codes.universal} works for new users as well as existing users. There is no separate new-user-only code — the ambassador code applies on any account's first purchase on pw.live. New users get the same ₹150 to ₹5000 discount depending on the batch price.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a PW coupon code for ₹1000 off?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `The ambassador code ${data.codes.universal} gives up to ₹5000 off on eligible PW batches. For savings of ₹1000 or more, you typically need to be enrolling during a PW sale event (such as Diwali Sale or Independence Day Sale) where the sale discount stacks with the ambassador code. The ambassador code alone gives ₹150–₹500 depending on the batch price. Combine the code with an active PW sale for maximum savings.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the PW coupon code work on Yakeen NEET 2.0 2027 and Arjuna JEE 2027?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Yes. The current code (${data.codes.universal}) works on Yakeen NEET 2.0 2027, Arjuna NEET 2027, Lakshya NEET 2027, Arjuna JEE 2027, Lakshya JEE 2027, Prayas JEE dropper 2027, Parishram batch 2027, and all other 2027-session PW batches on pw.live. Also try SAY100 as an additional code specifically for JEE, NEET, and Foundation batches.`,
           },
         },
       ],
