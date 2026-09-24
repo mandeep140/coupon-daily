@@ -35,11 +35,12 @@ const articleJsonLd = {
       "@type": "BlogPosting",
       "@id": "https://www.coupondaily.in/blog/physics-wallah-vs-unacademy-vedantu-pricing-comparison#article",
       headline: "Physics Wallah vs Unacademy & Vedantu – Pricing & Discount Comparison (2026)",
+      image: "https://www.coupondaily.in/og-image.png",
       description:
         "Detailed comparison of base course fees, promo code mechanisms, and value propositions for Physics Wallah, Unacademy, and Vedantu.",
       url: "https://www.coupondaily.in/blog/physics-wallah-vs-unacademy-vedantu-pricing-comparison",
       datePublished: "2026-08-12",
-      dateModified: "2026-08-12T00:00:00.000Z",
+      dateModified: "2026-09-24T12:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

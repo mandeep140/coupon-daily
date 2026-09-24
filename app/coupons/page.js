@@ -1,6 +1,8 @@
 import CouponsContent from "../components/CouponsContent";
 import { getSiteData } from "../../lib/siteData";
 
+export const dynamic = "force-dynamic";
+
 export const metadata = {
   title: "PW Coupon Codes 2026 – Verified & Working | Priyanshu",
   description:
@@ -75,10 +77,12 @@ function buildJsonLd(data) {
         "@type": "ListItem",
         position: index + 1,
         item: {
-          "@type": "Coupon",
+          "@type": "Offer",
           name: `${coupon.code} – ${coupon.discount} on PW ${coupon.category.toUpperCase()} Courses`,
-          description: `PW coupon code ${coupon.code} gives ${coupon.discount} ${coupon.description}`,
-          discountCode: coupon.code,
+          description: `PW discount code ${coupon.code} gives ${coupon.discount} ${coupon.description}`,
+          price: 0,
+          priceCurrency: "INR",
+          category: "Educational Discount",
           url: "https://www.coupondaily.in/coupons",
           offeredBy: {
             "@type": "Person",

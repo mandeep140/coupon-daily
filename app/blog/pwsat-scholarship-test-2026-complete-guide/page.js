@@ -3,13 +3,13 @@ import CopyCouponButton from "../../components/CopyCouponButton";
 import { getSiteData } from "../../../lib/siteData";
 
 export const metadata = {
-  title: "PWSAT 2026 – Complete Guide to PW Scholarship Test (Eligibility, Dates & Savings)",
+  title: "PWSAT & PW NSAT 2026–2027: Physics Wallah Scholarship Test Guide (Dates, Registration & Coupon)",
   description:
-    "Everything about the PWSAT (Physics Wallah Scholarship Admission Test) 2026 — eligibility, registration, exam pattern, scholarship slabs, and how to stack your scholarship with the ambassador coupon code for maximum savings.",
+    "Complete guide to PWSAT & PW NSAT (National Scholarship Admission Test) 2026–2027 — eligibility, registration, October exam dates, scholarship slabs up to 100%, and how to stack with coupon codes.",
   openGraph: {
-    title: "PWSAT 2026 – Complete Guide to PW Scholarship Test",
+    title: "PWSAT & PW NSAT 2026–2027 Complete Guide – Physics Wallah Scholarship Test",
     description:
-      "Full guide to PWSAT eligibility, registration, scholarship slabs, and how to combine scholarships with PW coupon codes.",
+      "Full guide to PWSAT & PW NSAT eligibility, October exam dates, scholarship slabs, and stacking with verified PW coupon codes and SAY100.",
     url: "https://www.coupondaily.in/blog/pwsat-scholarship-test-2026-complete-guide",
   },
   alternates: {
@@ -23,10 +23,11 @@ const articleJsonLd = {
     {
       "@type": "BlogPosting",
       "@id": "https://www.coupondaily.in/blog/pwsat-scholarship-test-2026-complete-guide#article",
-      headline: "PWSAT 2026 – Complete Guide to PW Scholarship Test",
+      headline: "PWSAT & PW NSAT 2026–2027: Physics Wallah Scholarship Test Guide (Dates, Registration & Coupon)",
+      image: "https://www.coupondaily.in/og-image.png",
       url: "https://www.coupondaily.in/blog/pwsat-scholarship-test-2026-complete-guide",
       datePublished: "2026-07-25",
-      dateModified: "2026-07-25T00:00:00.000Z",
+      dateModified: "2026-09-24T12:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",
@@ -80,12 +81,12 @@ export default async function PWSATScholarshipGuidePage() {
           <div className="container">
             <div className="blog-article-tag">Scholarship</div>
             <h1 className="blog-article-h1">
-              PWSAT 2026 – Complete Guide to PW Scholarship Test (Eligibility, Dates &amp; Savings)
+              PWSAT &amp; PW NSAT 2026–2027: Complete Guide to Physics Wallah Scholarship Test (Eligibility, Dates &amp; Savings)
             </h1>
             <div className="blog-article-meta">
               <span>By Priyanshu Shekhar</span>
-              <span>July 25, 2026</span>
-              <span>6 min read</span>
+              <span>Updated September 24, 2026</span>
+              <span>7 min read</span>
             </div>
           </div>
         </header>
@@ -97,100 +98,93 @@ export default async function PWSATScholarshipGuidePage() {
             <span style={{ margin: "0 6px" }}>›</span>
             <Link href="/blog" style={{ color: "var(--text-secondary)", textDecoration: "none" }}>Blog</Link>
             <span style={{ margin: "0 6px" }}>›</span>
-            <span style={{ color: "var(--text-primary)", fontWeight: 500 }}>PWSAT Scholarship Guide</span>
+            <span style={{ color: "var(--text-primary)", fontWeight: 500 }}>PWSAT &amp; PW NSAT Guide</span>
           </nav>
           <article className="blog-article-body">
 
             <p>
-              If you want the single biggest discount on a Physics Wallah course, the PWSAT is how you get it. Not a coupon code, not a sale — the scholarship test. Students who score well on the PWSAT can get 50% to 90% off their course fees, which can bring a Rs. 6,000 batch down to Rs. 600 or even less. I have seen students do this — it is a real outcome. Here is everything you need to know about the PWSAT in 2026, including how to combine your scholarship with a coupon code for the absolute maximum savings.
+              If you want the single biggest discount on a Physics Wallah course or offline Vidyapeeth coaching, the <strong>PWSAT (Physics Wallah Scholarship cum Admission Test)</strong> and <strong>PW NSAT (National Scholarship cum Admission Test)</strong> are how you get it. Not just a standard coupon code, but up to 100% fee waiver. Students who score well on the PWSAT / PW NSAT can get 50% to 100% off their course fees, bringing a ₹6,000+ batch down to ₹600 or completely free. Here is the updated guide for the 2026–2027 academic cycle, including how to combine your scholarship with ambassador coupon codes for the absolute maximum savings.
             </p>
 
-            <h2>What Is PWSAT?</h2>
+            <h2>What Is PWSAT &amp; PW NSAT?</h2>
             <p>
-              PWSAT stands for <strong>Physics Wallah Scholarship cum Admission Test</strong>. It is a national-level scholarship exam conducted by Physics Wallah multiple times throughout the year. The test is designed to identify meritorious students and offer them financial aid in the form of fee waivers on PW&apos;s online and offline coaching programs.
-            </p>
-            <p>
-              There is no fee to take the PWSAT — registration is completely free. The test is available in both online and offline modes, and PW opens new registration windows (called &quot;Phases&quot;) every few months. As of July 2026, Phase 5 is currently active with registration open until July 31, 2026.
-            </p>
-
-            <h2>Who Is Eligible?</h2>
-            <p>
-              The eligibility criteria for PWSAT are straightforward:
+              Physics Wallah conducts two prominent scholarship initiatives:
             </p>
             <ul>
-              <li><strong>Class Range:</strong> Students currently in Class 7 through Class 12, plus 12th-pass students (droppers) preparing for JEE or NEET.</li>
-              <li><strong>Board:</strong> All boards are accepted — CBSE, ICSE, State Boards, and international boards.</li>
-              <li><strong>Current PW Students:</strong> Students who are already enrolled in a PW paid batch may not be eligible for certain scholarship benefits. The test is primarily intended for new admissions.</li>
-              <li><strong>No Age Restriction:</strong> There is no upper age limit as long as you fall within the academic criteria above.</li>
+              <li><strong>PWSAT (Physics Wallah Scholarship cum Admission Test):</strong> Regular national online test conducted in multiple phases throughout the year for students looking to enroll in online PW batches (Arjuna, Lakshya, Prayas, Yakeen).</li>
+              <li><strong>PW NSAT (National Scholarship Admission Test):</strong> Flagship annual mega-scholarship exam held in <strong>October</strong> both online and offline across 150+ PW Vidyapeeth and Pathshala centers, offering up to 100% scholarship on offline coaching + cash reward pools.</li>
+            </ul>
+            <p>
+              There is zero registration fee to take the PWSAT or PW NSAT — registration is completely free. As of late September 2026, registration is active for the upcoming October 2026 exam cycle.
+            </p>
+
+            <h2>Who Is Eligible for PWSAT &amp; PW NSAT?</h2>
+            <p>
+              The eligibility criteria are straightforward:
+            </p>
+            <ul>
+              <li><strong>Class Range:</strong> Students currently in Class 6 through Class 12, plus 12th-pass students (droppers) preparing for JEE 2027 or NEET 2027.</li>
+              <li><strong>Target Exams:</strong> JEE (Main &amp; Advanced), NEET UG, Olympiads, NTSE, and CBSE/ICSE Foundation courses.</li>
+              <li><strong>Board:</strong> All recognized boards — CBSE, ICSE, State Boards, and IB/Cambridge.</li>
+              <li><strong>Both New &amp; Existing Students:</strong> New admissions get direct tuition waivers; existing students can qualify for advanced mentorship and offline Vidyapeeth entry discounts.</li>
             </ul>
 
-            <h2>How to Register for PWSAT</h2>
+            <h2>How to Register for PW NSAT / PWSAT (Step-by-Step)</h2>
             <p>
-              Registration is entirely online and takes less than five minutes:
+              Registration is entirely online and takes less than three minutes:
             </p>
             <ol>
-              <li><strong>Visit pw.live</strong> or open the PW app on your phone.</li>
-              <li>Find the <strong>PWSAT registration banner</strong> — it is usually on the homepage or under the &quot;Scholarships&quot; section.</li>
-              <li>Click <strong>&quot;Register for Free&quot;</strong> and enter your mobile number. Verify with OTP.</li>
-              <li>Fill in your <strong>personal and academic details</strong> — name, class, board, target exam (JEE/NEET), city, etc.</li>
-              <li>Choose your <strong>exam mode</strong> — Online (from home) or Offline (at a PW center, if available in your city).</li>
-              <li>Select a <strong>convenient exam date and time slot</strong>.</li>
-              <li><strong>Submit</strong> and wait for confirmation via SMS or email.</li>
+              <li><strong>Visit pw.live</strong> or open the PW app on your mobile device.</li>
+              <li>Tap the <strong>&quot;PWSAT / PW NSAT 2026&quot;</strong> banner on the homepage.</li>
+              <li>Click <strong>&quot;Register for Free&quot;</strong> and enter your mobile number. Verify via OTP.</li>
+              <li>Fill in your <strong>personal and academic details</strong> — name, current class, board, target exam (JEE / NEET / Foundation), and nearest city.</li>
+              <li>Select your <strong>exam mode</strong> — Online (from home on mobile/laptop) or Offline (at your nearest PW Vidyapeeth test center).</li>
+              <li>Choose a convenient <strong>date and time slot</strong> from the October 2026 calendar.</li>
+              <li>Submit and download your digital admit card / confirmation SMS.</li>
             </ol>
-            <p>
-              There is no registration fee. You do not need to pay anything to sit the test.
-            </p>
 
             <h2>Exam Pattern and Syllabus</h2>
             <p>
-              The PWSAT is designed to test conceptual understanding, not rote memorization:
+              The test evaluates conceptual clarity and problem-solving speed rather than rote memorization:
             </p>
             <ul>
-              <li><strong>Format:</strong> Multiple Choice Questions (MCQs)</li>
+              <li><strong>Format:</strong> Multiple Choice Questions (MCQs), Single Correct</li>
               <li><strong>Duration:</strong> 60 minutes</li>
-              <li><strong>Subjects:</strong> Physics, Chemistry, Mathematics/Biology (depending on your stream), and Mental Ability</li>
-              <li><strong>Syllabus:</strong> Based on NCERT syllabus up to your current class level</li>
-              <li><strong>Difficulty:</strong> Moderate — designed to differentiate students who have genuine conceptual clarity from those who have only memorized formulas</li>
+              <li><strong>Subjects:</strong> Physics, Chemistry, Mathematics/Biology (per stream), and Mental Ability / Logical Reasoning</li>
+              <li><strong>Syllabus:</strong> NCERT curriculum up to your current grade level</li>
+              <li><strong>Negative Marking:</strong> Usually no negative marking in the online format, but check specific phase rules on your admit card</li>
             </ul>
-            <p>
-              You do not need any special preparation beyond what you have already studied in school. Students who are consistent with NCERT and have practiced basic competitive-level problems tend to do well.
-            </p>
 
-            <h2>Scholarship Slabs</h2>
+            <h2>Scholarship Slabs &amp; Benefits</h2>
             <p>
-              Your scholarship percentage is determined by your PWSAT score. The exact slabs can vary between phases, but the typical structure is:
+              Your fee waiver is based on your percentile ranking:
             </p>
             <ul>
-              <li><strong>90% and above:</strong> Up to 90% scholarship on course fees</li>
-              <li><strong>80–89%:</strong> Up to 75% scholarship</li>
-              <li><strong>70–79%:</strong> Up to 50% scholarship</li>
-              <li><strong>60–69%:</strong> Up to 30% scholarship</li>
-              <li><strong>Below 60%:</strong> Participation certificate (no fee waiver, but no loss either — the test was free)</li>
+              <li><strong>Top 1% Performers:</strong> Up to 100% complete tuition fee waiver</li>
+              <li><strong>85% – 95% Score:</strong> 75% to 90% scholarship on batch or Vidyapeeth fees</li>
+              <li><strong>70% – 84% Score:</strong> 40% to 60% fee waiver</li>
+              <li><strong>50% – 69% Score:</strong> 25% to 35% fee waiver</li>
+              <li><strong>All Participants:</strong> Free assessment analysis report and minimum participation credit</li>
             </ul>
-            <p>
-              These scholarships apply to both online batches (on pw.live) and offline coaching programs at PW Vidyapeeth centres. For PW Vidyapeeth specifically, the PWSAT is also the admission route — so the test serves double duty as both a scholarship and an admission exam.
-            </p>
 
-            <h2>The Strategy Nobody Talks About — Stacking Scholarship + Coupon Code</h2>
+            <h2>The Pro Strategy: Stacking Scholarship + Coupon Code</h2>
             <p>
-              Here is where it gets interesting. The PWSAT scholarship reduces your base course fee. After the scholarship discount is applied, you can still use a campus ambassador coupon code at checkout for an additional flat reduction. The two discounts stack.
+              Here is the insider savings hack: your PWSAT / NSAT scholarship reduces the base batch price on the PW website or app. Once the reduced tuition fee appears in your checkout cart, you can still apply an active PW coupon code in the &quot;Coupon Code&quot; box for an <strong>additional flat discount</strong>.
             </p>
             <p>
-              For example:
+              For example on a JEE / NEET batch:
             </p>
             <ul>
-              <li>Original batch price: <strong>Rs. 6,000</strong></li>
-              <li>PWSAT scholarship (75% off): reduces price to <strong>Rs. 1,500</strong></li>
-              <li>Ambassador code {data.codes.universal} (Rs. 150 off on orders below Rs. 1,999): final price <strong>Rs. 1,350</strong></li>
+              <li>Original batch price: <strong>₹6,000</strong></li>
+              <li>75% PWSAT Scholarship applied: fee drops to <strong>₹1,500</strong></li>
+              <li>Apply Ambassador Code <strong>SAY100</strong> (JEE/NEET) or <strong>{data.codes.universal}</strong>: instant extra discount on final cart total</li>
+              <li>Final payable: <strong>₹1,350 or less!</strong></li>
             </ul>
-            <p>
-              That is a Rs. 6,000 batch for Rs. 1,350. If you combine this with enrollment during a sale event (GOAT Sale, Vishwas Diwas), the savings can be even higher. I have seen students get premium batches for under Rs. 1,000 using this triple-stack approach: scholarship + sale + ambassador code.
-            </p>
 
             <div className="blog-coupon-box">
               <div className="blog-coupon-box-code">{data.codes.universal}</div>
               <div className="blog-coupon-box-label">
-                Stack this on top of your PWSAT scholarship for additional savings
+                Universal Code (All PW Batches, Books &amp; Vidyapeeth): Flat savings on post-scholarship amount
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
@@ -201,27 +195,34 @@ export default async function PWSATScholarshipGuidePage() {
               </div>
             </div>
 
-            <h2>Important Dates for 2026</h2>
-            <ul>
-              <li><strong>Phase 5 Registration:</strong> Open now — deadline July 31, 2026</li>
-              <li><strong>Phase 5 Exam Window:</strong> Available until July 31, 2026 (online)</li>
-              <li><strong>Future Phases:</strong> PW opens new PWSAT phases every few months. Follow PW&apos;s official Telegram channels or check the PW app periodically for Phase 6 announcements.</li>
-            </ul>
-            <p>
-              If you miss the current phase, do not worry — another one will open within a few months. But if you are planning to enroll in a batch soon, taking the test now gives you immediate access to the scholarship discount.
-            </p>
+            <div className="blog-coupon-box" style={{ marginTop: 16, borderColor: "#3b82f6" }}>
+              <div className="blog-coupon-box-code" style={{ color: "#2563eb" }}>SAY100</div>
+              <div className="blog-coupon-box-label">
+                Dedicated JEE, NEET &amp; Foundation Batch Code: Stack on Arjuna, Lakshya, Prayas &amp; Yakeen
+              </div>
+              <div style={{ marginTop: 12 }}>
+                <CopyCouponButton
+                  couponCode="SAY100"
+                  id="blog-pwsat-say100-copy"
+                  className="btn-primary"
+                />
+              </div>
+            </div>
 
-            <h2>Should You Take the PWSAT?</h2>
-            <p>
-              There is genuinely no reason not to. The test is free, takes one hour, and the worst case scenario is that you score below the scholarship threshold and walk away with nothing lost. The best case is that you get 50–90% off your course fees. Even a 30% scholarship on a Rs. 6,000 course saves you Rs. 1,800 — more than most coupon codes can offer alone.
-            </p>
-            <p>
-              My recommendation: take the PWSAT first to secure whatever scholarship you qualify for, then use coupon code <strong>{data.codes.universal}</strong> at checkout for the additional ambassador discount. This combination gives you the absolute lowest price available on any PW course.
-            </p>
+            <h2>Important Exam Dates for September &amp; October 2026</h2>
+            <ul>
+              <li><strong>Registration Status:</strong> Active now for October 2026 Test Cycles.</li>
+              <li><strong>PW NSAT Offline &amp; Online Dates:</strong> Mid-October 2026 slots across weekends.</li>
+              <li><strong>Result Declaration:</strong> Typically published within 5 to 7 days of exam completion on the PW app.</li>
+              <li><strong>Scholarship Redemption:</strong> Valid for admissions into 2026 ongoing crash courses, dropper batches (Prayas / Yakeen), and early 2027 full-year batches.</li>
+            </ul>
 
             <div style={{ marginTop: 32, display: "flex", gap: 12, flexWrap: "wrap" }}>
-              <Link href="/coupons" className="btn-primary">
-                View All Coupon Codes
+              <Link href="/pw-coupon-code" className="btn-primary">
+                View All Active PW Coupons
+              </Link>
+              <Link href="/blog/pw-diwali-sale-2026-coupon-code-offers" className="btn-secondary">
+                PW Diwali Sale 2026 Offers
               </Link>
               <a
                 href="https://wa.me/message/MU75BTWC3XWUK1"
@@ -229,13 +230,13 @@ export default async function PWSATScholarshipGuidePage() {
                 rel="noopener noreferrer"
                 className="btn-whatsapp"
               >
-                WhatsApp for PWSAT Help
+                WhatsApp Ambassador for PWSAT Help
               </a>
             </div>
 
             <div style={{ marginTop: 32, paddingTop: 24, borderTop: "1px solid var(--border)" }}>
               <p style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Last updated: July 25, 2026 — Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
+                Last updated: September 24, 2026 — Verified &amp; Written by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna
               </p>
             </div>
           </article>

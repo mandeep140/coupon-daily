@@ -39,6 +39,7 @@ function buildArticleJsonLd(data) {
       "@id": "https://www.coupondaily.in/blog/pw-store-coupon-code-2026#article",
       headline:
         "PW Store Coupon Code (2026) – Complete Guide to Saving on Books & Study Kits",
+      image: "https://www.coupondaily.in/og-image.png",
       description: `Everything about saving at the PW Store in 2026 — how to use the coupon code ${storeCode}, which products it works on, step-by-step checkout, and best sale windows.`,
       url: "https://www.coupondaily.in/blog/pw-store-coupon-code-2026",
       datePublished: "2026-08-08",

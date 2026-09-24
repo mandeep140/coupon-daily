@@ -24,9 +24,10 @@ const articleJsonLd = {
       "@type": "BlogPosting",
       "@id": "https://www.coupondaily.in/blog/pw-foundation-coupon-code-class-6-to-10#article",
       headline: "PW Foundation Coupon Code 2026 – Discount for Class 6, 7, 8, 9 &amp; 10 Batches",
+      image: "https://www.coupondaily.in/og-image.png",
       url: "https://www.coupondaily.in/blog/pw-foundation-coupon-code-class-6-to-10",
       datePublished: "2026-07-25",
-      dateModified: "2026-07-25T00:00:00.000Z",
+      dateModified: "2026-09-24T12:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

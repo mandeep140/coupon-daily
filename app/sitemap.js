@@ -5,73 +5,73 @@ export default function sitemap() {
     // Tier 1: Core pages — updated Aug 23 with expanded keyword targeting
     {
       url: baseUrl,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
       images: [`${baseUrl}/og-image.png`, `${baseUrl}/priyanshu.jpg`],
     },
     {
       url: `${baseUrl}/pw-coupon-code`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
       images: [`${baseUrl}/og-image.png`],
     },
     {
       url: `${baseUrl}/coupons`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     // Tier 2: Exam-specific pillar pages — updated Aug 23 for 2027 batch targeting
     {
       url: `${baseUrl}/pw-jee-coupon-code`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/pw-neet-coupon-code`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/pw-gate-coupon-code`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/pw-upsc-coupon-code`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/pw-ssc-coupon-code`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/pw-skills-coupon-code`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/pw-vidyapeeth-coupon-code`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     // Tier 3: Store
     {
       url: `${baseUrl}/pw-store-coupon-code`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     // Tier 4: Guides and informational
     {
       url: `${baseUrl}/how-to-use-pw-coupon-code`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/how-we-verify`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/courses`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/resources`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-09-24",
     },
     // Tier 5: About and trust pages
     {
       url: `${baseUrl}/about`,
-      lastModified: "2026-08-08",
+      lastModified: "2026-09-24",
       images: [
         `${baseUrl}/priyanshu.jpg`,
         ...Array.from({ length: 6 }, (_, i) => `${baseUrl}/photos/${i + 1}.png`),
@@ -92,84 +92,100 @@ export default function sitemap() {
     // Tier 6: Blog pages
     {
       url: `${baseUrl}/blog`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
-    // SAY100 — category-specific code for JEE, NEET & Foundation (new Aug 23)
+    // New high-demand blog posts (Sep 2026)
+    {
+      url: `${baseUrl}/blog/pw-diwali-sale-2026-coupon-code-offers`,
+      lastModified: "2026-09-24",
+      images: [`${baseUrl}/og-image.png`],
+    },
+    {
+      url: `${baseUrl}/blog/pw-prayas-batch-coupon-code-2027-dropper`,
+      lastModified: "2026-09-24",
+      images: [`${baseUrl}/og-image.png`],
+    },
+    {
+      url: `${baseUrl}/blog/pw-coupon-code-1000-off-maximum-discount-guide`,
+      lastModified: "2026-09-24",
+      images: [`${baseUrl}/og-image.png`],
+    },
+    // SAY100 — category-specific code for JEE, NEET & Foundation
     {
       url: `${baseUrl}/blog/pw-say100-coupon-code-jee-neet-foundation`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pw-coupon-code-expired-fix`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pw-coupon-code-step-by-step-screenshots`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/physics-wallah-vs-unacademy-vedantu-pricing-comparison`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pw-coupon-code-not-working-fix`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pwsat-scholarship-test-2026-complete-guide`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pw-coupon-code-vs-promo-code-vs-referral-code`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pw-foundation-coupon-code-class-6-to-10`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pw-coupon-code-kaise-use-kare-2026`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/physics-wallah-goat-sale-july-2026`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pw-guru-purnima-sale-july-2026`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/5-ways-to-save-money-on-pw-courses`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pw-batch-wise-coupon-codes-list-2026`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pw-vidyapeeth-offline-center-coupon-code-2026`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/how-to-find-genuine-pw-coupon-codes`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/best-time-to-buy-pw-courses-2026`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pw-independence-day-sale-august-2026`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
     {
       url: `${baseUrl}/blog/pw-store-coupon-code-2026`,
-      lastModified: "2026-08-23",
+      lastModified: "2026-09-24",
     },
   ];
 }

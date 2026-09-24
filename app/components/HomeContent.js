@@ -19,6 +19,33 @@ import BatchFinderWizard from "./BatchFinderWizard";
 
 const BLOG_POSTS = [
   {
+    slug: "pw-diwali-sale-2026-coupon-code-offers",
+    href: "/blog/pw-diwali-sale-2026-coupon-code-offers",
+    tag: "Festive Sale 2026",
+    title: "PW Diwali Sale 2026 – Dates, Offers, Coupon Code Stacking & Batch Discounts",
+    excerpt: "Complete guide to the Physics Wallah Diwali Sale 2026. Expected dates, batch price drops on JEE 2027, NEET 2027, GATE, UPSC & SSC batches, plus how to stack ambassador coupon codes & SAY100 for maximum savings.",
+    date: "September 24, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-prayas-batch-coupon-code-2027-dropper",
+    href: "/blog/pw-prayas-batch-coupon-code-2027-dropper",
+    tag: "Dropper Batch",
+    title: "PW Prayas Coupon Code 2027 – Dropper Batch Discount (JEE & NEET)",
+    excerpt: "Get verified PW Prayas coupon code for 2027 dropper batches. Save ₹500 instantly on Prayas JEE 1.0, 2.0, 3.0 and Prayas/Yakeen NEET on pw.live using verified ambassador codes and SAY100.",
+    date: "September 24, 2026",
+    readTime: "5 min read",
+  },
+  {
+    slug: "pw-coupon-code-1000-off-maximum-discount-guide",
+    href: "/blog/pw-coupon-code-1000-off-maximum-discount-guide",
+    tag: "Truth & Savings",
+    title: "PW Coupon Code 1000 OFF – How to Get Maximum Discount on Physics Wallah",
+    excerpt: "Is there a PW coupon code for ₹1000 off? Transparent guide by Priyanshu (Official PW Campus Ambassador, IIT Patna). Learn how tiered discounts (₹150–₹5000), sale stacking, and PWSAT scholarships combine for ₹1000+ savings.",
+    date: "September 24, 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-to-find-genuine-pw-coupon-codes",
     href: "/blog/how-to-find-genuine-pw-coupon-codes",
     tag: "Guide",
@@ -227,8 +254,8 @@ function HeroCouponCard({ coupon }) {
   );
 }
 
-export default async function HomeContent() {
-  const data = await getSiteData();
+export default async function HomeContent({ data: propData }) {
+  const data = propData || (await getSiteData());
   const { coupons, batches, reviews, ambassador, couponHistory, editorialMeta } = data;
   const FAQ_DATA = getFaqData(data.codes.universal, data.couponCodes.primary.lastVerified);
   const EXAM_CATEGORIES = getExamCategories(data.codes.universal);
@@ -250,7 +277,7 @@ export default async function HomeContent() {
               PW Coupon Code 2026 – Save Up to Rs. 5000 on Physics Wallah Courses
             </h1>
             <div aria-label="Latest PW coupon codes">
-              {coupons.map((coupon) => (
+              {coupons.filter((c) => c.category === "all").map((coupon) => (
                 <HeroCouponCard key={coupon.id} coupon={coupon} />
               ))}
             </div>
@@ -399,7 +426,7 @@ export default async function HomeContent() {
               </p>
               <div style={{ marginTop: 16, display: "flex", gap: 10, flexWrap: "wrap" }}>
                 <Link href="/about" className="btn-secondary" style={{ fontSize: 13 }}>
-                  Read Priyanshu's Official Biography and PW Ambassador Story →
+                  Read Priyanshu&apos;s Official Biography and PW Ambassador Story →
                 </Link>
                 <a
                   href={ambassador.social.whatsapp}
@@ -848,7 +875,7 @@ export default async function HomeContent() {
               Troubleshooting: What to Do If Your PW Coupon Code Is Not Working
             </h3>
             <p style={{ marginBottom: 12 }}>
-              If you encounter an "Invalid Coupon Code" error or notice that no discount is subtracted during checkout on the PW App or website, follow these troubleshooting steps:
+              If you encounter an &ldquo;Invalid Coupon Code&rdquo; error or notice that no discount is subtracted during checkout on the PW App or website, follow these troubleshooting steps:
             </p>
             <ul style={{ paddingLeft: 20, marginBottom: 16, display: "flex", flexDirection: "column", gap: "8px" }}>
               <li><strong>Check Character Formatting:</strong> Ensure there are no leading or trailing spaces. Copying <strong>{data.codes.universal}</strong> directly from this site eliminates typos.</li>

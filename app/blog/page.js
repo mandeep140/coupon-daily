@@ -18,6 +18,36 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-diwali-sale-2026-coupon-code-offers",
+    href: "/blog/pw-diwali-sale-2026-coupon-code-offers",
+    tag: "Festive Sale 2026",
+    title: "PW Diwali Sale 2026 – Dates, Offers, Coupon Code Stacking & Batch Discounts",
+    excerpt:
+      "Complete guide to the Physics Wallah Diwali Sale 2026. Expected dates, batch price drops on JEE 2027, NEET 2027, GATE, UPSC & SSC batches, plus how to stack ambassador coupon codes & SAY100 for maximum double savings.",
+    date: "September 24, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-prayas-batch-coupon-code-2027-dropper",
+    href: "/blog/pw-prayas-batch-coupon-code-2027-dropper",
+    tag: "Dropper Batch",
+    title: "PW Prayas Coupon Code 2027 – Dropper Batch Discount (JEE & NEET)",
+    excerpt:
+      "Get verified PW Prayas coupon code for 2027 dropper batches. Save ₹500 instantly on Prayas JEE 1.0, 2.0, 3.0 and Prayas/Yakeen NEET on pw.live using verified ambassador codes and SAY100.",
+    date: "September 24, 2026",
+    readTime: "5 min read",
+  },
+  {
+    slug: "pw-coupon-code-1000-off-maximum-discount-guide",
+    href: "/blog/pw-coupon-code-1000-off-maximum-discount-guide",
+    tag: "Truth & Savings",
+    title: "PW Coupon Code 1000 OFF – How to Get Maximum Discount on Physics Wallah",
+    excerpt:
+      "Is there a PW coupon code for ₹1000 off? Transparent guide by Priyanshu (Official PW Campus Ambassador, IIT Patna). Learn how tiered discounts (₹150–₹5000), sale stacking, and PWSAT scholarships combine for ₹1000+ savings.",
+    date: "September 24, 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "pw-say100-coupon-code-jee-neet-foundation",
     href: "/blog/pw-say100-coupon-code-jee-neet-foundation",
     tag: "JEE · NEET · Foundation",
@@ -249,6 +279,7 @@ const blogJsonLd = {
         headline: post.title,
         description: post.excerpt,
         url: `https://www.coupondaily.in${post.href}`,
+        image: "https://www.coupondaily.in/og-image.png",
         datePublished: post.date,
         dateModified: post.date,
         author: { "@id": "https://www.coupondaily.in/#person" },

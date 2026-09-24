@@ -24,9 +24,10 @@ const articleJsonLd = {
       "@type": "BlogPosting",
       "@id": "https://www.coupondaily.in/blog/pw-coupon-code-not-working-fix#article",
       headline: "PW Coupon Code Not Working? 7 Fixes That Actually Work (August 2026)",
+      image: "https://www.coupondaily.in/og-image.png",
       url: "https://www.coupondaily.in/blog/pw-coupon-code-not-working-fix",
       datePublished: "2026-07-25",
-      dateModified: "2026-08-01T13:00:00.000Z",
+      dateModified: "2026-09-24T12:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

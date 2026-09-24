@@ -35,11 +35,12 @@ const articleJsonLd = {
       "@type": "BlogPosting",
       "@id": "https://www.coupondaily.in/blog/pw-coupon-code-expired-fix#article",
       headline: "PW Coupon Code Not Working After Expiry – What To Do",
+      image: "https://www.coupondaily.in/og-image.png",
       description:
         "Guide on dealing with expired PW coupon codes, identifying invalid offer errors on pw.live, and using active ambassador codes.",
       url: "https://www.coupondaily.in/blog/pw-coupon-code-expired-fix",
       datePublished: "2026-08-12",
-      dateModified: "2026-08-12T00:00:00.000Z",
+      dateModified: "2026-09-24T12:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",
@@ -116,7 +117,7 @@ export default async function PWCouponCodeExpiredFixPage() {
 
           <article className="blog-article-body">
             <p>
-              It can be frustrating to reach the final checkout screen on pw.live or the Physics Wallah app, paste a coupon code you found online, and see an error message reading "Coupon Code Expired" or "Invalid Promo Code". This issue happens daily to thousands of students across India who rely on coupon aggregator websites or outdated YouTube video descriptions.
+              It can be frustrating to reach the final checkout screen on pw.live or the Physics Wallah app, paste a coupon code you found online, and see an error message reading &ldquo;Coupon Code Expired&rdquo; or &ldquo;Invalid Promo Code&rdquo;. This issue happens daily to thousands of students across India who rely on coupon aggregator websites or outdated YouTube video descriptions.
             </p>
 
             <p>
@@ -138,11 +139,11 @@ export default async function PWCouponCodeExpiredFixPage() {
 
             <h2>How to Check if Your Code Has Expired</h2>
             <p>
-              When you paste a code on the pw.live checkout screen and click Apply, the system checks the code against PW's active coupon database. If the code is expired, you will typically see one of three responses:
+              When you paste a code on the pw.live checkout screen and click Apply, the system checks the code against PW&apos;s active coupon database. If the code is expired, you will typically see one of three responses:
             </p>
             <ol>
-              <li>An explicit red error text stating "Coupon has expired".</li>
-              <li>A general message saying "Invalid coupon code".</li>
+              <li>An explicit red error text stating &ldquo;Coupon has expired&rdquo;.</li>
+              <li>A general message saying &ldquo;Invalid coupon code&rdquo;.</li>
               <li>The page refreshes without changing the payable total.</li>
             </ol>
             <p>
@@ -156,7 +157,7 @@ export default async function PWCouponCodeExpiredFixPage() {
 
             <h3>1. Switch to an Evergreen Ambassador Code</h3>
             <p>
-              Unlike short-term campaign codes, official PW Campus Ambassador codes are maintained under Physics Wallah's institutional ambassador program. These codes remain valid across academic sessions for standard batch enrollments.
+              Unlike short-term campaign codes, official PW Campus Ambassador codes are maintained under Physics Wallah&apos;s institutional ambassador program. These codes remain valid across academic sessions for standard batch enrollments.
             </p>
             <p>
               You can use the verified universal ambassador code below, which applies to JEE, NEET, GATE, UPSC, SSC, and Foundation batches:

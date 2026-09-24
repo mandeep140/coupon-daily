@@ -314,7 +314,7 @@ export default async function PWCouponCodeContent() {
             How to Apply the PW Discount Code on the App?
           </h3>
           <p style={{ marginBottom: "16px" }}>
-            If you are using the PW mobile app, the process is simple. Log in with your mobile number, browse your desired course (e.g., NEET or JEE), and click "Buy Now". On the checkout screen, scroll down to the "Write Coupon Code" section. Type <strong>{data.codes.universal}</strong> and click apply. The total amount payable will instantly reduce. Complete your payment via UPI, Card, or Net Banking.
+            If you are using the PW mobile app, the process is simple. Log in with your mobile number, browse your desired course (e.g., NEET or JEE), and click &ldquo;Buy Now&rdquo;. On the checkout screen, scroll down to the &ldquo;Write Coupon Code&rdquo; section. Type <strong>{data.codes.universal}</strong> and click apply. The total amount payable will instantly reduce. Complete your payment via UPI, Card, or Net Banking.
           </p>
 
           <p style={{ fontSize: "14px", color: "#64748b", marginTop: "30px", borderTop: "1px solid #e2e8f0", paddingTop: "20px" }}>
@@ -518,6 +518,34 @@ export default async function PWCouponCodeContent() {
               <p className="pw-final-cta-disclaimer">
                 Free help. No spam. Priyanshu replies personally.
               </p>
+            </div>
+          </section>
+
+          <section style={{ marginTop: 40, borderTop: "1px solid var(--border-color)", paddingTop: 32 }}>
+            <h3 style={{ fontSize: 20, fontWeight: 700, color: "var(--text-primary)", marginBottom: 16 }}>
+              Latest Verified Savings Guides &amp; Offers (2026–2027)
+            </h3>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 14 }}>
+              <Link href="/blog/pw-diwali-sale-2026-coupon-code-offers" style={{ padding: "14px 16px", borderRadius: 12, border: "1px solid var(--border-color)", background: "var(--card-bg)", textDecoration: "none" }}>
+                <span style={{ fontSize: 11, fontWeight: 700, color: "#854D0E", background: "var(--pw-yellow-light)", padding: "2px 8px", borderRadius: 10 }}>FESTIVE 2026</span>
+                <p style={{ margin: "8px 0 4px", fontSize: 14, fontWeight: 600, color: "var(--text-primary)" }}>PW Diwali Sale 2026 Guide</p>
+                <p style={{ margin: 0, fontSize: 12, color: "var(--text-muted)" }}>Offers &amp; coupon code stacking strategy</p>
+              </Link>
+              <Link href="/blog/pw-prayas-batch-coupon-code-2027-dropper" style={{ padding: "14px 16px", borderRadius: 12, border: "1px solid var(--border-color)", background: "var(--card-bg)", textDecoration: "none" }}>
+                <span style={{ fontSize: 11, fontWeight: 700, color: "#1D4ED8", background: "#EFF6FF", padding: "2px 8px", borderRadius: 10 }}>DROPPER BATCH</span>
+                <p style={{ margin: "8px 0 4px", fontSize: 14, fontWeight: 600, color: "var(--text-primary)" }}>PW Prayas 2027 Coupon Code</p>
+                <p style={{ margin: 0, fontSize: 12, color: "var(--text-muted)" }}>₹500 off on JEE &amp; NEET dropper batches</p>
+              </Link>
+              <Link href="/blog/pw-coupon-code-1000-off-maximum-discount-guide" style={{ padding: "14px 16px", borderRadius: 12, border: "1px solid var(--border-color)", background: "var(--card-bg)", textDecoration: "none" }}>
+                <span style={{ fontSize: 11, fontWeight: 700, color: "#15803D", background: "#F0FDF4", padding: "2px 8px", borderRadius: 10 }}>MAX SAVINGS</span>
+                <p style={{ margin: "8px 0 4px", fontSize: 14, fontWeight: 600, color: "var(--text-primary)" }}>PW Coupon Code 1000 OFF</p>
+                <p style={{ margin: 0, fontSize: 12, color: "var(--text-muted)" }}>Truth about maximum ₹1000+ discounts</p>
+              </Link>
+              <Link href="/blog/pw-say100-coupon-code-jee-neet-foundation" style={{ padding: "14px 16px", borderRadius: 12, border: "1px solid var(--border-color)", background: "var(--card-bg)", textDecoration: "none" }}>
+                <span style={{ fontSize: 11, fontWeight: 700, color: "#7C3AED", background: "#FAF5FF", padding: "2px 8px", borderRadius: 10 }}>CATEGORY CODE</span>
+                <p style={{ margin: "8px 0 4px", fontSize: 14, fontWeight: 600, color: "var(--text-primary)" }}>Code SAY100 for JEE/NEET</p>
+                <p style={{ margin: 0, fontSize: 12, color: "var(--text-muted)" }}>Special code for JEE, NEET &amp; Foundation</p>
+              </Link>
             </div>
           </section>
 

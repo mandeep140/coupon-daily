@@ -24,9 +24,10 @@ const articleJsonLd = {
       "@type": "BlogPosting",
       "@id": "https://www.coupondaily.in/blog/5-ways-to-save-money-on-pw-courses#article",
       headline: "5 Proven Ways to Save Money on Physics Wallah Courses in 2026",
+      image: "https://www.coupondaily.in/og-image.png",
       url: "https://www.coupondaily.in/blog/5-ways-to-save-money-on-pw-courses",
       datePublished: "2026-07-19",
-      dateModified: "2026-07-19T00:00:00.000Z",
+      dateModified: "2026-09-24T12:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

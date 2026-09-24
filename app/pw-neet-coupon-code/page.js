@@ -26,18 +26,23 @@ function buildJsonLd(data) {
     {
       "@type": "Article",
       "@id": "https://www.coupondaily.in/pw-neet-coupon-code#article",
-      headline: "PW NEET Coupon Code 2026 – Verified Discount on Lakshya NEET, Arjuna NEET & Yakeen NEET",
+      headline: "PW NEET Coupon Code 2027 – Verified Discount on Lakshya NEET, Arjuna NEET & Yakeen NEET",
+      image: "https://www.coupondaily.in/og-image.png",
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
       dateModified: data.couponCodes.primary.lastVerified,
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": "https://www.coupondaily.in/pw-neet-coupon-code",
+      },
       inLanguage: "en-IN",
     },
     {
       "@type": "WebPage",
       "@id": "https://www.coupondaily.in/pw-neet-coupon-code#webpage",
       url: "https://www.coupondaily.in/pw-neet-coupon-code",
-      name: "PW NEET Coupon Code 2026 – Discount on Lakshya NEET & Arjuna NEET",
+      name: "PW NEET Coupon Code 2027 – Discount on Lakshya NEET & Arjuna NEET",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -54,12 +59,25 @@ function buildJsonLd(data) {
       ],
     },
     {
-      "@type": "Coupon",
-      "@id": "https://www.coupondaily.in/pw-neet-coupon-code#coupon-primary",
-      name: `PW NEET Coupon Code ${data.codes.universal} – Discount on All NEET Batches`,
-      discountCode: data.codes.universal,
-      url: "https://www.coupondaily.in/pw-neet-coupon-code",
-      offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
+      "@type": "Course",
+      "@id": "https://www.coupondaily.in/pw-neet-coupon-code#course-offer",
+      name: "PW NEET Online Preparation Batches 2027",
+      description: `Physics Wallah NEET UG medical entrance batches (Arjuna NEET 2027, Lakshya NEET 2027, Yakeen NEET 2027) with verified discount codes ${data.codes.universal} and SAY100 for ₹150–₹500 off.`,
+      provider: {
+        "@type": "Organization",
+        name: "Physics Wallah",
+        sameAs: "https://pw.live",
+      },
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "INR",
+        category: "Educational Discount",
+        name: `PW NEET Coupon Code ${data.codes.universal} & SAY100`,
+        description: `Verified ambassador discount code giving ₹150–₹500 off on all PW NEET batches on pw.live`,
+        url: "https://www.coupondaily.in/pw-neet-coupon-code",
+        offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
+      },
     },
     {
       "@type": "FAQPage",
@@ -182,17 +200,17 @@ Try both at checkout — apply whichever gives the higher discount for your spec
         comparisonTitle="PW NEET Batch Comparison — Who Should Enroll & Expected Savings"
         comparisonHeaders={NEET_COMPARISON_HEADERS}
         comparisonTable={NEET_COMPARISON_TABLE}
-        bestTimeNote={`NEET batch enrollments peak in two windows: August (when new academic-year batches open) and October–November (Diwali sale period). The Yakeen NEET 3.0 2027 batch for droppers launched in late July 2026 — this is still in the early enrollment window, making August 2026 one of the better times to join at the lowest combined price.
+        bestTimeNote={`NEET batch enrollments peak in two windows: late summer/early autumn (when 2027 academic sessions stabilize) and October–November (Diwali sale period). Dropper batches like Yakeen NEET 3.0 2027 are actively running, making September 2026 the optimal time to join before syllabus coverage accelerates.
 
-The Guru Purnima Sale in July 2026 offered ₹500 off on UPSC and GATE batches, but NEET batch discounts were modest. The Independence Day Sale (August 13–15, 2026) has now concluded. The next anticipated major window for additional savings is the Diwali Sale in October–November 2026.
+The upcoming major festive shopping event is the PW Diwali Sale in October–November 2026, offering festive price reductions.
 
-For students on a strict budget: the best approach is to use the ambassador code today (guaranteed ₹500 off on batches above ₹4,999). Do not delay preparation to wait for the next sale — the difference is typically Rs. 200–Rs. 500, which is never worth missing weeks of live content.`}
+For students on a strict budget: the best approach is to use the ambassador code today (guaranteed ₹500 off on batches above ₹4,999) or SAY100. Do not delay your preparation just to wait for the next sale — saving an extra couple hundred rupees is never worth missing weeks of high-yield live lectures and daily test papers.`}
         batches={[
           { name: "Lakshya NEET 2026", category: "Class 12 | NEET UG" },
           { name: "Arjuna NEET 2026", category: "Class 11 | NEET UG" },
           { name: "Lakshya NEET 2027", category: "Class 12 | NEET UG" },
           { name: "Arjuna NEET 3.0 2027", category: "Class 11 | NEET UG" },
-          { name: "Yakeen NEET 3.0 2027", category: "Dropper | NEET UG (Active August 2026)" },
+          { name: "Yakeen NEET 3.0 2027", category: "Dropper | NEET UG (Active September 2026)" },
           { name: "NEET Real Test Series", category: "Supplemental | All NEET Students" },
         ]}
         faq={[
@@ -218,6 +236,8 @@ For students on a strict budget: the best approach is to use the ambassador code
           },
         ]}
         relatedLinks={[
+          { href: "/blog/pw-diwali-sale-2026-coupon-code-offers", label: "PW Diwali Sale 2026 Guide", desc: "Upcoming festive discounts & code stacking" },
+          { href: "/blog/lakshya-vs-arjuna-vs-yakeen-batch-comparison-2027", label: "Lakshya vs Arjuna vs Yakeen", desc: "Which NEET batch to choose for 2027" },
           { href: "/pw-jee-coupon-code", label: "PW JEE Coupon Code", desc: "Discount on Lakshya JEE & Arjuna JEE" },
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS UPSC batch discounts" },
           { href: "/pw-store-coupon-code", label: "PW Store Coupon Code", desc: "₹200 off on printed NEET books, DPP modules & study kits at store.pw.live" },

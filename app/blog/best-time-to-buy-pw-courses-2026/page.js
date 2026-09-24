@@ -24,9 +24,10 @@ const articleJsonLd = {
       "@type": "BlogPosting",
       "@id": "https://www.coupondaily.in/blog/best-time-to-buy-pw-courses-2026#article",
       headline: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Discount Strategy",
+      image: "https://www.coupondaily.in/og-image.png",
       url: "https://www.coupondaily.in/blog/best-time-to-buy-pw-courses-2026",
       datePublished: "2026-07-27",
-      dateModified: "2026-07-27T00:00:00.000Z",
+      dateModified: "2026-09-24T12:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

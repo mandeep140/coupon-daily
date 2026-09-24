@@ -1,6 +1,8 @@
 import HomeContent from "./components/HomeContent";
 import { getSiteData } from "../lib/siteData";
 
+export const dynamic = "force-dynamic";
+
 export async function generateMetadata() {
   const data = await getSiteData();
   const code = data.codes.universal;
@@ -155,32 +157,26 @@ function buildJsonLd(data) {
       ],
     },
     {
-      "@type": "ItemList",
-      "@id": "https://www.coupondaily.in/#couponlist",
-      name: "PW Coupon Codes 2026 by Priyanshu – Verified & Working",
+      "@type": "Course",
+      "@id": "https://www.coupondaily.in/#primary-course-offer",
+      name: "Physics Wallah Online Batches 2026–2027",
       description:
-        "Active PW coupon codes for JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches – updated by an Official PW Campus Ambassador",
-      url: "https://www.coupondaily.in/coupons",
-      numberOfItems: 1,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          item: {
-            "@type": "Offer",
-            name: `verified ambassador code ${data.codes.universal}`,
-            description: `Verified ambassador code ${data.codes.universal} gives up to ₹5000 off on PW batches.`,
-            url: "https://www.coupondaily.in",
-            priceSpecification: {
-              "@type": "PriceSpecification",
-              price: 0,
-              priceCurrency: "INR",
-              description: "Up to ₹5000 discount",
-            },
-            seller: { "@id": "https://www.coupondaily.in/#organization" },
-          }
-        }
-      ]
+        "Verified PW coupon code portal by Priyanshu Shekhar (Official PW Campus Ambassador, IIT Patna). Discount on JEE, NEET, GATE, UPSC, SSC, Foundation and Skill batches.",
+      provider: {
+        "@type": "Organization",
+        name: "Physics Wallah",
+        sameAs: "https://pw.live",
+      },
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "INR",
+        category: "Educational Discount",
+        name: `PW Ambassador Code ${data.codes.universal}`,
+        description: `Verified ambassador discount code ${data.codes.universal} provides ₹150 to ₹5000 instant savings on pw.live`,
+        url: "https://www.coupondaily.in",
+        seller: { "@id": "https://www.coupondaily.in/#organization" },
+      },
     },
     {
       "@type": "FAQPage",
@@ -297,7 +293,7 @@ export default async function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <HomeContent />
+      <HomeContent data={data} />
     </>
   );
 }

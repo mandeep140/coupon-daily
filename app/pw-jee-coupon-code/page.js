@@ -26,18 +26,23 @@ function buildJsonLd(data) {
     {
       "@type": "Article",
       "@id": "https://www.coupondaily.in/pw-jee-coupon-code#article",
-      headline: "PW JEE Coupon Code 2026 – Discount on Lakshya JEE & Arjuna JEE",
+      headline: "PW JEE Coupon Code 2027 – Discount on Lakshya JEE, Arjuna JEE & Prayas",
+      image: "https://www.coupondaily.in/og-image.png",
       author: { "@id": "https://www.coupondaily.in/#person" },
       publisher: { "@id": "https://www.coupondaily.in/#organization" },
       datePublished: "2026-01-15",
       dateModified: data.couponCodes.primary.lastVerified,
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": "https://www.coupondaily.in/pw-jee-coupon-code",
+      },
       inLanguage: "en-IN",
     },
     {
       "@type": "WebPage",
       "@id": "https://www.coupondaily.in/pw-jee-coupon-code#webpage",
       url: "https://www.coupondaily.in/pw-jee-coupon-code",
-      name: "PW JEE Coupon Code 2026 – Discount on Lakshya JEE & Arjuna JEE",
+      name: "PW JEE Coupon Code 2027 – Discount on Lakshya JEE & Arjuna JEE",
       isPartOf: { "@id": "https://www.coupondaily.in/#website" },
       author: { "@id": "https://www.coupondaily.in/#person" },
       inLanguage: "en-IN",
@@ -54,13 +59,25 @@ function buildJsonLd(data) {
       ],
     },
     {
-      "@type": "Coupon",
-      "@id": "https://www.coupondaily.in/pw-jee-coupon-code#coupon-primary",
-      name: `PW JEE Coupon Code ${data.codes.universal} – Discount on Lakshya JEE & Arjuna JEE`,
-      description: `Verified ambassador code ${data.codes.universal} gives ₹150–₹500 off on all Physics Wallah JEE batches.`,
-      discountCode: data.codes.universal,
-      url: "https://www.coupondaily.in/pw-jee-coupon-code",
-      offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
+      "@type": "Course",
+      "@id": "https://www.coupondaily.in/pw-jee-coupon-code#course-offer",
+      name: "PW JEE Online Preparation Batches 2027",
+      description: `Physics Wallah JEE Main & Advanced batches (Arjuna JEE 2027, Lakshya JEE 2027, Prayas JEE 2027) with verified discount codes ${data.codes.universal} and SAY100 for ₹150–₹500 off.`,
+      provider: {
+        "@type": "Organization",
+        name: "Physics Wallah",
+        sameAs: "https://pw.live",
+      },
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "INR",
+        category: "Educational Discount",
+        name: `PW JEE Coupon Code ${data.codes.universal} & SAY100`,
+        description: `Verified ambassador discount code giving ₹150–₹500 off on all PW JEE batches on pw.live`,
+        url: "https://www.coupondaily.in/pw-jee-coupon-code",
+        offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
+      },
     },
     {
       "@type": "FAQPage",
@@ -190,14 +207,14 @@ Try both at checkout — apply whichever gives the higher discount for your spec
 Priyanshu Shekhar is a student at IIT Patna and personally evaluated PW's JEE content during his own preparation. He helps students choose between Lakshya and Arjuna based on their current syllabus position, preparation gaps, and available study time. If you are stuck between plans or batches, a quick WhatsApp message will get you a specific recommendation within a few hours.`}
         eligibilityNote="This code is valid for any student enrolling in a paid JEE batch on pw.live or the PW app. It does not apply to free trial content, PW Khazana free lectures, or extremely low-priced introductory modules priced below ₹100. Full-priced Base, Infinity, and Infinity Pro plans all qualify."
         editorialInsights={JEE_EDITORIAL_INSIGHTS}
-        comparisonTitle="PW JEE Batch Comparison — Discount & Eligibility (August 2026)"
+        comparisonTitle="PW JEE Batch Comparison — Discount & Eligibility (September 2026)"
         comparisonHeaders={JEE_COMPARISON_HEADERS}
         comparisonTable={JEE_COMPARISON_TABLE}
-        bestTimeNote={`The absolute cheapest time to enroll in a JEE batch is during a new batch launch combined with an active sale. The Guru Purnima Sale in July 2026 dropped JEE batch prices by an additional ₹300–₹500 on top of whatever the ambassador code gives. The next expected discount window is the Independence Day Sale around August 15 — if you are reading this before that date, it is worth waiting a few days to see if PW announces discounts.
+        bestTimeNote={`The upcoming major festive event is the PW Diwali Sale 2026 (expected October–November 2026), where students can combine festive price drops with ambassador codes. For students starting right now in September 2026, codes ${data.codes.universal} and SAY100 provide guaranteed instant discounts across all 2027 batches.
 
-After the Independence Day window, the next major discount period is typically Diwali (October–November). Between these events, the ambassador code remains active and gives you a guaranteed reduction at any time — so if you are ready to enroll today, there is no reason to wait just for a sale. The difference is usually ₹300–₹500 in additional savings, which may or may not be worth delaying your preparation start date.
+Between sales, the ambassador codes remain active 24/7 and give you a guaranteed reduction at any time — so if you are ready to enroll today, there is no reason to postpone your studies just to wait for a sale.
 
-From a preparation strategy perspective: JEE aspirants who start Arjuna in August (Class 11) are at a significant advantage over those who wait until January. Saving ₹300 on batch fees by waiting is rarely worth losing two to four months of structured preparation.`}
+From a preparation strategy perspective: JEE aspirants who start Arjuna in Class 11 or Lakshya in Class 12 right now are at a significant advantage over those who wait until the new calendar year. Saving a few hundred rupees by waiting is rarely worth losing weeks of structured preparation.`}
         batches={[
           { name: "Lakshya JEE 2026", category: "Class 12 | JEE Main + Advanced" },
           { name: "Arjuna JEE 2026", category: "Class 11 | JEE Main + Advanced" },
@@ -233,6 +250,8 @@ From a preparation strategy perspective: JEE aspirants who start Arjuna in Augus
           },
         ]}
         relatedLinks={[
+          { href: "/blog/pw-prayas-batch-coupon-code-2027-dropper", label: "PW Prayas 2027 Dropper Batch Guide", desc: "How to save on Prayas JEE dropper batches" },
+          { href: "/blog/pw-diwali-sale-2026-coupon-code-offers", label: "PW Diwali Sale 2026 Guide", desc: "Upcoming festive discounts & code stacking" },
           { href: "/pw-neet-coupon-code", label: "PW NEET Coupon Code", desc: "Discount on Arjuna & Lakshya NEET batches" },
           { href: "/pw-gate-coupon-code", label: "PW GATE Coupon Code", desc: "Discount on GATE Wallah batches" },
           { href: "/pw-store-coupon-code", label: "PW Store Coupon Code", desc: "₹200 off on printed JEE books, DPP modules & study kits at store.pw.live" },

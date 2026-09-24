@@ -129,7 +129,6 @@ function Dashboard({ onLoggedOut }) {
   const [loading, setLoading] = useState(true);
 
   async function loadData() {
-    setLoading(true);
     try {
       const res = await fetch("/api/admin/coupon");
       if (res.status === 401) {

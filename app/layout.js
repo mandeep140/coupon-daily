@@ -64,11 +64,6 @@ export const metadata = {
       "max-snippet": -1,
     },
   },
-  alternates: {
-    languages: {
-      "en-IN": "https://www.coupondaily.in",
-    },
-  },
 };
 
 export default function RootLayout({ children }) {

@@ -35,9 +35,10 @@ const articleJsonLd = {
       "@type": "BlogPosting",
       "@id": "https://www.coupondaily.in/blog/pw-guru-purnima-sale-july-2026#article",
       headline: "PW Guru Purnima Sale July 2026 – UPSC &amp; GATE Discounts + New Launches",
+      image: "https://www.coupondaily.in/og-image.png",
       url: "https://www.coupondaily.in/blog/pw-guru-purnima-sale-july-2026",
       datePublished: "2026-07-26",
-      dateModified: "2026-07-26T00:00:00.000Z",
+      dateModified: "2026-09-24T12:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",

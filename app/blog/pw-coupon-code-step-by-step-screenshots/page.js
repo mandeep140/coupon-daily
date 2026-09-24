@@ -35,11 +35,12 @@ const articleJsonLd = {
       "@type": "BlogPosting",
       "@id": "https://www.coupondaily.in/blog/pw-coupon-code-step-by-step-screenshots#article",
       headline: "How to Apply PW Coupon Code – Step-by-Step With Screenshots",
+      image: "https://www.coupondaily.in/og-image.png",
       description:
         "Visual walkthrough for applying the current Physics Wallah coupon code on pw.live web and PW mobile app.",
       url: "https://www.coupondaily.in/blog/pw-coupon-code-step-by-step-screenshots",
       datePublished: "2026-08-12",
-      dateModified: "2026-08-12T00:00:00.000Z",
+      dateModified: "2026-09-24T12:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",
@@ -144,11 +145,11 @@ export default async function PWCouponCodeStepByStepScreenshotsPage() {
                 [Screenshot Slot 1: Desktop Batch Details Page]
               </div>
               <div style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Expected Image: pw.live batch page showing the course title, pricing card, and the yellow/black 'Buy Now' button.
+                Expected Image: pw.live batch page showing the course title, pricing card, and the yellow/black &lsquo;Buy Now&rsquo; button.
               </div>
             </div>
 
-            <h3>Step 2: Locate the 'Apply Coupon' Box at Checkout</h3>
+            <h3>Step 2: Locate the &lsquo;Apply Coupon&rsquo; Box at Checkout</h3>
             <p>
               On the order checkout screen, locate the right-hand column or summary block. You will see a field labeled <strong>Apply Coupon Code</strong> or <strong>Have a Promo Code?</strong> positioned above the final price breakdown.
             </p>
@@ -159,7 +160,7 @@ export default async function PWCouponCodeStepByStepScreenshotsPage() {
                 [Screenshot Slot 2: Desktop Checkout Screen - Coupon Box Empty]
               </div>
               <div style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Expected Image: Order checkout page with the empty text field for 'Apply Coupon' highlighted.
+                Expected Image: Order checkout page with the empty text field for &lsquo;Apply Coupon&rsquo; highlighted.
               </div>
             </div>
 
@@ -174,7 +175,7 @@ export default async function PWCouponCodeStepByStepScreenshotsPage() {
                 [Screenshot Slot 3: Desktop Checkout Screen - Discount Applied]
               </div>
               <div style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Expected Image: Checkout screen showing green success text 'Coupon Applied' and reduced final price.
+                Expected Image: Checkout screen showing green success text &lsquo;Coupon Applied&rsquo; and reduced final price.
               </div>
             </div>
 
@@ -191,11 +192,11 @@ export default async function PWCouponCodeStepByStepScreenshotsPage() {
                 [Screenshot Slot 4: Mobile App Batch Screen]
               </div>
               <div style={{ fontSize: 13, color: "var(--text-muted)" }}>
-                Expected Image: Mobile app batch description view with the bottom 'Enroll Now' button.
+                Expected Image: Mobile app batch description view with the bottom &lsquo;Enroll Now&rsquo; button.
               </div>
             </div>
 
-            <h3>Step 2: Scroll Down to 'Write Coupon Code' on Payment Screen</h3>
+            <h3>Step 2: Scroll Down to &lsquo;Write Coupon Code&rsquo; on Payment Screen</h3>
             <p>
               On the app payment screen, scroll down past the batch plan selection (Base / Infinity). Look for the section titled <strong>Apply Coupon / Offer</strong>. Tap the text box, type <strong>{codes.universal}</strong>, and tap <strong>Apply</strong>.
             </p>

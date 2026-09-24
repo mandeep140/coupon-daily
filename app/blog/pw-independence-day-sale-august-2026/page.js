@@ -35,9 +35,10 @@ const articleJsonLd = {
       "@type": "BlogPosting",
       "@id": "https://www.coupondaily.in/blog/pw-independence-day-sale-august-2026#article",
       headline: "PW Independence Day Sale August 2026 – Complete Discount Guide for All Batches",
+      image: "https://www.coupondaily.in/og-image.png",
       url: "https://www.coupondaily.in/blog/pw-independence-day-sale-august-2026",
       datePublished: "2026-08-01",
-      dateModified: "2026-08-17T07:30:00.000Z",
+      dateModified: "2026-09-24T12:00:00.000Z",
       author: {
         "@type": "Person",
         name: "Priyanshu Shekhar",
