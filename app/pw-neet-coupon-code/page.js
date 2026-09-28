@@ -174,17 +174,20 @@ const NEET_COMPARISON_TABLE = [
   ["NEET Foundation (Class 10)", "Early NEET starters", "1 year", "₹1,500–₹2,500", { type: "active", value: "₹150–₹200 OFF" }],
 ];
 
+export const dynamic = "force-dynamic";
+
 export default async function PWNeetCouponCodePage() {
   const data = await getSiteData();
+  const jeeCode = data.codes.jee || "SAY100";
   const jsonLd = buildJsonLd(data);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ExamCouponContent
-        codes={[data.codes.universal, "SAY100"]}
+        codes={[data.codes.universal, jeeCode]}
         examName="NEET"
         h1="PW NEET Coupon Code 2027 – Yakeen NEET 2.0, Lakshya NEET & Arjuna NEET Discount"
-        subtitle={`Two verified PW NEET coupon codes are active right now — use ${data.codes.universal} (universal ambassador code) or SAY100 (NEET-specific code) at checkout on pw.live to save ₹150–₹500 on Yakeen NEET 2.0 2027 (dropper), Lakshya NEET 2027, Arjuna NEET 2027, and every other Physics Wallah NEET batch.`}
+        subtitle={`Two verified PW NEET coupon codes are active right now — use ${data.codes.universal} (universal ambassador code) or ${jeeCode} (NEET-specific code) at checkout on pw.live to save ₹150–₹500 on Yakeen NEET 2.0 2027 (dropper), Lakshya NEET 2027, Arjuna NEET 2027, and every other Physics Wallah NEET batch.`}
         heroBadge="NEET Special"
         pwUrl="https://pw.live/study/batches/all/neet"
         discountText="₹150–₹500 OFF on All PW NEET Batches"
@@ -192,7 +195,7 @@ export default async function PWNeetCouponCodePage() {
 
 Two verified codes are active for NEET batches right now:
 • ${data.codes.universal} — the universal ambassador code by Priyanshu (IIT Patna). Works on all PW batches across every category including Yakeen NEET 2.0 2027, Lakshya NEET 2027, and Arjuna NEET 2027.
-• SAY100 — a category-specific code valid for NEET, JEE, and Foundation batches.
+• ${jeeCode} — a category-specific code valid for NEET, JEE, and Foundation batches.
 
 Try both at checkout — apply whichever gives the higher discount for your specific batch and plan. Since most full NEET batches are priced above ₹4,999, both codes can save you ₹500 at checkout. The Independence Day Sale (August 13–15, 2026) has now concluded. The next major discount window is the Diwali Sale in October–November 2026.`}
         eligibilityNote="This code applies to paid NEET batches on pw.live and the PW app. It does not apply to free content, PW Khazana lectures, or individual chapters priced below ₹100. NEET aspirants using wallet credits should apply the code first, then add wallet balance — applying in the reverse order can cause the code field to disappear."
@@ -204,7 +207,7 @@ Try both at checkout — apply whichever gives the higher discount for your spec
 
 The upcoming major festive shopping event is the PW Diwali Sale in October–November 2026, offering festive price reductions.
 
-For students on a strict budget: the best approach is to use the ambassador code today (guaranteed ₹500 off on batches above ₹4,999) or SAY100. Do not delay your preparation just to wait for the next sale — saving an extra couple hundred rupees is never worth missing weeks of high-yield live lectures and daily test papers.`}
+For students on a strict budget: the best approach is to use the ambassador code today (guaranteed ₹500 off on batches above ₹4,999) or ${jeeCode}. Do not delay your preparation just to wait for the next sale — saving an extra couple hundred rupees is never worth missing weeks of high-yield live lectures and daily test papers.`}
         batches={[
           { name: "Lakshya NEET 2026", category: "Class 12 | NEET UG" },
           { name: "Arjuna NEET 2026", category: "Class 11 | NEET UG" },
@@ -216,11 +219,11 @@ For students on a strict budget: the best approach is to use the ambassador code
         faq={[
           {
             q: "What PW NEET coupon codes are currently verified active?",
-            a: `Two codes are verified for NEET batches: (1) ${data.codes.universal} — the universal ambassador code by Priyanshu from IIT Patna, works on all PW batches (last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). (2) SAY100 — a NEET-specific code also valid for JEE and Foundation batches. Try both at checkout on pw.live and use whichever gives the higher discount.`,
+            a: `Two codes are verified for NEET batches: (1) ${data.codes.universal} — the universal ambassador code by Priyanshu from IIT Patna, works on all PW batches (last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). (2) ${jeeCode} — a NEET-specific code also valid for JEE and Foundation batches. Try both at checkout on pw.live and use whichever gives the higher discount.`,
           },
           {
             q: "Can I use the PW NEET coupon code on Yakeen NEET 2.0 2027?",
-            a: `Yes. Both ${data.codes.universal} and SAY100 work on Yakeen NEET 2.0 2027 (the dropper batch). This batch is actively enrolling and is priced above ₹4,999, so applying either code gives you ₹500 off instantly at checkout.`,
+            a: `Yes. Both ${data.codes.universal} and ${jeeCode} work on Yakeen NEET 2.0 2027 (the dropper batch). This batch is actively enrolling and is priced above ₹4,999, so applying either code gives you ₹500 off instantly at checkout.`,
           },
           {
             q: "Should I choose Lakshya NEET or Arjuna NEET?",
@@ -232,7 +235,7 @@ For students on a strict budget: the best approach is to use the ambassador code
           },
           {
             q: "Does the NEET coupon code work for Arjuna NEET foundation batch?",
-            a: `Yes. Both ${data.codes.universal} and SAY100 work on foundation and NEET preparatory batches on pw.live. Foundation batches are typically priced below ₹2,999, so the discount is ₹150–₹200, not the full ₹500.`,
+            a: `Yes. Both ${data.codes.universal} and ${jeeCode} work on foundation and NEET preparatory batches on pw.live. Foundation batches are typically priced below ₹2,999, so the discount is ₹150–₹200, not the full ₹500.`,
           },
         ]}
         relatedLinks={[

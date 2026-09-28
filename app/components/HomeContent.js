@@ -248,6 +248,7 @@ function HeroCouponCard({ coupon }) {
       <CopyCouponButton
         couponCode={coupon.code}
         id={`hero-copy-${coupon.id}`}
+        section="hero-universal"
         className="hero-coupon-btn"
       />
     </div>
@@ -295,6 +296,7 @@ export default async function HomeContent({ data: propData }) {
                 <CopyCouponButton
                   couponCode={data.codes.store}
                   id="hero-store-copy-code"
+                  section="hero-store"
                   className="hero-coupon-btn"
                 />
               </div>
@@ -311,20 +313,21 @@ export default async function HomeContent({ data: propData }) {
               </div>
               <div className="hero-coupon-card">
                 <div className="hero-coupon-left">
-                  <div className="hero-coupon-code">SAY100</div>
+                  <div className="hero-coupon-code">{data.codes.jee}</div>
                   <div className="hero-coupon-discount">Special Discount</div>
                   <div className="hero-coupon-desc">Valid on Arjuna, Lakshya, Yakeen NEET 2.0 &amp; Class 6–10 Foundation batches</div>
                 </div>
                 <CopyCouponButton
-                  couponCode="SAY100"
+                  couponCode={data.codes.jee}
                   id="hero-say100-copy-code"
+                  section="hero-jee-neet"
                   className="hero-coupon-btn"
                 />
               </div>
               <div style={{ marginTop: 8, paddingTop: 8, borderTop: "1px solid var(--border)" }}>
                 <span style={{ fontWeight: 600, color: "var(--text-primary)" }}>JEE, NEET &amp; Foundation:</span>{" "}
-                Use code <strong style={{ color: "#16a34a" }}>SAY100</strong> for exclusive savings on JEE, NEET and Foundation courses.{" "}
-                <Link href="/blog/pw-say100-coupon-code-jee-neet-foundation" style={{ color: "#16a34a", fontWeight: 600 }}>Read SAY100 Guide →</Link>
+                Use code <strong style={{ color: "#16a34a" }}>{data.codes.jee}</strong> for exclusive savings on JEE, NEET and Foundation courses.{" "}
+                <Link href="/blog/pw-say100-coupon-code-jee-neet-foundation" style={{ color: "#16a34a", fontWeight: 600 }}>Read JEE/NEET Code Guide →</Link>
               </div>
             </div>
             <p className="hero-subtext" style={{ marginTop: "32px" }}>
