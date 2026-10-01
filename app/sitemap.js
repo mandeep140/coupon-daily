@@ -5,56 +5,56 @@ export default function sitemap() {
     // Tier 1: Core pages — updated Aug 23 with expanded keyword targeting
     {
       url: baseUrl,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
       images: [`${baseUrl}/og-image.png`, `${baseUrl}/priyanshu.jpg`],
     },
     {
       url: `${baseUrl}/pw-coupon-code`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
       images: [`${baseUrl}/og-image.png`],
     },
     {
       url: `${baseUrl}/coupons`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
     },
     // Tier 2: Exam-specific pillar pages — updated Aug 23 for 2027 batch targeting
     {
       url: `${baseUrl}/pw-jee-coupon-code`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
     },
     {
       url: `${baseUrl}/pw-neet-coupon-code`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
     },
     {
       url: `${baseUrl}/pw-gate-coupon-code`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
     },
     {
       url: `${baseUrl}/pw-upsc-coupon-code`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
     },
     {
       url: `${baseUrl}/pw-ssc-coupon-code`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
     },
     {
       url: `${baseUrl}/pw-skills-coupon-code`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
     },
     {
       url: `${baseUrl}/pw-vidyapeeth-coupon-code`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
     },
     // Tier 3: Store
     {
       url: `${baseUrl}/pw-store-coupon-code`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
     },
     // Tier 4: Guides and informational
     {
       url: `${baseUrl}/how-to-use-pw-coupon-code`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
     },
     {
       url: `${baseUrl}/how-we-verify`,
@@ -92,22 +92,27 @@ export default function sitemap() {
     // Tier 6: Blog pages
     {
       url: `${baseUrl}/blog`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
     },
-    // New high-demand blog posts (Sep 2026)
+    // Fresh festive & high-demand blog posts (October 2026)
+    {
+      url: `${baseUrl}/blog/pw-gandhi-jayanti-offer-2026-coupon-code`,
+      lastModified: "2026-10-01",
+      images: [`${baseUrl}/og-image.png`],
+    },
     {
       url: `${baseUrl}/blog/pw-diwali-sale-2026-coupon-code-offers`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
       images: [`${baseUrl}/og-image.png`],
     },
     {
       url: `${baseUrl}/blog/pw-prayas-batch-coupon-code-2027-dropper`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
       images: [`${baseUrl}/og-image.png`],
     },
     {
       url: `${baseUrl}/blog/pw-coupon-code-1000-off-maximum-discount-guide`,
-      lastModified: "2026-09-24",
+      lastModified: "2026-10-01",
       images: [`${baseUrl}/og-image.png`],
     },
     // SAY100 — category-specific code for JEE, NEET & Foundation

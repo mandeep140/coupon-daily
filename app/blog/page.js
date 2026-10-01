@@ -18,6 +18,16 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-gandhi-jayanti-offer-2026-coupon-code",
+    href: "/blog/pw-gandhi-jayanti-offer-2026-coupon-code",
+    tag: "Festive Flash Sale",
+    title: "PW Gandhi Jayanti Offer 2026 – 2nd October Batch Discounts, Coupon Codes & Stacking Guide",
+    excerpt:
+      "Physics Wallah Gandhi Jayanti 2026 special offer breakdown (October 1–5). Up to ₹5000 off on JEE 2027, NEET 2027, GATE, UPSC & Foundation batches. How to stack ambassador coupon codes and SAY100 for maximum double discount.",
+    date: "October 1, 2026",
+    readTime: "5 min read",
+  },
+  {
     slug: "pw-diwali-sale-2026-coupon-code-offers",
     href: "/blog/pw-diwali-sale-2026-coupon-code-offers",
     tag: "Festive Sale 2026",
