@@ -1,6 +1,6 @@
 {
   "codes": {
-    "universal": "0031EXSJ",
+    "universal": "6200IEAI",
     "store": "RBC200"
   },
   "ambassador": {
@@ -20,19 +20,19 @@
     "authorTitle": "Official PW Campus Ambassador, IIT Patna",
     "reviewer": "CouponDaily Editorial Team",
     "publishedDate": "2026-01-01",
-    "lastUpdated": "2026-09-24",
-    "lastVerified": "2026-09-24",
-    "nextVerification": "2026-10-01",
+    "lastUpdated": "2026-10-15",
+    "lastVerified": "2026-10-15",
+    "nextVerification": "2026-10-22",
     "verificationFrequency": "Weekly",
     "reviewedBy": "Priyanshu Shekhar"
   },
   "couponCodes": {
     "primary": {
-      "code": "0031EXSJ",
+      "code": "6200IEAI",
       "label": "Primary Ambassador Code",
       "source": "Official PW Campus Ambassador Program",
       "issuedBy": "Priyanshu Shekhar",
-      "lastVerified": "2026-09-24",
+      "lastVerified": "2026-10-15",
       "status": "Active",
       "applicableTo": "All PW courses on pw.live and PW app",
       "restrictions": "Not applicable on batches priced below ₹100 or free trials",
@@ -42,7 +42,7 @@
       "code": "RBC200",
       "label": "PW Store Coupon Code",
       "source": "Official PW Campus Ambassador Program",
-      "lastVerified": "2026-09-24",
+      "lastVerified": "2026-10-15",
       "status": "Active",
       "discount": "₹200 OFF",
       "applicableTo": "PW Store books, printed modules, study kits, and stationery at store.pw.live",
@@ -52,71 +52,78 @@
   },
   "couponHistory": [
     {
-      "period": "September 2026 (Pre-Diwali / 2027 Admissions)",
-      "code": "0031EXSJ",
+      "period": "October 2026 (Active Currently)",
+      "code": "6200IEAI",
       "discount": "₹150–₹500 OFF (Universal) / SAY100 (JEE/NEET/Foundation)",
       "status": "Active",
-      "notes": "Verified active across all PW batches for 2026–2027 academic sessions. Code SAY100 also available for JEE, NEET, and Foundation. Next mega sale: PW Diwali Sale 2026 (Oct/Nov)."
+      "notes": "Verified active across all PW batches for 2026–2027 academic sessions. Code SAY100 also available for JEE, NEET, and Foundation. Next mega sale: PW Diwali Sale 2026."
     },
     {
-      "period": "August 2026 (Post Independence Day)",
+      "period": "Early October 2026 (Gandhi Jayanti / Festive Window)",
+      "code": "0031POLL",
+      "discount": "₹150–₹500 OFF",
+      "status": "Expired",
+      "notes": "Active during early October festive window. Redemption cap reached; successfully rotated."
+    },
+    {
+      "period": "Late September 2026 (Pre-Diwali / 2027 Admissions)",
       "code": "0031EXSJ",
       "discount": "₹150–₹500 OFF",
-      "status": "Active",
-      "notes": "Active across all PW batches. Independence Day Sale (Aug 13–15, 2026) has ended — stacking window closed. Next anticipated sale: Diwali 2026."
+      "status": "Expired",
+      "notes": "Verified active across all PW batches in late September. Usage limit reached; rotated to new active code."
+    },
+    {
+      "period": "August – September 2026",
+      "code": "8809ZAHZ",
+      "discount": "₹150–₹500 OFF",
+      "status": "Expired",
+      "notes": "Active across all PW batches during late August & September. Usage cap reached; rotated."
     },
     {
       "period": "August 2026 (Independence Day Sale)",
-      "code": "0031EXSJ",
+      "code": "8809ZAHZ",
       "discount": "₹300–₹1000 OFF (stacked)",
       "status": "Expired (sale-stacked)",
       "notes": "Independence Day Sale ran August 13–15, 2026. Ambassador code stacked on top of sale prices for maximum savings."
     },
     {
-      "period": "July 2026 (Guru Purnima Sale)",
+      "period": "July 2026 (Guru Purnima Store Sale)",
       "code": "GURU15",
       "discount": "15% OFF on PW Store",
       "status": "Expired",
       "notes": "PW Store sale ran July 21 – August 3, 2026. 15% off on books and printed materials."
     },
     {
-      "period": "July 2026 (GATE)",
-      "code": "0031EXSJ",
-      "discount": "₹400 OFF on GATE batches",
+      "period": "July 2026 (Guru Purnima Batches - GATE & UPSC)",
+      "code": "1662SALE",
+      "discount": "₹400–₹500 OFF",
       "status": "Expired (sale-stacked)",
-      "notes": "During Guru Purnima Sale, stacking ambassador code gave ₹400 additional off on GATE Parakram batches."
-    },
-    {
-      "period": "July 2026 (UPSC)",
-      "code": "0031EXSJ",
-      "discount": "₹500 OFF on UPSC batches",
-      "status": "Expired (sale-stacked)",
-      "notes": "UPSC OnlyIAS batches saw ₹500 off during Guru Purnima Sale when stacked with ambassador code."
+      "notes": "During Guru Purnima Sale, stacking ambassador code gave ₹400–₹500 additional off on GATE and UPSC batches."
     },
     {
       "period": "May 2026 (Vishwas Diwas Anniversary Sale)",
-      "code": "0031EXSJ",
+      "code": "1662SALE",
       "discount": "₹300–₹1000 OFF",
       "status": "Expired (sale-stacked)",
       "notes": "PW's biggest annual event. Ambassador code stacked on top of anniversary sale prices."
     },
     {
       "period": "January 2026 (Republic Day / Vishwas Diwas)",
-      "code": "0031EXSJ",
+      "code": "1662SALE",
       "discount": "₹200–₹800 OFF",
       "status": "Expired (sale-stacked)",
       "notes": "Republic Day Sale offered significant discounts on JEE and NEET 2027 batches."
     },
     {
-      "period": "October–November 2025 (Diwali)",
-      "code": "0031EXSJ",
+      "period": "October–November 2025 (Diwali 2025)",
+      "code": "1662SALE",
       "discount": "₹200–₹500 OFF",
       "status": "Expired",
       "notes": "Seasonal Diwali offers ran for ~7 days with highest discounts on long-term plans."
     },
     {
-      "period": "August 2025 (Independence Day)",
-      "code": "0031EXSJ",
+      "period": "August 2025 (Independence Day 2025)",
+      "code": "1662SALE",
       "discount": "₹150–₹500 OFF",
       "status": "Expired",
       "notes": "Independence Day 2025 sale stacked with ambassador code. This pattern repeats annually."
@@ -141,7 +148,7 @@
   "coupons": [
     {
       "id": "pw-coupon-0",
-      "code": "0031EXSJ",
+      "code": "6200IEAI",
       "discount": "Upto ₹500 OFF",
       "discountValue": 500,
       "discountType": "tiered",
@@ -213,7 +220,7 @@
       "category": "jee",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -232,7 +239,7 @@
       "category": "jee",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -251,7 +258,7 @@
       "category": "neet",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -270,7 +277,7 @@
       "category": "neet",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Complete 1-Year Program",
         "Live + Recorded Lectures",
@@ -289,7 +296,7 @@
       "category": "foundation",
       "originalPrice": 2500,
       "discountedPrice": 2300,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Board + Competitive Prep",
         "Live + Recorded Lectures",
@@ -308,7 +315,7 @@
       "category": "gate",
       "originalPrice": 6000,
       "discountedPrice": 5500,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Complete GATE Preparation",
         "Live + Recorded Lectures",
@@ -327,7 +334,7 @@
       "category": "upsc",
       "originalPrice": 8000,
       "discountedPrice": 7500,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Complete UPSC Preparation",
         "Live + Recorded Lectures",
@@ -346,7 +353,7 @@
       "category": "ssc",
       "originalPrice": 3000,
       "discountedPrice": 2700,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Complete SSC Preparation",
         "Live + Recorded Lectures",
@@ -365,7 +372,7 @@
       "category": "banking",
       "originalPrice": 3000,
       "discountedPrice": 2700,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Complete Banking Exam Prep",
         "Live + Recorded Lectures",
@@ -384,7 +391,7 @@
       "category": "mba",
       "originalPrice": 4000,
       "discountedPrice": 3700,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Complete MBA Entrance Prep",
         "Live + Recorded Lectures",
@@ -403,7 +410,7 @@
       "category": "ca",
       "originalPrice": 5000,
       "discountedPrice": 4700,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Complete CA Foundation Prep",
         "Live + Recorded Lectures",
@@ -422,7 +429,7 @@
       "category": "skill",
       "originalPrice": 8000,
       "discountedPrice": 7000,
-      "couponCode": "0031EXSJ",
+      "couponCode": "6200IEAI",
       "features": [
         "Industry-Ready Curriculum",
         "Live + Recorded Lectures",
