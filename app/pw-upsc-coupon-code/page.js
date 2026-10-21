@@ -55,27 +55,6 @@ function buildJsonLd(data) {
       ],
     },
     {
-      "@type": "Course",
-      "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#course-offer",
-      name: "PW OnlyIAS UPSC Online Batches 2026–2027",
-      description: `Physics Wallah OnlyIAS UPSC Prelims & Mains batches (Sankalp, Prahar, Pinnacle) with verified discount code ${data.codes.universal} providing ₹150–₹500 off.`,
-      provider: {
-        "@type": "Organization",
-        name: "Physics Wallah OnlyIAS",
-        sameAs: "https://pw.live",
-      },
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "INR",
-        category: "Educational Discount",
-        name: `PW UPSC Coupon Code ${data.codes.universal}`,
-        description: `Verified ambassador discount code giving ₹150–₹500 off on all PW OnlyIAS batches on pw.live`,
-        url: "https://www.coupondaily.in/pw-upsc-coupon-code",
-        offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
-      },
-    },
-    {
       "@type": "FAQPage",
       "@id": "https://www.coupondaily.in/pw-upsc-coupon-code#faq",
       mainEntity: [

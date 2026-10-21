@@ -76,32 +76,6 @@ function buildJsonLd(data) {
           },
         ],
       },
-      {
-        "@type": "Course",
-        "@id": "https://www.coupondaily.in/blog/pw-coupon-code-1000-off-maximum-discount-guide#course-offer",
-        name: "PW High-Value Discount Programs 2026–2027",
-        description: `How to get maximum savings of ₹500 to ₹5000 on Physics Wallah batches using ambassador code ${code} and SAY100.`,
-        provider: {
-          "@type": "Organization",
-          name: "Physics Wallah",
-          sameAs: "https://pw.live",
-        },
-        offers: {
-          "@type": "Offer",
-          price: 0,
-          priceCurrency: "INR",
-          category: "Tiered Educational Discount",
-          name: `PW Maximum Discount Coupon ${code}`,
-          description: "Tiered discount code giving up to ₹5000 off on eligible PW courses",
-          url: "https://www.coupondaily.in/blog/pw-coupon-code-1000-off-maximum-discount-guide",
-          offeredBy: {
-            "@type": "Person",
-            "@id": "https://www.coupondaily.in/#person",
-            name: "Priyanshu Shekhar",
-            url: "https://www.coupondaily.in/about",
-          },
-        },
-      },
     ],
   };
 }

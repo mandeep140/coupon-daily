@@ -59,27 +59,6 @@ function buildJsonLd(data) {
       ],
     },
     {
-      "@type": "Course",
-      "@id": "https://www.coupondaily.in/pw-jee-coupon-code#course-offer",
-      name: "PW JEE Online Preparation Batches 2027",
-      description: `Physics Wallah JEE Main & Advanced batches (Arjuna JEE 2027, Lakshya JEE 2027, Prayas JEE 2027) with verified discount codes ${data.codes.universal} and SAY100 for ₹150–₹500 off.`,
-      provider: {
-        "@type": "Organization",
-        name: "Physics Wallah",
-        sameAs: "https://pw.live",
-      },
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "INR",
-        category: "Educational Discount",
-        name: `PW JEE Coupon Code ${data.codes.universal} & SAY100`,
-        description: `Verified ambassador discount code giving ₹150–₹500 off on all PW JEE batches on pw.live`,
-        url: "https://www.coupondaily.in/pw-jee-coupon-code",
-        offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
-      },
-    },
-    {
       "@type": "FAQPage",
       "@id": "https://www.coupondaily.in/pw-jee-coupon-code#faq",
       mainEntity: [

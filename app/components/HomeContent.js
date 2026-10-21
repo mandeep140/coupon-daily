@@ -284,7 +284,7 @@ export default async function HomeContent({ data: propData }) {
             </div>
 
             <h1 className="hero-h1">
-              PW Coupon Code 2026 – Save Up to Rs. 5000 on Physics Wallah Courses
+              PW Coupon Code 2026 – Verified Physics Wallah Codes &amp; Ambassador Discounts
             </h1>
             <div aria-label="Latest PW coupon codes">
               {coupons.filter((c) => c.category === "all").map((coupon) => (
@@ -343,7 +343,7 @@ export default async function HomeContent({ data: propData }) {
               Looking for the latest, verified PW Coupon Code for 2026 to save on your online coaching fees? You are in the right place. We provide authentic, daily-tested Physics Wallah promo codes issued directly through PW&apos;s official Campus Ambassador program.
             </p>
             <p className="hero-subtext" style={{ marginTop: "12px" }}>
-              Whether you are preparing for competitive examinations such as JEE Main, JEE Advanced, NEET UG, UPSC CSE, GATE, SSC CGL, Banking, CUET, or CAT, applying the official ambassador code unlocks instant fee reductions across pw.live and the PW mobile application.
+              Whether you are preparing for competitive examinations such as JEE Main, JEE Advanced, NEET UG, UPSC CSE, GATE, SSC CGL, Banking, CUET, or CAT, applying the official ambassador code unlocks instant fee reductions across pw.live and the PW mobile application. For batch-specific discount eligibility and redemption steps, visit our dedicated <Link href="/pw-coupon-code" style={{ color: "var(--pw-blue)", fontWeight: 600 }}>PW coupon code directory</Link>.
             </p>
           </div>
 

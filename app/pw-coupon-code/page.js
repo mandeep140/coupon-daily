@@ -72,31 +72,6 @@ function buildJsonLd(data) {
       ],
     },
     {
-      "@type": "Course",
-      "@id": "https://www.coupondaily.in/pw-coupon-code#course-offer",
-      name: "Physics Wallah Online Batches 2026–2027",
-      description: `Universal PW coupon code discount: use code ${data.codes.universal} by Priyanshu Shekhar (Official PW Campus Ambassador, IIT Patna) for up to ₹5000 off on all PW batches including JEE, NEET, GATE, UPSC, SSC, Foundation and Skill courses.`,
-      provider: {
-        "@type": "Organization",
-        name: "Physics Wallah",
-        sameAs: "https://pw.live",
-      },
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "INR",
-        category: "Educational Discount",
-        description: `Verified ambassador discount code ${data.codes.universal} providing ₹150 to ₹5000 instant discount on pw.live`,
-        url: "https://www.coupondaily.in/pw-coupon-code",
-        offeredBy: {
-          "@type": "Person",
-          "@id": "https://www.coupondaily.in/#person",
-          name: "Priyanshu Shekhar",
-          url: "https://www.coupondaily.in/about",
-        },
-      },
-    },
-    {
       "@type": "HowTo",
       "@id": "https://www.coupondaily.in/pw-coupon-code#howto",
       name: `How to Use PW Coupon Code ${data.codes.universal} on pw.live`,

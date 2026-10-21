@@ -76,32 +76,6 @@ function buildJsonLd(data) {
           },
         ],
       },
-      {
-        "@type": "Course",
-        "@id": "https://www.coupondaily.in/blog/pw-diwali-sale-2026-coupon-code-offers#course-offer",
-        name: "PW Diwali Sale Online Batches 2026–2027",
-        description: `Festive discounts and coupon stacking on Physics Wallah JEE, NEET, GATE, UPSC, and SSC online batches using code ${code} and SAY100.`,
-        provider: {
-          "@type": "Organization",
-          name: "Physics Wallah",
-          sameAs: "https://pw.live",
-        },
-        offers: {
-          "@type": "Offer",
-          price: 0,
-          priceCurrency: "INR",
-          category: "Festive Educational Discount",
-          name: `PW Diwali Sale Coupon Stacking with ${code}`,
-          description: "Save up to ₹5000 by stacking ambassador coupon code on Diwali sale pricing at pw.live",
-          url: "https://www.coupondaily.in/blog/pw-diwali-sale-2026-coupon-code-offers",
-          offeredBy: {
-            "@type": "Person",
-            "@id": "https://www.coupondaily.in/#person",
-            name: "Priyanshu Shekhar",
-            url: "https://www.coupondaily.in/about",
-          },
-        },
-      },
     ],
   };
 }

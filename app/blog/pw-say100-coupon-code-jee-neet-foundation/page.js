@@ -88,33 +88,6 @@ function buildJsonLd(data) {
         ],
       },
       {
-        "@type": "Course",
-        "@id": "https://www.coupondaily.in/blog/pw-say100-coupon-code-jee-neet-foundation#course-offer",
-        name: "PW JEE, NEET & Foundation Batches 2027",
-        description:
-          "PW coupon code SAY100 gives discount on Physics Wallah JEE batches (Arjuna JEE 2027, Lakshya JEE 2027, Prayas JEE dropper), NEET batches (Yakeen NEET 2.0 2027, Lakshya NEET 2027, Arjuna NEET 2027), and Foundation batches (Class 6–10).",
-        provider: {
-          "@type": "Organization",
-          name: "Physics Wallah",
-          sameAs: "https://pw.live",
-        },
-        offers: {
-          "@type": "Offer",
-          price: 0,
-          priceCurrency: "INR",
-          category: "Educational Discount",
-          name: "PW Coupon Code SAY100",
-          description: "Instant discount on JEE, NEET, and Foundation batches at pw.live",
-          url: "https://www.coupondaily.in/blog/pw-say100-coupon-code-jee-neet-foundation",
-          offeredBy: {
-            "@type": "Person",
-            "@id": "https://www.coupondaily.in/#person",
-            name: "Priyanshu Shekhar",
-            url: "https://www.coupondaily.in/about",
-          },
-        },
-      },
-      {
         "@type": "HowTo",
         "@id": "https://www.coupondaily.in/blog/pw-say100-coupon-code-jee-neet-foundation#howto",
         name: "How to Apply PW Coupon Code SAY100 on pw.live",

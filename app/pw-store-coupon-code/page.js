@@ -67,26 +67,6 @@ function buildJsonLd(data) {
       ],
     },
     {
-      "@type": "Product",
-      "@id": "https://www.coupondaily.in/pw-store-coupon-code#product",
-      name: "Physics Wallah Books, Modules & Study Kits",
-      description: `PW Store printed books, DPP modules, revision kits, and stationery with verified discount code ${storeCode} giving ₹200 off at store.pw.live.`,
-      brand: {
-        "@type": "Brand",
-        name: "Physics Wallah",
-      },
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "INR",
-        category: "Discount Offer",
-        name: `PW Store Coupon Code ${storeCode}`,
-        description: `Verified ambassador discount code giving ₹200 off at store.pw.live`,
-        url: "https://www.coupondaily.in/pw-store-coupon-code",
-        seller: { "@id": "https://www.coupondaily.in/#organization" },
-      },
-    },
-    {
       "@type": "HowTo",
       "@id": "https://www.coupondaily.in/pw-store-coupon-code#howto",
       name: `How to Apply PW Store Coupon Code ${storeCode} at store.pw.live`,

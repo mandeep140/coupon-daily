@@ -76,32 +76,6 @@ function buildJsonLd(data) {
           },
         ],
       },
-      {
-        "@type": "Course",
-        "@id": "https://www.coupondaily.in/blog/pw-prayas-batch-coupon-code-2027-dropper#course-offer",
-        name: "PW Prayas Dropper Batch 2027 (JEE & NEET)",
-        description: `Physics Wallah Prayas repeater batches for JEE Main/Advanced and NEET with verified coupon codes ${code} and SAY100 for ₹500 off.`,
-        provider: {
-          "@type": "Organization",
-          name: "Physics Wallah",
-          sameAs: "https://pw.live",
-        },
-        offers: {
-          "@type": "Offer",
-          price: 0,
-          priceCurrency: "INR",
-          category: "Dropper Batch Discount",
-          name: `PW Prayas Discount Code ${code}`,
-          description: `Instant ₹500 discount on Prayas JEE and NEET dropper batches on pw.live`,
-          url: "https://www.coupondaily.in/blog/pw-prayas-batch-coupon-code-2027-dropper",
-          offeredBy: {
-            "@type": "Person",
-            "@id": "https://www.coupondaily.in/#person",
-            name: "Priyanshu Shekhar",
-            url: "https://www.coupondaily.in/about",
-          },
-        },
-      },
     ],
   };
 }

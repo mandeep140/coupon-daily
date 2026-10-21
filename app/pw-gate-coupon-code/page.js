@@ -55,27 +55,6 @@ function buildJsonLd(data) {
       ],
     },
     {
-      "@type": "Course",
-      "@id": "https://www.coupondaily.in/pw-gate-coupon-code#course-offer",
-      name: "GATE Wallah Online Batches 2027",
-      description: `Physics Wallah GATE Wallah preparation batches for CS, ECE, EE, ME, CE with verified discount code ${data.codes.universal} providing ₹150–₹500 off.`,
-      provider: {
-        "@type": "Organization",
-        name: "Physics Wallah",
-        sameAs: "https://pw.live",
-      },
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "INR",
-        category: "Educational Discount",
-        name: `PW GATE Coupon Code ${data.codes.universal}`,
-        description: `Verified ambassador discount code giving ₹150–₹500 off on all GATE Wallah batches on pw.live`,
-        url: "https://www.coupondaily.in/pw-gate-coupon-code",
-        offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
-      },
-    },
-    {
       "@type": "FAQPage",
       "@id": "https://www.coupondaily.in/pw-gate-coupon-code#faq",
       mainEntity: [

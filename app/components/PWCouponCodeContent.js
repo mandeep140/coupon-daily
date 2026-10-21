@@ -180,10 +180,10 @@ function CouponHero({ data }) {
           </div>
 
           <h1 className="pw-blog-h1">
-            PW Coupon Code 2026
-            <span className="pw-blog-h1-highlight"> Upto Rs. 5000 Discount</span>
+            PW Coupon Code Today
+            <span className="pw-blog-h1-highlight"> Flat Up to ₹5000 OFF</span>
             <br className="pw-blog-h1-break" />
-            on All PW Courses
+            on All Physics Wallah Batches
           </h1>
 
           {data.coupons.map((coupon) => (

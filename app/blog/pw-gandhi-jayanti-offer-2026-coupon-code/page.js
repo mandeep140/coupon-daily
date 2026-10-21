@@ -82,32 +82,6 @@ function buildJsonLd(data) {
         ],
       },
       {
-        "@type": "Course",
-        "@id": "https://www.coupondaily.in/blog/pw-gandhi-jayanti-offer-2026-coupon-code#course-offer",
-        name: "PW Gandhi Jayanti Special Batch Offers 2026–2027",
-        description: `Gandhi Jayanti holiday discounts and coupon code stacking on Physics Wallah JEE, NEET, GATE, UPSC, and Foundation batches using codes ${code} and ${jeeCode}.`,
-        provider: {
-          "@type": "Organization",
-          name: "Physics Wallah",
-          sameAs: "https://pw.live",
-        },
-        offers: {
-          "@type": "Offer",
-          price: 0,
-          priceCurrency: "INR",
-          category: "Festive Educational Discount",
-          name: `PW Gandhi Jayanti Coupon Discount with ${code}`,
-          description: `Save ₹150 to ₹5000 on pw.live during Gandhi Jayanti 2026 using ambassador code ${code} and ${jeeCode}.`,
-          url: "https://www.coupondaily.in/blog/pw-gandhi-jayanti-offer-2026-coupon-code",
-          offeredBy: {
-            "@type": "Person",
-            "@id": "https://www.coupondaily.in/#person",
-            name: "Priyanshu Shekhar",
-            url: "https://www.coupondaily.in/about",
-          },
-        },
-      },
-      {
         "@type": "FAQPage",
         "@id": "https://www.coupondaily.in/blog/pw-gandhi-jayanti-offer-2026-coupon-code#faq",
         mainEntity: [

@@ -37,27 +37,6 @@ function buildJsonLd(data) {
       ],
     },
     {
-      "@type": "Course",
-      "@id": "https://www.coupondaily.in/pw-skills-coupon-code#course-offer",
-      name: "PW Skills Tech & Professional Programs 2026–2027",
-      description: `Physics Wallah PW Skills development courses in Data Analytics, Full Stack Web Development, Java DSA, and Video Editing with verified coupon code ${data.codes.universal} providing ₹250–₹1000 off.`,
-      provider: {
-        "@type": "Organization",
-        name: "PW Skills",
-        sameAs: "https://pwskills.com",
-      },
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "INR",
-        category: "Educational Discount",
-        name: `PW Skills Coupon Code ${data.codes.universal}`,
-        description: `Verified ambassador discount code giving ₹250–₹1000 off on all PW Skills courses on pwskills.com`,
-        url: "https://www.coupondaily.in/pw-skills-coupon-code",
-        offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
-      },
-    },
-    {
       "@type": "FAQPage",
       "@id": "https://www.coupondaily.in/pw-skills-coupon-code#faq",
       mainEntity: [

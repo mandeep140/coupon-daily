@@ -43,27 +43,6 @@ function buildJsonLd(data) {
       ],
     },
     {
-      "@type": "Course",
-      "@id": "https://www.coupondaily.in/pw-vidyapeeth-coupon-code#course-offer",
-      name: "PW Vidyapeeth Offline Classroom Programs 2026–2027",
-      description: `Physics Wallah Vidyapeeth offline classroom coaching for JEE and NEET with verified seat booking discount code ${data.codes.universal}.`,
-      provider: {
-        "@type": "Organization",
-        name: "Physics Wallah Vidyapeeth",
-        sameAs: "https://pw.live",
-      },
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "INR",
-        category: "Educational Discount",
-        name: `PW Vidyapeeth Coupon Code ${data.codes.universal}`,
-        description: `Verified ambassador discount code for PW Vidyapeeth offline center admission and seat booking`,
-        url: "https://www.coupondaily.in/pw-vidyapeeth-coupon-code",
-        offeredBy: { "@type": "Person", "@id": "https://www.coupondaily.in/#person" },
-      },
-    },
-    {
       "@type": "FAQPage",
       "@id": "https://www.coupondaily.in/pw-vidyapeeth-coupon-code#faq",
       mainEntity: [

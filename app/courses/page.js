@@ -63,11 +63,10 @@ const jsonLd = {
           name: batch.name,
           description: `${batch.subtitle} – ${batch.features.join(", ")}`,
           url: batch.pwUrl,
-          offers: {
-            "@type": "Offer",
-            price: batch.discountedPrice,
-            priceCurrency: "INR",
-            seller: { "@type": "Person", name: "Priyanshu" },
+          provider: {
+            "@type": "Organization",
+            name: "Physics Wallah",
+            sameAs: "https://pw.live",
           },
         },
       })),

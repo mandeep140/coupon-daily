@@ -76,20 +76,9 @@ function buildJsonLd(data) {
       itemListElement: coupons.map((coupon, index) => ({
         "@type": "ListItem",
         position: index + 1,
-        item: {
-          "@type": "Offer",
-          name: `${coupon.code} – ${coupon.discount} on PW ${coupon.category.toUpperCase()} Courses`,
-          description: `PW discount code ${coupon.code} gives ${coupon.discount} ${coupon.description}`,
-          price: 0,
-          priceCurrency: "INR",
-          category: "Educational Discount",
-          url: "https://www.coupondaily.in/coupons",
-          offeredBy: {
-            "@type": "Person",
-            name: "Priyanshu Shekhar",
-            url: "https://www.coupondaily.in/about",
-          },
-        },
+        name: `${coupon.code} – ${coupon.discount} on PW ${coupon.category.toUpperCase()} Courses`,
+        description: `PW discount code ${coupon.code} gives ${coupon.discount} ${coupon.description}`,
+        url: "https://www.coupondaily.in/coupons",
       })),
     },
   ],
