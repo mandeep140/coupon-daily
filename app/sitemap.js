@@ -96,6 +96,11 @@ export default function sitemap() {
     },
     // Fresh festive & high-demand blog posts (October 2026)
     {
+      url: `${baseUrl}/blog/pw-gyan-utsav-diwali-mela-2026-neet-offers`,
+      lastModified: "2026-10-27",
+      images: [`${baseUrl}/og-image.png`],
+    },
+    {
       url: `${baseUrl}/blog/pw-gandhi-jayanti-offer-2026-coupon-code`,
       lastModified: "2026-10-01",
       images: [`${baseUrl}/og-image.png`],

@@ -19,6 +19,15 @@ import BatchFinderWizard from "./BatchFinderWizard";
 
 const BLOG_POSTS = [
   {
+    slug: "pw-gyan-utsav-diwali-mela-2026-neet-offers",
+    href: "/blog/pw-gyan-utsav-diwali-mela-2026-neet-offers",
+    tag: "Diwali Mela 2026",
+    title: "PW Gyan Utsav × Diwali Mela 2026: Official NEET Batch Prices Out (₹11 to ₹999+) & Stacking Guide",
+    excerpt: "Physics Wallah Diwali Mela NEET Offers revealed for 28–31 October 2026. Lakshya NEET at ₹999, Arjuna at ₹1,999, Yakeen at ₹2,499, ₹11 revision kits & ₹101 star faculty modules plus ambassador coupon stacking.",
+    date: "October 27, 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "pw-gandhi-jayanti-offer-2026-coupon-code",
     href: "/blog/pw-gandhi-jayanti-offer-2026-coupon-code",
     tag: "Festive Flash Sale",
