@@ -18,6 +18,36 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-onlyias-srijan-prelims-2027",
+    href: "/blog/pw-onlyias-srijan-prelims-2027",
+    tag: "UPSC Batch Guide",
+    title: "PW OnlyIAS Srijan Prelims 2027: All Batch Variants, Pricing and Coupon Code",
+    excerpt:
+      "Complete guide to Srijan Prelims Program 2027 and Prelims Current Affairs 2027 batches on PW OnlyIAS. Covers Crash Course, Repeaters (Hindi, Hinglish, English), and CA batches by Prashant, Nikhil and Rishi Jain Sir with pricing, start dates, and how to apply the ambassador coupon code.",
+    date: "November 8, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-onlyias-foundation-2028-pinnacle-sankalp",
+    href: "/blog/pw-onlyias-foundation-2028-pinnacle-sankalp",
+    tag: "UPSC Batch Guide",
+    title: "PW OnlyIAS Pinnacle 6.0 and Sankalp 6.0: UPSC Foundation 2028 Batch Guide with Coupon Code",
+    excerpt:
+      "Pinnacle 6.0 (English) and Sankalp 6.0 (Hindi) are PW OnlyIAS foundation batches for UPSC CSE 2028, starting November 23, 2026 at Rs. 13,000. Both offer complete GS, CSAT, and answer writing coverage. Here is what they include, how they differ, and how to stack the ambassador coupon code.",
+    date: "November 8, 2026",
+    readTime: "5 min read",
+  },
+  {
+    slug: "pw-upsc-optional-sociology-psir-anthropology-2027",
+    href: "/blog/pw-upsc-optional-sociology-psir-anthropology-2027",
+    tag: "UPSC Optional",
+    title: "PW OnlyIAS UPSC Optional 2027: Sociology, PSIR and Anthropology Batch Pricing and Coupon Code",
+    excerpt:
+      "PW OnlyIAS has launched three Optional subject batches for UPSC 2027 (Sociology, PSIR, and Anthropology), each at Rs. 11,000 (down from Rs. 20,000), starting November 23, 2026. This post covers curriculum, how to choose between subjects, and how to apply the ambassador coupon code.",
+    date: "November 8, 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "pw-gyan-utsav-diwali-mela-2026-neet-offers",
     href: "/blog/pw-gyan-utsav-diwali-mela-2026-neet-offers",
     tag: "Diwali Mela 2026",

@@ -60,6 +60,11 @@ const DEFAULT_URLS = [
   `${BASE_URL}/blog/pw-diwali-sale-2026-coupon-code-offers`,
   `${BASE_URL}/blog/pw-prayas-batch-coupon-code-2027-dropper`,
   `${BASE_URL}/blog/pw-coupon-code-1000-off-maximum-discount-guide`,
+  `${BASE_URL}/blog/pw-say100-coupon-code-jee-neet-foundation`,
+  `${BASE_URL}/blog/pw-gyan-utsav-diwali-mela-2026-neet-offers`,
+  `${BASE_URL}/blog/pw-onlyias-srijan-prelims-2027`,
+  `${BASE_URL}/blog/pw-onlyias-foundation-2028-pinnacle-sankalp`,
+  `${BASE_URL}/blog/pw-upsc-optional-sociology-psir-anthropology-2027`,
 ];
 
 export async function POST(request) {

@@ -94,6 +94,22 @@ export default function sitemap() {
       url: `${baseUrl}/blog`,
       lastModified: "2026-10-01",
     },
+    // New UPSC batch blogs: November 2026
+    {
+      url: `${baseUrl}/blog/pw-onlyias-srijan-prelims-2027`,
+      lastModified: "2026-11-08",
+      images: [`${baseUrl}/og-image.png`],
+    },
+    {
+      url: `${baseUrl}/blog/pw-onlyias-foundation-2028-pinnacle-sankalp`,
+      lastModified: "2026-11-08",
+      images: [`${baseUrl}/og-image.png`],
+    },
+    {
+      url: `${baseUrl}/blog/pw-upsc-optional-sociology-psir-anthropology-2027`,
+      lastModified: "2026-11-08",
+      images: [`${baseUrl}/og-image.png`],
+    },
     // Fresh festive & high-demand blog posts (October 2026)
     {
       url: `${baseUrl}/blog/pw-gyan-utsav-diwali-mela-2026-neet-offers`,
