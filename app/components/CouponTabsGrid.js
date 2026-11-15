@@ -5,6 +5,7 @@ import CouponCard from "./CouponCard";
 
 const CATEGORY_TABS = [
   { key: "all", label: "All" },
+  { key: "test-series", label: "Test Series" },
   { key: "jee", label: "JEE" },
   { key: "neet", label: "NEET" },
   { key: "gate", label: "GATE" },

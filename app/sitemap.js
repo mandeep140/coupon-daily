@@ -46,6 +46,10 @@ export default function sitemap() {
       url: `${baseUrl}/pw-vidyapeeth-coupon-code`,
       lastModified: "2026-10-01",
     },
+    {
+      url: `${baseUrl}/pw-test-series-coupon-code`,
+      lastModified: "2026-11-15",
+    },
     // Tier 3: Store
     {
       url: `${baseUrl}/pw-store-coupon-code`,

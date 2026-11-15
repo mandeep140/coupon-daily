@@ -1,7 +1,8 @@
 {
   "codes": {
     "universal": "6200IEAI",
-    "store": "RBC200"
+    "store": "RBC200",
+    "testSeries": "SCN2027"
   },
   "ambassador": {
     "name": "Priyanshu Shekhar",
@@ -179,6 +180,24 @@
         "jee",
         "neet",
         "foundation"
+      ]
+    },
+    {
+      "id": "pw-coupon-test-series",
+      "code": "SCN2027",
+      "discount": "Special Discount",
+      "discountValue": 100,
+      "discountType": "fixed",
+      "description": "Valid on PW Real Test Series (RTS), MIP, GATE, NEET, JEE & UPSC Test Series",
+      "minOrderValue": 0,
+      "badge": "Test Series",
+      "badgeColor": "orange",
+      "isActive": true,
+      "lastVerified": "2026-11-15",
+      "usageNote": "Applicable on online and offline PW test series packages across pw.live and PW app.",
+      "category": "test-series",
+      "categories": [
+        "test-series"
       ]
     }
   ],

@@ -29,6 +29,7 @@ const DEFAULT_URLS = [
   `${BASE_URL}/pw-ssc-coupon-code`,
   `${BASE_URL}/pw-skills-coupon-code`,
   `${BASE_URL}/pw-vidyapeeth-coupon-code`,
+  `${BASE_URL}/pw-test-series-coupon-code`,
   `${BASE_URL}/how-to-use-pw-coupon-code`,
   `${BASE_URL}/how-we-verify`,
   `${BASE_URL}/about`,

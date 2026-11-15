@@ -31,8 +31,8 @@ export async function POST(request) {
   }
 
   const { target, code } = body || {};
-  if (!["universal", "store", "jee", "say100"].includes(target)) {
-    return NextResponse.json({ error: 'target must be "universal", "store", or "jee"' }, { status: 400 });
+  if (!["universal", "store", "jee", "say100", "testSeries"].includes(target)) {
+    return NextResponse.json({ error: 'target must be "universal", "store", "jee", or "testSeries"' }, { status: 400 });
   }
   if (!code || typeof code !== "string" || !code.trim()) {
     return NextResponse.json({ error: "code is required" }, { status: 400 });

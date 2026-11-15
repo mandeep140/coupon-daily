@@ -252,6 +252,13 @@ function getExamCategories(code) {
       code,
       link: "/pw-vidyapeeth-coupon-code",
     },
+    {
+      title: "PW Test Series (RTS & MIP)",
+      description: "Real Test Series (RTS), VP MIP, GATE, NEET, JEE, and UPSC mock test series.",
+      discount: "Special Discount",
+      code: "SCN2027",
+      link: "/pw-test-series-coupon-code",
+    },
   ];
 }
 
@@ -346,6 +353,30 @@ export default async function HomeContent({ data: propData }) {
                 <span style={{ fontWeight: 600, color: "var(--text-primary)" }}>JEE, NEET &amp; Foundation:</span>{" "}
                 Use code <strong style={{ color: "#16a34a" }}>{data.codes.jee}</strong> for exclusive savings on JEE, NEET and Foundation courses.{" "}
                 <Link href="/blog/pw-say100-coupon-code-jee-neet-foundation" style={{ color: "#16a34a", fontWeight: 600 }}>Read JEE/NEET Code Guide →</Link>
+              </div>
+            </div>
+
+            <div style={{ marginTop: 16 }}>
+              <div style={{ display: "inline-block", fontSize: 12, fontWeight: 700, color: "#d97706", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: 8, padding: "4px 8px", background: "rgba(217, 119, 6, 0.1)", borderRadius: 4 }}>
+                Test Series Coupon Code
+              </div>
+              <div className="hero-coupon-card">
+                <div className="hero-coupon-left">
+                  <div className="hero-coupon-code">{data.codes.testSeries || "SCN2027"}</div>
+                  <div className="hero-coupon-discount">Special Discount</div>
+                  <div className="hero-coupon-desc">Valid on PW Real Test Series (RTS), VP MIP, GATE, NEET, JEE &amp; UPSC test series</div>
+                </div>
+                <CopyCouponButton
+                  couponCode={data.codes.testSeries || "SCN2027"}
+                  id="hero-testseries-copy-code"
+                  section="hero-test-series"
+                  className="hero-coupon-btn"
+                />
+              </div>
+              <div style={{ marginTop: 8, paddingTop: 8, borderTop: "1px solid var(--border)" }}>
+                <span style={{ fontWeight: 600, color: "var(--text-primary)" }}>Test Series:</span>{" "}
+                Use code <strong style={{ color: "#d97706" }}>{data.codes.testSeries || "SCN2027"}</strong> for discount on all offline and online PW test series.{" "}
+                <Link href="/pw-test-series-coupon-code" style={{ color: "#d97706", fontWeight: 600 }}>View PW Test Series Coupon Guide →</Link>
               </div>
             </div>
             <p className="hero-subtext" style={{ marginTop: "32px" }}>

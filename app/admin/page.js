@@ -162,8 +162,9 @@ function Dashboard({ onLoggedOut }) {
   const [universalInput, setUniversalInput] = useState("");
   const [storeInput, setStoreInput] = useState("");
   const [jeeInput, setJeeInput] = useState("");
-  const [status, setStatus] = useState({ universal: null, store: null, jee: null });
-  const [saving, setSaving] = useState({ universal: false, store: false, jee: false });
+  const [testSeriesInput, setTestSeriesInput] = useState("");
+  const [status, setStatus] = useState({ universal: null, store: null, jee: null, testSeries: null });
+  const [saving, setSaving] = useState({ universal: false, store: false, jee: false, testSeries: false });
   const [loading, setLoading] = useState(true);
 
   async function loadData() {
@@ -179,6 +180,7 @@ function Dashboard({ onLoggedOut }) {
       setUniversalInput(data.settings.universal || "");
       setStoreInput(data.settings.store || "");
       setJeeInput(data.settings.jee || "SAY100");
+      setTestSeriesInput(data.settings.testSeries || "SCN2027");
     } finally {
       setLoading(false);
     }
@@ -317,6 +319,8 @@ function Dashboard({ onLoggedOut }) {
           setStoreInput={setStoreInput}
           jeeInput={jeeInput}
           setJeeInput={setJeeInput}
+          testSeriesInput={testSeriesInput}
+          setTestSeriesInput={setTestSeriesInput}
           saving={saving}
           status={status}
           handleUpdate={handleUpdate}
@@ -337,6 +341,8 @@ function CouponsTab({
   setStoreInput,
   jeeInput,
   setJeeInput,
+  testSeriesInput,
+  setTestSeriesInput,
   saving,
   status,
   handleUpdate,
@@ -373,6 +379,18 @@ function CouponsTab({
           onSave={() => handleUpdate("jee", jeeInput)}
           saving={saving.jee}
           status={status.jee}
+        />
+
+        <CodeEditor
+          label="Test Series Coupon Code"
+          description="Used across all online and offline PW test series (Real Test Series, MIP, GATE, NEET, JEE, UPSC)."
+          badge="Test Series"
+          value={testSeriesInput}
+          onChange={setTestSeriesInput}
+          lastUpdated={settings.testSeriesLastUpdated}
+          onSave={() => handleUpdate("testSeries", testSeriesInput)}
+          saving={saving.testSeries}
+          status={status.testSeries}
         />
 
         <CodeEditor
@@ -419,16 +437,20 @@ function CouponsTab({
                           ? "#eff6ff"
                           : entry.target === "jee"
                             ? "#f0fdf4"
-                            : "#fef3c7",
+                            : entry.target === "testSeries"
+                              ? "#fff7ed"
+                              : "#fef3c7",
                       color:
                         entry.target === "universal"
                           ? "#1d4ed8"
                           : entry.target === "jee"
                             ? "#15803d"
-                            : "#b45309",
+                            : entry.target === "testSeries"
+                              ? "#c2410c"
+                              : "#b45309",
                     }}
                   >
-                    {entry.target === "universal" ? "Universal" : entry.target === "jee" ? "JEE / NEET" : "Store"}
+                    {entry.target === "universal" ? "Universal" : entry.target === "jee" ? "JEE / NEET" : entry.target === "testSeries" ? "Test Series" : "Store"}
                   </span>
                   <span style={{ fontFamily: "monospace", fontWeight: 700, fontSize: 14 }}>
                     {entry.code}
