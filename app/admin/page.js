@@ -536,7 +536,7 @@ function CodeEditor({ label, description, badge, value, onChange, lastUpdated, o
 }
 
 function AnalyticsTab({ onLoggedOut }) {
-  const [preset, setPreset] = useState("all"); // "all" | "today" | "7d" | "30d" | "custom"
+  const [preset, setPreset] = useState("all"); // "all" | "today" | "yesterday" | "this_month" | "last_month" | "7d" | "30d" | "custom"
   const [startDate, setStartDate] = useState("");
   const [endDate, setEndDate] = useState("");
   const [couponFilter, setCouponFilter] = useState("all");
@@ -593,28 +593,58 @@ function AnalyticsTab({ onLoggedOut }) {
     fetchAnalytics(1);
   }, [fetchAnalytics]);
 
+  // Helper to format Date as YYYY-MM-DD
+  function formatYmd(d) {
+    const year = d.getFullYear();
+    const month = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${year}-${month}-${day}`;
+  }
+
   // Handle Preset Clicks
   function applyPreset(type) {
     setPreset(type);
-    const today = new Date();
-    const todayStr = today.toISOString().split("T")[0];
+    const now = new Date();
+    const todayStr = formatYmd(now);
+
+    let nextStart = "";
+    let nextEnd = "";
 
     if (type === "all") {
-      setStartDate("");
-      setEndDate("");
+      nextStart = "";
+      nextEnd = "";
     } else if (type === "today") {
-      setStartDate(todayStr);
-      setEndDate(todayStr);
+      nextStart = todayStr;
+      nextEnd = todayStr;
+    } else if (type === "yesterday") {
+      const yesterday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1);
+      const yestStr = formatYmd(yesterday);
+      nextStart = yestStr;
+      nextEnd = yestStr;
+    } else if (type === "this_month") {
+      const firstDay = new Date(now.getFullYear(), now.getMonth(), 1);
+      nextStart = formatYmd(firstDay);
+      nextEnd = todayStr;
+    } else if (type === "last_month") {
+      const firstDay = new Date(now.getFullYear(), now.getMonth() - 1, 1);
+      const lastDay = new Date(now.getFullYear(), now.getMonth(), 0);
+      nextStart = formatYmd(firstDay);
+      nextEnd = formatYmd(lastDay);
     } else if (type === "7d") {
-      const past = new Date();
-      past.setDate(today.getDate() - 7);
-      setStartDate(past.toISOString().split("T")[0]);
-      setEndDate(todayStr);
+      const past = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 7);
+      nextStart = formatYmd(past);
+      nextEnd = todayStr;
     } else if (type === "30d") {
-      const past = new Date();
-      past.setDate(today.getDate() - 30);
-      setStartDate(past.toISOString().split("T")[0]);
-      setEndDate(todayStr);
+      const past = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 30);
+      nextStart = formatYmd(past);
+      nextEnd = todayStr;
+    }
+
+    if (startDate === nextStart && endDate === nextEnd) {
+      fetchAnalytics(1);
+    } else {
+      setStartDate(nextStart);
+      setEndDate(nextEnd);
     }
   }
 
@@ -741,12 +771,15 @@ function AnalyticsTab({ onLoggedOut }) {
             marginBottom: 16,
           }}
         >
-          <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: 6, flexWrap: "wrap", alignItems: "center" }}>
             {[
-              { id: "all", label: "All Time" },
               { id: "today", label: "Today" },
+              { id: "yesterday", label: "Yesterday" },
+              { id: "this_month", label: "This Month" },
+              { id: "last_month", label: "Last Month" },
               { id: "7d", label: "Last 7 Days" },
               { id: "30d", label: "Last 30 Days" },
+              { id: "all", label: "All Time" },
             ].map((p) => (
               <button
                 key={p.id}
@@ -760,6 +793,7 @@ function AnalyticsTab({ onLoggedOut }) {
                   background: preset === p.id ? "#eff6ff" : "#fff",
                   color: preset === p.id ? "#1d4ed8" : "#475569",
                   cursor: "pointer",
+                  transition: "all 0.15s ease",
                 }}
               >
                 {p.label}
@@ -767,7 +801,27 @@ function AnalyticsTab({ onLoggedOut }) {
             ))}
           </div>
 
-          <div style={{ display: "flex", gap: 8 }}>
+          <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
+            <button
+              onClick={() => fetchAnalytics(currentPage)}
+              disabled={loading}
+              title="Refresh Analytics"
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 6,
+                padding: "8px 14px",
+                borderRadius: 8,
+                fontSize: 12,
+                fontWeight: 600,
+                background: "#f8fafc",
+                border: "1px solid var(--border)",
+                color: "#475569",
+                cursor: loading ? "not-allowed" : "pointer",
+              }}
+            >
+              {loading ? "Refreshing…" : "Refresh"}
+            </button>
             <button
               onClick={handleExportCsv}
               disabled={exporting || events.total === 0}
