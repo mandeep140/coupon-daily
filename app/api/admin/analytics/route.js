@@ -3,6 +3,7 @@ import { requireAdmin } from "../../../../lib/requireAdmin";
 import {
   getAnalyticsSummary,
   getCopyEventsList,
+  getAllCopyEventsForExport,
   deleteCopyEvents,
 } from "../../../../lib/analytics";
 
@@ -23,16 +24,14 @@ export async function GET(request) {
 
   try {
     if (exportAll) {
-      // Export mode: fetch up to 5000 records for CSV generation
-      const eventData = await getCopyEventsList({
+      // Export mode: fetch all records matching filter without pagination cap
+      const items = await getAllCopyEventsForExport({
         startDate,
         endDate,
         couponCode,
         page,
-        limit: 5000,
-        skip: 0,
       });
-      return NextResponse.json({ ok: true, items: eventData.items });
+      return NextResponse.json({ ok: true, items, count: items.length });
     }
 
     const [summary, events] = await Promise.all([

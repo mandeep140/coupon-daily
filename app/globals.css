@@ -3304,3 +3304,9 @@ h6 {
 .eligibility-check { color: var(--success); font-weight: 700; }
 .eligibility-cross { color: #dc2626; font-weight: 700; }
 .eligibility-partial { color: #d97706; font-weight: 700; }
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

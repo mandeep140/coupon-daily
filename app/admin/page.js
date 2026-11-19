@@ -544,6 +544,7 @@ function AnalyticsTab({ onLoggedOut }) {
 
   const [loading, setLoading] = useState(true);
   const [exporting, setExporting] = useState(false);
+  const [exportStatusText, setExportStatusText] = useState("");
   const [summary, setSummary] = useState(null);
   const [events, setEvents] = useState({ items: [], total: 0, limit: 50, skip: 0 });
   const [currentPage, setCurrentPage] = useState(1);
@@ -651,6 +652,15 @@ function AnalyticsTab({ onLoggedOut }) {
   // Handle CSV Export
   async function handleExportCsv() {
     setExporting(true);
+    setExportStatusText("Connecting to server and querying full dataset…");
+
+    const handleBeforeUnload = (e) => {
+      e.preventDefault();
+      e.returnValue = "Exporting data in progress. Please do not close or refresh this tab.";
+      return e.returnValue;
+    };
+    window.addEventListener("beforeunload", handleBeforeUnload);
+
     try {
       const params = new URLSearchParams();
       if (startDate) params.set("startDate", startDate);
@@ -659,12 +669,26 @@ function AnalyticsTab({ onLoggedOut }) {
       if (pageFilter && pageFilter !== "all") params.set("page", pageFilter);
       params.set("export", "true");
 
+      setExportStatusText("Fetching all matching analytics records from database…");
       const res = await fetch(`/api/admin/analytics?${params.toString()}`);
+      if (!res.ok) {
+        throw new Error(`Server returned HTTP ${res.status}`);
+      }
+
       const data = await res.json();
-      if (!data.ok || !data.items) {
+      if (!data.ok || !Array.isArray(data.items)) {
         alert("Failed to export analytics records.");
         return;
       }
+
+      const totalItems = data.items.length;
+      if (totalItems === 0) {
+        alert("No records found matching the current filter.");
+        return;
+      }
+
+      setExportStatusText(`Processing and preparing CSV file for ${totalItems.toLocaleString("en-IN")} records…`);
+      await new Promise((r) => setTimeout(r, 60));
 
       const rows = data.items.map((item) => {
         const dateObj = item.createdAt ? new Date(item.createdAt) : null;
@@ -687,18 +711,34 @@ function AnalyticsTab({ onLoggedOut }) {
       const url = URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.setAttribute("href", url);
+
+      let filenameTag = "all-time";
+      if (preset && preset !== "all" && preset !== "custom") {
+        filenameTag = preset.replace(/_/g, "-");
+      } else if (startDate && endDate) {
+        filenameTag = `${startDate}-to-${endDate}`;
+      } else if (startDate) {
+        filenameTag = `from-${startDate}`;
+      }
+
       link.setAttribute(
         "download",
-        `coupon-copy-analytics-${new Date().toISOString().slice(0, 10)}.csv`
+        `coupon-analytics-${filenameTag}-${new Date().toISOString().slice(0, 10)}.csv`
       );
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+
+      setExportStatusText(`Export complete! Downloaded ${totalItems.toLocaleString("en-IN")} records.`);
+      await new Promise((r) => setTimeout(r, 600));
     } catch (err) {
       console.error("Export error:", err);
-      alert("Error generating CSV export.");
+      alert("Error generating CSV export: " + (err.message || "Network issue"));
     } finally {
+      window.removeEventListener("beforeunload", handleBeforeUnload);
       setExporting(false);
+      setExportStatusText("");
     }
   }
 
@@ -1425,6 +1465,71 @@ function AnalyticsTab({ onLoggedOut }) {
               >
                 {deleting ? "Deleting…" : "Confirm Permanent Deletion"}
               </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Export Loader Overlay Modal */}
+      {exporting && (
+        <div
+          style={{
+            position: "fixed",
+            top: 0,
+            left: 0,
+            right: 0,
+            bottom: 0,
+            background: "rgba(15, 23, 42, 0.72)",
+            backdropFilter: "blur(4px)",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            zIndex: 10000,
+            padding: 20,
+          }}
+        >
+          <div
+            style={{
+              background: "#fff",
+              borderRadius: 16,
+              maxWidth: 480,
+              width: "100%",
+              padding: "32px 28px",
+              boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.3)",
+              textAlign: "center",
+            }}
+          >
+            {/* Spinning Loader */}
+            <div
+              style={{
+                width: 52,
+                height: 52,
+                margin: "0 auto 20px",
+                border: "4px solid #e2e8f0",
+                borderTopColor: "#2563eb",
+                borderRadius: "50%",
+                animation: "spin 0.8s linear infinite",
+              }}
+            />
+            <h3 style={{ margin: "0 0 10px", fontSize: 20, fontWeight: 700, color: "#0f172a" }}>
+              Exporting Data, Please Wait
+            </h3>
+            <p style={{ margin: "0 0 18px", fontSize: 14, color: "#475569", lineHeight: 1.6 }}>
+              {exportStatusText || "Fetching full analytics dataset from database…"}
+            </p>
+            <div
+              style={{
+                background: "#fef3c7",
+                border: "1px solid #fde68a",
+                borderRadius: 8,
+                padding: "12px 16px",
+                fontSize: 13,
+                color: "#92400e",
+                fontWeight: 600,
+                lineHeight: 1.5,
+              }}
+            >
+              Please do not close or refresh this tab or your browser while the export is in progress.
             </div>
           </div>
         </div>
