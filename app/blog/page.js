@@ -18,6 +18,36 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-skillswallah-ai-engineer-program-coupon-code",
+    href: "/blog/pw-skillswallah-ai-engineer-program-coupon-code",
+    tag: "PW Skills & AI",
+    title: "SkillsWallah AI Engineer Program: Fees, Curriculum, and Coupon Code",
+    excerpt:
+      "SkillsWallah AI Engineer Program starts November 30, 2026 at Rs. 8,999 (50% off) in Hinglish. Full curriculum guide covering Excel, Python, SQL, Machine Learning, and Generative AI plus how to apply the PW coupon code.",
+    date: "November 25, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-parakram-shreshth-gate-cs-it-2028-2029",
+    href: "/blog/pw-parakram-shreshth-gate-cs-it-2028-2029",
+    tag: "GATE CS & IT",
+    title: "Parakram GATE 2028 & Shreshth GATE 2029 CS & IT Batch B: Complete Guide and Coupon Code",
+    excerpt:
+      "Compare Parakram GATE 2028 (Rs. 14,499) and Shreshth GATE 2029 (Rs. 18,999) + PSUs + Placement Preparation Batch B for Computer Science & IT starting November 26, 2026, with verified PW coupon code savings.",
+    date: "November 25, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-parakram-shreshth-ese-gate-2028-2029-batch-b",
+    href: "/blog/pw-parakram-shreshth-ese-gate-2028-2029-batch-b",
+    tag: "ESE + GATE + PSUs",
+    title: "Parakram 2028 & Shreshth 2029 ESE + GATE + PSUs Batch B: All Branches, Prices, and Coupon Code",
+    excerpt:
+      "Complete guide to Parakram 2028 (Rs. 14,499) and Shreshth 2029 (Rs. 18,999) ESE + GATE + PSUs Batch B across Civil, Mechanical, Electronics, and Electrical branches with start dates and coupon code instructions.",
+    date: "November 25, 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "pw-onlyias-srijan-prelims-2027",
     href: "/blog/pw-onlyias-srijan-prelims-2027",
     tag: "UPSC Batch Guide",
