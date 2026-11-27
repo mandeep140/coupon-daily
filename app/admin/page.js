@@ -536,9 +536,9 @@ function CodeEditor({ label, description, badge, value, onChange, lastUpdated, o
 }
 
 function AnalyticsTab({ onLoggedOut }) {
-  const [preset, setPreset] = useState("all"); // "all" | "today" | "yesterday" | "this_month" | "last_month" | "7d" | "30d" | "custom"
-  const [startDate, setStartDate] = useState("");
-  const [endDate, setEndDate] = useState("");
+  const [preset, setPreset] = useState("today"); // "all" | "today" | "yesterday" | "this_month" | "last_month" | "7d" | "30d" | "custom"
+  const [startDate, setStartDate] = useState(new Date());
+  const [endDate, setEndDate] = useState(new Date());
   const [couponFilter, setCouponFilter] = useState("all");
   const [pageFilter, setPageFilter] = useState("all");
 
