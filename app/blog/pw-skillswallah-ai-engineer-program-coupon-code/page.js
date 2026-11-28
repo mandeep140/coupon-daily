@@ -198,7 +198,17 @@ export default async function SkillsWallahAiEngineerPage() {
               </li>
             </ul>
             <p>
-              Along with technical modules, the program includes placement readiness support such as resume and LinkedIn profile building, aptitude preparation, and mock technical and HR interviews.
+              Along with technical modules, the program includes end-to-end capstone projects where you build and deploy real AI and data pipelines for your portfolio, plus placement readiness support such as resume and LinkedIn profile building, aptitude preparation, and mock technical and HR interviews. Live doubt-clearing sessions and community Q&amp;A support are included to help debug code.
+            </p>
+
+            <h2>Frequently Asked Questions</h2>
+            <h3>What is the PW coupon code for the SkillsWallah AI Engineer Program?</h3>
+            <p>
+              Apply the verified PW Campus Ambassador code <strong>{data.codes.universal}</strong> in the Apply Coupon box at checkout on pw.live to claim an extra discount on top of the Rs. 8,999 offer price.
+            </p>
+            <h3>Do I need prior coding experience to join SkillsWallah AI Engineer Program?</h3>
+            <p>
+              No. Level 1 begins with Microsoft Excel and Level 2 teaches Python from syntax and logic fundamentals before moving into SQL, Machine Learning, and Generative AI.
             </p>
 
             <h2>Who Should Enroll in This Program?</h2>

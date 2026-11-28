@@ -68,6 +68,11 @@ const nextConfig = {
         destination: "/pw-coupon-code",
         permanent: true,
       },
+      {
+        source: "/blog/pw-parakram-shreshth-gate-cs-it-2028-2029",
+        destination: "/blog/pw-parakram-gate-2028-cs-it-batch-b-coupon-code",
+        permanent: true,
+      },
     ];
   },
   async headers() {

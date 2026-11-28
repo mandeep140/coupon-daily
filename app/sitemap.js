@@ -219,11 +219,15 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/blog/pw-skillswallah-ai-engineer-program-coupon-code`,
-      lastModified: "2026-11-25",
+      lastModified: "2026-11-28",
     },
     {
-      url: `${baseUrl}/blog/pw-parakram-shreshth-gate-cs-it-2028-2029`,
-      lastModified: "2026-11-25",
+      url: `${baseUrl}/blog/pw-parakram-gate-2028-cs-it-batch-b-coupon-code`,
+      lastModified: "2026-11-28",
+    },
+    {
+      url: `${baseUrl}/blog/pw-shreshth-gate-2029-cs-it-batch-b-coupon-code`,
+      lastModified: "2026-11-28",
     },
     {
       url: `${baseUrl}/blog/pw-parakram-shreshth-ese-gate-2028-2029-batch-b`,

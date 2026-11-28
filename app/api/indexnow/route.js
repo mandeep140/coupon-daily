@@ -67,7 +67,8 @@ const DEFAULT_URLS = [
   `${BASE_URL}/blog/pw-onlyias-foundation-2028-pinnacle-sankalp`,
   `${BASE_URL}/blog/pw-upsc-optional-sociology-psir-anthropology-2027`,
   `${BASE_URL}/blog/pw-skillswallah-ai-engineer-program-coupon-code`,
-  `${BASE_URL}/blog/pw-parakram-shreshth-gate-cs-it-2028-2029`,
+  `${BASE_URL}/blog/pw-parakram-gate-2028-cs-it-batch-b-coupon-code`,
+  `${BASE_URL}/blog/pw-shreshth-gate-2029-cs-it-batch-b-coupon-code`,
   `${BASE_URL}/blog/pw-parakram-shreshth-ese-gate-2028-2029-batch-b`,
 ];
 

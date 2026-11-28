@@ -24,17 +24,27 @@ const BLOG_POSTS = [
     title: "SkillsWallah AI Engineer Program: Fees, Curriculum, and Coupon Code",
     excerpt:
       "SkillsWallah AI Engineer Program starts November 30, 2026 at Rs. 8,999 (50% off) in Hinglish. Full curriculum guide covering Excel, Python, SQL, Machine Learning, and Generative AI plus how to apply the PW coupon code.",
-    date: "November 25, 2026",
+    date: "November 28, 2026",
     readTime: "6 min read",
   },
   {
-    slug: "pw-parakram-shreshth-gate-cs-it-2028-2029",
-    href: "/blog/pw-parakram-shreshth-gate-cs-it-2028-2029",
-    tag: "GATE CS & IT",
-    title: "Parakram GATE 2028 & Shreshth GATE 2029 CS & IT Batch B: Complete Guide and Coupon Code",
+    slug: "pw-parakram-gate-2028-cs-it-batch-b-coupon-code",
+    href: "/blog/pw-parakram-gate-2028-cs-it-batch-b-coupon-code",
+    tag: "GATE 2028 CS & IT",
+    title: "Parakram GATE 2028 CS & IT Batch B: Fees, Faculty, Validity and Coupon Code",
     excerpt:
-      "Compare Parakram GATE 2028 (Rs. 14,499) and Shreshth GATE 2029 (Rs. 18,999) + PSUs + Placement Preparation Batch B for Computer Science & IT starting November 26, 2026, with verified PW coupon code savings.",
-    date: "November 25, 2026",
+      "Parakram GATE 2028 + PSUs + Placement Preparation Batch B (CS & IT) starts November 26, 2026 at Rs. 14,499 (40% off). Covers validity till March 2028, faculty, syllabus, and Rs. 500 extra discount with PW coupon code.",
+    date: "November 28, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-shreshth-gate-2029-cs-it-batch-b-coupon-code",
+    href: "/blog/pw-shreshth-gate-2029-cs-it-batch-b-coupon-code",
+    tag: "GATE 2029 CS & IT",
+    title: "Shreshth GATE 2029 CS & IT Batch B: Fees, Validity, Syllabus and Coupon Code",
+    excerpt:
+      "Shreshth GATE 2029 + PSUs + Placement Preparation Batch B (CS & IT) starts November 26, 2026 at Rs. 18,999 (41% off). Multi-year roadmap valid till March 2029 plus Rs. 500 extra savings with PW coupon code.",
+    date: "November 28, 2026",
     readTime: "6 min read",
   },
   {
