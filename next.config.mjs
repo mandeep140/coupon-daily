@@ -73,6 +73,11 @@ const nextConfig = {
         destination: "/blog/pw-parakram-gate-2028-cs-it-batch-b-coupon-code",
         permanent: true,
       },
+      {
+        source: "/pw-law-coupon-code",
+        destination: "/pw-clat-coupon-code",
+        permanent: true,
+      },
     ];
   },
   async headers() {

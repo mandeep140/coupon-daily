@@ -18,6 +18,16 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-ssc-banking-railway-mahapack-coupon-code-comparison",
+    href: "/blog/pw-ssc-banking-railway-mahapack-coupon-code-comparison",
+    tag: "Govt Exam Mahapack",
+    title: "PW SSC Mahapack vs Banking Mahapack vs Railway Mahapack: Comparison & Coupon Code",
+    excerpt:
+      "Compare PW SSC Mahapack, Bank Mahapack (Standard/Plus/Pro), and Railway Mahapack side by side. Covers exams included, pricing, differences, and verified PW Mahapack coupon code.",
+    date: "December 1, 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "pw-skillswallah-ai-engineer-program-coupon-code",
     href: "/blog/pw-skillswallah-ai-engineer-program-coupon-code",
     tag: "PW Skills & AI",

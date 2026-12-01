@@ -30,6 +30,18 @@ const DEFAULT_URLS = [
   `${BASE_URL}/pw-skills-coupon-code`,
   `${BASE_URL}/pw-vidyapeeth-coupon-code`,
   `${BASE_URL}/pw-test-series-coupon-code`,
+  `${BASE_URL}/pw-mba-coupon-code`,
+  `${BASE_URL}/pw-iit-jam-coupon-code`,
+  `${BASE_URL}/pw-clat-coupon-code`,
+  `${BASE_URL}/pw-ca-coupon-code`,
+  `${BASE_URL}/pw-cs-executive-coupon-code`,
+  `${BASE_URL}/pw-acca-coupon-code`,
+  `${BASE_URL}/pw-ugc-net-coupon-code`,
+  `${BASE_URL}/pw-csir-net-coupon-code`,
+  `${BASE_URL}/pw-banking-coupon-code`,
+  `${BASE_URL}/pw-railway-coupon-code`,
+  `${BASE_URL}/pw-bpsc-coupon-code`,
+  `${BASE_URL}/pw-judiciary-coupon-code`,
   `${BASE_URL}/how-to-use-pw-coupon-code`,
   `${BASE_URL}/how-we-verify`,
   `${BASE_URL}/about`,
@@ -70,6 +82,7 @@ const DEFAULT_URLS = [
   `${BASE_URL}/blog/pw-parakram-gate-2028-cs-it-batch-b-coupon-code`,
   `${BASE_URL}/blog/pw-shreshth-gate-2029-cs-it-batch-b-coupon-code`,
   `${BASE_URL}/blog/pw-parakram-shreshth-ese-gate-2028-2029-batch-b`,
+  `${BASE_URL}/blog/pw-ssc-banking-railway-mahapack-coupon-code-comparison`,
 ];
 
 export async function POST(request) {

@@ -1,9 +1,7 @@
 import Link from "next/link";
 import { getSiteData } from "../../lib/siteData";
-import { formatDate } from "../../lib/formatDate";
 import FaqAccordion from "./FaqAccordion";
 import CopyCouponButton from "./CopyCouponButton";
-import FreshnessBar from "./FreshnessBar";
 import CouponHistoryWidget from "./CouponHistoryWidget";
 import EditorialInsightsBox from "./EditorialInsightsBox";
 import ReviewCollectionCTA from "./ReviewCollectionCTA";
@@ -74,22 +72,6 @@ export default async function ExamCouponContent({
           </nav>
         </div>
       </div>
-
-      {/* Freshness Bar */}
-      <section style={{ padding: "16px 0 0" }} aria-label="Content verification details">
-        <div className="container">
-          <FreshnessBar
-            publishedDate={editorialMeta.publishedDate}
-            lastUpdated={formatDate(data.couponCodes.primary.lastVerified)}
-            lastVerified={formatDate(data.couponCodes.primary.lastVerified)}
-            author={editorialMeta.author}
-            authorTitle={editorialMeta.authorTitle}
-            reviewer={editorialMeta.reviewer}
-            nextVerification={editorialMeta.nextVerification}
-            verificationFrequency={editorialMeta.verificationFrequency}
-          />
-        </div>
-      </section>
 
       {/* Hero */}
       <section className="hero-section" aria-label={`PW ${examName} Coupon Code`}>

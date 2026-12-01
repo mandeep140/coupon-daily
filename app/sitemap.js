@@ -50,6 +50,54 @@ export default function sitemap() {
       url: `${baseUrl}/pw-test-series-coupon-code`,
       lastModified: "2026-11-15",
     },
+    {
+      url: `${baseUrl}/pw-mba-coupon-code`,
+      lastModified: "2026-12-01",
+    },
+    {
+      url: `${baseUrl}/pw-iit-jam-coupon-code`,
+      lastModified: "2026-12-01",
+    },
+    {
+      url: `${baseUrl}/pw-clat-coupon-code`,
+      lastModified: "2026-12-01",
+    },
+    {
+      url: `${baseUrl}/pw-ca-coupon-code`,
+      lastModified: "2026-12-01",
+    },
+    {
+      url: `${baseUrl}/pw-cs-executive-coupon-code`,
+      lastModified: "2026-12-01",
+    },
+    {
+      url: `${baseUrl}/pw-acca-coupon-code`,
+      lastModified: "2026-12-01",
+    },
+    {
+      url: `${baseUrl}/pw-ugc-net-coupon-code`,
+      lastModified: "2026-12-01",
+    },
+    {
+      url: `${baseUrl}/pw-csir-net-coupon-code`,
+      lastModified: "2026-12-01",
+    },
+    {
+      url: `${baseUrl}/pw-banking-coupon-code`,
+      lastModified: "2026-12-01",
+    },
+    {
+      url: `${baseUrl}/pw-railway-coupon-code`,
+      lastModified: "2026-12-01",
+    },
+    {
+      url: `${baseUrl}/pw-bpsc-coupon-code`,
+      lastModified: "2026-12-01",
+    },
+    {
+      url: `${baseUrl}/pw-judiciary-coupon-code`,
+      lastModified: "2026-12-01",
+    },
     // Tier 3: Store
     {
       url: `${baseUrl}/pw-store-coupon-code`,
@@ -232,6 +280,10 @@ export default function sitemap() {
     {
       url: `${baseUrl}/blog/pw-parakram-shreshth-ese-gate-2028-2029-batch-b`,
       lastModified: "2026-11-25",
+    },
+    {
+      url: `${baseUrl}/blog/pw-ssc-banking-railway-mahapack-coupon-code-comparison`,
+      lastModified: "2026-12-01",
     },
   ];
 }
