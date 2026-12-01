@@ -78,6 +78,16 @@ const nextConfig = {
         destination: "/pw-clat-coupon-code",
         permanent: true,
       },
+      {
+        source: "/pw-vishwas-diwas",
+        destination: "/pw-vishwas-diwas-coupon-code",
+        permanent: true,
+      },
+      {
+        source: "/pw-viswaas-diwas",
+        destination: "/pw-vishwas-diwas-coupon-code",
+        permanent: true,
+      },
     ];
   },
   async headers() {

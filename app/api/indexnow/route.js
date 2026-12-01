@@ -42,6 +42,7 @@ const DEFAULT_URLS = [
   `${BASE_URL}/pw-railway-coupon-code`,
   `${BASE_URL}/pw-bpsc-coupon-code`,
   `${BASE_URL}/pw-judiciary-coupon-code`,
+  `${BASE_URL}/pw-vishwas-diwas-coupon-code`,
   `${BASE_URL}/how-to-use-pw-coupon-code`,
   `${BASE_URL}/how-we-verify`,
   `${BASE_URL}/about`,

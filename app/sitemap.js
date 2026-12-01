@@ -98,6 +98,10 @@ export default function sitemap() {
       url: `${baseUrl}/pw-judiciary-coupon-code`,
       lastModified: "2026-12-01",
     },
+    {
+      url: `${baseUrl}/pw-vishwas-diwas-coupon-code`,
+      lastModified: "2026-12-01",
+    },
     // Tier 3: Store
     {
       url: `${baseUrl}/pw-store-coupon-code`,
