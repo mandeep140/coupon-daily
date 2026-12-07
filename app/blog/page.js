@@ -18,6 +18,26 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-upcoming-sales-events-calendar-2027",
+    href: "/blog/pw-upcoming-sales-events-calendar-2027",
+    tag: "2027 Sale Calendar",
+    title: "PW Upcoming Sales & Events 2027: Year-End Sale, Republic Day & Vishwas Diwas Guide",
+    excerpt:
+      "Complete Physics Wallah upcoming sales and events calendar from December 2026 through 2027. Expected dates, batch launches, and coupon stacking strategy for Year-End Sale, Republic Day, and Vishwas Diwas 2027.",
+    date: "December 7, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-board-exam-crash-course-jee-neet-reality-check-2027",
+    href: "/blog/pw-board-exam-crash-course-jee-neet-reality-check-2027",
+    tag: "Dec 2026 - Jan 2027",
+    title: "PW Board Revision, JEE Session 1 & NEET Reality Check (Dec 2026 - Jan 2027): Coupon Code",
+    excerpt:
+      "Guide to Physics Wallah December-January fast-track programs: Class 10 & 12 Board revision, JEE Session 1, GATE Rank Booster, and NEET Reality Check test series with SCN2027.",
+    date: "December 7, 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "pw-ssc-banking-railway-mahapack-coupon-code-comparison",
     href: "/blog/pw-ssc-banking-railway-mahapack-coupon-code-comparison",
     tag: "Govt Exam Mahapack",

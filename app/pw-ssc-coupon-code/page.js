@@ -155,7 +155,7 @@ export default async function PWSscCouponCodePage() {
         codes={[data.codes.universal]}
         examName="SSC"
         h1="PW SSC Coupon Code 2026 – Discount on SSC Wallah CGL, CHSL, CPO & More"
-        subtitle="The verified PW SSC coupon code is active for August 2026. Apply the code at checkout on pw.live to save ₹150–₹300 on SSC Wallah batches for CGL, CHSL, CPO, MTS, GD Constable and SSC Super Batch programs."
+        subtitle="The verified PW SSC coupon code is active for 2026-2027. Apply the code at checkout on pw.live to save ₹150–₹300 on SSC Wallah batches for CGL, CHSL, CPO, MTS, GD Constable and SSC Super Batch programs."
         heroBadge="SSC Special"
         pwUrl="https://pw.live/study/batches/all/ssc"
         discountText="₹150–₹300 OFF on All SSC Wallah Batches"
@@ -166,7 +166,7 @@ The verified ambassador code works on all SSC Wallah batches. SSC courses are ty
 If you are preparing for multiple SSC exams in the same cycle, the Super Batch offers significantly better value than buying individual exam batches separately — and the ambassador code works on it.`}
         eligibilityNote="This code applies to all paid SSC Wallah batches on pw.live and the PW app. It works on individual exam batches (CGL, CHSL, CPO, etc.) as well as combined Super Batches. If the coupon field does not appear in your browser, switch to Chrome or use the PW mobile app."
         editorialInsights={SSC_EDITORIAL_INSIGHTS}
-        comparisonTitle="SSC Wallah Batch Price & Discount Guide — All Exams (August 2026)"
+        comparisonTitle="SSC Wallah Batch Price & Discount Guide (2026-2027)"
         comparisonHeaders={SSC_COMPARISON_HEADERS}
         comparisonTable={SSC_COMPARISON_TABLE}
         bestTimeNote={`SSC CGL Tier 1 typically runs in September–October, with results out by December. If you are targeting CGL 2026, August is one of the last comfortable enrollment windows for structured preparation. Most SSC aspirants need at least 3–4 months of focused test practice — enrolling in August gives you that window.

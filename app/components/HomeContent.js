@@ -19,6 +19,33 @@ import BatchFinderWizard from "./BatchFinderWizard";
 
 const BLOG_POSTS = [
   {
+    slug: "pw-upcoming-sales-events-calendar-2027",
+    href: "/blog/pw-upcoming-sales-events-calendar-2027",
+    tag: "2027 Sale Calendar",
+    title: "PW Upcoming Sales & Events 2027: Year-End Sale, Republic Day & Vishwas Diwas Guide",
+    excerpt: "Complete Physics Wallah upcoming sales and events calendar from December 2026 through 2027. Dates and coupon stacking strategy for Year-End Sale, Republic Day Offer, and Vishwas Diwas 2027.",
+    date: "December 7, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-board-exam-crash-course-jee-neet-reality-check-2027",
+    href: "/blog/pw-board-exam-crash-course-jee-neet-reality-check-2027",
+    tag: "Dec 2026 - Jan 2027",
+    title: "PW Board Revision, JEE Session 1 & NEET Reality Check Batches: Fees & Coupon Code",
+    excerpt: "Guide to Physics Wallah December-January crash courses: Class 10 & 12 Board fast-track revision, GATE Rank Improvement, and JEE/NEET Reality Check test series with SCN2027.",
+    date: "December 7, 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "pw-ssc-banking-railway-mahapack-coupon-code-comparison",
+    href: "/blog/pw-ssc-banking-railway-mahapack-coupon-code-comparison",
+    tag: "Govt Exam Mahapack",
+    title: "PW SSC Mahapack vs Banking Mahapack vs Railway Mahapack: Comparison & Coupon Code",
+    excerpt: "Compare PW SSC Mahapack, Bank Mahapack, and Railway Mahapack side by side with exams covered, pricing, and verified PW Mahapack coupon code.",
+    date: "December 1, 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "pw-gyan-utsav-diwali-mela-2026-neet-offers",
     href: "/blog/pw-gyan-utsav-diwali-mela-2026-neet-offers",
     tag: "Diwali Mela 2026",
@@ -556,60 +583,46 @@ export default async function HomeContent({ data: propData }) {
         </div>
       </section>
 
-      {/* New Batch Launches — IIT JAM & MBA */}
-      <section className="section section-border" aria-labelledby="new-launch-heading">
+      {/* Upcoming Sales & Events (Dec 2026 - Mar 2027) */}
+      <section className="section section-border" aria-labelledby="upcoming-sales-heading">
         <div className="container">
           <div className="new-launch-section">
-            <div className="new-launch-badge">NEW BATCH LAUNCHES</div>
-            <h2 id="new-launch-heading" className="new-launch-title">
-              New PW Batches Starting Soon — IIT JAM &amp; MBA (Special Launch Discounts)
+            <div className="new-launch-badge">UPCOMING PW SALES &amp; EVENTS</div>
+            <h2 id="upcoming-sales-heading" className="new-launch-title">
+              Upcoming Physics Wallah Sales &amp; Events (Dec 2026 - Mar 2027)
             </h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 18, lineHeight: 1.6 }}>
-              Two brand-new batches are launching on PW this season with introductory launch discounts. If you are preparing for IIT JAM 2027 or CAT 2026, this is the ideal time to enroll at the lowest price.
+              Track the next major PW discount windows, Board and JEE/NEET crash courses, and flagship 2027-2028 batch launches. Ambassador code <strong>{data.codes.universal}</strong> works year-round and stacks on top of sale pricing.
             </p>
 
             <div className="new-launch-grid">
-              {/* IIT JAM Card */}
-              <div className="new-launch-card">
-                <div className="new-launch-card-badge">NEW LAUNCH</div>
-
-                <div className="new-launch-card-name">IIT JAM Saakaar 4.0</div>
-                <div className="new-launch-card-discount">₹250 OFF — Launch Discount</div>
-                <div className="new-launch-card-details">
-                  <strong>Target:</strong> IIT JAM 2027 Entrance Exam<br />
-                  <strong>Launched:</strong> July 24, 2026<br />
-                  <strong>Orientation:</strong> August 7, 2026<br />
-                  <strong>Live Classes Start:</strong> August 10, 2026<br />
-                  <strong>Validity:</strong> March 31, 2027<br />
-                  <strong>Includes:</strong> Live + recorded classes, test series, DPPs, doubt engine, study materials, and PW Prerna mentorship support.
+              {(data.upcomingOffers || []).map((offer, idx) => (
+                <div key={idx} className="new-launch-card">
+                  <div className="new-launch-card-badge">{offer.status}</div>
+                  <div className="new-launch-card-name">{offer.event}</div>
+                  <div className="new-launch-card-discount">{offer.expectedDate}</div>
+                  <div className="new-launch-card-details">
+                    <strong>What to Expect:</strong> {offer.historicalPattern}
+                    <br />
+                    <br />
+                    <strong>Savings Tip:</strong> {offer.tip}
+                  </div>
+                  <div className="new-launch-card-code">
+                    Code: {data.codes.universal} (Courses) | {data.codes.testSeries || "SCN2027"} (Test Series)
+                  </div>
                 </div>
-                <div className="new-launch-card-code">Code: {data.codes.universal} — apply at checkout for extra savings</div>
-              </div>
-
-              {/* MBA Card */}
-              <div className="new-launch-card">
-                <div className="new-launch-card-badge">STARTING SOON</div>
-
-                <div className="new-launch-card-name">MBA Fastrack 2026 (CAT + OMETs)</div>
-                <div className="new-launch-card-discount">₹250 OFF — Launch Discount</div>
-                <div className="new-launch-card-details">
-                  <strong>Target:</strong> CAT 2026 &amp; Other Management Entrance Tests<br />
-                  <strong>Classes Start:</strong> August 2026<br />
-                  <strong>Format:</strong> Intensive fast-track program<br />
-                  <strong>Includes:</strong> Live interactive classes, recorded lectures, mock test series, sectional practice, OMET-specific modules, doubt resolution, and mentorship.<br />
-                  <strong>Best For:</strong> Students who want structured CAT + OMET preparation in an accelerated format.
-                </div>
-                <div className="new-launch-card-code">Code: {data.codes.universal} — apply at checkout for extra savings</div>
-              </div>
+              ))}
             </div>
 
             <div className="new-launch-tip">
-              Both these batches are brand new and will have launch pricing. Apply ambassador code <strong>{data.codes.universal}</strong> at checkout on pw.live or the PW app to get an additional ₹250 off on top of the launch price. This is the cheapest these batches will ever be.
-            </div>
-            <div style={{ textAlign: "center", marginTop: 16 }}>
-              <Link href="/blog/pw-independence-day-sale-august-2026" style={{ fontSize: 14, fontWeight: 700, color: "#2e7d32", textDecoration: "none" }}>
-                Read Guide on Stacking Coupons During PW Sales →
-              </Link>
+              Planning for the next full academic session? Check our dedicated{" "}
+              <Link href="/pw-vishwas-diwas-coupon-code" style={{ color: "var(--pw-blue)", fontWeight: 700 }}>
+                PW Vishwas Diwas 2027 Guide
+              </Link>{" "}
+              or read the{" "}
+              <Link href="/blog/pw-upcoming-sales-events-calendar-2027" style={{ color: "var(--pw-blue)", fontWeight: 700 }}>
+                Full 2027 PW Sale Calendar
+              </Link>.
             </div>
           </div>
         </div>
@@ -634,7 +647,7 @@ export default async function HomeContent({ data: propData }) {
               <div className="tip-card-number">Tip 2</div>
               <div className="tip-card-title">Stack Sale Discounts with a Coupon Code</div>
               <div className="tip-card-desc">
-                PW runs major discount events several times a year — the Guru Purnima Sale (July), Vishwas Diwas (Republic Day), the Anniversary Sale (May–June), and the Diwali Sale (Oct–Nov). During any of these events, the PW coupon code <strong>{data.codes.universal}</strong> stacks on top of the already-discounted sale price, giving you the lowest possible cost at checkout. The Independence Day Sale (August 13–15, 2026) has concluded — the next anticipated window is the Diwali Sale. Until then, use the code for guaranteed ₹150–₹500 off on any batch right now.
+                PW runs major discount events across the academic year: the Year-End / New Year Sale (late December), Republic Day Offer (late January), Vishwas Diwas (late February to March), Guru Purnima Sale (July), and Diwali Sale (Oct-Nov). During these events, PW coupon code <strong>{data.codes.universal}</strong> stacks on top of reduced sale prices for maximum savings, and works year-round between sales for ₹150 to ₹500 off.
               </div>
             </div>
             <div className="tip-card">
@@ -961,9 +974,23 @@ export default async function HomeContent({ data: propData }) {
               { title: "NEET UG", desc: "Discounts on Yakeen NEET, Lakshya NEET, and Arjuna batches.", href: "/pw-neet-coupon-code", badge: "Live" },
               { title: "GATE & ESE", desc: "Discounts on Parakram, Shreshth, and Nirmaan batches for all branches.", href: "/pw-gate-coupon-code", badge: "Live" },
               { title: "UPSC CSE", desc: "Discounts on PW OnlyIAS Sankalp, Prahar, and Pinnacle batches.", href: "/pw-upsc-coupon-code", badge: "Live" },
-              { title: "SSC & Government Exams", desc: "Discounts on SSC CGL, CHSL, MTS, and CPO preparation.", href: "/pw-ssc-coupon-code", badge: "Live" },
+              { title: "SSC & Govt Exams", desc: "Discounts on SSC CGL, CHSL, MTS, CPO, and SSC Mahapack.", href: "/pw-ssc-coupon-code", badge: "Live" },
+              { title: "Banking (PO & Clerk)", desc: "Discounts on Bank Mahapack, IBPS PO/Clerk, and SBI PO/Clerk.", href: "/pw-banking-coupon-code", badge: "Live" },
+              { title: "Railway (NTPC & RRB)", desc: "Discounts on RRB NTPC, Safar Railway Foundation, ALP, and Group D.", href: "/pw-railway-coupon-code", badge: "Live" },
+              { title: "MBA (CAT & GMAT)", desc: "Discounts on MBA Core, MBA Pro, Pioneer, and GMAT Stellar.", href: "/pw-mba-coupon-code", badge: "Live" },
+              { title: "CA (Foundation, Inter, Final)", desc: "Discounts on CA Foundation, Udesh Regular, and CA Final.", href: "/pw-ca-coupon-code", badge: "Live" },
+              { title: "CS Executive & ACCA", desc: "Discounts on ICSI CS Sarv 2.0 and ACCA Ignite/Mahapack.", href: "/pw-cs-executive-coupon-code", badge: "Live" },
+              { title: "ACCA Global", desc: "Discounts on Ignite ACCA Knowledge and Full Course Mahapack.", href: "/pw-acca-coupon-code", badge: "Live" },
+              { title: "CLAT & Law", desc: "Discounts on CLAT Pro, Zenith, Rank Booster, and CLAT PG.", href: "/pw-clat-coupon-code", badge: "Live" },
+              { title: "Judiciary (PCS-J)", desc: "Discounts on Judiciary Mahapack, Nav Neeti 3.0, and AIBE.", href: "/pw-judiciary-coupon-code", badge: "Live" },
+              { title: "IIT JAM", desc: "Discounts on Saakaar Physics, Chemistry, Maths, and Biotech.", href: "/pw-iit-jam-coupon-code", badge: "Live" },
+              { title: "UGC NET", desc: "Discounts on Mission JRF Foundation & Pro (Paper 1 & 2).", href: "/pw-ugc-net-coupon-code", badge: "Live" },
+              { title: "CSIR NET", desc: "Discounts on Shodh Life, Chemical, Maths, and Physical Sciences.", href: "/pw-csir-net-coupon-code", badge: "Live" },
+              { title: "BPSC (State PSC)", desc: "Discounts on Sarv Saksham 72nd & 73rd BPSC Foundation.", href: "/pw-bpsc-coupon-code", badge: "Live" },
+              { title: "Test Series (RTS / MIP)", desc: "Use SCN2027 on Real Test Series, VP MIP, GATE, and NEET mocks.", href: "/pw-test-series-coupon-code", badge: "SCN2027" },
+              { title: "PW Vishwas Diwas 2027", desc: "Flagship annual event offers, batch launches, and coupon stacking.", href: "/pw-vishwas-diwas-coupon-code", badge: "Event" },
               { title: "PW Vidyapeeth (Offline)", desc: "Discounts and concessions for offline centers across India.", href: "/pw-vidyapeeth-coupon-code", badge: "Live" },
-              { title: "PW Skills", desc: "Discounts on professional courses like Data Science, Full Stack, and Finance.", href: "/pw-skills-coupon-code", badge: "Live" }
+              { title: "PW Skills & AI", desc: "Discounts on AI Engineer, Data Science, Full Stack, and Finance.", href: "/pw-skills-coupon-code", badge: "Live" },
             ].map((cat, i) => (
               <div key={i} style={{ border: "1px solid var(--border)", borderRadius: "12px", padding: "20px", display: "flex", flexDirection: "column", background: "var(--bg-white)" }}>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "12px" }}>

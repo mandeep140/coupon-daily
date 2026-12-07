@@ -84,6 +84,8 @@ const DEFAULT_URLS = [
   `${BASE_URL}/blog/pw-shreshth-gate-2029-cs-it-batch-b-coupon-code`,
   `${BASE_URL}/blog/pw-parakram-shreshth-ese-gate-2028-2029-batch-b`,
   `${BASE_URL}/blog/pw-ssc-banking-railway-mahapack-coupon-code-comparison`,
+  `${BASE_URL}/blog/pw-upcoming-sales-events-calendar-2027`,
+  `${BASE_URL}/blog/pw-board-exam-crash-course-jee-neet-reality-check-2027`,
 ];
 
 export async function POST(request) {

@@ -7,8 +7,10 @@ export default function SiteFooter() {
   const couponLinks = [
     { href: "/pw-coupon-code", label: "PW Coupon Code" },
     { href: "/coupons", label: "All Coupons" },
-    { href: "/how-to-use-pw-coupon-code", label: "How to Use PW Coupon" },
+    { href: "/pw-vishwas-diwas-coupon-code", label: "PW Vishwas Diwas" },
+    { href: "/pw-test-series-coupon-code", label: "Test Series Coupon" },
     { href: "/pw-store-coupon-code", label: "PW Store Coupon" },
+    { href: "/how-to-use-pw-coupon-code", label: "How to Use PW Coupon" },
   ];
 
   const examLinks = [
@@ -17,9 +19,20 @@ export default function SiteFooter() {
     { href: "/pw-gate-coupon-code", label: "GATE Coupon Code" },
     { href: "/pw-upsc-coupon-code", label: "UPSC Coupon Code" },
     { href: "/pw-ssc-coupon-code", label: "SSC Coupon Code" },
+    { href: "/pw-banking-coupon-code", label: "Banking Coupon Code" },
+    { href: "/pw-railway-coupon-code", label: "Railway Coupon Code" },
+    { href: "/pw-mba-coupon-code", label: "MBA (CAT/GMAT) Code" },
+    { href: "/pw-ca-coupon-code", label: "CA Coupon Code" },
+    { href: "/pw-cs-executive-coupon-code", label: "CS Executive Code" },
+    { href: "/pw-acca-coupon-code", label: "ACCA Coupon Code" },
+    { href: "/pw-clat-coupon-code", label: "CLAT / Law Code" },
+    { href: "/pw-judiciary-coupon-code", label: "Judiciary Coupon Code" },
+    { href: "/pw-iit-jam-coupon-code", label: "IIT JAM Coupon Code" },
+    { href: "/pw-ugc-net-coupon-code", label: "UGC NET Coupon Code" },
+    { href: "/pw-csir-net-coupon-code", label: "CSIR NET Code" },
+    { href: "/pw-bpsc-coupon-code", label: "BPSC Coupon Code" },
     { href: "/pw-skills-coupon-code", label: "Skills Coupon Code" },
     { href: "/pw-vidyapeeth-coupon-code", label: "Vidyapeeth Coupon" },
-    { href: "/pw-test-series-coupon-code", label: "Test Series Coupon" },
   ];
 
   const guideLinks = [

@@ -21,9 +21,9 @@
     "authorTitle": "Official PW Campus Ambassador, IIT Patna",
     "reviewer": "CouponDaily Editorial Team",
     "publishedDate": "2026-01-01",
-    "lastUpdated": "2026-10-15",
-    "lastVerified": "2026-10-15",
-    "nextVerification": "2026-10-22",
+    "lastUpdated": "2026-12-07",
+    "lastVerified": "2026-12-07",
+    "nextVerification": "2026-12-14",
     "verificationFrequency": "Weekly",
     "reviewedBy": "Priyanshu Shekhar"
   },
@@ -33,7 +33,7 @@
       "label": "Primary Ambassador Code",
       "source": "Official PW Campus Ambassador Program",
       "issuedBy": "Priyanshu Shekhar",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-07",
       "status": "Active",
       "applicableTo": "All PW courses on pw.live and PW app",
       "restrictions": "Not applicable on batches priced below ₹100 or free trials",
@@ -43,7 +43,7 @@
       "code": "RBC200",
       "label": "PW Store Coupon Code",
       "source": "Official PW Campus Ambassador Program",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-07",
       "status": "Active",
       "discount": "₹200 OFF",
       "applicableTo": "PW Store books, printed modules, study kits, and stationery at store.pw.live",
@@ -53,11 +53,11 @@
   },
   "couponHistory": [
     {
-      "period": "October 2026 (Active Currently)",
+      "period": "December 2026 (Active Currently)",
       "code": "6200IEAI",
-      "discount": "₹150–₹500 OFF (Universal) / SAY100 (JEE/NEET/Foundation)",
+      "discount": "₹150–₹500 OFF (Universal) / SAY100 (JEE/NEET/Foundation) / SCN2027 (Test Series)",
       "status": "Active",
-      "notes": "Verified active across all PW batches for 2026–2027 academic sessions. Code SAY100 also available for JEE, NEET, and Foundation. Next mega sale: PW Diwali Sale 2026."
+      "notes": "Verified active across all PW batches for 2026–2027 academic sessions, Board crash courses, and early 2028 batches. Upcoming events: Year-End Sale (Dec 2026), Republic Day Sale (Jan 2027), and Vishwas Diwas (Feb-Mar 2027)."
     },
     {
       "period": "Early October 2026 (Gandhi Jayanti / Festive Window)",
@@ -132,18 +132,25 @@
   ],
   "upcomingOffers": [
     {
-      "event": "Diwali Sale",
-      "expectedDate": "October–November 2026",
-      "status": "Anticipated",
-      "historicalPattern": "Recurring annually — typically runs 5–10 days with highest discounts on JEE, NEET, UPSC and long-term plans",
-      "tip": "New batch launches for the 2027 exam cycle often coincide with Diwali discounts — apply the ambassador code on top for maximum savings"
+      "event": "PW Year-End & New Year Sale",
+      "expectedDate": "Late December 2026 - January 1, 2027",
+      "status": "Upcoming",
+      "historicalPattern": "Covers Class 10 & 12 Board revision batches, JEE Main Session 1 / GATE Rank Booster crash courses, and early 2027-2028 registrations",
+      "tip": "Apply the active ambassador code on top of Year-End crash course prices for extra savings before January exams"
     },
     {
-      "event": "Vishwas Diwas Anniversary Sale",
-      "expectedDate": "January 2027",
+      "event": "PW Republic Day Offer",
+      "expectedDate": "January 24 - 28, 2027",
       "status": "Anticipated",
-      "historicalPattern": "PW's biggest annual event — ran January 2026 with discounts of ₹200–₹800 across all exam categories",
-      "tip": "Best time to enroll in premium long-term Infinity and Infinity Pro plans at lowest prices of the year"
+      "historicalPattern": "Annual January sale featuring discounts across SSC, Banking, Railway Mahapacks, UPSC OnlyIAS, and early Vidyapeeth center admissions",
+      "tip": "Ideal window for Government exam Mahapacks and pre-board revision courses"
+    },
+    {
+      "event": "PW Vishwas Diwas 2027",
+      "expectedDate": "February 28 - Mid March 2027",
+      "status": "Flagship Event",
+      "historicalPattern": "Physics Wallah's biggest annual academic launch introducing Arjuna, Lakshya, Yakeen, Prayas, Udaan, and Neev batches for the new session",
+      "tip": "Best time of the year to enroll in full-year Infinity and Infinity Pro batches at introductory launch pricing plus ambassador coupon stacking"
     }
   ],
   "coupons": [

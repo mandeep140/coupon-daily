@@ -173,11 +173,9 @@ The verified ambassador code (${data.codes.universal}) is active across all GATE
         comparisonTitle="GATE Wallah Batch Guide — Which Batch, When to Join, Expected Savings"
         comparisonHeaders={GATE_COMPARISON_HEADERS}
         comparisonTable={GATE_COMPARISON_TABLE}
-        bestTimeNote={`For GATE 2027 specifically — August 2026 is very close to the ideal enrollment deadline for serious preparation. GATE is scheduled for February 2027, giving you approximately 6 months from now. Parakram 2.0 GATE 2027 is designed to cover the full GATE syllabus in 5–6 months of structured preparation.
+        bestTimeNote={`For GATE 2027 specifically, December 2026 and January 2027 are final-lap preparation months where GATE Wallah focuses on Rank Improvement Batches, Crash Courses, and Test Series ahead of the February 2027 exam.
 
-The Guru Purnima Sale concluded August 3, 2026 with ₹400 additional off on GATE batches. The Independence Day Sale (August 13–15, 2026) has now also concluded. The next anticipated sale window for GATE is the Diwali Sale in October–November 2026.
-
-For GATE 2028 and 2029 aspirants: the enrollment timing pressure is lower. The Diwali Sale in October–November 2026 typically includes GATE Wallah batches and could be a good window for Shreshtha and Nirmaan batches. In the meantime, the ambassador code is active year-round.`}
+For GATE 2028 and GATE 2029 aspirants, Parakram 2028 and Shreshth 2029 Batch B are already open, with upcoming Year-End Sale (late December) and Republic Day Offer (January 2027) windows offering seasonal drops that stack with the ambassador code.`}
         batches={[
           { name: "GATE CS 2027 (Parakram 2.0)", category: "Computer Science & IT" },
           { name: "GATE ECE 2027 (Parakram 2.0)", category: "Electronics & Communication" },

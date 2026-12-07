@@ -172,7 +172,7 @@ function buildJsonLd(data) {
           name: "Is there a PW coupon code for study material discount?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: `Yes. Use ${storeCode} at store.pw.live to get ₹200 off on printed study materials including DPP modules, formula booklets, revision notes, and chapter-wise practice books. This is the maximum discount coupon code for PW store study material as of August 2026.`,
+            text: `Yes. Use ${storeCode} at store.pw.live to get ₹200 off on printed study materials including DPP modules, formula booklets, revision notes, and chapter-wise practice books. This is the active discount coupon code for PW store study material.`,
           },
         },
         {
@@ -525,7 +525,7 @@ export default async function PWStoreCouponCodePage() {
         <section className="section section-border" aria-labelledby="store-products-heading">
           <div className="container">
             <h2 id="store-products-heading" className="section-heading">
-              What Can You Buy at the PW Store? (August 2026)
+              What Can You Buy at the PW Store? (2026-2027)
             </h2>
             <p
               style={{

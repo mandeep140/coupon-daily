@@ -289,5 +289,13 @@ export default function sitemap() {
       url: `${baseUrl}/blog/pw-ssc-banking-railway-mahapack-coupon-code-comparison`,
       lastModified: "2026-12-01",
     },
+    {
+      url: `${baseUrl}/blog/pw-upcoming-sales-events-calendar-2027`,
+      lastModified: "2026-12-07",
+    },
+    {
+      url: `${baseUrl}/blog/pw-board-exam-crash-course-jee-neet-reality-check-2027`,
+      lastModified: "2026-12-07",
+    },
   ];
 }
