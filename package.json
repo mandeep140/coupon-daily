@@ -9,16 +9,20 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "mongodb": "^6.11.0",
-    "next": "16.5.1",
+    "mongodb": "^7.8.0",
+    "next": "16.5.2",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "eslint": "^9",
-    "eslint-config-next": "16.5.1",
+    "eslint-config-next": "16.5.2",
     "tailwindcss": "^4"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.1",
+    "js-yaml": "^4.3.3"
   },
   "browserslist": [
     "chrome >= 100",
