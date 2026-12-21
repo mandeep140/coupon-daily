@@ -54,7 +54,7 @@ export default async function ExamCouponContent({
 
   // Fallback to first two coupons if no codes provided
   const displayCodes = codes.length > 0
-    ? data.coupons.filter(c => codes.includes(c.code))
+    ? codes.map((code) => data.coupons.find((c) => c.code === code)).filter(Boolean)
     : data.coupons.slice(0, 2);
 
   return (
@@ -87,20 +87,34 @@ export default async function ExamCouponContent({
             <p className="hero-subtext">{subtitle}</p>
           </div>
 
-          {displayCodes.map((coupon) => (
-            <div key={coupon.id} className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 16px", borderColor: "var(--border)", background: "var(--bg-light)" }}>
-              <div className="pw-coupon-showcase-label">{coupon.badge} Code</div>
-              <div className="pw-coupon-showcase-code" style={{ fontSize: 26 }}>{coupon.code}</div>
-              <div className="pw-coupon-showcase-discount">{discountText}</div>
-              <CopyCouponButton
-                couponCode={coupon.code}
-                id={`${examName.toLowerCase()}-copy-${coupon.id}`}
-                className="pw-coupon-copy-btn"
-                label={`Copy Code`}
-                successLabel="Copied! Apply on pw.live"
-              />
-            </div>
-          ))}
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: displayCodes.length > 1 ? "repeat(auto-fit, minmax(280px, 1fr))" : "1fr",
+              gap: 16,
+              maxWidth: displayCodes.length > 1 ? 820 : 480,
+              margin: "0 auto 16px",
+            }}
+          >
+            {displayCodes.map((coupon) => (
+              <div
+                key={coupon.id}
+                className="pw-coupon-showcase"
+                style={{ maxWidth: "100%", width: "100%", margin: 0, borderColor: "var(--border)", background: "var(--bg-light)" }}
+              >
+                <div className="pw-coupon-showcase-label">{coupon.badge} Code</div>
+                <div className="pw-coupon-showcase-code" style={{ fontSize: 26 }}>{coupon.code}</div>
+                <div className="pw-coupon-showcase-discount">{coupon.category === "all" ? coupon.discount : discountText}</div>
+                <CopyCouponButton
+                  couponCode={coupon.code}
+                  id={`${examName.toLowerCase()}-copy-${coupon.id}`}
+                  className="pw-coupon-copy-btn"
+                  label={`Copy Code`}
+                  successLabel="Copied! Apply on pw.live"
+                />
+              </div>
+            ))}
+          </div>
 
           <div className="hero-cta-row">
             <a

@@ -19,6 +19,15 @@ import BatchFinderWizard from "./BatchFinderWizard";
 
 const BLOG_POSTS = [
   {
+    slug: "pw-ca-coupon-code-foundation-inter-final",
+    href: "/blog/pw-ca-coupon-code-foundation-inter-final",
+    tag: "CA Wallah",
+    title: "PW CA Coupon Code: Save on CA Foundation, Intermediate & Final Batches",
+    excerpt: "Use the verified PW CA coupon code at checkout on pw.live for CA Foundation (Sampurna), CA Intermediate (Udesh / Infinity Pro), and CA Final batches. Includes ICAI exam cycle guide and redemption steps.",
+    date: "December 22, 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "pw-upcoming-sales-events-calendar-2027",
     href: "/blog/pw-upcoming-sales-events-calendar-2027",
     tag: "2027 Sale Calendar",
@@ -44,33 +53,6 @@ const BLOG_POSTS = [
     excerpt: "Compare PW SSC Mahapack, Bank Mahapack, and Railway Mahapack side by side with exams covered, pricing, and verified PW Mahapack coupon code.",
     date: "December 1, 2026",
     readTime: "7 min read",
-  },
-  {
-    slug: "pw-gyan-utsav-diwali-mela-2026-neet-offers",
-    href: "/blog/pw-gyan-utsav-diwali-mela-2026-neet-offers",
-    tag: "Diwali Mela 2026",
-    title: "PW Gyan Utsav × Diwali Mela 2026: Official NEET Batch Prices Out (₹11 to ₹999+) & Stacking Guide",
-    excerpt: "Physics Wallah Diwali Mela NEET Offers revealed for 28–31 October 2026. Lakshya NEET at ₹999, Arjuna at ₹1,999, Yakeen at ₹2,499, ₹11 revision kits & ₹101 star faculty modules plus ambassador coupon stacking.",
-    date: "October 27, 2026",
-    readTime: "6 min read",
-  },
-  {
-    slug: "pw-gandhi-jayanti-offer-2026-coupon-code",
-    href: "/blog/pw-gandhi-jayanti-offer-2026-coupon-code",
-    tag: "Festive Flash Sale",
-    title: "PW Gandhi Jayanti Offer 2026 – 2nd October Batch Discounts, Coupon Codes & Stacking Guide",
-    excerpt: "Physics Wallah Gandhi Jayanti 2026 special offer breakdown (October 1–5). Up to ₹5000 off on JEE 2027, NEET 2027, GATE, UPSC & Foundation batches. How to stack ambassador coupon codes and SAY100 for maximum double discount.",
-    date: "October 1, 2026",
-    readTime: "5 min read",
-  },
-  {
-    slug: "pw-diwali-sale-2026-coupon-code-offers",
-    href: "/blog/pw-diwali-sale-2026-coupon-code-offers",
-    tag: "Festive Sale 2026",
-    title: "PW Diwali Sale 2026 – Dates, Offers, Coupon Code Stacking & Batch Discounts",
-    excerpt: "Complete guide to the Physics Wallah Diwali Sale 2026. Expected dates, batch price drops on JEE 2027, NEET 2027, GATE, UPSC & SSC batches, plus how to stack ambassador coupon codes & SAY100 for maximum savings.",
-    date: "September 24, 2026",
-    readTime: "6 min read",
   },
   {
     slug: "pw-prayas-batch-coupon-code-2027-dropper",
@@ -103,28 +85,10 @@ const BLOG_POSTS = [
     slug: "best-time-to-buy-pw-courses-2026",
     href: "/blog/best-time-to-buy-pw-courses-2026",
     tag: "Strategy",
-    title: "Best Time to Buy PW Courses in 2026 – Sale Calendar and Strategy",
-    excerpt: "Complete PW sale calendar for 2026 with discount stacking strategy to combine sale prices with the current ambassador coupon code for maximum savings.",
+    title: "Best Time to Buy PW Courses – Sale Calendar and Strategy",
+    excerpt: "Complete PW sale calendar with discount stacking strategy to combine sale prices with the current ambassador coupon code for maximum savings.",
     date: "August 1, 2026",
     readTime: "7 min read",
-  },
-  {
-    slug: "pw-independence-day-sale-august-2026",
-    href: "/blog/pw-independence-day-sale-august-2026",
-    tag: "Sale Recap",
-    title: "PW Independence Day Sale August 2026 – Recap & What's Next (Diwali Sale)",
-    excerpt: "PW Independence Day Sale ran August 13–15, 2026. Read the recap: which batches were discounted, how stacking with the ambassador coupon code worked, and what to expect from the Diwali Sale 2026.",
-    date: "August 17, 2026",
-    readTime: "5 min read",
-  },
-  {
-    slug: "pw-guru-purnima-sale-july-2026",
-    href: "/blog/pw-guru-purnima-sale-july-2026",
-    tag: "Sale Alert",
-    title: "PW Guru Purnima Sale July 2026 – UPSC & GATE Discounts + New Launches",
-    excerpt: "Complete guide to the Guru Purnima Sale — Rs. 500 off on UPSC batches, Rs. 400 off on GATE batches, plus Rs. 250 off on new IIT JAM Saakaar 4.0 and MBA Fastrack 2026 launches.",
-    date: "July 26, 2026",
-    readTime: "5 min read",
   },
   {
     slug: "5-ways-to-save-money-on-pw-courses",
@@ -216,11 +180,11 @@ function getFaqData(code, lastVerified) {
     },
     {
       q: "Does the PW coupon code stack with active sale discounts?",
-      a: "Yes. The ambassador code stacks on top of sale discounts. During events like the Guru Purnima Sale (ended August 3, 2026) and the Independence Day Sale (August 13–15, 2026), the ambassador code gave additional savings on top of the already-discounted price. During the Guru Purnima Sale, UPSC students saved ₹1,000 total by stacking. The next major sale window is Diwali 2026 (October–November).",
+      a: `Yes. Ambassador codes stack on top of seasonal sale pricing during upcoming windows like the PW Year-End & New Year Sale (late December 2026 - January 1, 2027), the Republic Day Offer (late January 2027), and PW Vishwas Diwas 2027 (late February - mid March 2027). Between sales, code ${code} stays active year-round for instant savings.`,
     },
     {
       q: "Does the code work for both JEE and NEET?",
-      a: `Yes. The code ${code} is a universal code covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, CA Wallah, MBA Wallah, PW Skills, and Vidyapeeth offline centers. Additionally, SAY100 is an active category-specific coupon code valid for JEE, NEET, and Foundation batches.`,
+      a: `Yes. The code ${code} is a universal code covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, MBA Wallah, PW Skills, and Vidyapeeth offline centers. For specialized categories, use SAY100 on JEE/NEET/Foundation, SCN2027 on Test Series, and TOP200 on CA Wallah batches.`,
     },
     {
       q: "Why is my PW coupon code showing as invalid?",
@@ -406,6 +370,32 @@ export default async function HomeContent({ data: propData }) {
                 <Link href="/pw-test-series-coupon-code" style={{ color: "#d97706", fontWeight: 600 }}>View PW Test Series Coupon Guide →</Link>
               </div>
             </div>
+
+            <div style={{ marginTop: 16 }}>
+              <div style={{ display: "inline-block", fontSize: 12, fontWeight: 700, color: "#7c3aed", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: 8, padding: "4px 8px", background: "rgba(124, 58, 237, 0.1)", borderRadius: 4 }}>
+                PW CA Coupon Code
+              </div>
+              <div className="hero-coupon-card">
+                <div className="hero-coupon-left">
+                  <div className="hero-coupon-code">{data.codes.ca || "TOP200"}</div>
+                  <div className="hero-coupon-discount">Special CA Discount</div>
+                  <div className="hero-coupon-desc">Valid on CA Wallah Foundation, Intermediate (Udesh / Infinity Pro) &amp; CA Final batches</div>
+                </div>
+                <CopyCouponButton
+                  couponCode={data.codes.ca || "TOP200"}
+                  id="hero-ca-copy-code"
+                  section="hero-ca"
+                  className="hero-coupon-btn"
+                />
+              </div>
+              <div style={{ marginTop: 8, paddingTop: 8, borderTop: "1px solid var(--border)" }}>
+                <span style={{ fontWeight: 600, color: "var(--text-primary)" }}>CA Wallah:</span>{" "}
+                Use code <strong style={{ color: "#7c3aed" }}>{data.codes.ca || "TOP200"}</strong> for savings on CA Foundation, Inter &amp; Final batches.{" "}
+                <Link href="/pw-ca-coupon-code" style={{ color: "#7c3aed", fontWeight: 600 }}>View PW CA Coupon Page →</Link>
+                {" | "}
+                <Link href="/blog/pw-ca-coupon-code-foundation-inter-final" style={{ color: "#7c3aed", fontWeight: 600 }}>Read CA Guide →</Link>
+              </div>
+            </div>
             <p className="hero-subtext" style={{ marginTop: "32px" }}>
               Looking for the latest, verified PW Coupon Code for 2026 to save on your online coaching fees? You are in the right place. We provide authentic, daily-tested Physics Wallah promo codes issued directly through PW&apos;s official Campus Ambassador program.
             </p>
@@ -522,80 +512,19 @@ export default async function HomeContent({ data: propData }) {
         </div>
       </section>
 
-      {/* Diwali Sale 2026 — Next Major Sale */}
-      <section className="section section-border" aria-labelledby="sale-alert-heading">
-        <div className="container">
-          <div className="sale-alert-section">
-            <div className="sale-alert-badge">NEXT MAJOR SALE — DIWALI 2026</div>
-            <h2 id="sale-alert-heading" className="sale-alert-title">
-              PW Diwali Sale 2026 — Up to ₹1,000 Off on All Exam Batches (Expected Oct–Nov)
-            </h2>
-            <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 18, lineHeight: 1.6 }}>
-              The PW Independence Day Sale (August 13–15, 2026) has concluded. The next major discount event on Physics Wallah is the <strong>Diwali Sale</strong>, expected in October–November 2026. Based on past years, this is one of the deepest discount windows of the year — covering every exam category with ₹300 to ₹1,000 off on long-term batches. Until then, the PW coupon code <strong>{data.codes.universal}</strong> gives you ₹150–₹500 off immediately at checkout — no sale required.
-            </p>
-
-            {/* What to expect */}
-            <div className="sale-category">
-              <div className="sale-category-header">
-                <span className="sale-category-icon">JEE</span>
-                <div>
-                  <span className="sale-category-title">JEE, NEET, GATE and UPSC Batches</span>
-                  <span className="sale-category-discount">₹500–₹1,000 OFF expected during Diwali</span>
-                </div>
-              </div>
-              <ul className="batch-tags-grid" role="list">
-                <li className="batch-tag">Arjuna JEE 2027</li>
-                <li className="batch-tag">Lakshya JEE 3.0 2027</li>
-                <li className="batch-tag">Arjuna NEET 3.0 2027</li>
-                <li className="batch-tag">Yakeen NEET 3.0 2027</li>
-                <li className="batch-tag">Parakram 2.0 GATE 2027</li>
-                <li className="batch-tag">OnlyIAS UPSC Batches</li>
-              </ul>
-            </div>
-
-            <div className="sale-category">
-              <div className="sale-category-header">
-                <span className="sale-category-icon">SSC</span>
-                <div>
-                  <span className="sale-category-title">SSC, Banking, Foundation and PW Skills</span>
-                  <span className="sale-category-discount">₹150–₹500 OFF expected during Diwali</span>
-                </div>
-              </div>
-              <ul className="batch-tags-grid" role="list">
-                <li className="batch-tag">SSC CGL Super Batch</li>
-                <li className="batch-tag">Banking Mahapack</li>
-                <li className="batch-tag">Foundation Class 6–10</li>
-                <li className="batch-tag">PW Skills Coding</li>
-                <li className="batch-tag">CA Wallah Foundation</li>
-                <li className="batch-tag">MBA Wallah CAT 2026</li>
-              </ul>
-            </div>
-
-            <div className="sale-alert-tip" style={{ marginTop: 16 }}>
-              Don&apos;t wait for the sale to start saving. The PW coupon code <strong>{data.codes.universal}</strong> gives you ₹500 off on courses priced above ₹4,999 right now — and it stacks on top of sale prices when Diwali arrives. Apply it at checkout on pw.live or the PW app.
-            </div>
-            <div style={{ textAlign: "center", marginTop: 16 }}>
-              <Link href="/blog/pw-independence-day-sale-august-2026" style={{ fontSize: 14, fontWeight: 700, color: "var(--pw-yellow-hover)", textDecoration: "none" }}>
-                Read the PW Independence Day Sale Recap →
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Upcoming Sales & Events (Dec 2026 - Mar 2027) */}
       <section className="section section-border" aria-labelledby="upcoming-sales-heading">
         <div className="container">
-          <div className="new-launch-section">
-            <div className="new-launch-badge">UPCOMING PW SALES &amp; EVENTS</div>
-            <h2 id="upcoming-sales-heading" className="new-launch-title">
-              Upcoming Physics Wallah Sales &amp; Events (Dec 2026 - Mar 2027)
+          <div className="sale-alert-section">
+            <div className="sale-alert-badge">UPCOMING SALES &amp; EVENTS (2026 - 2027)</div>
+            <h2 id="upcoming-sales-heading" className="sale-alert-title">
+              Upcoming Physics Wallah Sales, Offers &amp; Batch Launches
             </h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 18, lineHeight: 1.6 }}>
-              Track the next major PW discount windows, Board and JEE/NEET crash courses, and flagship 2027-2028 batch launches. Ambassador code <strong>{data.codes.universal}</strong> works year-round and stacks on top of sale pricing.
+              Track the next major PW discount windows across December 2026 through March 2027. You do not need to wait for a sale to save: code <strong>{data.codes.universal}</strong> works year-round on courses, <strong>{data.codes.ca || "TOP200"}</strong> applies to CA Wallah batches, <strong>{data.codes.testSeries || "SCN2027"}</strong> covers Test Series, and <strong>{data.codes.store}</strong> saves on PW Store books.
             </p>
 
-            <div className="new-launch-grid">
+            <div className="new-launch-grid" style={{ marginBottom: 20 }}>
               {(data.upcomingOffers || []).map((offer, idx) => (
                 <div key={idx} className="new-launch-card">
                   <div className="new-launch-card-badge">{offer.status}</div>
@@ -608,21 +537,58 @@ export default async function HomeContent({ data: propData }) {
                     <strong>Savings Tip:</strong> {offer.tip}
                   </div>
                   <div className="new-launch-card-code">
-                    Code: {data.codes.universal} (Courses) | {data.codes.testSeries || "SCN2027"} (Test Series)
+                    Codes: {data.codes.universal} (Batches) | {data.codes.ca || "TOP200"} (CA) | {data.codes.testSeries || "SCN2027"} (Tests)
                   </div>
                 </div>
               ))}
             </div>
 
-            <div className="new-launch-tip">
-              Planning for the next full academic session? Check our dedicated{" "}
+            <div className="sale-category">
+              <div className="sale-category-header">
+                <span className="sale-category-icon">JEE</span>
+                <div>
+                  <span className="sale-category-title">Board Crash Courses, JEE, NEET &amp; Test Series</span>
+                  <span className="sale-category-discount">Year-End Sale &amp; Vishwas Diwas 2027 launches</span>
+                </div>
+              </div>
+              <ul className="batch-tags-grid" role="list">
+                <li className="batch-tag">Class 10 &amp; 12 Board Revision</li>
+                <li className="batch-tag">JEE Main Session 1 Crash</li>
+                <li className="batch-tag">NEET Reality Check &amp; RTS</li>
+                <li className="batch-tag">Arjuna JEE / NEET 2028</li>
+                <li className="batch-tag">Lakshya &amp; Yakeen 2028</li>
+                <li className="batch-tag">Vidyapeeth March 2027 Batch</li>
+              </ul>
+            </div>
+
+            <div className="sale-category">
+              <div className="sale-category-header">
+                <span className="sale-category-icon">PRO</span>
+                <div>
+                  <span className="sale-category-title">GATE, UPSC, CA, SSC, Banking &amp; Railway</span>
+                  <span className="sale-category-discount">Republic Day &amp; Year-End Offers</span>
+                </div>
+              </div>
+              <ul className="batch-tags-grid" role="list">
+                <li className="batch-tag">GATE 2027 Rank Booster</li>
+                <li className="batch-tag">Parakram 2028 &amp; Shreshth 2029</li>
+                <li className="batch-tag">CA Wallah (Code: {data.codes.ca || "TOP200"})</li>
+                <li className="batch-tag">SSC &amp; Railway Mahapacks</li>
+                <li className="batch-tag">Banking Mahapack Plus / Pro</li>
+                <li className="batch-tag">PW OnlyIAS UPSC 2027/2028</li>
+              </ul>
+            </div>
+
+            <div className="sale-alert-tip" style={{ marginTop: 16 }}>
+              Preparing for the 2027-2028 academic session? Bookmark our{" "}
               <Link href="/pw-vishwas-diwas-coupon-code" style={{ color: "var(--pw-blue)", fontWeight: 700 }}>
                 PW Vishwas Diwas 2027 Guide
               </Link>{" "}
-              or read the{" "}
+              and{" "}
               <Link href="/blog/pw-upcoming-sales-events-calendar-2027" style={{ color: "var(--pw-blue)", fontWeight: 700 }}>
                 Full 2027 PW Sale Calendar
-              </Link>.
+              </Link>{" "}
+              so you catch every launch window.
             </div>
           </div>
         </div>
@@ -647,7 +613,7 @@ export default async function HomeContent({ data: propData }) {
               <div className="tip-card-number">Tip 2</div>
               <div className="tip-card-title">Stack Sale Discounts with a Coupon Code</div>
               <div className="tip-card-desc">
-                PW runs major discount events across the academic year: the Year-End / New Year Sale (late December), Republic Day Offer (late January), Vishwas Diwas (late February to March), Guru Purnima Sale (July), and Diwali Sale (Oct-Nov). During these events, PW coupon code <strong>{data.codes.universal}</strong> stacks on top of reduced sale prices for maximum savings, and works year-round between sales for ₹150 to ₹500 off.
+                PW runs major discount events across the upcoming academic calendar: the Year-End &amp; New Year Sale (late December 2026 - January 1, 2027), the Republic Day Offer (late January 2027), and Vishwas Diwas 2027 (late February to mid-March 2027). During these windows, PW coupon code <strong>{data.codes.universal}</strong> stacks on top of reduced sale prices for maximum savings, and works year-round between sales for ₹150 to ₹500 off.
               </div>
             </div>
             <div className="tip-card">
@@ -978,7 +944,7 @@ export default async function HomeContent({ data: propData }) {
               { title: "Banking (PO & Clerk)", desc: "Discounts on Bank Mahapack, IBPS PO/Clerk, and SBI PO/Clerk.", href: "/pw-banking-coupon-code", badge: "Live" },
               { title: "Railway (NTPC & RRB)", desc: "Discounts on RRB NTPC, Safar Railway Foundation, ALP, and Group D.", href: "/pw-railway-coupon-code", badge: "Live" },
               { title: "MBA (CAT & GMAT)", desc: "Discounts on MBA Core, MBA Pro, Pioneer, and GMAT Stellar.", href: "/pw-mba-coupon-code", badge: "Live" },
-              { title: "CA (Foundation, Inter, Final)", desc: "Discounts on CA Foundation, Udesh Regular, and CA Final.", href: "/pw-ca-coupon-code", badge: "Live" },
+              { title: "CA (Foundation, Inter, Final)", desc: "Use TOP200 on CA Foundation (Sampurna), Udesh Inter, and CA Final.", href: "/pw-ca-coupon-code", badge: data.codes.ca || "TOP200" },
               { title: "CS Executive & ACCA", desc: "Discounts on ICSI CS Sarv 2.0 and ACCA Ignite/Mahapack.", href: "/pw-cs-executive-coupon-code", badge: "Live" },
               { title: "ACCA Global", desc: "Discounts on Ignite ACCA Knowledge and Full Course Mahapack.", href: "/pw-acca-coupon-code", badge: "Live" },
               { title: "CLAT & Law", desc: "Discounts on CLAT Pro, Zenith, Rank Booster, and CLAT PG.", href: "/pw-clat-coupon-code", badge: "Live" },
@@ -1085,7 +1051,7 @@ export default async function HomeContent({ data: propData }) {
               {
                 icon: "",
                 heading: "When codes appear to stop working (but haven't expired)",
-                body: "During active PW sales (Guru Purnima, Diwali, Vishwas Diwas), the platform sometimes blocks additional coupon codes if a conflicting promotional discount is already applied. This is temporary — the ambassador codes resume working normally as soon as the sale campaign ends. Check back within 24–48 hours if this happens.",
+                body: "During active PW sales (Year-End Sale, Republic Day Offer, Vishwas Diwas), the platform sometimes blocks additional coupon codes if a conflicting promotional discount is already applied. This is temporary: the ambassador codes resume working normally once the flash offer ends. Check back within 24 to 48 hours if this happens.",
               },
             ]}
           />

@@ -38,6 +38,9 @@ const securityHeaders = [
 ];
 
 const nextConfig = {
+  experimental: {
+    turbopackPluginRuntimeStrategy: "workerThreads",
+  },
   async redirects() {
     return [
       // 301 redirect: /pw-discount-code → /pw-coupon-code (duplicate content fix)

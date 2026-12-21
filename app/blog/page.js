@@ -18,6 +18,16 @@ export const metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "pw-ca-coupon-code-foundation-inter-final",
+    href: "/blog/pw-ca-coupon-code-foundation-inter-final",
+    tag: "CA Wallah",
+    title: "PW CA Coupon Code: Save on Foundation, Intermediate & Final Batches",
+    excerpt:
+      "Use the verified PW CA coupon code at checkout on pw.live for CA Foundation (Sampurna), CA Intermediate (Udesh / Infinity Pro), and CA Final batches. Includes batch guide and troubleshooting tips.",
+    date: "December 22, 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "pw-upcoming-sales-events-calendar-2027",
     href: "/blog/pw-upcoming-sales-events-calendar-2027",
     tag: "2027 Sale Calendar",

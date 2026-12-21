@@ -64,7 +64,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/pw-ca-coupon-code`,
-      lastModified: "2026-12-01",
+      lastModified: "2026-12-22",
     },
     {
       url: `${baseUrl}/pw-cs-executive-coupon-code`,
@@ -296,6 +296,10 @@ export default function sitemap() {
     {
       url: `${baseUrl}/blog/pw-board-exam-crash-course-jee-neet-reality-check-2027`,
       lastModified: "2026-12-07",
+    },
+    {
+      url: `${baseUrl}/blog/pw-ca-coupon-code-foundation-inter-final`,
+      lastModified: "2026-12-22",
     },
   ];
 }

@@ -163,8 +163,9 @@ function Dashboard({ onLoggedOut }) {
   const [storeInput, setStoreInput] = useState("");
   const [jeeInput, setJeeInput] = useState("");
   const [testSeriesInput, setTestSeriesInput] = useState("");
-  const [status, setStatus] = useState({ universal: null, store: null, jee: null, testSeries: null });
-  const [saving, setSaving] = useState({ universal: false, store: false, jee: false, testSeries: false });
+  const [caInput, setCaInput] = useState("");
+  const [status, setStatus] = useState({ universal: null, store: null, jee: null, testSeries: null, ca: null });
+  const [saving, setSaving] = useState({ universal: false, store: false, jee: false, testSeries: false, ca: false });
   const [loading, setLoading] = useState(true);
 
   async function loadData() {
@@ -181,6 +182,7 @@ function Dashboard({ onLoggedOut }) {
       setStoreInput(data.settings.store || "");
       setJeeInput(data.settings.jee || "SAY100");
       setTestSeriesInput(data.settings.testSeries || "SCN2027");
+      setCaInput(data.settings.ca || "TOP200");
     } finally {
       setLoading(false);
     }
@@ -321,6 +323,8 @@ function Dashboard({ onLoggedOut }) {
           setJeeInput={setJeeInput}
           testSeriesInput={testSeriesInput}
           setTestSeriesInput={setTestSeriesInput}
+          caInput={caInput}
+          setCaInput={setCaInput}
           saving={saving}
           status={status}
           handleUpdate={handleUpdate}
@@ -343,6 +347,8 @@ function CouponsTab({
   setJeeInput,
   testSeriesInput,
   setTestSeriesInput,
+  caInput,
+  setCaInput,
   saving,
   status,
   handleUpdate,
@@ -394,6 +400,18 @@ function CouponsTab({
         />
 
         <CodeEditor
+          label="PW CA Coupon Code"
+          description="Dedicated code for CA Wallah Foundation, Intermediate (Udesh / Infinity Pro), and CA Final batches."
+          badge="CA Wallah"
+          value={caInput}
+          onChange={setCaInput}
+          lastUpdated={settings.caLastUpdated}
+          onSave={() => handleUpdate("ca", caInput)}
+          saving={saving.ca}
+          status={status.ca}
+        />
+
+        <CodeEditor
           label="PW Store Code"
           description="Used at store.pw.live for printed books, DPP modules, and stationery kits."
           badge="Store Books"
@@ -439,7 +457,9 @@ function CouponsTab({
                             ? "#f0fdf4"
                             : entry.target === "testSeries"
                               ? "#fff7ed"
-                              : "#fef3c7",
+                              : entry.target === "ca"
+                                ? "#faf5ff"
+                                : "#fef3c7",
                       color:
                         entry.target === "universal"
                           ? "#1d4ed8"
@@ -447,10 +467,12 @@ function CouponsTab({
                             ? "#15803d"
                             : entry.target === "testSeries"
                               ? "#c2410c"
-                              : "#b45309",
+                              : entry.target === "ca"
+                                ? "#7c3aed"
+                                : "#b45309",
                     }}
                   >
-                    {entry.target === "universal" ? "Universal" : entry.target === "jee" ? "JEE / NEET" : entry.target === "testSeries" ? "Test Series" : "Store"}
+                    {entry.target === "universal" ? "Universal" : entry.target === "jee" ? "JEE / NEET" : entry.target === "testSeries" ? "Test Series" : entry.target === "ca" ? "CA Wallah" : "Store"}
                   </span>
                   <span style={{ fontFamily: "monospace", fontWeight: 700, fontSize: 14 }}>
                     {entry.code}
