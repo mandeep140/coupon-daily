@@ -138,13 +138,13 @@ Apply ambassador code ${data.codes.universal} at checkout on pw.live or the PW a
             a: `Use ${data.codes.universal} at checkout on pw.live for Rs. 300 to Rs. 500 off on all Saakaar IIT JAM batches.`,
           },
           {
-            q: "Can I use SCN2027 on IIT JAM test series?",
-            a: `Yes, code ${data.codes.testSeries || "SCN2027"} applies to standalone IIT JAM test series packages.`,
+            q: `Can I use ${data.codes.testSeries} on IIT JAM test series?`,
+            a: `Yes, code ${data.codes.testSeries} applies to standalone IIT JAM test series packages.`,
           },
         ]}
         relatedLinks={[
           { href: "/pw-csir-net-coupon-code", label: "PW CSIR NET Coupon Code", desc: "Shodh batches for M.Sc & PhD aspirants" },
-          { href: "/pw-test-series-coupon-code", label: "PW Test Series Coupon Code", desc: "Code SCN2027 for IIT JAM test series" },
+          { href: "/pw-test-series-coupon-code", label: "PW Test Series Coupon Code", desc: `Code ${data.codes.testSeries} for IIT JAM test series` },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
         ]}
       />

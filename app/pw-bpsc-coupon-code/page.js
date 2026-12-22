@@ -143,7 +143,7 @@ Apply verified ambassador code ${data.codes.universal} at checkout on pw.live or
         ]}
         relatedLinks={[
           { href: "/pw-upsc-coupon-code", label: "PW UPSC Coupon Code", desc: "PW OnlyIAS Sankalp & Pinnacle batches" },
-          { href: "/pw-test-series-coupon-code", label: "PW Test Series Coupon Code", desc: "Code SCN2027 for PSC mock tests" },
+          { href: "/pw-test-series-coupon-code", label: "PW Test Series Coupon Code", desc: `Code ${data.codes.testSeries} for PSC mock tests` },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
         ]}
       />

@@ -253,7 +253,7 @@ function buildJsonLd(data) {
           name: "Does the PW coupon code work on Yakeen NEET 2.0 2027 and Arjuna JEE 2027?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: `Yes. The current code (${data.codes.universal}) works on Yakeen NEET 2.0 2027, Arjuna NEET 2027, Lakshya NEET 2027, Arjuna JEE 2027, Lakshya JEE 2027, Prayas JEE dropper 2027, Parishram batch 2027, and all other 2027-session PW batches on pw.live. Also try SAY100 as an additional code specifically for JEE, NEET, and Foundation batches.`,
+            text: `Yes. The current code (${data.codes.universal}) works on Yakeen NEET 2.0 2027, Arjuna NEET 2027, Lakshya NEET 2027, Arjuna JEE 2027, Lakshya JEE 2027, Prayas JEE dropper 2027, Parishram batch 2027, and all other 2027-session PW batches on pw.live. Also try ${data.codes.jee} as an additional code specifically for JEE, NEET, and Foundation batches.`,
           },
         },
       ],

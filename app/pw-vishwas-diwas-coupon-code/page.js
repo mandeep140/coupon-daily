@@ -109,7 +109,7 @@ function buildJsonLd(data) {
             name: "What is the working PW Vishwas Diwas coupon code?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: `The verified universal ambassador code ${code} works on all eligible paid PW batches, giving Rs. 150 to Rs. 500 off depending on batch value. For JEE, NEET, and Foundation batches, code ${data.codes.jee} is also active, and for Test Series packages use ${data.codes.testSeries || "SCN2027"}.`,
+              text: `The verified universal ambassador code ${code} works on all eligible paid PW batches, giving Rs. 150 to Rs. 500 off depending on batch value. For JEE, NEET, and Foundation batches, code ${data.codes.jee} is also active, and for Test Series packages use ${data.codes.testSeries}.`,
             },
           },
           {
@@ -158,7 +158,7 @@ const VISHWAS_BATCHES = [
   {
     category: "PW Store & Test Series",
     batches: "Printed modules, RTS, VP MIP, Online Mocks",
-    typicalDiscount: "Rs. 200 off Store (code) / Test Series discount (SCN2027)",
+    typicalDiscount: "Rs. 200 off Store / Test Series code discount",
   },
 ];
 

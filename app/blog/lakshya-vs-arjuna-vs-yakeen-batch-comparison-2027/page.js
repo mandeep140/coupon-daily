@@ -156,9 +156,9 @@ export default async function LakshyaVsArjunaVsYakeenPage() {
                   </tr>
                   <tr>
                     <td><strong>Coupon Codes Valid</strong></td>
-                    <td>{data.codes.universal} / SAY100</td>
-                    <td>{data.codes.universal} / SAY100</td>
-                    <td>{data.codes.universal} / SAY100</td>
+                    <td>{data.codes.universal} / {data.codes.jee}</td>
+                    <td>{data.codes.universal} / {data.codes.jee}</td>
+                    <td>{data.codes.universal} / {data.codes.jee}</td>
                   </tr>
                 </tbody>
               </table>
@@ -240,13 +240,13 @@ export default async function LakshyaVsArjunaVsYakeenPage() {
             </div>
 
             <div className="blog-coupon-box" style={{ marginTop: 12 }}>
-              <div className="blog-coupon-box-code">SAY100</div>
+              <div className="blog-coupon-box-code">{data.codes.jee}</div>
               <div className="blog-coupon-box-label">
                 Category-specific code — valid for JEE, NEET &amp; Foundation batches
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="SAY100"
+                  couponCode={data.codes.jee}
                   id="blog-comparison-copy-say100"
                   className="btn-outline"
                 />

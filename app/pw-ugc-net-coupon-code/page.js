@@ -92,7 +92,7 @@ const UGCNET_EDITORIAL_INSIGHTS = [
   {
     icon: "",
     heading: "UGC NET Test Series Code",
-    body: "If you already completed the syllabus and only want NTA-pattern mock tests for UGC NET Paper 1 & 2, use test series code SCN2027 on standalone test packages.",
+    body: "If you already completed the syllabus and only want NTA-pattern mock tests for UGC NET Paper 1 & 2, check our Test Series Coupon Code page for standalone test packages.",
   },
 ];
 
@@ -138,12 +138,12 @@ Use ambassador code ${data.codes.universal} at checkout on pw.live or the PW app
           },
           {
             q: "What code works for UGC NET test series?",
-            a: `For standalone UGC NET mock test series, use ${data.codes.testSeries || "SCN2027"} at checkout.`,
+            a: `For standalone UGC NET mock test series, use ${data.codes.testSeries} at checkout.`,
           },
         ]}
         relatedLinks={[
           { href: "/pw-csir-net-coupon-code", label: "PW CSIR NET Coupon Code", desc: "Shodh batches for Science JRF" },
-          { href: "/pw-test-series-coupon-code", label: "PW Test Series Coupon Code", desc: "Code SCN2027 for UGC NET test series" },
+          { href: "/pw-test-series-coupon-code", label: "PW Test Series Coupon Code", desc: `Code ${data.codes.testSeries} for UGC NET test series` },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },
         ]}
       />

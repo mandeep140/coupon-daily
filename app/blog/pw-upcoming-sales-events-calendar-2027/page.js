@@ -125,7 +125,7 @@ export default async function UpcomingSales2027Page() {
                       event: "PW Year-End & New Year Sale",
                       window: "Late Dec 2026 - Jan 1, 2027",
                       focus: "Board Fast-Track, JEE/NEET Reality Check, GATE Rank Booster, Early 2027-28 batches",
-                      stack: `Yes (${code} / SCN2027)`,
+                      stack: `Yes (${code} / ${data.codes.testSeries})`,
                     },
                     {
                       event: "PW Republic Day Offer",
@@ -137,7 +137,7 @@ export default async function UpcomingSales2027Page() {
                       event: "PW Vishwas Diwas 2027",
                       window: "Feb 28 - Mid March 2027",
                       focus: "Main 2027-28 launch: Arjuna, Lakshya, Yakeen, Prayas, Udaan, Neev, Infinity Pro",
-                      stack: `Yes (${code} / SAY100)`,
+                      stack: `Yes (${code} / ${data.codes.jee})`,
                     },
                     {
                       event: "PW Guru Purnima Sale",

@@ -92,7 +92,7 @@ const BANKING_EDITORIAL_INSIGHTS = [
   {
     icon: "",
     heading: "Banking Test Series Code",
-    body: "For standalone Banking prelims and mains mock test packages, check our Test Series code SCN2027.",
+    body: "For standalone Banking prelims and mains mock test packages, check our dedicated Test Series Coupon Code page.",
   },
 ];
 
@@ -146,7 +146,7 @@ Apply verified ambassador code ${data.codes.universal} at checkout on pw.live or
           { href: "/blog/pw-ssc-banking-railway-mahapack-coupon-code-comparison", label: "SSC vs Banking vs Railway Mahapack", desc: "Detailed comparison & coupon guide" },
           { href: "/pw-ssc-coupon-code", label: "PW SSC Coupon Code", desc: "SSC CGL, CHSL, MTS & Super Batch" },
           { href: "/pw-railway-coupon-code", label: "PW Railway Coupon Code", desc: "RRB NTPC, Group D & ALP batches" },
-          { href: "/pw-test-series-coupon-code", label: "PW Test Series Coupon Code", desc: "Code SCN2027 for Banking test series" },
+          { href: "/pw-test-series-coupon-code", label: "PW Test Series Coupon Code", desc: `Code ${data.codes.testSeries} for Banking test series` },
         ]}
       />
     </>

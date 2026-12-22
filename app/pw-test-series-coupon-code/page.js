@@ -5,23 +5,25 @@ import ReviewCollectionCTA from "../components/ReviewCollectionCTA";
 import FreshnessBar from "../components/FreshnessBar";
 import { getSiteData } from "../../lib/siteData";
 
-export const metadata = {
-  title: "PW Test Series Coupon Code 2026-2027: Save on RTS, MIP, GATE, NEET & JEE | Priyanshu",
-  description:
-    "Verified PW test series coupon code SCN2027 active for 2026 and 2027. Save on PW Real Test Series (RTS), Vidyapeeth VP MIP, GATE, NEET, JEE, UPSC, SSC and Banking test series. Verified by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna.",
-  authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
-  alternates: { canonical: "https://www.coupondaily.in/pw-test-series-coupon-code" },
-  openGraph: {
-    type: "article",
-    locale: "en_IN",
-    url: "https://www.coupondaily.in/pw-test-series-coupon-code",
-    siteName: "CouponDaily: PW Coupon Code 2026",
-    title: "PW Test Series Coupon Code 2026-2027: Extra Discount on RTS, MIP, NEET & JEE",
-    description:
-      "Use coupon code SCN2027 to get an extra discount on all Physics Wallah test series packages, including Real Test Series (RTS), VP MIP, GATE, NEET, JEE and UPSC mocks on pw.live.",
-    images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu: PW Test Series Coupon Code" }],
-  },
-};
+export async function generateMetadata() {
+  const data = await getSiteData();
+  const testCode = data.codes.testSeries;
+  return {
+    title: "PW Test Series Coupon Code 2026-2027: Save on RTS, MIP, GATE, NEET & JEE | Priyanshu",
+    description: `Verified PW test series coupon code ${testCode} active for 2026 and 2027. Save on PW Real Test Series (RTS), Vidyapeeth VP MIP, GATE, NEET, JEE, UPSC, SSC and Banking test series. Verified by Priyanshu Shekhar, Official PW Campus Ambassador, IIT Patna.`,
+    authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
+    alternates: { canonical: "https://www.coupondaily.in/pw-test-series-coupon-code" },
+    openGraph: {
+      type: "article",
+      locale: "en_IN",
+      url: "https://www.coupondaily.in/pw-test-series-coupon-code",
+      siteName: "CouponDaily: PW Coupon Code 2026",
+      title: "PW Test Series Coupon Code 2026-2027: Extra Discount on RTS, MIP, NEET & JEE",
+      description: `Use coupon code ${testCode} to get an extra discount on all Physics Wallah test series packages, including Real Test Series (RTS), VP MIP, GATE, NEET, JEE and UPSC mocks on pw.live.`,
+      images: [{ url: "/priyanshu.jpg", width: 800, height: 800, alt: "Priyanshu: PW Test Series Coupon Code" }],
+    },
+  };
+}
 
 function buildJsonLd(data, testCode) {
   const lastVerified = data.couponCodes.primary.lastVerified;
@@ -96,10 +98,10 @@ function buildJsonLd(data, testCode) {
           },
           {
             "@type": "Question",
-            name: "Does code SCN2027 work on PW GATE test series?",
+            name: `Does code ${testCode} work on PW GATE test series?`,
             acceptedAnswer: {
               "@type": "Answer",
-              text: `Yes, SCN2027 works on GATE Wallah test series for GATE 2026 and GATE 2027 across Computer Science (CS/IT), Mechanical (ME), Civil (CE), Electrical (EE), and Electronics (ECE) branches, including subject tests and full-length mock tests.`,
+              text: `Yes, ${testCode} works on GATE Wallah test series for GATE 2026 and GATE 2027 across Computer Science (CS/IT), Mechanical (ME), Civil (CE), Electrical (EE), and Electronics (ECE) branches, including subject tests and full-length mock tests.`,
             },
           },
           {
@@ -120,7 +122,7 @@ function buildJsonLd(data, testCode) {
           },
           {
             "@type": "Question",
-            name: "Can I use SCN2027 for UPSC, SSC, and Banking test series?",
+            name: `Can I use ${testCode} for UPSC, SSC, and Banking test series?`,
             acceptedAnswer: {
               "@type": "Answer",
               text: `Yes, ${testCode} is valid across all test series sections on Physics Wallah, including OnlyIAS UPSC Prelims test series, SSC CGL test pass, Banking Mahapack tests, CUET test papers, UGC NET, and NDA mock exams.`,
@@ -142,8 +144,8 @@ function buildJsonLd(data, testCode) {
 
 export default async function PWTestSeriesCouponCodePage() {
   const data = await getSiteData();
-  const testCode = data.codes?.testSeries || "SCN2027";
-  const universalCode = data.codes?.universal || "6200IEAI";
+  const testCode = data.codes.testSeries;
+  const universalCode = data.codes.universal;
   const jsonLd = buildJsonLd(data, testCode);
 
   const TEST_SERIES_PACKAGES = [
@@ -153,7 +155,7 @@ export default async function PWTestSeriesCouponCodePage() {
       mode: "Offline Centers + Online Analytics",
       features: "Real NTA OMR sheets, 150+ offline cities, All India Rank, video explanations",
       price: "Rs. 2,499 - Rs. 4,999",
-      discount: "Extra Off with SCN2027",
+      discount: `Extra Off with ${testCode}`,
     },
     {
       name: "PW Real Test Series (RTS) JEE 2026 / 2027",
@@ -161,7 +163,7 @@ export default async function PWTestSeriesCouponCodePage() {
       mode: "Offline CBT Centers + Online Portal",
       features: "Real NTA screen interface, admit cards, detailed percentile analytics, rank prediction",
       price: "Rs. 2,499 - Rs. 4,999",
-      discount: "Extra Off with SCN2027",
+      discount: `Extra Off with ${testCode}`,
     },
     {
       name: "Vidyapeeth MIP (Marks Improvement Program)",
@@ -169,7 +171,7 @@ export default async function PWTestSeriesCouponCodePage() {
       mode: "PW Vidyapeeth Offline Centers",
       features: "Intensive offline test series, mistake notebook review, faculty doubt sessions",
       price: "Rs. 1,999 - Rs. 3,999",
-      discount: "Extra Off with SCN2027",
+      discount: `Extra Off with ${testCode}`,
     },
     {
       name: "GATE Wallah Test Series 2026 / 2027",
@@ -177,7 +179,7 @@ export default async function PWTestSeriesCouponCodePage() {
       mode: "Online CBT with Virtual Calculator",
       features: "Subject-wise tests, multi-subject tests, and full-length mock tests (FLTs)",
       price: "Rs. 999 - Rs. 1,999",
-      discount: "Extra Off with SCN2027",
+      discount: `Extra Off with ${testCode}`,
     },
     {
       name: "ESE Engineering Services Test Series",
@@ -185,7 +187,7 @@ export default async function PWTestSeriesCouponCodePage() {
       mode: "Online + Evaluated Practice",
       features: "General Studies, Engineering Aptitude, and branch technical papers",
       price: "Rs. 1,499 - Rs. 2,999",
-      discount: "Extra Off with SCN2027",
+      discount: `Extra Off with ${testCode}`,
     },
     {
       name: "PW OnlyIAS UPSC Prelims & Mains Test Series",
@@ -193,7 +195,7 @@ export default async function PWTestSeriesCouponCodePage() {
       mode: "Online + One-on-One Evaluation",
       features: "Srijan Prelims test series, CSAT full mocks, Mains copy evaluation with model answers",
       price: "Rs. 1,999 - Rs. 5,999",
-      discount: "Extra Off with SCN2027",
+      discount: `Extra Off with ${testCode}`,
     },
     {
       name: "PW SSC & Railway Test Pass",
@@ -201,7 +203,7 @@ export default async function PWTestSeriesCouponCodePage() {
       mode: "Online Portal & App",
       features: "Bilingual mock tests, sectional time analytics, previous year papers (PYQs)",
       price: "Rs. 499 - Rs. 999",
-      discount: "Extra Off with SCN2027",
+      discount: `Extra Off with ${testCode}`,
     },
     {
       name: "PW Banking Mahapack Test Series",
@@ -209,7 +211,7 @@ export default async function PWTestSeriesCouponCodePage() {
       mode: "Online Live Mocks",
       features: "Speed drills, sectional puzzles, descriptive paper practice",
       price: "Rs. 599 - Rs. 1,299",
-      discount: "Extra Off with SCN2027",
+      discount: `Extra Off with ${testCode}`,
     },
     {
       name: "CUET UG & UGC NET Test Series",
@@ -217,7 +219,7 @@ export default async function PWTestSeriesCouponCodePage() {
       mode: "Online Computer-Based Format",
       features: "Domain subject tests, general test practice, detailed answer keys",
       price: "Rs. 599 - Rs. 1,499",
-      discount: "Extra Off with SCN2027",
+      discount: `Extra Off with ${testCode}`,
     },
     {
       name: "PW NDA & Defence Test Series",
@@ -225,7 +227,7 @@ export default async function PWTestSeriesCouponCodePage() {
       mode: "Online + OMR Download Option",
       features: "Mathematics speed tests, General Ability Test (GAT) papers",
       price: "Rs. 499 - Rs. 999",
-      discount: "Extra Off with SCN2027",
+      discount: `Extra Off with ${testCode}`,
     },
     {
       name: "PW IIT JAM Test Series",
@@ -233,7 +235,7 @@ export default async function PWTestSeriesCouponCodePage() {
       mode: "Online CBT Simulation",
       features: "MSQ, MCQ, and NAT questions strictly aligned with IIT JAM examination standards",
       price: "Rs. 799 - Rs. 1,499",
-      discount: "Extra Off with SCN2027",
+      discount: `Extra Off with ${testCode}`,
     },
   ];
 
@@ -243,8 +245,8 @@ export default async function PWTestSeriesCouponCodePage() {
       a: `The verified PW test series coupon code is ${testCode}. Entering ${testCode} at checkout unlocks an extra discount on all test series packages on pw.live and the PW mobile app. As an alternative, universal ambassador code ${universalCode} is also active.`,
     },
     {
-      q: "Does coupon code SCN2027 work for the PW GATE test series?",
-      a: "Yes. Code SCN2027 is fully applicable on GATE Wallah test series packages for GATE 2026 and GATE 2027. It covers Computer Science (CS), Electronics and Communication (ECE), Mechanical (ME), Electrical (EE), Civil (CE), Chemical (CH), and Instrumentation (IN) branches.",
+      q: `Does coupon code ${testCode} work for the PW GATE test series?`,
+      a: `Yes. Code ${testCode} is fully applicable on GATE Wallah test series packages for GATE 2026 and GATE 2027. It covers Computer Science (CS), Electronics and Communication (ECE), Mechanical (ME), Electrical (EE), Civil (CE), Chemical (CH), and Instrumentation (IN) branches.`,
     },
     {
       q: "What discount do I get on PW Real Test Series (RTS) for NEET and JEE?",
@@ -259,8 +261,8 @@ export default async function PWTestSeriesCouponCodePage() {
       a: `Yes. Code ${testCode} works across all non-engineering and non-medical categories, including PW OnlyIAS UPSC Prelims test series, SSC CGL test pass, Banking Mahapack tests, CUET UG practice papers, UGC NET, NDA, and IIT JAM test series.`,
     },
     {
-      q: "Can SCN2027 be used on both offline and online test series?",
-      a: "Yes. Whether you choose the offline center test series (such as Real Test Series and VP MIP with printed OMR sheets and assigned exam centers) or the digital online test pass on the PW app, code SCN2027 can be entered on the checkout page.",
+      q: `Can ${testCode} be used on both offline and online test series?`,
+      a: `Yes. Whether you choose the offline center test series (such as Real Test Series and VP MIP with printed OMR sheets and assigned exam centers) or the digital online test pass on the PW app, code ${testCode} can be entered on the checkout page.`,
     },
     {
       q: "Does the coupon code stack with active Physics Wallah sales?",
@@ -501,10 +503,10 @@ export default async function PWTestSeriesCouponCodePage() {
                   Coupon Code Application
                 </div>
                 <h3 style={{ fontSize: 17, margin: "0 0 10px", color: "var(--text-primary)" }}>
-                  How SCN2027 Unlocks Savings
+                  How {testCode} Unlocks Savings
                 </h3>
                 <p style={{ fontSize: 14, color: "var(--text-secondary)", lineHeight: 1.6, margin: 0 }}>
-                  Many students mistakenly believe test series packages do not accept coupon codes. Code SCN2027 is specifically configured to apply across standalone test series, offline test passes, and exam combo packages on pw.live and the PW app.
+                  Many students mistakenly believe test series packages do not accept coupon codes. Code {testCode} is specifically configured to apply across standalone test series, offline test passes, and exam combo packages on pw.live and the PW app.
                 </p>
               </div>
             </div>
@@ -516,7 +518,7 @@ export default async function PWTestSeriesCouponCodePage() {
           <div className="container">
             <h2 className="section-heading">Complete PW Test Series Breakdown by Category</h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 28, marginTop: -8 }}>
-              Find your exam category below to see how code SCN2027 applies to your test package
+              Find your exam category below to see how code {testCode} applies to your test package
             </p>
 
             {/* NEET Real Test Series & VP MIP */}
@@ -635,7 +637,7 @@ export default async function PWTestSeriesCouponCodePage() {
         {/* Pricing Comparison Table */}
         <section className="section section-border" aria-label="Test Series Pricing Table">
           <div className="container">
-            <h2 className="section-heading">PW Test Series Pricing &amp; Savings with Code SCN2027</h2>
+            <h2 className="section-heading">PW Test Series Pricing &amp; Savings with Code {testCode}</h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20, marginTop: -8 }}>
               Overview of popular PW test series packages and discount eligibility
             </p>
@@ -648,7 +650,7 @@ export default async function PWTestSeriesCouponCodePage() {
                     <th style={{ padding: "12px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Exam Target</th>
                     <th style={{ padding: "12px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Delivery Mode</th>
                     <th style={{ padding: "12px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>Typical Fee</th>
-                    <th style={{ padding: "12px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>With Code SCN2027</th>
+                    <th style={{ padding: "12px 14px", textAlign: "left", fontWeight: 700, color: "var(--text-primary)" }}>With Code {testCode}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -680,7 +682,7 @@ export default async function PWTestSeriesCouponCodePage() {
         {/* Step-by-Step Guide */}
         <section className="section" aria-label="How to Apply Test Series Code">
           <div className="container">
-            <h2 className="section-heading">How to Apply PW Test Series Coupon Code SCN2027</h2>
+            <h2 className="section-heading">How to Apply PW Test Series Coupon Code {testCode}</h2>
             <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 24, marginTop: -8 }}>
               Follow these simple steps on pw.live or the Physics Wallah mobile app
             </p>
@@ -695,7 +697,7 @@ export default async function PWTestSeriesCouponCodePage() {
             >
               <div style={{ background: "var(--bg-white)", border: "1px solid var(--border)", borderRadius: 8, padding: 18 }}>
                 <div style={{ fontSize: 12, fontWeight: 700, color: "var(--pw-blue)", marginBottom: 6 }}>Step 1</div>
-                <h3 style={{ fontSize: 16, margin: "0 0 8px" }}>Copy Code SCN2027</h3>
+                <h3 style={{ fontSize: 16, margin: "0 0 8px" }}>Copy Code {testCode}</h3>
                 <p style={{ fontSize: 13, color: "var(--text-secondary)", margin: 0, lineHeight: 1.5 }}>
                   Click the copy button at the top of this page to save code <strong>{testCode}</strong> to your clipboard.
                 </p>

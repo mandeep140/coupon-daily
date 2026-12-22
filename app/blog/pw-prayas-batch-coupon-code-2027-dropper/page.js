@@ -123,14 +123,14 @@ export default async function PwPrayasBatchCouponCodePage() {
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 16 }}>
               <div>
                 <span style={{ fontSize: 12, fontWeight: 700, textTransform: "uppercase", color: "#1E40AF", letterSpacing: 0.5 }}>Active Prayas Codes</span>
-                <h3 style={{ margin: "4px 0 8px", fontSize: 20, color: "#1E3A8A" }}>Code: {code} or SAY100 (₹500 OFF)</h3>
+                <h3 style={{ margin: "4px 0 8px", fontSize: 20, color: "#1E3A8A" }}>Code: {code} or {data.codes.jee} (₹500 OFF)</h3>
                 <p style={{ margin: 0, fontSize: 14, color: "#1E40AF" }}>
                   Valid on Prayas JEE 1.0, 2.0, 3.0 and Prayas / Yakeen NEET 2027 dropper courses on pw.live.
                 </p>
               </div>
               <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
                 <CopyCouponButton code={code} label={`Copy ${code}`} />
-                <CopyCouponButton code="SAY100" label="Copy SAY100" />
+                <CopyCouponButton code={data.codes.jee} label={`Copy ${data.codes.jee}`} />
               </div>
             </div>
           </div>
@@ -141,7 +141,7 @@ export default async function PwPrayasBatchCouponCodePage() {
               Taking a drop year is one of the highest-stakes decisions an engineering or medical aspirant can make. For Class 12 pass-outs targeting <strong>JEE Main &amp; Advanced 2027</strong> or <strong>NEET UG 2027</strong>, Physics Wallah&apos;s <strong>Prayas Batch</strong> has earned a reputation as the country&apos;s most comprehensive online dropper program.
             </p>
             <p>
-              Because Prayas batches cover both Class 11 and Class 12 curricula in an accelerated, test-heavy format, the standard price is priced above ₹4,999. This means when you enter ambassador code <strong>{code}</strong> or <strong>SAY100</strong> at checkout, you qualify for the maximum <strong>₹500 instant discount</strong>.
+              Because Prayas batches cover both Class 11 and Class 12 curricula in an accelerated, test-heavy format, the standard price is priced above ₹4,999. This means when you enter ambassador code <strong>{code}</strong> or <strong>{data.codes.jee}</strong> at checkout, you qualify for the maximum <strong>₹500 instant discount</strong>.
             </p>
 
             <h2>Prayas JEE 2027: Batch Versions Explained</h2>
@@ -200,13 +200,13 @@ export default async function PwPrayasBatchCouponCodePage() {
               <li>Under the <strong>Batches</strong> tab, filter by <em>JEE Main &amp; Advanced</em> or <em>NEET</em> and select <strong>Dropper</strong>.</li>
               <li>Click on <strong>Prayas JEE 2027</strong> or <strong>Yakeen NEET 2027</strong> and choose your plan (Base, Infinity, or Infinity Pro).</li>
               <li>Click <strong>Buy Now</strong> to arrive at the payment summary page.</li>
-              <li>In the coupon code box, enter <strong>{code}</strong> or <strong>SAY100</strong> and hit <strong>Apply</strong>.</li>
+              <li>In the coupon code box, enter <strong>{code}</strong> or <strong>{data.codes.jee}</strong> and hit <strong>Apply</strong>.</li>
               <li>Confirm the ₹500 fee reduction before completing the transaction via UPI, NetBanking, or card.</li>
             </ol>
 
             <h2>Can Droppers Also Use the PW Store Coupon?</h2>
             <p>
-              Yes! For droppers, physical practice modules are critical to avoid screen fatigue. If you order the <strong>Prayas Study Material / Module Kit</strong> from <code>store.pw.live</code>, apply promo code <strong>RBC200</strong> at checkout to get an additional ₹200 off your books.
+              Yes! For droppers, physical practice modules are critical to avoid screen fatigue. If you order the <strong>Prayas Study Material / Module Kit</strong> from <code>store.pw.live</code>, apply promo code <strong>{data.codes.store}</strong> at checkout to get an additional ₹200 off your books.
             </p>
 
             <div style={{ marginTop: 40, borderTop: "1px solid var(--border-color)", paddingTop: 24 }}>

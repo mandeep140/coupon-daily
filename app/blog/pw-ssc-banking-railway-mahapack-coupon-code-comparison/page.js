@@ -270,7 +270,7 @@ export default async function MahapackComparisonPage() {
                 <Link href="/pw-test-series-coupon-code" style={{ color: "var(--link)", fontWeight: 600 }}>
                   PW Test Series Coupon Code
                 </Link>{" "}
-                page for code {data.codes.testSeries || "SCN2027"}.
+                page for code {data.codes.testSeries}.
               </p>
             </div>
 

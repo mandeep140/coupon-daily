@@ -177,7 +177,7 @@ export default async function PWSATScholarshipGuidePage() {
             <ul>
               <li>Original batch price: <strong>₹6,000</strong></li>
               <li>75% PWSAT Scholarship applied: fee drops to <strong>₹1,500</strong></li>
-              <li>Apply Ambassador Code <strong>SAY100</strong> (JEE/NEET) or <strong>{data.codes.universal}</strong>: instant extra discount on final cart total</li>
+              <li>Apply Ambassador Code <strong>{data.codes.jee}</strong> (JEE/NEET) or <strong>{data.codes.universal}</strong>: instant extra discount on final cart total</li>
               <li>Final payable: <strong>₹1,350 or less!</strong></li>
             </ul>
 
@@ -196,13 +196,13 @@ export default async function PWSATScholarshipGuidePage() {
             </div>
 
             <div className="blog-coupon-box" style={{ marginTop: 16, borderColor: "#3b82f6" }}>
-              <div className="blog-coupon-box-code" style={{ color: "#2563eb" }}>SAY100</div>
+              <div className="blog-coupon-box-code" style={{ color: "#2563eb" }}>{data.codes.jee}</div>
               <div className="blog-coupon-box-label">
                 Dedicated JEE, NEET &amp; Foundation Batch Code: Stack on Arjuna, Lakshya, Prayas &amp; Yakeen
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="SAY100"
+                  couponCode={data.codes.jee}
                   id="blog-pwsat-say100-copy"
                   className="btn-primary"
                 />

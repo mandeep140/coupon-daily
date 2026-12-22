@@ -83,7 +83,7 @@ function buildJsonLd(data) {
           name: "What is the PW coupon code for Yakeen NEET 2.0 2027?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: `The verified PW coupon code for Yakeen NEET 2.0 2027 is ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna). Yakeen NEET 2.0 2027 is the dropper batch for students retaking NEET. The batch is priced above ₹4,999, so applying the code saves you ₹500 at checkout. Also try SAY100 as an additional code for Yakeen NEET 2.0 2027.`,
+            text: `The verified PW coupon code for Yakeen NEET 2.0 2027 is ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna). Yakeen NEET 2.0 2027 is the dropper batch for students retaking NEET. The batch is priced above ₹4,999, so applying the code saves you ₹500 at checkout. Also try ${data.codes.jee} as an additional code for Yakeen NEET 2.0 2027.`,
           },
         },
         {
@@ -99,7 +99,7 @@ function buildJsonLd(data) {
           name: "What is the PW coupon code for Arjuna NEET 2027?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: `The current verified code ${data.codes.universal} works on Arjuna NEET 2027, the two-year NEET program for Class 11 students. Apply it at checkout on pw.live for ₹500 off. SAY100 is also valid for Arjuna NEET 2027.`,
+            text: `The current verified code ${data.codes.universal} works on Arjuna NEET 2027, the two-year NEET program for Class 11 students. Apply it at checkout on pw.live for ₹500 off. ${data.codes.jee} is also valid for Arjuna NEET 2027.`,
           },
         },
         {

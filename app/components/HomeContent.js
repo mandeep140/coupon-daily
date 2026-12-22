@@ -164,7 +164,11 @@ const BLOG_POSTS = [
   },
 ];
 
-function getFaqData(code, lastVerified) {
+function getFaqData(codes, lastVerified) {
+  const code = codes.universal;
+  const jeeCode = codes.jee;
+  const testCode = codes.testSeries;
+  const caCode = codes.ca;
   return [
     {
       q: "How do I use a PW coupon code during checkout?",
@@ -184,7 +188,7 @@ function getFaqData(code, lastVerified) {
     },
     {
       q: "Does the code work for both JEE and NEET?",
-      a: `Yes. The code ${code} is a universal code covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, MBA Wallah, PW Skills, and Vidyapeeth offline centers. For specialized categories, use SAY100 on JEE/NEET/Foundation, SCN2027 on Test Series, and TOP200 on CA Wallah batches.`,
+      a: `Yes. The code ${code} is a universal code covering JEE (Lakshya, Arjuna, Prayas), NEET (Lakshya, Arjuna, Yakeen), GATE Wallah, PW OnlyIAS UPSC, SSC Wallah, Banking Wallah, Foundation, MBA Wallah, PW Skills, and Vidyapeeth offline centers. For specialized categories, use ${jeeCode} on JEE/NEET/Foundation, ${testCode} on Test Series, and ${caCode} on CA Wallah batches.`,
     },
     {
       q: "Why is my PW coupon code showing as invalid?",
@@ -197,14 +201,16 @@ function getFaqData(code, lastVerified) {
   ];
 }
 
-function getExamCategories(code) {
+function getExamCategories(codes) {
+  const code = codes.universal;
+  const jeeCode = codes.jee;
   return [
     {
       title: "JEE Main & Advanced",
       description: "Arjuna JEE, Lakshya JEE, Prayas JEE Droppers, and Infinity Plans.",
       discount: "Save up to Rs. 500",
       code,
-      altCode: "SAY100",
+      altCode: jeeCode,
       link: "/pw-jee-coupon-code",
     },
     {
@@ -212,7 +218,7 @@ function getExamCategories(code) {
       description: "Arjuna NEET, Lakshya NEET, Yakeen NEET 3.0 Droppers, and Real Test Series.",
       discount: "Save up to Rs. 500",
       code,
-      altCode: "SAY100",
+      altCode: jeeCode,
       link: "/pw-neet-coupon-code",
     },
     {
@@ -274,8 +280,8 @@ function HeroCouponCard({ coupon }) {
 export default async function HomeContent({ data: propData }) {
   const data = propData || (await getSiteData());
   const { coupons, batches, reviews, ambassador, couponHistory, editorialMeta } = data;
-  const FAQ_DATA = getFaqData(data.codes.universal, data.couponCodes.primary.lastVerified);
-  const EXAM_CATEGORIES = getExamCategories(data.codes.universal);
+  const FAQ_DATA = getFaqData(data.codes, data.couponCodes.primary.lastVerified);
+  const EXAM_CATEGORIES = getExamCategories(data.codes);
   return (
     <div style={{ paddingBottom: 80 }}>
       {/* Hero Section */}
@@ -1001,7 +1007,7 @@ export default async function HomeContent({ data: propData }) {
             Select your target exam to find the exact batch you need and verify its eligibility for the ambassador discount.
           </p>
           <div style={{ maxWidth: "600px" }}>
-            <BatchFinderWizard isMini={false} />
+            <BatchFinderWizard isMini={false} couponCode={data.codes.universal} />
           </div>
         </div>
       </section>

@@ -91,7 +91,7 @@ function buildJsonLd(data) {
           name: "What is the PW coupon code for Arjuna JEE 2027?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: `The verified PW coupon code for Arjuna JEE 2027 is ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). Arjuna JEE 2027 is the two-year program for Class 11 students. Apply the code at checkout on pw.live to save ₹500 off (batch is priced above ₹4,999). Also try SAY100 as an additional code for JEE batches.`,
+            text: `The verified PW coupon code for Arjuna JEE 2027 is ${data.codes.universal} (verified ambassador code by Priyanshu from IIT Patna, last checked ${data.couponCodes.primary.lastVerified.slice(0, 10)}). Arjuna JEE 2027 is the two-year program for Class 11 students. Apply the code at checkout on pw.live to save ₹500 off (batch is priced above ₹4,999). Also try ${data.codes.jee} as an additional code for JEE batches.`,
           },
         },
         {
@@ -107,7 +107,7 @@ function buildJsonLd(data) {
           name: "What is the PW coupon code for Prayas JEE dropper batch 2027?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: `The code ${data.codes.universal} works on Prayas JEE 2027 (the dropper batch for students repeating JEE). The Prayas batch is priced above ₹4,999 for most plan variants, qualifying for the maximum ₹500 discount. Also try SAY100 for the Prayas JEE dropper batch.`,
+            text: `The code ${data.codes.universal} works on Prayas JEE 2027 (the dropper batch for students repeating JEE). The Prayas batch is priced above ₹4,999 for most plan variants, qualifying for the maximum ₹500 discount. Also try ${data.codes.jee} for the Prayas JEE dropper batch.`,
           },
         },
         {

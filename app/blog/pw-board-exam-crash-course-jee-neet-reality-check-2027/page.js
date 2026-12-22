@@ -63,7 +63,7 @@ function buildJsonLd() {
 export default async function BoardAndCrashCourses2027Page() {
   const data = await getSiteData();
   const code = data.codes.universal;
-  const testCode = data.codes.testSeries || "SCN2027";
+  const testCode = data.codes.testSeries;
   const jsonLd = buildJsonLd();
 
   return (

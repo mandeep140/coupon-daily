@@ -210,7 +210,7 @@ export default async function ExamCouponContent({
             Select your current class to see the recommended {examName} batch and the exact coupon discount applied.
           </p>
           <div style={{ maxWidth: "500px" }}>
-            <BatchFinderWizard isMini={true} preselectedExam={examName} />
+            <BatchFinderWizard isMini={true} preselectedExam={examName} couponCode={data.codes.universal} />
           </div>
         </div>
       </section>

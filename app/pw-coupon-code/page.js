@@ -3,39 +3,41 @@ import { getSiteData } from "../../lib/siteData";
 
 export const dynamic = "force-dynamic";
 
-export const metadata = {
-  title: "PW Coupon Code Today (2026–2027) – Verified Physics Wallah Promo Codes | Save ₹150 to ₹5000",
-  description:
-    "Get active PW coupon code today verified by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah batches: JEE 2027, NEET 2027, Prayas Dropper, GATE, UPSC, SSC, Foundation & Skill. Use SAY100 for JEE/NEET/Foundation.",
-  authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
-  alternates: {
-    canonical: "https://www.coupondaily.in/pw-coupon-code",
-  },
-  openGraph: {
-    type: "article",
-    locale: "en_IN",
-    url: "https://www.coupondaily.in/pw-coupon-code",
-    siteName: "CouponDaily – PW Coupon Code 2026–2027",
-    title: "PW Coupon Code Today (2026–2027) – Verified Physics Wallah Promo Codes",
-    description:
-      "Use PW coupon code today by Priyanshu – Official PW Campus Ambassador – and save ₹150 to ₹5000 on all Physics Wallah batches. JEE 2027, NEET 2027, GATE, UPSC, SSC, Foundation & Skill.",
-    images: [
-      {
-        url: "/priyanshu.jpg",
-        width: 800,
-        height: 800,
-        alt: "Priyanshu Shekhar – an Official PW Campus Ambassador, IIT Patna",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "PW Coupon Code Today (2026–2027) – ₹150 to ₹5000 Off All PW Batches",
-    description:
-      "Get the current PW coupon code today by Priyanshu – an Official PW Campus Ambassador. Save ₹150 to ₹5000 on all PW batches.",
-    images: ["/priyanshu.jpg"],
-  },
-};
+export async function generateMetadata() {
+  const data = await getSiteData();
+  const code = data.codes.universal;
+  const jeeCode = data.codes.jee;
+  return {
+    title: "PW Coupon Code Today (2026–2027) – Verified Physics Wallah Promo Codes | Save ₹150 to ₹5000",
+    description: `Get active PW coupon code ${code} verified by Priyanshu – an Official PW Campus Ambassador from IIT Patna. Save ₹150 to ₹5000 on all Physics Wallah batches: JEE 2027, NEET 2027, Prayas Dropper, GATE, UPSC, SSC, Foundation & Skill. Use ${jeeCode} for JEE/NEET/Foundation.`,
+    authors: [{ name: "Priyanshu Shekhar", url: "https://www.coupondaily.in/about" }],
+    alternates: {
+      canonical: "https://www.coupondaily.in/pw-coupon-code",
+    },
+    openGraph: {
+      type: "article",
+      locale: "en_IN",
+      url: "https://www.coupondaily.in/pw-coupon-code",
+      siteName: "CouponDaily – PW Coupon Code 2026–2027",
+      title: "PW Coupon Code Today (2026–2027) – Verified Physics Wallah Promo Codes",
+      description: `Use PW coupon code ${code} by Priyanshu – Official PW Campus Ambassador – and save ₹150 to ₹5000 on all Physics Wallah batches. JEE 2027, NEET 2027, GATE, UPSC, SSC, Foundation & Skill.`,
+      images: [
+        {
+          url: "/priyanshu.jpg",
+          width: 800,
+          height: 800,
+          alt: "Priyanshu Shekhar – an Official PW Campus Ambassador, IIT Patna",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "PW Coupon Code Today (2026–2027) – ₹150 to ₹5000 Off All PW Batches",
+      description: `Get the current PW coupon code ${code} by Priyanshu – an Official PW Campus Ambassador. Save ₹150 to ₹5000 on all PW batches.`,
+      images: ["/priyanshu.jpg"],
+    },
+  };
+}
 
 function buildJsonLd(data) {
   return {
@@ -176,7 +178,7 @@ function buildJsonLd(data) {
           name: `Can I use the PW coupon code for JEE and NEET both?`,
           acceptedAnswer: {
             "@type": "Answer",
-            text: `Yes. The code ${data.codes.universal} works on both JEE batches (Lakshya JEE 2027, Arjuna JEE 2027) and NEET batches (Lakshya NEET 2027, Arjuna NEET 2027, Yakeen NEET 2.0 2027). The same universal code applies to all exam categories. Additionally, SAY100 is a category-specific code also valid for JEE, NEET, and Foundation batches.`,
+            text: `Yes. The code ${data.codes.universal} works on both JEE batches (Lakshya JEE 2027, Arjuna JEE 2027) and NEET batches (Lakshya NEET 2027, Arjuna NEET 2027, Yakeen NEET 2.0 2027). The same universal code applies to all exam categories. Additionally, ${data.codes.jee} is a category-specific code also valid for JEE, NEET, and Foundation batches.`,
           },
         },
         {

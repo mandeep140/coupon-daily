@@ -123,14 +123,14 @@ export default async function PwDiwaliSale2026Page() {
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 16 }}>
               <div>
                 <span style={{ fontSize: 12, fontWeight: 700, textTransform: "uppercase", color: "#92400E", letterSpacing: 0.5 }}>Verified Active Codes Today</span>
-                <h3 style={{ margin: "4px 0 8px", fontSize: 20, color: "#78350F" }}>Universal Code: {code} | JEE/NEET Code: SAY100</h3>
+                <h3 style={{ margin: "4px 0 8px", fontSize: 20, color: "#78350F" }}>Universal Code: {code} | JEE/NEET Code: {data.codes.jee}</h3>
                 <p style={{ margin: 0, fontSize: 14, color: "#92400E" }}>
                   Combine these ambassador codes with PW Diwali Sale prices for the highest double-discount of the year.
                 </p>
               </div>
               <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
                 <CopyCouponButton code={code} label={`Copy ${code}`} />
-                <CopyCouponButton code="SAY100" label="Copy SAY100" />
+                <CopyCouponButton code={data.codes.jee} label={`Copy ${data.codes.jee}`} />
               </div>
             </div>
           </div>
@@ -171,7 +171,7 @@ export default async function PwDiwaliSale2026Page() {
                     <td style={{ padding: "12px 16px" }}><strong>Arjuna JEE / NEET 2027</strong></td>
                     <td style={{ padding: "12px 16px" }}>₹5,499</td>
                     <td style={{ padding: "12px 16px" }}>₹4,599 – ₹4,799</td>
-                    <td style={{ padding: "12px 16px", color: "var(--pw-blue)", fontWeight: 700 }}>₹500 Extra OFF ({code} / SAY100)</td>
+                    <td style={{ padding: "12px 16px", color: "var(--pw-blue)", fontWeight: 700 }}>₹500 Extra OFF ({code} / {data.codes.jee})</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border-color)" }}>
                     <td style={{ padding: "12px 16px" }}><strong>Lakshya JEE / NEET 2027</strong></td>
@@ -201,7 +201,7 @@ export default async function PwDiwaliSale2026Page() {
                     <td style={{ padding: "12px 16px" }}><strong>PW Store Books &amp; Study Modules</strong></td>
                     <td style={{ padding: "12px 16px" }}>MRP</td>
                     <td style={{ padding: "12px 16px" }}>15% – 25% OFF</td>
-                    <td style={{ padding: "12px 16px", color: "var(--pw-blue)", fontWeight: 700 }}>₹200 Flat OFF (RBC200)</td>
+                    <td style={{ padding: "12px 16px", color: "var(--pw-blue)", fontWeight: 700 }}>₹200 Flat OFF ({data.codes.store})</td>
                   </tr>
                 </tbody>
               </table>
@@ -217,7 +217,7 @@ export default async function PwDiwaliSale2026Page() {
             <ol>
               <li><strong>Step 1:</strong> The Diwali Sale price automatically reduces the base batch fee across pw.live and the PW app.</li>
               <li><strong>Step 2:</strong> When you click <em>Buy Now</em> and proceed to the payment review screen, there is a dedicated <em>&ldquo;Enter Coupon Code&rdquo;</em> field.</li>
-              <li><strong>Step 3:</strong> Enter verified ambassador code <strong>{code}</strong> or <strong>SAY100</strong> (for JEE/NEET/Foundation).</li>
+              <li><strong>Step 3:</strong> Enter verified ambassador code <strong>{code}</strong> or <strong>{data.codes.jee}</strong> (for JEE/NEET/Foundation).</li>
               <li><strong>Step 4:</strong> Click <strong>Apply</strong>. The system deducts an additional ₹150 to ₹500 on top of the already reduced sale price.</li>
             </ol>
 
@@ -237,8 +237,8 @@ export default async function PwDiwaliSale2026Page() {
             <h2>Summary of Active Codes to Keep Ready</h2>
             <ul>
               <li><strong>Universal PW Coupon Code:</strong> <code>{code}</code> (Applies to all batches across all streams)</li>
-              <li><strong>JEE / NEET / Foundation Special Code:</strong> <code>SAY100</code> (Try this as an alternate for ₹100–₹500 off)</li>
-              <li><strong>PW Store Books &amp; Material Code:</strong> <code>RBC200</code> (Gives ₹200 off at store.pw.live)</li>
+              <li><strong>JEE / NEET / Foundation Special Code:</strong> <code>{data.codes.jee}</code> (Try this as an alternate for ₹100–₹500 off)</li>
+              <li><strong>PW Store Books &amp; Material Code:</strong> <code>{data.codes.store}</code> (Gives ₹200 off at store.pw.live)</li>
             </ul>
 
             <div style={{ marginTop: 40, borderTop: "1px solid var(--border-color)", paddingTop: 24 }}>

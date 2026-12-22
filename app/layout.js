@@ -5,6 +5,10 @@ import SiteFooter from "./components/SiteFooter";
 import MobileNav from "./components/MobileNav";
 import Script from "next/script";
 
+// Always render routes dynamically so coupon code updates from /admin reflect
+// immediately across every page without waiting for a rebuild.
+export const dynamic = "force-dynamic";
+
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",

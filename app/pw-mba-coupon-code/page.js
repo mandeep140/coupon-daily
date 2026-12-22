@@ -158,11 +158,11 @@ Because almost all full-length CAT and GMAT batches are priced above Rs. 4,999, 
           },
           {
             q: "Can I use a separate code for MBA test series?",
-            a: `For standalone PW test series packages, check our PW Test Series Coupon Code page for code ${data.codes.testSeries || "SCN2027"}.`,
+            a: `For standalone PW test series packages, check our PW Test Series Coupon Code page for code ${data.codes.testSeries}.`,
           },
         ]}
         relatedLinks={[
-          { href: "/pw-test-series-coupon-code", label: "PW Test Series Coupon Code", desc: "Code SCN2027 for mock test packages" },
+          { href: "/pw-test-series-coupon-code", label: "PW Test Series Coupon Code", desc: `Code ${data.codes.testSeries} for mock test packages` },
           { href: "/pw-skills-coupon-code", label: "PW Skills Coupon Code", desc: "Data, Finance & AI career courses" },
           { href: "/pw-store-coupon-code", label: "PW Store Coupon Code", desc: "Rs. 200 off on printed CAT books & modules" },
           { href: "/coupons", label: "All Active PW Coupon Codes", desc: "Browse all currently verified codes" },

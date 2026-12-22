@@ -106,7 +106,7 @@ export default async function PWFoundationCouponPage() {
               Most people think PW is only for JEE and NEET students, but Physics Wallah has been running Foundation batches for school students in Class 6 through Class 10 for a while now. These batches cover CBSE, ICSE, and State Board syllabi with the same quality of teaching that PW is known for — live classes, recorded sessions, practice problems, and doubt support.
             </p>
             <p>
-              Two verified coupon codes work on PW Foundation batches: <strong>{data.codes.universal}</strong> (the universal ambassador code — works on all PW batches) and <strong>SAY100</strong> (a category-specific code valid for Foundation, JEE, and NEET batches). Try both at checkout and apply whichever gives the higher discount.
+              Two verified coupon codes work on PW Foundation batches: <strong>{data.codes.universal}</strong> (the universal ambassador code — works on all PW batches) and <strong>{data.codes.jee}</strong> (a category-specific code valid for Foundation, JEE, and NEET batches). Try both at checkout and apply whichever gives the higher discount.
             </p>
 
             <div className="blog-coupon-box">
@@ -124,13 +124,13 @@ export default async function PWFoundationCouponPage() {
             </div>
 
             <div className="blog-coupon-box" style={{ marginTop: 12 }}>
-              <div className="blog-coupon-box-code">SAY100</div>
+              <div className="blog-coupon-box-code">{data.codes.jee}</div>
               <div className="blog-coupon-box-label">
                 Foundation-specific code — also valid for JEE &amp; NEET batches
               </div>
               <div style={{ marginTop: 12 }}>
                 <CopyCouponButton
-                  couponCode="SAY100"
+                  couponCode={data.codes.jee}
                   id="blog-foundation-copy-say100"
                   className="btn-outline"
                 />
@@ -174,11 +174,11 @@ export default async function PWFoundationCouponPage() {
               <li>Go to <strong>pw.live</strong> or open the PW app.</li>
               <li>Navigate to the Foundation section and select the batch for your child&apos;s class.</li>
               <li>Click <strong>Buy Now</strong> or <strong>Enroll Now</strong> to go to checkout.</li>
-              <li>In the coupon code field, paste <strong>{data.codes.universal}</strong> (or try <strong>SAY100</strong>) and click Apply.</li>
+              <li>In the coupon code field, paste <strong>{data.codes.universal}</strong> (or try <strong>{data.codes.jee}</strong>) and click Apply.</li>
               <li>The discount is applied instantly. Complete the payment at the reduced price.</li>
             </ol>
             <p>
-              Both <strong>{data.codes.universal}</strong> and <strong>SAY100</strong> are valid for Foundation batches. The universal code works on all PW categories; SAY100 is specifically scoped to Foundation, JEE, and NEET. Try both — whichever applies will give you a discount at checkout.
+              Both <strong>{data.codes.universal}</strong> and <strong>{data.codes.jee}</strong> are valid for Foundation batches. The universal code works on all PW categories; {data.codes.jee} is specifically scoped to Foundation, JEE, and NEET. Try both — whichever applies will give you a discount at checkout.
             </p>
 
             <h2>How Much Can You Save?</h2>

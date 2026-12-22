@@ -1,10 +1,9 @@
 import Link from "next/link";
-import data from "../../public/data/coupons.json";
+import { getSiteData } from "../../lib/siteData";
 import CourseTabsGrid from "./CourseTabsGrid";
 
-const { batches } = data;
-
-export default function CoursesContent() {
+export default async function CoursesContent() {
+  const { batches } = await getSiteData();
   return (
     <div style={{ paddingBottom: 80 }}>
       <div style={{ padding: "10px 0", borderBottom: "1px solid var(--border)" }}>

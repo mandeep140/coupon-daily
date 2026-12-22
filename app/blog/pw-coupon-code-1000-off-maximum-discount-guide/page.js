@@ -123,14 +123,14 @@ export default async function PwCouponCode1000OffPage() {
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 16 }}>
               <div>
                 <span style={{ fontSize: 12, fontWeight: 700, textTransform: "uppercase", color: "#B45309", letterSpacing: 0.5 }}>Official Ambassador Codes</span>
-                <h3 style={{ margin: "4px 0 8px", fontSize: 20, color: "#92400E" }}>Universal Code: {code} | Category: SAY100</h3>
+                <h3 style={{ margin: "4px 0 8px", fontSize: 20, color: "#92400E" }}>Universal Code: {code} | Category: {data.codes.jee}</h3>
                 <p style={{ margin: 0, fontSize: 14, color: "#78350F" }}>
                   Save up to ₹500 instantly on batch fees. Stack with active sales or test waivers for ₹1000+ total savings.
                 </p>
               </div>
               <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
                 <CopyCouponButton code={code} label={`Copy ${code}`} />
-                <CopyCouponButton code="SAY100" label="Copy SAY100" />
+                <CopyCouponButton code={data.codes.jee} label={`Copy ${data.codes.jee}`} />
               </div>
             </div>
           </div>
@@ -167,7 +167,7 @@ export default async function PwCouponCode1000OffPage() {
             </p>
             <ul>
               <li>PW drops the base batch price by ₹500 to ₹1,000 directly on the catalog.</li>
-              <li>At the final payment screen, you enter ambassador code <strong>{code}</strong> or <strong>SAY100</strong>.</li>
+              <li>At the final payment screen, you enter ambassador code <strong>{code}</strong> or <strong>{data.codes.jee}</strong>.</li>
               <li>The system deducts an additional ₹500 off the already reduced price.</li>
               <li><strong>Total Savings:</strong> ₹1,000 to ₹1,500 off standard retail price!</li>
             </ul>
@@ -206,13 +206,13 @@ export default async function PwCouponCode1000OffPage() {
                     <td style={{ padding: "12px 16px" }}>Verified Active</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border-color)" }}>
-                    <td style={{ padding: "12px 16px" }}><strong>SAY100</strong></td>
+                    <td style={{ padding: "12px 16px" }}><strong>{data.codes.jee}</strong></td>
                     <td style={{ padding: "12px 16px" }}>JEE, NEET &amp; School Foundation Batches</td>
                     <td style={{ padding: "12px 16px", color: "#16A34A", fontWeight: 700 }}>₹100 to ₹500 OFF</td>
                     <td style={{ padding: "12px 16px" }}>Verified Active</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border-color)" }}>
-                    <td style={{ padding: "12px 16px" }}><strong>RBC200</strong></td>
+                    <td style={{ padding: "12px 16px" }}><strong>{data.codes.store}</strong></td>
                     <td style={{ padding: "12px 16px" }}>PW Store Books &amp; Study Materials (store.pw.live)</td>
                     <td style={{ padding: "12px 16px", color: "#16A34A", fontWeight: 700 }}>₹200 Flat OFF</td>
                     <td style={{ padding: "12px 16px" }}>Verified Active</td>
@@ -233,7 +233,7 @@ export default async function PwCouponCode1000OffPage() {
               <li>Pick your target batch (e.g., Arjuna JEE 2027, Lakshya NEET 2027, Prayas Dropper).</li>
               <li>Select your preferred enrollment plan (Base or Infinity).</li>
               <li>On the <em>Order Summary / Payment</em> screen, enter <strong>{code}</strong>.</li>
-              <li>Click <strong>Apply</strong> and verify the discount reflection. If purchasing JEE/NEET, you can also test <strong>SAY100</strong> to verify the highest applicable concession.</li>
+              <li>Click <strong>Apply</strong> and verify the discount reflection. If purchasing JEE/NEET, you can also test <strong>{data.codes.jee}</strong> to verify the highest applicable concession.</li>
             </ol>
 
             <div style={{ marginTop: 40, borderTop: "1px solid var(--border-color)", paddingTop: 24 }}>

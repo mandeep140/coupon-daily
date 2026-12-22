@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import CopyCouponButton from "./CopyCouponButton";
-import data from "../../public/data/coupons.json";
 
 /**
  * Interactive Batch Finder & Eligibility Checker
@@ -11,8 +10,9 @@ import data from "../../public/data/coupons.json";
  * 
  * @param {boolean} isMini - If true, renders a compact version tailored to a specific category.
  * @param {string} preselectedExam - (Optional) Preselects the exam for the mini version.
+ * @param {string} couponCode - Live universal coupon code passed from parent Server Component.
  */
-export default function BatchFinderWizard({ isMini = false, preselectedExam = "" }) {
+export default function BatchFinderWizard({ isMini = false, preselectedExam = "", couponCode = "" }) {
   const [exam, setExam] = useState(preselectedExam || "");
   const [studentClass, setStudentClass] = useState("");
   const [showResult, setShowResult] = useState(false);
@@ -143,12 +143,12 @@ export default function BatchFinderWizard({ isMini = false, preselectedExam = ""
               <strong>Verified Discount:</strong> {recommendation?.discount} off instantly.
             </p>
             <p style={{ fontSize: "13px", color: "var(--text-secondary)" }}>
-              <strong>Coupon Code:</strong> The ambassador code <strong>{data.codes.universal}</strong> is fully applicable for this batch.
+              <strong>Coupon Code:</strong> The ambassador code <strong>{couponCode}</strong> is fully applicable for this batch.
             </p>
           </div>
 
           <CopyCouponButton
-            couponCode={data.codes.universal}
+            couponCode={couponCode}
             id={`wizard-copy-${exam}`}
             className="btn-primary"
             style={{ width: "100%", justifyContent: "center" }}
