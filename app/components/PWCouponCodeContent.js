@@ -204,6 +204,27 @@ function CouponHero({ data }) {
             </div>
           ))}
 
+          {data.codes?.store && (
+            <div className="pw-coupon-showcase" style={{ maxWidth: 480, margin: "0 auto 16px", borderColor: "var(--border)", background: "var(--bg-light)" }}>
+              <div className="pw-coupon-showcase-label">PW Store (Books &amp; Kits) Code</div>
+              <div className="pw-coupon-showcase-code" style={{ fontSize: 26 }}>{data.codes.store}</div>
+              <div className="pw-coupon-showcase-discount">{data.couponCodes?.store?.discount || "₹200 OFF"}</div>
+              <CopyCouponButton
+                couponCode={data.codes.store}
+                id="hero-copy-coupon-btn-pw-coupon-store"
+                section="pw-coupon-code-store"
+                className="pw-coupon-copy-btn"
+                label="Copy Code"
+                successLabel="Copied! Apply on store.pw.live"
+              />
+              <div style={{ marginTop: 10, fontSize: 13 }}>
+                <Link href="/pw-store-coupon-code" style={{ color: "var(--pw-blue)", fontWeight: 600, textDecoration: "none" }}>
+                  Valid at store.pw.live on books, modules &amp; kits →
+                </Link>
+              </div>
+            </div>
+          )}
+
           <p className="pw-blog-subtext">
             Use the verified coupon code by Priyanshu, an official PW campus ambassador from IIT Patna, and save upto Rs. 5000 on any Physics Wallah course or batch. This code is universally active on all courses.
           </p>
